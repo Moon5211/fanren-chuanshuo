@@ -1,0 +1,1 @@
+[{"text": "a", "confidence": 0.6737, "box": [[171.0, 56.0], [217.0, 56.0], [217.0, 96.0], [171.0, 96.0]], "cx": 194.0, "cy": 76.0, "engine": "RapidOCR PP-OCRv4; detector max960 on overlapping original-resolution tiles", "verification": "automatic, not human verified"}]

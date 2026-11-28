@@ -1,0 +1,42 @@
+{
+  "source": "用户本次账号截图和补充，不是攻略通关样本",
+  "unbuffed_defense_assumed": 262794,
+  "talisman_bonus_reported": 33000,
+  "buffed_defense_arithmetic": 295794,
+  "health_from_screenshot": 306352,
+  "reference_lines": [
+    {
+      "trial": 89,
+      "map": "虚无天北域",
+      "reference": 300898,
+      "difference": 5104
+    },
+    {
+      "trial": 90,
+      "map": "黑绳地狱北域",
+      "reference": 312060,
+      "difference": 16266
+    },
+    {
+      "trial": 91,
+      "map": "剧毒魔界北域",
+      "reference": 323270,
+      "difference": 27476
+    }
+  ],
+  "interpretation": "以上difference仅为参考线差值；不等于必须新增防御，不能输出必胜或必败。",
+  "excluded": [
+    "参考值是否等于该怪实际普通攻击",
+    "敌人法术法宝与触发次数",
+    "自身回血、减伤、闪避",
+    "实际击杀回合",
+    "符是否已包括在面板",
+    "宠物斜杠含义"
+  ],
+  "illustration": {
+    "assumptions": "仅假设89重目标每次普通攻击差5104、连续承受50次、不计法术法宝/闪避/回血，不据此断言当前能通关。",
+    "normal_damage_50_hits": 255200,
+    "health_before_extra_damage": 51152,
+    "conclusion": "这一简化场景尚有51152生命余量，足以说明低于参考线不自动等于必败；实战仍可能因其他伤害失败。"
+  }
+}

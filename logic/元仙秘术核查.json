@@ -1,0 +1,57 @@
+{
+  "checked_date": "2026-10-25",
+  "name": "元仙秘术",
+  "distinction": "与现有极元秘术不同；120步修炼解锁与解锁后功法升重不同。",
+  "sources": [
+    {
+      "url": "https://www.taptap.cn/moment/701042925768802715",
+      "claim": "每次修炼50仙源气、5000灵石，2025-08-03社区作者新手攻略"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/661991362199030975",
+      "claim": "整套6000仙源气、60万灵石；原图元仙1重10%概率回血100000，每场一次；相邻重回血不变；满修炼属性3900攻防等和39000生命"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/449762121962489094",
+      "claim": "原图45/120时已有累积属性1320攻防等及13200生命，说明属性随培养累积，不必全满才获取。"
+    }
+  ],
+  "pricing_status": "两篇社区来源数字互相吻合，非当前客户端单价实测；以下按该费率计算。",
+  "account_progress": 15,
+  "target": 120,
+  "remaining_steps": 105,
+  "cost_per_step": {
+    "source_qi": 50,
+    "stones": 5000
+  },
+  "remaining_cost": {
+    "source_qi": 5250,
+    "stones": 525000
+  },
+  "last_balance": {
+    "source_qi": 7152,
+    "stones": 58988
+  },
+  "balance_after_qi_cost": 1902,
+  "stone_shortfall": 466012,
+  "affordable_steps_before_daily_reserve": 11,
+  "progress_after_11_steps": 26,
+  "stones_after_11_steps": 3988,
+  "full_training_total_attributes_reference": {
+    "attack": 3900,
+    "defense": 3900,
+    "dodge": 3900,
+    "critical": 3900,
+    "speed": 3900,
+    "health": 39000
+  },
+  "attribute_caveat": "这是全套累计值；账号15步已计入部分，不能把满值全额加到当前面板。",
+  "skill_at_level_1": {
+    "chance_description": "战斗中10%概率",
+    "heal": 100000,
+    "max_triggers_per_battle": 1,
+    "damage": "自身攻击20%加木属性伤害（原图1重14906，系来源示例值）"
+  },
+  "level_2_comparison": "原图1至2重仅木属性伤害从14906升18847，回血仍100000；不为增加回血而优先升高重。",
+  "recommendation": "比目前新开点加抽九星的101.2万更适合作为资金目标；保留日常探索炼制开支后分批修炼。完成后测试极元加元仙对比现有极元加回春，不保证触发或通关。"
+}

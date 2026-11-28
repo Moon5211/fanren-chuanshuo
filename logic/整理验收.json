@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-25",
+  "posts": 63,
+  "systems": 22,
+  "rules": 33,
+  "corrections": 13,
+  "conflicts_total": 15,
+  "text_characters": 111694,
+  "unique_images": 658,
+  "ocr_images": 658,
+  "not_ocr_images": 0,
+  "initial_data_images_ocr": 52,
+  "reviewed_core_posts": 18,
+  "limits": [
+    "63篇正文已结构化并制作主题摘要，不等于所有句子已按现版本独立实测",
+    "动态腾讯表格、网盘附件及评论区未完整导出",
+    "攻略公式、触发算法和数值会受版本变化影响；无证据不输出精确结论",
+    "658张原图均完成首轮识别；文字识别不能代表所有地图、表格、机制和数值均已人工核验。",
+    "658张原图均完成首轮识别；文字识别不能代表所有地图、表格、机制和数值均已人工核验。",
+    "658张原图均完成首轮识别；文字识别不能代表所有地图、表格、机制和数值均已人工核验。"
+  ],
+  "refined_images": 550,
+  "sqlite_integrity": "需另行运行pragma integrity_check核对",
+  "image_processing": {
+    "updated": "2026-10-25T03:39:13",
+    "unique_images": 658,
+    "first_pass_attempted": 658,
+    "refined_attempted": 550,
+    "images_with_text": 645,
+    "images_without_text": 13,
+    "recognized_lines": 83431,
+    "semantic_review": "OCR覆盖不等于逐图理解或数值核验；核心账号相关机制另外记录。",
+    "raw_results": "asset_ocr保留第一轮；ocr_refined保留第二轮，不相互覆盖。"
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "id": "706625801080015931",
+  "url": "https://www.taptap.cn/moment/706625801080015931",
+  "title": "九重天（神界）攻略",
+  "author": "茄茄茄",
+  "created": 1755525519,
+  "edited": 1758991882,
+  "captured": "2026-10-25",
+  "text": "一、九天十地守卫\n守卫是90攻击2000万血，50回合内击败，\n不知道自己能不能过门的道友教大家一个简单的计算方法，可以大概的算出自己能不能过，需要吃多少品的防御符，\n这是我快大罗的属性，我50回合大约能打4000万伤害，不知道自己能打出多少伤害的可以去魔渊测试，boss初始血量减剩余血量就可以得出个大概，这种方法最好多试几次，取最低值。\n公式\n2000万÷50回合最大伤害×50＝回合数\n50-回合数=最低通过回合数\n自己的血量÷最低通过回合数＝防御差\n90-防御差＝最低通过防御\n我的公式就是\n2000÷4000×50＝25\n50-25=25\n146÷25=5.84\n90-5.84=84.16\n我通过守卫最低需要84.16万防。\n二、九重天（简称神界）\n9张地图，进度满140后进入下一张地图\n每一天十界，每一界又分为十域\n大罗每天可以探索5次，玄仙后一天7次，优先探索到天地道场，每次探索会给愿力和神功材料，随着地图的上升而增加\n外围12个格子探索后是各域尊者，对应仙界星君，规则与星君一样，可被他人挑战，工资是愿力和两种神功材料\n三、天地道场\n天地道场每天可以领悟一次，可获得天地感悟、修为、属性，会随着地图的上升而增加\n领悟5次获得攻＼血天地真意，领悟10次获得闪＼暴天地真意\n天地道场只推荐领悟5次，第10次领悟的是闪避和暴击，没什么用，有更高的图第一时间领悟高的。\n天地感悟用来升级真意，只增加防御不增加感悟防御\n四、天府域\n大帝对应仙界界主\n天尊对应仙界仙官\n神将对应仙界天将\n奇珍会\n不知道神功和真意该怎么选看剑圣的这两句话吧\n愿力祠\n一二三转劫丹推荐仙宗宝库里用仙草换，也可以用功德换\n四五转劫丹可以用功德换\n六转劫丹我写攻略的时候只能愿力换，\n加防御的真意只能氪金和愿力换，愿力买的真意每个界五个，有多余的愿力第一时间买真意，真意就像是滚雪球，越滚越大，越到后期收益越大，\n五、神界大帝、帝君\n神界大帝与仙界界主挑战规则一致，但帝君不同\n每天挑战一次每次先到上限的成为帝君，这个都一样，只有本重天和更高重天的大帝可以挑战帝君！不是大帝不能挑战帝君！大帝被人打下来了帝君也没了。\n神一大帝300进度神二大帝400进度，以此类推，1进度=100愿力\n神界大帝\n神界大帝有三个板块，第一个是任命神官，第二个可以理解为神界界主任务，每天一次，第三个是九天神树\n大帝工资和气运加成\n本界本源\n不需要打怪，每天可以点一次。\n九天神树\n1重天大帝可以孕育二百年神果，2重天三百年，以此类推，每天可以吃一颗，给的是自身的属性\n神界帝君\n帝君工资\n帝君不再给愿力而是九天神露，九天神露可以在帝君宝库兑换神功材料和最重要的帝君之戒、帝君秘籍，推荐先攒9000换中极秘诀，之后再考虑换戒指还是秘籍\n帝君之戒每重天的帝君宝库都可以换，后续需要九天神露精炼，自身只能同时带一个帝君之戒。\n帝君秘诀，基础300，每重天增加50修炼速度，每重天的帝君宝库都可以兑换任意一重天的秘诀。\n六、结束\n感谢伸爪爪剑圣、营丘提供的截图和帮助，还有桃小林制作的界主工资图，因为板块的需要我给拆分成了小图，附上一张界主工资的原图",
+  "paragraphs": [
+    {
+      "index": 2,
+      "section": "一、九天十地守卫",
+      "text": "一、九天十地守卫"
+    },
+    {
+      "index": 3,
+      "section": "一、九天十地守卫",
+      "text": "守卫是90攻击2000万血，50回合内击败，"
+    },
+    {
+      "index": 4,
+      "section": "一、九天十地守卫",
+      "text": "不知道自己能不能过门的道友教大家一个简单的计算方法，可以大概的算出自己能不能过，需要吃多少品的防御符，"
+    },
+    {
+      "index": 6,
+      "section": "一、九天十地守卫",
+      "text": "这是我快大罗的属性，我50回合大约能打4000万伤害，不知道自己能打出多少伤害的可以去魔渊测试，boss初始血量减剩余血量就可以得出个大概，这种方法最好多试几次，取最低值。"
+    },
+    {
+      "index": 8,
+      "section": "公式",
+      "text": "公式"
+    },
+    {
+      "index": 9,
+      "section": "公式",
+      "text": "2000万÷50回合最大伤害×50＝回合数"
+    },
+    {
+      "index": 10,
+      "section": "公式",
+      "text": "50-回合数=最低通过回合数"
+    },
+    {
+      "index": 11,
+      "section": "公式",
+      "text": "自己的血量÷最低通过回合数＝防御差"
+    },
+    {
+      "index": 12,
+      "section": "公式",
+      "text": "90-防御差＝最低通过防御"
+    },
+    {
+      "index": 14,
+      "section": "我的公式就是",
+      "text": "我的公式就是"
+    },
+    {
+      "index": 15,
+      "section": "我的公式就是",
+      "text": "2000÷4000×50＝25"
+    },
+    {
+      "index": 16,
+      "section": "我的公式就是",
+      "text": "50-25=25"
+    },
+    {
+      "index": 17,
+      "section": "我的公式就是",
+      "text": "146÷25=5.84"
+    },
+    {
+      "index": 18,
+      "section": "我的公式就是",
+      "text": "90-5.84=84.16"
+    },
+    {
+      "index": 19,
+      "section": "我的公式就是",
+      "text": "我通过守卫最低需要84.16万防。"
+    },
+    {
+      "index": 21,
+      "section": "二、九重天（简称神界）",
+      "text": "二、九重天（简称神界）"
+    },
+    {
+      "index": 22,
+      "section": "二、九重天（简称神界）",
+      "text": "9张地图，进度满140后进入下一张地图"
+    },
+    {
+      "index": 24,
+      "section": "二、九重天（简称神界）",
+      "text": "每一天十界，每一界又分为十域"
+    },
+    {
+      "index": 27,
+      "section": "二、九重天（简称神界）",
+      "text": "大罗每天可以探索5次，玄仙后一天7次，优先探索到天地道场，每次探索会给愿力和神功材料，随着地图的上升而增加"
+    },
+    {
+      "index": 29,
+      "section": "二、九重天（简称神界）",
+      "text": "外围12个格子探索后是各域尊者，对应仙界星君，规则与星君一样，可被他人挑战，工资是愿力和两种神功材料"
+    },
+    {
+      "index": 31,
+      "section": "三、天地道场",
+      "text": "三、天地道场"
+    },
+    {
+      "index": 32,
+      "section": "三、天地道场",
+      "text": "天地道场每天可以领悟一次，可获得天地感悟、修为、属性，会随着地图的上升而增加"
+    },
+    {
+      "index": 34,
+      "section": "三、天地道场",
+      "text": "领悟5次获得攻＼血天地真意，领悟10次获得闪＼暴天地真意"
+    },
+    {
+      "index": 35,
+      "section": "三、天地道场",
+      "text": "天地道场只推荐领悟5次，第10次领悟的是闪避和暴击，没什么用，有更高的图第一时间领悟高的。"
+    },
+    {
+      "index": 38,
+      "section": "三、天地道场",
+      "text": "天地感悟用来升级真意，只增加防御不增加感悟防御"
+    },
+    {
+      "index": 40,
+      "section": "四、天府域",
+      "text": "四、天府域"
+    },
+    {
+      "index": 42,
+      "section": "四、天府域",
+      "text": "大帝对应仙界界主"
+    },
+    {
+      "index": 43,
+      "section": "四、天府域",
+      "text": "天尊对应仙界仙官"
+    },
+    {
+      "index": 44,
+      "section": "四、天府域",
+      "text": "神将对应仙界天将"
+    },
+    {
+      "index": 46,
+      "section": "奇珍会",
+      "text": "奇珍会"
+    },
+    {
+      "index": 49,
+      "section": "奇珍会",
+      "text": "不知道神功和真意该怎么选看剑圣的这两句话吧"
+    },
+    {
+      "index": 53,
+      "section": "愿力祠",
+      "text": "愿力祠"
+    },
+    {
+      "index": 55,
+      "section": "愿力祠",
+      "text": "一二三转劫丹推荐仙宗宝库里用仙草换，也可以用功德换"
+    },
+    {
+      "index": 56,
+      "section": "愿力祠",
+      "text": "四五转劫丹可以用功德换"
+    },
+    {
+      "index": 57,
+      "section": "愿力祠",
+      "text": "六转劫丹我写攻略的时候只能愿力换，"
+    },
+    {
+      "index": 58,
+      "section": "愿力祠",
+      "text": "加防御的真意只能氪金和愿力换，愿力买的真意每个界五个，有多余的愿力第一时间买真意，真意就像是滚雪球，越滚越大，越到后期收益越大，"
+    },
+    {
+      "index": 59,
+      "section": "五、神界大帝、帝君",
+      "text": "五、神界大帝、帝君"
+    },
+    {
+      "index": 61,
+      "section": "五、神界大帝、帝君",
+      "text": "神界大帝与仙界界主挑战规则一致，但帝君不同"
+    },
+    {
+      "index": 64,
+      "section": "五、神界大帝、帝君",
+      "text": "每天挑战一次每次先到上限的成为帝君，这个都一样，只有本重天和更高重天的大帝可以挑战帝君！不是大帝不能挑战帝君！大帝被人打下来了帝君也没了。"
+    },
+    {
+      "index": 65,
+      "section": "五、神界大帝、帝君",
+      "text": "神一大帝300进度神二大帝400进度，以此类推，1进度=100愿力"
+    },
+    {
+      "index": 67,
+      "section": "神界大帝",
+      "text": "神界大帝"
+    },
+    {
+      "index": 69,
+      "section": "神界大帝",
+      "text": "神界大帝有三个板块，第一个是任命神官，第二个可以理解为神界界主任务，每天一次，第三个是九天神树"
+    },
+    {
+      "index": 71,
+      "section": "大帝工资和气运加成",
+      "text": "大帝工资和气运加成"
+    },
+    {
+      "index": 74,
+      "section": "本界本源",
+      "text": "本界本源"
+    },
+    {
+      "index": 75,
+      "section": "本界本源",
+      "text": "不需要打怪，每天可以点一次。"
+    },
+    {
+      "index": 77,
+      "section": "九天神树",
+      "text": "九天神树"
+    },
+    {
+      "index": 78,
+      "section": "九天神树",
+      "text": "1重天大帝可以孕育二百年神果，2重天三百年，以此类推，每天可以吃一颗，给的是自身的属性"
+    },
+    {
+      "index": 82,
+      "section": "神界帝君",
+      "text": "神界帝君"
+    },
+    {
+      "index": 83,
+      "section": "神界帝君",
+      "text": "帝君工资"
+    },
+    {
+      "index": 85,
+      "section": "神界帝君",
+      "text": "帝君不再给愿力而是九天神露，九天神露可以在帝君宝库兑换神功材料和最重要的帝君之戒、帝君秘籍，推荐先攒9000换中极秘诀，之后再考虑换戒指还是秘籍"
+    },
+    {
+      "index": 87,
+      "section": "神界帝君",
+      "text": "帝君之戒每重天的帝君宝库都可以换，后续需要九天神露精炼，自身只能同时带一个帝君之戒。"
+    },
+    {
+      "index": 90,
+      "section": "神界帝君",
+      "text": "帝君秘诀，基础300，每重天增加50修炼速度，每重天的帝君宝库都可以兑换任意一重天的秘诀。"
+    },
+    {
+      "index": 92,
+      "section": "六、结束",
+      "text": "六、结束"
+    },
+    {
+      "index": 93,
+      "section": "六、结束",
+      "text": "感谢伸爪爪剑圣、营丘提供的截图和帮助，还有桃小林制作的界主工资图，因为板块的需要我给拆分成了小图，附上一张界主工资的原图"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/bc51d414d367a34cc99f4ebe48513884.jpg",
+      "width": 532,
+      "height": 731,
+      "file": "assets/ec26bba1ee5c2941e37f4709.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/Fr1NYpJ0wIZk1Ep_R0pvMr9naajN.jpg",
+      "width": 1080,
+      "height": 386,
+      "file": "assets/6ffe7a0b43a8639599bff9a9.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FuMCNAe7hpM9Fb6fe44m-ChmsolB.jpg",
+      "width": 1080,
+      "height": 2400,
+      "file": "assets/2ba2319a39033ea5b985620d.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FuxmITntEesHWz1KbyLBmm_UEVHm.png",
+      "width": 918,
+      "height": 760,
+      "file": "assets/4824ee39d35e323f62f264f3.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/Fq4ySBiHzk7toaMfA5lzk7tmUKVz.png",
+      "width": 2560,
+      "height": 3432,
+      "file": "assets/2a99bddc5a455de0c096f285.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FmgB0cJPNoEydI6jtfwnRfjG7-8h.jpg",
+      "width": 1944,
+      "height": 2160,
+      "file": "assets/303177c965b68ba011a3c6ea.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FkUOwXrcp2yY6tqPDaLgntJ1Rr24.jpg",
+      "width": 987,
+      "height": 281,
+      "file": "assets/ae94ef925aa648007e6e5648.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FkJW4p2C_Bv6Rtw14RIHPkm_-rTC.jpg",
+      "width": 1080,
+      "height": 1083,
+      "file": "assets/33c9dfc6970d058bd8025aaf.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FjFV-_JyjCU_Dy2VIZtFoTyj6ZIQ.jpg",
+      "width": 1280,
+      "height": 853,
+      "file": "assets/ababea28c8a23de4e58160ff.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FnBj5oS02mZtnBBQaX1o2LHgLy5U.jpg",
+      "width": 864,
+      "height": 1920,
+      "file": "assets/7a07ce6a591084944be9ebe4.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FizJ4_wJxd7aJ8KafuphbD86QBMN.jpg",
+      "width": 864,
+      "height": 1920,
+      "file": "assets/2caa66ec3d7f2ed8a5dffcae.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/Fvn1vDHz84n6g9BTiElIzx8eEbNL.png",
+      "width": 3402,
+      "height": 205,
+      "file": "assets/c1c45bc25683b7d93d0ff05e.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FroIFbxU2zF5KuTHAlShbW415mJy.png",
+      "width": 1648,
+      "height": 303,
+      "file": "assets/6aef149fb280e3a0ae475d08.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FnIQdUBaTtv2hO1wjNDIkei2D05m.png",
+      "width": 894,
+      "height": 197,
+      "file": "assets/53b151fc7970ba80c58902ce.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FrV8h7_SOkWILHsoDv-Dc_LPI2nV.jpg",
+      "width": 864,
+      "height": 1920,
+      "file": "assets/535fb0f2a55256c2cecf9ca7.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FvDhPA4Y2udEGU9syNygWhuu21vO.jpeg",
+      "width": 904,
+      "height": 1638,
+      "file": "assets/bcb979137b2a51ddbc6a6fd9.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FkLpbTaYs-saCWFBO2tbPEm0vmkC.jpg",
+      "width": 1080,
+      "height": 719,
+      "file": "assets/87aab50617ae56121a6d35fc.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/Fj13rT4fPx0f7VcEIT6gwR764n76.png",
+      "width": 1021,
+      "height": 1770,
+      "file": "assets/e7916f4121ba52237b32441b.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FiKNMyevoEcXx_RwW-AnlChcZ6-9.jpg",
+      "width": 1280,
+      "height": 665,
+      "file": "assets/a89802e430207267d9f76c2a.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/Fl3qYSXEGC0aBEmez0_pqsMXotGr.jpg",
+      "width": 885,
+      "height": 749,
+      "file": "assets/2c1a67d21f4f3feac25d1e0a.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FtDDuBId7bVbZet9aSTgLvJRGsI4.png",
+      "width": 1021,
+      "height": 1770,
+      "file": "assets/4a2676487e863fcf60318eab.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FmH6RM8L6yqE-5ICqeVthnZanX1O.png",
+      "width": 1021,
+      "height": 1770,
+      "file": "assets/fefcd613904bf8ff2f644f95.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FuykvwGhaSIQB8GWL6rDKsdt6IC0.jpg",
+      "width": 1197,
+      "height": 822,
+      "file": "assets/9a18029a34dfc6d91e3ab9d0.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FnRtKssuqtS70hxL3SkiOrgtcUVS.jpg",
+      "width": 1280,
+      "height": 623,
+      "file": "assets/60a71fd6245d638f634180a6.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FmyHol2-OPTvdi4CHT_MuTur1lCh.jpg",
+      "width": 1280,
+      "height": 1109,
+      "file": "assets/4ee97f953bf1982a18896dbb.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FptNUqW0ttIOW7eYDVe7kKUlBpGT.png",
+      "width": 832,
+      "height": 647,
+      "file": "assets/fb33bea9a3bfbee38eb384c2.png"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FoIJQMIAKeBQ1BBftsbxz08O9ubO.jpg",
+      "width": 873,
+      "height": 1920,
+      "file": "assets/5c676a0ffb58b9aa05290c08.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FnOVzq1uhhWjX3J9ANX8QCAtyCgw.jpg",
+      "width": 1920,
+      "height": 749,
+      "file": "assets/62b36d67fb9daf7a0d034ffd.jpg"
+    },
+    {
+      "url": "https://img2-tc.tapimg.com/moment/etag/FkFo92xiZHrWOyBkj5MJ3gyuYnRz.jpg",
+      "width": 1920,
+      "height": 1259,
+      "file": "assets/6b6bf4d1e904ae8ff2596989.jpg"
+    }
+  ],
+  "status": "正文已收录；图片内容另行识别",
+  "raw_sha256": "761d16f22ea657346dbfce45ff6fcfbddb07cac26096a33bbd9ad2587ad98ef9",
+  "hub_section": "大罗金仙"
+}

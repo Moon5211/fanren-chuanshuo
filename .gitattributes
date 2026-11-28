@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.sqlite3 binary
+*.jpg binary
+*.png binary
+*.zip binary

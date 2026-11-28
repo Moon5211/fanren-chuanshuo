@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "guides": 63,
+    "paragraphs": 3207,
+    "guide_assets": 678,
+    "assets": 658,
+    "asset_tokens": 83431,
+    "conflicts": 15,
+    "map_thresholds": 48,
+    "spirit_array": 27,
+    "logic_rules": 33,
+    "advice_corrections": 13,
+    "building_reference": 7
+  },
+  "images_verified": 658,
+  "hashes_verified": 658,
+  "local_image_links_verified": true,
+  "database_integrity": "ok",
+  "initial_ocr": 52,
+  "expanded_ocr": 658,
+  "captured": "2026-10-25",
+  "failures": [],
+  "refinement_completed": 550,
+  "refinement_errors": [],
+  "updated": "2026-10-25T03:39:14",
+  "meaning": "images_verified/hashes_verified仅指原图文件与哈希校验；文字识别和人工数值核验分别记录",
+  "apk_import": {
+    "date": "2026-11-12",
+    "package": "com.lywl.frcs.official",
+    "manifest_version": "1.1.6",
+    "sha256": "820726caa7651cc14beaa924c559e9faba2649589834f853bccb18a399ac5643",
+    "tables": 455,
+    "rows": 122797,
+    "csv_files": 18,
+    "database_integrity": "ok",
+    "zip_integrity": "ok"
+  }
+}

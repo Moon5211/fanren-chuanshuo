@@ -1,0 +1,93 @@
+[
+  {
+    "building": "灵药园",
+    "level": 5,
+    "capacity": 7,
+    "helpers": 3,
+    "root_requirement": null,
+    "wood": 44000,
+    "grass": 33000,
+    "iron": 33000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 50,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  },
+  {
+    "building": "灵药园",
+    "level": 6,
+    "capacity": 8,
+    "helpers": 3,
+    "root_requirement": null,
+    "wood": 100000,
+    "grass": 75000,
+    "iron": 75000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 50,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  },
+  {
+    "building": "灵药园",
+    "level": 7,
+    "capacity": 9,
+    "helpers": 4,
+    "root_requirement": null,
+    "wood": 168000,
+    "grass": 126000,
+    "iron": 126000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 50,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  },
+  {
+    "building": "灵药园",
+    "level": 8,
+    "capacity": 10,
+    "helpers": 4,
+    "root_requirement": null,
+    "wood": 248000,
+    "grass": 186000,
+    "iron": 186000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 50,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  },
+  {
+    "building": "灵药园",
+    "level": 9,
+    "capacity": 11,
+    "helpers": 5,
+    "root_requirement": null,
+    "wood": 340000,
+    "grass": 255000,
+    "iron": 255000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 50,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  },
+  {
+    "building": "道童居",
+    "level": 8,
+    "capacity": 50,
+    "helpers": null,
+    "root_requirement": 130,
+    "wood": 511000,
+    "grass": 383000,
+    "iron": 319000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 51,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  },
+  {
+    "building": "道童居",
+    "level": 9,
+    "capacity": 55,
+    "helpers": null,
+    "root_requirement": 150,
+    "wood": 767000,
+    "grass": 575000,
+    "iron": 479000,
+    "source_url": "https://www.taptap.cn/moment/665698175008377107",
+    "image_ordinal": 51,
+    "verification": "本轮目视核对原图对应行；未实测当前游戏"
+  }
+]

@@ -1,0 +1,459 @@
+{
+  "source_image": 16,
+  "title": "三星地图星君与界主攻血",
+  "review": "部分结构化",
+  "scope": "雪鸢攻略图推算数据，独立于普通守关怪",
+  "unresolved_regions": [
+    "仅录入四个验收地图所对应的官位行，其余行待逐项核对"
+  ],
+  "records": [
+    {
+      "map": "枉死地狱",
+      "rank": "廉贞",
+      "object_type": "星君",
+      "attack": 219455,
+      "hp": 4169664,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "禄存",
+      "object_type": "星君",
+      "attack": 222165,
+      "hp": 4443280,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "巨门",
+      "object_type": "星君",
+      "attack": 225015,
+      "hp": 4725315,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "度厄",
+      "object_type": "星君",
+      "attack": 228015,
+      "hp": 5016352,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "司禄",
+      "object_type": "星君",
+      "attack": 231175,
+      "hp": 5317025,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "延寿",
+      "object_type": "星君",
+      "attack": 233500,
+      "hp": 5628000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "上生",
+      "object_type": "星君",
+      "attack": 238000,
+      "hp": 5950000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "文曲",
+      "object_type": "星君",
+      "attack": 241500,
+      "hp": 6519000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "武曲",
+      "object_type": "星君",
+      "attack": 245175,
+      "hp": 7110075,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "益算",
+      "object_type": "星君",
+      "attack": 249033,
+      "hp": 7720023,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "贪狼",
+      "object_type": "星君",
+      "attack": 253085,
+      "hp": 8351805,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "司命",
+      "object_type": "星君",
+      "attack": 257339,
+      "hp": 9006865,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "破军",
+      "object_type": "星君",
+      "attack": 261806,
+      "hp": 10472240,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "枉死地狱",
+      "rank": "界主",
+      "object_type": "界主",
+      "attack": 391853,
+      "hp": 10560000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "廉贞",
+      "object_type": "星君",
+      "attack": 231455,
+      "hp": 4397664,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "禄存",
+      "object_type": "星君",
+      "attack": 234165,
+      "hp": 4683280,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "巨门",
+      "object_type": "星君",
+      "attack": 237015,
+      "hp": 4977315,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "度厄",
+      "object_type": "星君",
+      "attack": 240015,
+      "hp": 5280352,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "司禄",
+      "object_type": "星君",
+      "attack": 243175,
+      "hp": 5593025,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "延寿",
+      "object_type": "星君",
+      "attack": 246500,
+      "hp": 5916000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "上生",
+      "object_type": "星君",
+      "attack": 250000,
+      "hp": 6250000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "文曲",
+      "object_type": "星君",
+      "attack": 253500,
+      "hp": 6847800,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "武曲",
+      "object_type": "星君",
+      "attack": 257175,
+      "hp": 7458075,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "益算",
+      "object_type": "星君",
+      "attack": 261033,
+      "hp": 8092023,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "贪狼",
+      "object_type": "星君",
+      "attack": 265085,
+      "hp": 8747805,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "司命",
+      "object_type": "星君",
+      "attack": 269339,
+      "hp": 9426865,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "破军",
+      "object_type": "星君",
+      "attack": 273806,
+      "hp": 10952240,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "始皇天",
+      "rank": "界主",
+      "object_type": "界主",
+      "attack": 412634,
+      "hp": 11100000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "廉贞",
+      "object_type": "星君",
+      "attack": 243455,
+      "hp": 4625664,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "禄存",
+      "object_type": "星君",
+      "attack": 246165,
+      "hp": 4923280,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "巨门",
+      "object_type": "星君",
+      "attack": 249015,
+      "hp": 5229315,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "度厄",
+      "object_type": "星君",
+      "attack": 252015,
+      "hp": 5544352,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "司禄",
+      "object_type": "星君",
+      "attack": 255175,
+      "hp": 5869025,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "延寿",
+      "object_type": "星君",
+      "attack": 258500,
+      "hp": 6204000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "上生",
+      "object_type": "星君",
+      "attack": 262000,
+      "hp": 6550000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "文曲",
+      "object_type": "星君",
+      "attack": 265500,
+      "hp": 7166600,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "武曲",
+      "object_type": "星君",
+      "attack": 269175,
+      "hp": 7806075,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "益算",
+      "object_type": "星君",
+      "attack": 273033,
+      "hp": 8464023,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "贪狼",
+      "object_type": "星君",
+      "attack": 277085,
+      "hp": 9143805,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "司命",
+      "object_type": "星君",
+      "attack": 281339,
+      "hp": 9846865,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "破军",
+      "object_type": "星君",
+      "attack": 285806,
+      "hp": 11432240,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "火山地狱",
+      "rank": "界主",
+      "object_type": "界主",
+      "attack": 433415,
+      "hp": 11640000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "廉贞",
+      "object_type": "星君",
+      "attack": 255455,
+      "hp": 4853664,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "禄存",
+      "object_type": "星君",
+      "attack": 258165,
+      "hp": 5163280,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "巨门",
+      "object_type": "星君",
+      "attack": 261015,
+      "hp": 5481315,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "度厄",
+      "object_type": "星君",
+      "attack": 264015,
+      "hp": 5808352,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "司禄",
+      "object_type": "星君",
+      "attack": 267175,
+      "hp": 6145025,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "延寿",
+      "object_type": "星君",
+      "attack": 270500,
+      "hp": 6492000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "上生",
+      "object_type": "星君",
+      "attack": 274000,
+      "hp": 6850000,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "文曲",
+      "object_type": "星君",
+      "attack": 277500,
+      "hp": 7490400,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "武曲",
+      "object_type": "星君",
+      "attack": 281175,
+      "hp": 8154075,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "益算",
+      "object_type": "星君",
+      "attack": 285033,
+      "hp": 8836023,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "贪狼",
+      "object_type": "星君",
+      "attack": 289085,
+      "hp": 9539805,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "司命",
+      "object_type": "星君",
+      "attack": 293339,
+      "hp": 10266865,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "破军",
+      "object_type": "星君",
+      "attack": 297806,
+      "hp": 11912240,
+      "evidence": "攻略作者推算"
+    },
+    {
+      "map": "极风天",
+      "rank": "界主",
+      "object_type": "界主",
+      "attack": 454196,
+      "hp": 12180000,
+      "evidence": "攻略作者推算"
+    }
+  ]
+}

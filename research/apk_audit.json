@@ -1,0 +1,128 @@
+{
+  "version": "Android APK 1.1.6",
+  "reviewed_tables": [
+    {
+      "table": "tablemap",
+      "finding": "_BossName 指向 NPC 全名，308/308非空名称至少有匹配。_Boss 在验收样本为2、6、9，与 NPC 图片码一致，不能当全局 NPC ID。_Preposition 工作流仍需结合具体玩法规则。"
+    },
+    {
+      "table": "tablenpc",
+      "finding": "_npcid 可由入口配置直连。验收四图16守关名称对应唯一 NPC。本表仅含种族、图片、等级和话术等，无攻防血。"
+    },
+    {
+      "table": "tablebigworldentry",
+      "finding": "_NPC 直连 tablenpc._npcid，适用于世界入口战。"
+    },
+    {
+      "table": "tablethreeworldentry",
+      "finding": "_MapID 对应地图主 ID，记录功曹与天宫名称等入口元数据。"
+    },
+    {
+      "table": "tablethreeworldpower",
+      "finding": "_mapid1 与官位配置关联，_mapid2 列出分域 ID。_personchanllenge 在梵度天样本提供独立挑战候选 ID 序列，需再核对对象和顺序。"
+    },
+    {
+      "table": "tablethreeworldofficer",
+      "finding": "_mapid 与势力 _mapid1 关联，官位称号及功德参数。"
+    },
+    {
+      "table": "tablelevel",
+      "finding": "_level 是境界/阶级键，可连 NPC 与内修解锁等级。_doom 字符串是渡劫配置候选，未用来推怪物面板。"
+    },
+    {
+      "table": "tableleveleffect",
+      "finding": "与境界等级存在键域交集；样本是编码列表，未证实与NPC共享属性成长。"
+    },
+    {
+      "table": "tablefightwudao",
+      "finding": "有伤害、防御和生命字段，按关卡等级编号，未找到到目标地图守关NPC的可靠外键。"
+    },
+    {
+      "table": "tableinnertraining",
+      "finding": "_Level2 连 tablelevel，_Cost1..10 是各重成本，_word 的花括号留待运行时替换，已有图补满重增益。"
+    },
+    {
+      "table": "tablespells",
+      "finding": "技能描述明确包含系数、概率和触发上限，_Level1..10 提供等级定值。APK 不直接说明元素技能与普攻的合并顺序。"
+    },
+    {
+      "table": "tableweapon",
+      "finding": "_ItemID 可连物品，_Damage、_Start1、_Time 和 _Effect1 保留原值。复合效果参数的运行时结算仍需核对。"
+    },
+    {
+      "table": "tableweaponupgrade",
+      "finding": "精炼配置提供等级、需求和伤害字段，叠加时机待核。"
+    },
+    {
+      "table": "tableitem",
+      "finding": "道具主键及描述，五品坤地符、乾天符效果可由道具描述复核。"
+    },
+    {
+      "table": "tablefuzhuan",
+      "finding": "_itemid 与三组 _needitemid 连物品表，材料数量及灵墨参数可读取。"
+    },
+    {
+      "table": "tablepetdecision",
+      "finding": "兽诀描述与 _Effect1..10 小样本核对，分开记录概率、等级定值和类别。_Chance 可能零而描述内有常量。"
+    },
+    {
+      "table": "tablepettalent",
+      "finding": "描述、_Chance、_Effect、_Times 为天赋参数，已与妖力和主动天赋结构交叉检查。"
+    },
+    {
+      "table": "tablepetqualty",
+      "finding": "资质编号对应攻防暴血的上下界字段。插值和抽样时机未验证。"
+    },
+    {
+      "table": "tablepetpotential",
+      "finding": "潜力配置为独立表；无证据把它当守关NPC成长。"
+    },
+    {
+      "table": "tablepetlevel",
+      "finding": "宠物等级节点与升级修为，不是 NPC 等级表。"
+    },
+    {
+      "table": "tablepetblood",
+      "finding": "不同血脉条目含分段属性及升级成本；不能用数量反推个体完整面板。"
+    },
+    {
+      "table": "tablemapexploreevent1",
+      "finding": "_mapid 连地图，_reward 为事件奖励ID与数量；样本是事件文本。未找到出窍权重。"
+    },
+    {
+      "table": "tablemapexploreevent2",
+      "finding": "同类地图事件奖励结构，无权重列，不能凭奖励条目推断概率。"
+    },
+    {
+      "table": "tablemapexploreevent3",
+      "finding": "同类地图事件奖励结构，无权重列，不能凭奖励条目推断概率。"
+    },
+    {
+      "table": "tablepetrace",
+      "finding": "按 ID、名称识别宠物种类，种类表不含天赋列表。"
+    },
+    {
+      "table": "tablepettalentawake",
+      "finding": "觉醒材料 ID 和各阶段成本参数，表首 1948 对应道具键，不能由此推出物种的候选天赋。"
+    },
+    {
+      "table": "tablelingyeexchange",
+      "finding": "_ID 连物品 ID，复核人参1、血精草4、天青菊6、朱雀果8、龙鳞果8（每个材料获得的普通灵液）。"
+    }
+  ],
+  "missing": [
+    "守关怪物面板及怪物成长公式",
+    "守关各波构成和时序",
+    "当前暴击闪避与抗性运行机制",
+    "三星图实际掉落权重"
+  ],
+  "conflicts": [
+    {
+      "scope": "兽诀倍率",
+      "item": "飞龙闪",
+      "image_percent": 1.6,
+      "apk_effect1_raw": 160,
+      "note": "图中飞龙闪1.6%，怒雷破15%对应APK数值150。保留两者原值，尚未确认同一换算尺度。"
+    }
+  ]
+}

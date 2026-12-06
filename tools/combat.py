@@ -8,6 +8,13 @@ from pathlib import Path
 from statistics import mean
 
 ELEMENTS = ("金", "木", "水", "火", "土", "雷")
+PROFILES = {
+    "baseline": {},
+    "historical": {"proc_mode": "cumulative", "physical_jitter": (1, 5),
+                   "spell_physical": True, "pet_follows_owner": True, "pet_true_damage": True},
+    "candidate": {"spell_physical": True, "pet_follows_owner": True, "pet_true_damage": True},
+    "calibrated": {},
+}
 
 
 @dataclass
@@ -26,6 +33,8 @@ class Effect:
     duration: int = 1
     group: str | None = None
     category: str = "skill"
+    penetration: float = 0
+    hp_below_fraction: float | None = None
 
     def __post_init__(self):
         if not 0 <= self.chance <= 1 or self.hits < 1 or self.duration < 1 or self.cooldown < 0:
@@ -36,6 +45,8 @@ class Effect:
             raise ValueError(f"Unknown element: {self.element}")
         if self.flat < 0 or self.scale < 0 or self.max_triggers is not None and self.max_triggers < 0:
             raise ValueError(f"Negative effect input: {self.name}")
+        if self.penetration < 0 or self.hp_below_fraction is not None and not 0 < self.hp_below_fraction <= 1:
+            raise ValueError(f"Invalid penetration or HP trigger: {self.name}")
 
 
 @dataclass
@@ -81,26 +92,48 @@ def damage(amount, target, bypass, element, floor):
 
 def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle",
          carry_hp=True, carry_effects=True, min_damage=1, pet_target_chance=0,
-         trace=False):
+         trace=False, profile="baseline", proc_mode=None, physical_jitter=None,
+         spell_physical=None, pet_follows_owner=None, pet_true_damage=None):
     """Each enemy is a wave. The caller chooses carryover and round-limit rules."""
     if not enemies or round_limit < 1 or round_scope not in ("battle", "wave"):
         raise ValueError("Invalid round limit, scope or enemy list")
     if min_damage < 0 or not 0 <= pet_target_chance <= 1:
         raise ValueError("Invalid damage floor or target chance")
+    defaults = PROFILES.get(profile)
+    if defaults is None:
+        raise ValueError("Unknown profile")
+    proc_mode = proc_mode if proc_mode is not None else defaults.get("proc_mode", "independent")
+    physical_jitter = physical_jitter if physical_jitter is not None else defaults.get("physical_jitter", (0, 0))
+    spell_physical = spell_physical if spell_physical is not None else defaults.get("spell_physical", False)
+    pet_follows_owner = pet_follows_owner if pet_follows_owner is not None else defaults.get("pet_follows_owner", False)
+    pet_true_damage = pet_true_damage if pet_true_damage is not None else defaults.get("pet_true_damage", False)
+    if proc_mode not in ("cumulative", "independent") or len(physical_jitter) != 2 or not 0 <= physical_jitter[0] <= physical_jitter[1]:
+        raise ValueError("Invalid proc mode or physical jitter")
     hero = State(player)
     companion = State(pet) if pet else None
     total_rounds = player_damage_taken = pet_damage_taken = damage_done = 0
     events = []
     waves_cleared = 0
 
-    def strike(attacker, target, amount, bypass=False, element=None, name="basic"):
+    def strike(attacker, target, amount, bypass=False, element=None, name="basic",
+               penetration=0, physical_component=0):
         nonlocal player_damage_taken, pet_damage_taken, damage_done
         if rng.random() < target.actor.dodge_rate:
             amount = 0
         else:
-            if rng.random() < attacker.actor.crit_rate:
-                amount *= attacker.actor.crit_multiplier
-            amount = damage(amount, target, bypass, element, min_damage)
+            critical = attacker.actor.crit_multiplier if rng.random() < attacker.actor.crit_rate else 1
+            if element and (physical_component or penetration) or physical_jitter[1] or attacker is companion and pet_true_damage:
+                true = attacker is companion and pet_true_damage and element is None
+                physical = amount if element is None else physical_component
+                physical_defense = 0 if bypass or true else target.actor.defense
+                physical = max(0, physical * critical - physical_defense)
+                if not true and (element is None or physical_component) and physical_jitter[1]:
+                    physical += rng.randint(*physical_jitter)
+                elemental = max(0, amount * critical - max(0, target.actor.resist.get(element, 0) - penetration)) if element else 0
+                reduction = min(1, target.actor.reduction + target.reduction)
+                amount = max(min_damage, math.floor((physical + elemental) * (1 - reduction)))
+            else:
+                amount = damage(amount * critical, target, bypass, element, min_damage)
         actual = min(target.hp, amount)
         target.hp -= actual
         if target is hero:
@@ -118,6 +151,7 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
         else:
             replaced = False
             groups = set()
+            roll = rng.random() if proc_mode == "cumulative" else None
             for index, skill in enumerate(attacker.actor.effects):
                 if target.hp <= 0:
                     break
@@ -128,19 +162,29 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
                 count = attacker.triggers.get(index, 0)
                 if skill.max_triggers is not None and count >= skill.max_triggers:
                     continue
-                if rng.random() >= skill.chance:
+                if skill.hp_below_fraction is not None and attacker.hp >= attacker.actor.hp * skill.hp_below_fraction:
+                    continue
+                if roll is not None:
+                    roll -= skill.chance
+                    triggered = roll < 0
+                else:
+                    triggered = rng.random() < skill.chance
+                if not triggered:
                     continue
                 attacker.triggers[index] = count + 1
                 attacker.cooldowns[index] = total_rounds + skill.cooldown + 1
                 if skill.group:
                     groups.add(skill.group)
-                replaced |= skill.replaces_basic
+                replaced |= skill.replaces_basic or proc_mode == "cumulative" or bool(skill.element and spell_physical)
                 amount = skill.flat + skill.scale * attacker.actor.attack
-                for _ in range(skill.hits):
+                for hit in range(skill.hits):
                     if target.hp <= 0:
                         break
                     if skill.kind == "damage":
-                        strike(attacker, target, amount, skill.bypass_defense, skill.element, skill.name)
+                        physical = attacker.actor.attack * attacker.actor.basic_scale if (
+                            not hit and attacker is not companion and skill.element and spell_physical) else 0
+                        strike(attacker, target, amount, skill.bypass_defense, skill.element,
+                               skill.name, skill.penetration, physical)
                     elif skill.kind == "heal":
                         attacker.hp = min(attacker.actor.hp, attacker.hp + amount)
                     elif skill.kind == "stun":
@@ -148,6 +192,8 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
                     elif skill.kind == "reduction":
                         attacker.reduction = min(1, amount)
                         attacker.reduction_left = skill.duration + 1
+                if roll is not None:
+                    break
             if not replaced and target.hp > 0:
                 strike(attacker, target, attacker.actor.attack * attacker.actor.basic_scale,
                        attacker.actor.basic_bypass_defense)
@@ -168,7 +214,7 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
                     state.cooldowns.clear()
                     state.triggers.clear()
         enemy = State(actor)
-        participants = [hero] + ([companion] if companion else []) + [enemy]
+        participants = [hero] + ([companion] if companion and not pet_follows_owner else []) + [enemy]
         order = sorted(participants, key=lambda s: s.actor.speed, reverse=True)
         allowance = round_limit - total_rounds if round_scope == "battle" else round_limit
         for _ in range(allowance):
@@ -183,6 +229,8 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
                     target = (companion if companion and companion.hp > 0 and
                               pet_target_chance and rng.random() < pet_target_chance else hero)
                 turn(state, target)
+                if state is hero and pet_follows_owner and companion and companion.hp > 0 and enemy.hp > 0:
+                    turn(companion, enemy)
             if hero.hp <= 0 or enemy.hp <= 0:
                 break
         if enemy.hp > 0 or hero.hp <= 0:
@@ -200,6 +248,8 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
 def evaluate(player, enemies, *, trials=1, seed=0, calibrated=False, **kwargs):
     if not 1 <= trials <= 20000:
         raise ValueError("trials must be in 1..20000")
+    if calibrated and kwargs.get("profile") != "calibrated":
+        raise ValueError("Use explicit calibrated profile before reporting a probability")
     results = [duel(player, enemies, random.Random(seed + i), **kwargs) for i in range(trials)]
     wins = [r for r in results if r["win"]]
     return {
@@ -215,6 +265,9 @@ def evaluate(player, enemies, *, trials=1, seed=0, calibrated=False, **kwargs):
 def minimum_stat(player, enemies, stat, upper, *, target=1, trials=1, seed=0, **rules):
     if stat not in ("attack", "defense", "hp") or upper < 1 or not 0 < target <= 1:
         raise ValueError("Invalid threshold request")
+    jitter = rules.get("physical_jitter", PROFILES.get(rules.get("profile", "baseline"), {}).get("physical_jitter", (0, 0)))
+    if jitter[0] != jitter[1]:
+        raise ValueError("Threshold search requires deterministic physical damage")
     if any(e.kind in ("heal", "reduction") for enemy in enemies for e in enemy.effects):
         raise ValueError("Threshold search requires a monotone scenario; reactive enemies may break it")
     if any(a.crit_rate or a.dodge_rate or any(e.chance not in (0, 1) for e in a.effects)

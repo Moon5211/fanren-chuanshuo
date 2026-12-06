@@ -1,0 +1,350 @@
+{
+  "source_image": 49,
+  "title": "灵酒与仙酒",
+  "review": "完整结构化",
+  "scope": "历史图表，醉仙葫倍数和坊市条件以现行游戏为准",
+  "unresolved_regions": [],
+  "records": [
+    {
+      "name": "千年参酒",
+      "drink_realm": "练气",
+      "duration_game_years": 10,
+      "practice_bonus": 5,
+      "attack": 20,
+      "dodge": 30,
+      "crit": 30,
+      "liquid": 100,
+      "materials": [
+        "千年人参"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "学徒",
+      "recipe_location": "赠送",
+      "rank_up_proficiency": 10
+    },
+    {
+      "name": "紫乌酒",
+      "drink_realm": "筑基",
+      "duration_game_years": 10,
+      "practice_bonus": 50,
+      "attack": 24,
+      "dodge": 36,
+      "crit": 36,
+      "liquid": 200,
+      "materials": [
+        "千年何首乌"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "1品灵酒师",
+      "recipe_location": "珍宝阁一层",
+      "rank_up_proficiency": 30
+    },
+    {
+      "name": "虫灵酒",
+      "drink_realm": "金丹",
+      "duration_game_years": 10,
+      "practice_bonus": 300,
+      "attack": 28,
+      "dodge": 42,
+      "crit": 42,
+      "liquid": 300,
+      "materials": [
+        "千年虫草"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "2品灵酒师",
+      "recipe_location": "珍宝阁一层",
+      "rank_up_proficiency": 100
+    },
+    {
+      "name": "清元灵酒",
+      "drink_realm": "元婴",
+      "duration_game_years": 10,
+      "practice_bonus": 900,
+      "attack": 32,
+      "dodge": 48,
+      "crit": 48,
+      "liquid": 400,
+      "materials": [
+        "清灵草"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "3品灵酒师",
+      "recipe_location": "珍宝阁二层",
+      "rank_up_proficiency": 150
+    },
+    {
+      "name": "赤灵醉",
+      "drink_realm": "出窍",
+      "duration_game_years": 10,
+      "practice_bonus": 1500,
+      "attack": 36,
+      "dodge": 54,
+      "crit": 54,
+      "liquid": 500,
+      "materials": [
+        "血精草"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "4品灵酒师",
+      "recipe_location": "珍宝阁二层",
+      "rank_up_proficiency": 210
+    },
+    {
+      "name": "太玄醉",
+      "drink_realm": "分神",
+      "duration_game_years": 10,
+      "practice_bonus": 3000,
+      "attack": 40,
+      "dodge": 60,
+      "crit": 60,
+      "liquid": 600,
+      "materials": [
+        "太玄果"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "5品灵酒师",
+      "recipe_location": "珍宝阁二层",
+      "rank_up_proficiency": 280
+    },
+    {
+      "name": "金琼酒",
+      "drink_realm": "合体",
+      "duration_game_years": 10,
+      "practice_bonus": 5000,
+      "attack": 44,
+      "dodge": 66,
+      "crit": 66,
+      "liquid": 700,
+      "materials": [
+        "人参",
+        "虫草"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "6品灵酒师",
+      "recipe_location": "珍宝阁三层",
+      "rank_up_proficiency": 423
+    },
+    {
+      "name": "紫清醇",
+      "drink_realm": "洞虚",
+      "duration_game_years": 10,
+      "practice_bonus": 7500,
+      "attack": 48,
+      "dodge": 72,
+      "crit": 72,
+      "liquid": 800,
+      "materials": [
+        "何首乌",
+        "清灵草"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "7品灵酒师",
+      "recipe_location": "珍宝阁三层",
+      "rank_up_proficiency": 610
+    },
+    {
+      "name": "赤元酿",
+      "drink_realm": "大乘",
+      "duration_game_years": 10,
+      "practice_bonus": 10000,
+      "attack": 52,
+      "dodge": 78,
+      "crit": 78,
+      "liquid": 900,
+      "materials": [
+        "血精草",
+        "太玄果"
+      ],
+      "base_wine": "灵酒原酿",
+      "brewer_requirement": "8品灵酒师",
+      "recipe_location": "珍宝阁三层",
+      "rank_up_proficiency": 1170
+    },
+    {
+      "name": "天青酿",
+      "drink_realm": "洞真",
+      "duration_game_years": 10,
+      "practice_bonus": 15000,
+      "attack": 56,
+      "dodge": 84,
+      "crit": 84,
+      "liquid": 1000,
+      "materials": [
+        "天青菊"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "9品灵酒师",
+      "recipe_location": "1星天坊市",
+      "rank_up_proficiency": 1960
+    },
+    {
+      "name": "白玉醇",
+      "drink_realm": "散仙",
+      "duration_game_years": 10,
+      "practice_bonus": 20000,
+      "attack": 60,
+      "dodge": 90,
+      "crit": 90,
+      "liquid": 1100,
+      "materials": [
+        "活气果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙1灵酒师",
+      "recipe_location": "2星天坊市",
+      "rank_up_proficiency": 3050
+    },
+    {
+      "name": "醉龙酿",
+      "drink_realm": "游仙",
+      "duration_game_years": 10,
+      "practice_bonus": 25000,
+      "attack": 64,
+      "dodge": 96,
+      "crit": 96,
+      "liquid": 1200,
+      "materials": [
+        "醉龙草"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙2灵酒师",
+      "recipe_location": "3星天坊市",
+      "rank_up_proficiency": 4530
+    },
+    {
+      "name": "朱凤露",
+      "drink_realm": "地仙",
+      "duration_game_years": 10,
+      "practice_bonus": 30000,
+      "attack": 68,
+      "dodge": 102,
+      "crit": 102,
+      "liquid": 1300,
+      "materials": [
+        "朱雀果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙3灵酒师",
+      "recipe_location": "4星天坊市",
+      "rank_up_proficiency": 6510
+    },
+    {
+      "name": "天龙酝",
+      "drink_realm": "天仙",
+      "duration_game_years": 10,
+      "practice_bonus": 35000,
+      "attack": 72,
+      "dodge": 108,
+      "crit": 108,
+      "liquid": 1400,
+      "materials": [
+        "龙鳞果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙4灵酒师",
+      "recipe_location": "5星天坊市",
+      "rank_up_proficiency": 9120
+    },
+    {
+      "name": "天香醇",
+      "drink_realm": "金仙1",
+      "duration_game_years": 10,
+      "practice_bonus": 40000,
+      "attack": 76,
+      "dodge": 114,
+      "crit": 114,
+      "liquid": 1500,
+      "materials": [
+        "长生果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙5灵酒师",
+      "recipe_location": "6星天坊市",
+      "rank_up_proficiency": 12510
+    },
+    {
+      "name": "轮回酒",
+      "drink_realm": "金仙1",
+      "duration_game_years": 10,
+      "practice_bonus": 170000,
+      "defense": 200,
+      "hp": 500,
+      "liquid": 0,
+      "materials": [
+        "魂晶"
+      ],
+      "base_wine": null,
+      "brewer_requirement": null,
+      "recipe_location": "孟婆亭秘库",
+      "rank_up_proficiency": null,
+      "material_quantity": 500,
+      "recipe_price": {
+        "宝物碎片": 1
+      }
+    },
+    {
+      "name": "双龙曲",
+      "drink_realm": "金仙6",
+      "duration_game_years": 10,
+      "practice_bonus": 45000,
+      "attack": 80,
+      "dodge": 120,
+      "crit": 120,
+      "liquid": 1600,
+      "materials": [
+        "醉龙草",
+        "龙鳞果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙6灵酒师",
+      "recipe_location": "7星天坊市",
+      "rank_up_proficiency": 16860
+    },
+    {
+      "name": "寒仙醇",
+      "drink_realm": "大罗金仙1",
+      "duration_game_years": 10,
+      "practice_bonus": 50000,
+      "attack": 84,
+      "dodge": 126,
+      "crit": 126,
+      "liquid": 1700,
+      "materials": [
+        "天青菊",
+        "长生果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙7灵酒师",
+      "recipe_location": "8星天坊市",
+      "rank_up_proficiency": 22550
+    },
+    {
+      "name": "龙凤樽",
+      "drink_realm": "大罗金仙6",
+      "duration_game_years": 10,
+      "practice_bonus": 55000,
+      "attack": 88,
+      "dodge": 132,
+      "crit": 132,
+      "liquid": 1800,
+      "materials": [
+        "朱雀果",
+        "龙鳞果"
+      ],
+      "base_wine": "仙酒原酿",
+      "brewer_requirement": "仙8灵酒师",
+      "recipe_location": "9星天坊市",
+      "rank_up_proficiency": 29820
+    }
+  ],
+  "additional_proficiency": [
+    44730,
+    67095
+  ],
+  "artifact_note": {
+    "name": "醉仙葫",
+    "historical_multiplier": 3,
+    "duration_slightly_increases": true
+  }
+}

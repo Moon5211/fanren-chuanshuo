@@ -1,0 +1,307 @@
+[
+  {
+    "source_image": 40,
+    "title": "妖宠天赋表",
+    "review": "完整结构化",
+    "scope": "图示一级天赋",
+    "unresolved_regions": [],
+    "records": [
+      {
+        "name": "妖力",
+        "attack": 5000
+      },
+      {
+        "name": "蛮力",
+        "attack_pct": 5
+      },
+      {
+        "name": "妖魂",
+        "attack_per_level": 100
+      },
+      {
+        "name": "狂击",
+        "damage_per_level": 100,
+        "chance_pct": 10
+      },
+      {
+        "name": "狂暴",
+        "damage_pct_of_attack": 5,
+        "chance_pct": 10
+      },
+      {
+        "name": "狂化",
+        "attack_buff": 10000,
+        "chance_pct": 10,
+        "rounds": 10,
+        "uses": 1
+      },
+      {
+        "name": "易怒",
+        "crit_rating": 5000
+      },
+      {
+        "name": "狂躁",
+        "crit_rating_per_level": 100
+      },
+      {
+        "name": "怒意",
+        "crit_chance_points": 5
+      },
+      {
+        "name": "沸血",
+        "crit_rating_pct": 5
+      },
+      {
+        "name": "明目",
+        "hit_chance_points": 5
+      },
+      {
+        "name": "厚皮",
+        "defense": 5000
+      },
+      {
+        "name": "凝魄",
+        "hp": 5000
+      },
+      {
+        "name": "元魄",
+        "defense_per_level": 100
+      },
+      {
+        "name": "妖灵",
+        "hp_per_level": 100
+      },
+      {
+        "name": "铁骨",
+        "defense_pct": 5
+      },
+      {
+        "name": "妖元",
+        "hp_pct": 5
+      },
+      {
+        "name": "回灵",
+        "owner_heal_pct_of_pet_attack": 30,
+        "chance_pct": 10,
+        "uses": 3
+      },
+      {
+        "name": "护主",
+        "owner_dodges_enemy": true,
+        "chance_pct": 10,
+        "rounds": 1,
+        "uses": 1
+      },
+      {
+        "name": "御守",
+        "owner_dodges_enemy_pet": true,
+        "chance_pct": 10,
+        "rounds": 1,
+        "uses": 1
+      },
+      {
+        "name": "巨力",
+        "stun_rounds": 1,
+        "chance_pct": 10,
+        "uses": 1
+      }
+    ],
+    "tiers": {
+      "single": [
+        "护主",
+        "御守",
+        "巨力"
+      ],
+      "other": 5,
+      "add_every_kingdoms": 2
+    },
+    "species_fixed_available": 5,
+    "normal_pet_max": 3
+  },
+  {
+    "source_image": 41,
+    "title": "妖宠兽诀表",
+    "review": "完整结构化",
+    "scope": "图示凡品1星1级",
+    "unresolved_regions": [],
+    "records": [
+      {
+        "name": "兽元诀",
+        "attack_per_level": 30
+      },
+      {
+        "name": "怒雷破",
+        "damage_pct_of_attack": 15,
+        "chance_pct": 10
+      },
+      {
+        "name": "御主",
+        "owner_dodges_enemy": true,
+        "chance_pct": 10,
+        "rounds": 1,
+        "uses": 1
+      },
+      {
+        "name": "杀意波动",
+        "attack_buff": 3000,
+        "chance_pct": 10,
+        "rounds": 10,
+        "uses": 1
+      },
+      {
+        "name": "天妖诀",
+        "attack_pct": 10
+      },
+      {
+        "name": "元灵诀",
+        "owner_heal_pct_of_pet_attack": 10,
+        "chance_pct": 10,
+        "uses": 3
+      },
+      {
+        "name": "金睛",
+        "hit_chance_points": 1
+      },
+      {
+        "name": "飞龙闪",
+        "damage_pct_of_attack": 1.6,
+        "chance_pct": 10
+      },
+      {
+        "name": "兽皇诀",
+        "crit_chance_points": 1
+      },
+      {
+        "name": "霸天诀",
+        "stun_rounds": 1,
+        "chance_pct": 10,
+        "uses": 1
+      },
+      {
+        "name": "妖玄诀",
+        "attack": 800
+      },
+      {
+        "name": "妖灵诀",
+        "attack": 750
+      },
+      {
+        "name": "妖刃术",
+        "damage_per_level": 22,
+        "chance_pct": 10
+      },
+      {
+        "name": "妖咒术",
+        "damage_per_level": 20,
+        "chance_pct": 10
+      },
+      {
+        "name": "裂天击",
+        "damage_pct_of_attack": 10,
+        "chance_pct": 10
+      },
+      {
+        "name": "怒元诀",
+        "damage_pct_of_attack": 9,
+        "chance_pct": 10
+      },
+      {
+        "name": "飞元诀",
+        "damage_pct_of_attack": 9,
+        "chance_pct": 10
+      },
+      {
+        "name": "妖狂诀",
+        "damage_pct_of_attack": 8,
+        "chance_pct": 10
+      },
+      {
+        "name": "裂地诀",
+        "damage_pct_of_attack": 8,
+        "chance_pct": 10
+      },
+      {
+        "name": "碎骨击",
+        "damage_pct_of_attack": 7,
+        "chance_pct": 10
+      },
+      {
+        "name": "崩山诀",
+        "damage_pct_of_attack": 7,
+        "chance_pct": 10
+      },
+      {
+        "name": "狂暴打击",
+        "damage_pct_of_attack": 6,
+        "chance_pct": 10
+      },
+      {
+        "name": "血裂击",
+        "damage_pct_of_attack": 6,
+        "chance_pct": 10
+      },
+      {
+        "name": "怒意狂击",
+        "damage_pct_of_attack": 5,
+        "chance_pct": 10
+      },
+      {
+        "name": "锻体诀",
+        "defense": 750
+      },
+      {
+        "name": "锻骨诀",
+        "defense": 800
+      },
+      {
+        "name": "风雷诀",
+        "crit_rating": 750
+      },
+      {
+        "name": "燃血诀",
+        "crit_rating": 800
+      },
+      {
+        "name": "强血诀",
+        "hp": 750
+      },
+      {
+        "name": "炼血诀",
+        "hp": 800
+      },
+      {
+        "name": "妖气屏障",
+        "defense_per_level": 20
+      },
+      {
+        "name": "妖气护体",
+        "defense_per_level": 22
+      },
+      {
+        "name": "妖元诀",
+        "crit_rating_per_level": 20
+      },
+      {
+        "name": "万钧诀",
+        "crit_rating_per_level": 22
+      },
+      {
+        "name": "妖魄诀",
+        "hp_per_level": 20
+      },
+      {
+        "name": "妖魂诀",
+        "hp_per_level": 22
+      }
+    ],
+    "blue_books": {
+      "shop": "赤明天奇珍会",
+      "item": "妖国商人信物",
+      "price_upper_spirit": 200,
+      "merit_draw": true
+    },
+    "extra_per_levels": 10,
+    "max_slots": 10,
+    "salvage": "销毁得残页可进阶，同名可升星，部分兽诀不可进阶升星"
+  }
+]

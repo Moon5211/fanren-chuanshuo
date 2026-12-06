@@ -2,11 +2,31 @@
 import argparse
 import json
 from pathlib import Path
+from dataclasses import replace
 
-from combat import compare_plans, scenario_actor
+from combat import Actor, compare_plans, evaluate, scenario_actor
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGETS = {"枉死地狱", "始皇天", "火山地狱", "极风天"}
+
+
+def sensitivity(player, pet, talisman, reference, seed):
+    hero = replace(player, attack=player.attack + talisman.get("attack", 0),
+                   defense=player.defense + talisman.get("defense", 0))
+    rows = []
+    for defense in (0, 50000):
+        for waves in (1, 2):
+            for profile in ("baseline", "historical", "candidate"):
+                # Probe output capacity using an enemy pool larger than achievable damage.
+                opponents = [Actor(reference, defense, 100000000 // waves, speed=hero.speed + 1)] * waves
+                # For two waves, split a fixed hypothetical total HP evenly.
+                if waves == 2:
+                    opponents = [replace(enemy, hp=1500000) for enemy in opponents]
+                sample = evaluate(hero, opponents, pet=pet, profile=profile, seed=seed,
+                                  trials=16 if profile == "historical" else 1)
+                rows.append({"profile":profile,"defense_assumption":defense,"waves":waves,
+                             "hypothetical_total_hp":sum(enemy.hp for enemy in opponents), **sample})
+    return rows
 
 
 def assess(case):
@@ -47,7 +67,9 @@ def assess(case):
             result["missing"] = supplied.get("missing", [])
         else:
             result.update(status="需战报才能确定", missing=missing, expected_kill_rounds=None,
-                          minimum_attack=None, minimum_defense=None, minimum_hp=None)
+                          minimum_attack=None, minimum_defense=None, minimum_hp=None,
+                          sensitivity={t["name"]: sensitivity(player, pet, t, row["value"], case.get("seed", 0))
+                                       for t in case["talismans"]})
         output.append(result)
     return {"targets": output, "furthest_confirmed": None,
             "unlock": {"枉死地狱东域": "开该图三星出窍，用户实测确认"},

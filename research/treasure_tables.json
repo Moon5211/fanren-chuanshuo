@@ -1,0 +1,1386 @@
+[
+  {
+    "source_image": 11,
+    "title": "玄天秘藏总览",
+    "review": "完整结构化",
+    "scope": "历史攻略图的分栏数据。醉仙葫、秘藏消耗和升级规则随版本调整，兑换前核对现行说明。",
+    "unresolved_regions": [],
+    "common_levels": [
+      {
+        "realm": "筑基",
+        "rank": "1星",
+        "upgrade_liquid": 1,
+        "purple_pill_count": 1,
+        "purple_pill_tier": 3,
+        "lotus_reduction_years": 4,
+        "soul_jade_rounds": 10
+      },
+      {
+        "realm": "金丹",
+        "rank": "2星",
+        "upgrade_liquid": 3,
+        "purple_pill_count": 5,
+        "purple_pill_tier": 3,
+        "lotus_reduction_years": 6,
+        "soul_jade_rounds": 12
+      },
+      {
+        "realm": "元婴",
+        "rank": "3星",
+        "upgrade_liquid": 5,
+        "purple_pill_count": 1,
+        "purple_pill_tier": 4,
+        "lotus_reduction_years": 8,
+        "soul_jade_rounds": 14
+      },
+      {
+        "realm": "出窍",
+        "rank": "4星",
+        "upgrade_liquid": 7,
+        "purple_pill_count": 1,
+        "purple_pill_tier": 5,
+        "lotus_reduction_years": 10,
+        "soul_jade_rounds": 16
+      },
+      {
+        "realm": "分神",
+        "rank": "5星",
+        "upgrade_liquid": 9,
+        "purple_pill_count": 1,
+        "purple_pill_tier": 6,
+        "lotus_reduction_years": 12,
+        "soul_jade_rounds": 18
+      },
+      {
+        "realm": "合体",
+        "rank": "6星",
+        "upgrade_liquid": 11,
+        "purple_pill_count": 5,
+        "purple_pill_tier": 6,
+        "lotus_reduction_years": 14,
+        "soul_jade_rounds": 20
+      },
+      {
+        "realm": "洞虚",
+        "rank": "7星",
+        "upgrade_liquid": 15,
+        "purple_pill_count": 1,
+        "purple_pill_tier": 7,
+        "lotus_reduction_years": 16,
+        "soul_jade_rounds": 22
+      },
+      {
+        "realm": "大乘",
+        "rank": "8星",
+        "upgrade_liquid": 20,
+        "purple_pill_count": 2,
+        "purple_pill_tier": 7,
+        "lotus_reduction_years": 18,
+        "soul_jade_rounds": 24
+      },
+      {
+        "realm": "洞真",
+        "rank": "9星",
+        "upgrade_liquid": 25,
+        "purple_pill_count": 3,
+        "purple_pill_tier": 7,
+        "lotus_reduction_years": 20,
+        "soul_jade_rounds": 26
+      },
+      {
+        "realm": "散仙",
+        "rank": "仙1",
+        "upgrade_liquid": 30,
+        "purple_pill_count": 4,
+        "purple_pill_tier": 7,
+        "lotus_reduction_years": 22,
+        "soul_jade_rounds": 28
+      }
+    ],
+    "after_immortal_one": {
+      "purple": {
+        "increment_liquid": 10,
+        "increment_tier7_pills": 1
+      },
+      "lotus": {
+        "through_rank": 7,
+        "increment_liquid": 10,
+        "increment_years": 2,
+        "extras": [
+          [
+            7,
+            34,
+            100,
+            "仙君"
+          ],
+          [
+            8,
+            36,
+            150,
+            "玄仙"
+          ],
+          [
+            9,
+            38,
+            null,
+            null
+          ]
+        ]
+      },
+      "soul_jade": {
+        "through_rank": 7,
+        "increment_liquid": 10,
+        "increment_rounds": 2,
+        "extras": [
+          [
+            7,
+            40,
+            100,
+            "仙君"
+          ],
+          [
+            8,
+            42,
+            150,
+            "玄仙"
+          ],
+          [
+            9,
+            44,
+            null,
+            null
+          ]
+        ]
+      }
+    },
+    "daoxuan_script": [
+      {
+        "pill_rank": 1,
+        "crafting_rank": 1,
+        "crafting_speed_total": 250,
+        "learn_liquid": 3
+      },
+      {
+        "pill_rank": 2,
+        "crafting_rank": 2,
+        "crafting_speed_total": 500,
+        "learn_liquid": 6
+      },
+      {
+        "pill_rank": 3,
+        "crafting_rank": 3,
+        "crafting_speed_total": 750,
+        "learn_liquid": 9
+      },
+      {
+        "pill_rank": 4,
+        "crafting_rank": 4,
+        "crafting_speed_total": 1000,
+        "learn_liquid": 12
+      },
+      {
+        "pill_rank": 5,
+        "crafting_rank": 5,
+        "crafting_speed_total": 1250,
+        "learn_liquid": 15
+      },
+      {
+        "pill_rank": 6,
+        "crafting_rank": 6,
+        "crafting_speed_total": 1500,
+        "learn_liquid": 18
+      },
+      {
+        "pill_rank": 7,
+        "crafting_rank": 7,
+        "crafting_speed_total": 1750,
+        "learn_liquid": 21
+      },
+      {
+        "pill_rank": 8,
+        "crafting_rank": 8,
+        "crafting_speed_total": 2000,
+        "learn_liquid": 24
+      },
+      {
+        "pill_rank": 9,
+        "crafting_rank": 9,
+        "crafting_speed_total": 2250,
+        "learn_liquid": 27
+      },
+      {
+        "pill_rank": "仙1",
+        "crafting_rank": "仙1",
+        "crafting_speed_total": 2500,
+        "learn_liquid": 30
+      }
+    ],
+    "daoxuan_after": {
+      "increment_liquid": 5,
+      "increment_speed": 250
+    },
+    "blank_book": [
+      {
+        "realm": "筑基",
+        "volume": 1,
+        "cost_per_book": 1,
+        "books": 5
+      },
+      {
+        "realm": "金丹",
+        "volume": 2,
+        "cost_per_book": 3,
+        "books": 5
+      },
+      {
+        "realm": "元婴",
+        "volume": 3,
+        "cost_per_book": 6,
+        "books": 5
+      },
+      {
+        "realm": "出窍",
+        "volume": 4,
+        "cost_per_book": 10,
+        "books": 5
+      },
+      {
+        "realm": "分神",
+        "volume": 5,
+        "cost_per_book": 15,
+        "books": 5
+      },
+      {
+        "realm": "洞虚",
+        "volume": 6,
+        "cost_per_book": 21,
+        "books": 5
+      },
+      {
+        "realm": "大乘",
+        "volume": 7,
+        "cost_per_book": 28,
+        "books": 5
+      },
+      {
+        "realm": "洞真",
+        "volume": 8,
+        "cost_per_book": 36,
+        "books": 5
+      },
+      {
+        "realm": "散仙",
+        "volume": 9,
+        "cost_per_book": 45,
+        "books": 5
+      },
+      {
+        "realm": "地仙",
+        "volume": 10,
+        "cost_per_book": 55,
+        "books": 5
+      }
+    ],
+    "void_cauldron": {
+      "ranks": [
+        [
+          "大乘1",
+          1.5,
+          10
+        ],
+        [
+          "大乘6",
+          1.7,
+          12
+        ],
+        [
+          "洞真1",
+          1.9,
+          14
+        ]
+      ],
+      "next_cost_increment": 2,
+      "next_probability_points": 0.2,
+      "ring_after_crafts": 10,
+      "ring_material_after_each_crafts": 10
+    },
+    "ancient_jade": {
+      "ranks": [
+        [
+          "地仙6",
+          10,
+          10
+        ],
+        [
+          "天仙1",
+          15,
+          20
+        ],
+        [
+          "天仙6",
+          20,
+          30
+        ]
+      ],
+      "cost_increment": 10,
+      "pill_bonus_points": 5
+    },
+    "other": [
+      {
+        "name": "元天炉",
+        "fixed_runes": [
+          1,
+          2
+        ],
+        "reforge_cost_multiplier": [
+          1,
+          2
+        ],
+        "later_merit": 500,
+        "later_liquid": 30,
+        "later_material_each": 1000,
+        "materials": [
+          "赤云石",
+          "落青岩"
+        ]
+      },
+      {
+        "name": "天引罗盘",
+        "liquid": 1,
+        "explorations": 10,
+        "loot": "功法"
+      },
+      {
+        "name": "醉仙葫",
+        "liquid_per_wine_rank": 0.1,
+        "wine_effect_multiplier": 3
+      },
+      {
+        "name": "万妖图",
+        "liquid_per_essence": 1,
+        "operation": "吸收天品精血加属性"
+      },
+      {
+        "name": "魔神坛",
+        "operation": "探索挑战魔神获得魔诀、提升属性及法术法宝伤害百分比"
+      },
+      {
+        "name": "天命坛",
+        "operation": "抽取属性词条"
+      },
+      {
+        "name": "生死簿",
+        "operation": "轮回加成属性"
+      },
+      {
+        "name": "九天神藏图",
+        "operation": "探索神功材料及丹药"
+      },
+      {
+        "name": "造化玉碟",
+        "operation": "消耗九天神藏材料提升属性"
+      }
+    ],
+    "notes": [
+      "无升级消耗所列秘藏为图中不可升级类",
+      "表格顺序不代表兑换优先级"
+    ]
+  },
+  {
+    "source_image": 42,
+    "title": "本命灵核百分比矩阵",
+    "review": "部分结构化",
+    "scope": "中部矩阵数值按绿蓝紫排列。底部分析图为独立来源，冲突值保留。",
+    "unresolved_regions": [
+      "下方分析表完整备注与推荐星级仍待录入",
+      "具体掉落位置和当前版本灵核效果待验证"
+    ],
+    "records": [
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 1,
+        "colors_pct": [
+          20,
+          22,
+          24
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 2,
+        "colors_pct": [
+          25,
+          27,
+          29
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 3,
+        "colors_pct": [
+          30,
+          32,
+          34
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 4,
+        "colors_pct": [
+          35,
+          37,
+          39
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 5,
+        "colors_pct": [
+          40,
+          42,
+          44
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 6,
+        "colors_pct": [
+          45,
+          47,
+          49
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 7,
+        "colors_pct": [
+          50,
+          52,
+          54
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 8,
+        "colors_pct": [
+          55,
+          57,
+          59
+        ]
+      },
+      {
+        "name": "青魇",
+        "effect": "按自身攻击恢复生命",
+        "tier": 9,
+        "colors_pct": [
+          60,
+          62,
+          64
+        ]
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 1,
+        "colors_pct": [
+          25,
+          26,
+          27
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 2,
+        "colors_pct": [
+          28,
+          29,
+          30
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 3,
+        "colors_pct": [
+          31,
+          32,
+          33
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 4,
+        "colors_pct": [
+          34,
+          35,
+          36
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 5,
+        "colors_pct": [
+          37,
+          38,
+          39
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 6,
+        "colors_pct": [
+          40,
+          41,
+          42
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 7,
+        "colors_pct": [
+          43,
+          44,
+          45
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 8,
+        "colors_pct": [
+          46,
+          47,
+          48
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "青龙",
+        "effect": "降低敌攻",
+        "tier": 9,
+        "colors_pct": [
+          49,
+          50,
+          51
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 1,
+        "colors_pct": [
+          1,
+          1.3,
+          1.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 2,
+        "colors_pct": [
+          2,
+          2.3,
+          2.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 3,
+        "colors_pct": [
+          3,
+          3.3,
+          3.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 4,
+        "colors_pct": [
+          4,
+          4.3,
+          4.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 5,
+        "colors_pct": [
+          5,
+          5.3,
+          5.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 6,
+        "colors_pct": [
+          6,
+          6.3,
+          6.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 7,
+        "colors_pct": [
+          7,
+          7.3,
+          7.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 8,
+        "colors_pct": [
+          8,
+          8.3,
+          8.8
+        ]
+      },
+      {
+        "name": "墨魂",
+        "effect": "附加目标最大血量比例伤害",
+        "tier": 9,
+        "colors_pct": [
+          9,
+          9.3,
+          9.8
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 1,
+        "colors_pct": [
+          10,
+          12,
+          14
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 2,
+        "colors_pct": [
+          15,
+          17,
+          19
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 3,
+        "colors_pct": [
+          20,
+          22,
+          24
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 4,
+        "colors_pct": [
+          25,
+          27,
+          29
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 5,
+        "colors_pct": [
+          30,
+          32,
+          34
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 6,
+        "colors_pct": [
+          35,
+          37,
+          39
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 7,
+        "colors_pct": [
+          40,
+          42,
+          44
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 8,
+        "colors_pct": [
+          45,
+          47,
+          49
+        ]
+      },
+      {
+        "name": "死狱",
+        "effect": "按自身防御恢复生命",
+        "tier": 9,
+        "colors_pct": [
+          50,
+          52,
+          54
+        ]
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 1,
+        "colors_pct": [
+          40,
+          41,
+          42
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 2,
+        "colors_pct": [
+          43,
+          44,
+          45
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 3,
+        "colors_pct": [
+          46,
+          47,
+          48
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 4,
+        "colors_pct": [
+          49,
+          50,
+          51
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 5,
+        "colors_pct": [
+          52,
+          53,
+          54
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 6,
+        "colors_pct": [
+          55,
+          56,
+          57
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 7,
+        "colors_pct": [
+          58,
+          59,
+          60
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 8,
+        "colors_pct": [
+          61,
+          62,
+          63
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "灭魂",
+        "effect": "降低敌方五行防御",
+        "tier": 9,
+        "colors_pct": [
+          64,
+          65,
+          66
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 1,
+        "colors_pct": [
+          100,
+          102,
+          104
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 2,
+        "colors_pct": [
+          106,
+          108,
+          110
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 3,
+        "colors_pct": [
+          112,
+          114,
+          116
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 4,
+        "colors_pct": [
+          118,
+          120,
+          122
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 5,
+        "colors_pct": [
+          124,
+          126,
+          128
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 6,
+        "colors_pct": [
+          130,
+          132,
+          134
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 7,
+        "colors_pct": [
+          136,
+          138,
+          140
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 8,
+        "colors_pct": [
+          142,
+          144,
+          146
+        ]
+      },
+      {
+        "name": "白虹",
+        "effect": "附加上一回合所受伤害的比例",
+        "tier": 9,
+        "colors_pct": [
+          148,
+          150,
+          152
+        ]
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 1,
+        "colors_pct": [
+          20,
+          21,
+          22
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 2,
+        "colors_pct": [
+          23,
+          24,
+          25
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 3,
+        "colors_pct": [
+          26,
+          27,
+          28
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 4,
+        "colors_pct": [
+          29,
+          30,
+          31
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 5,
+        "colors_pct": [
+          32,
+          33,
+          34
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 6,
+        "colors_pct": [
+          35,
+          36,
+          37
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 7,
+        "colors_pct": [
+          38,
+          39,
+          40
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 8,
+        "colors_pct": [
+          41,
+          42,
+          43
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "太荒",
+        "effect": "提高自身攻击",
+        "tier": 9,
+        "colors_pct": [
+          44,
+          45,
+          46
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 1,
+        "colors_pct": [
+          30,
+          32,
+          34
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 2,
+        "colors_pct": [
+          31,
+          33,
+          35
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 3,
+        "colors_pct": [
+          32,
+          34,
+          36
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 4,
+        "colors_pct": [
+          33,
+          35,
+          37
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 5,
+        "colors_pct": [
+          34,
+          36,
+          38
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 6,
+        "colors_pct": [
+          35,
+          37,
+          39
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 7,
+        "colors_pct": [
+          36,
+          38,
+          40
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 8,
+        "colors_pct": [
+          37,
+          39,
+          41
+        ]
+      },
+      {
+        "name": "九阳",
+        "effect": "附加自身攻击比例伤害",
+        "tier": 9,
+        "colors_pct": [
+          38,
+          40,
+          42
+        ]
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 1,
+        "colors_pct": [
+          100,
+          101,
+          102
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 2,
+        "colors_pct": [
+          103,
+          104,
+          105
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 3,
+        "colors_pct": [
+          106,
+          107,
+          108
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 4,
+        "colors_pct": [
+          109,
+          110,
+          111
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 5,
+        "colors_pct": [
+          112,
+          113,
+          114
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 6,
+        "colors_pct": [
+          115,
+          116,
+          117
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 7,
+        "colors_pct": [
+          118,
+          119,
+          120
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 8,
+        "colors_pct": [
+          121,
+          122,
+          123
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "天问",
+        "effect": "提高自身五行防御",
+        "tier": 9,
+        "colors_pct": [
+          124,
+          125,
+          126
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 1,
+        "colors_pct": [
+          20,
+          21,
+          22
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 2,
+        "colors_pct": [
+          23,
+          24,
+          25
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 3,
+        "colors_pct": [
+          26,
+          27,
+          28
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 4,
+        "colors_pct": [
+          29,
+          30,
+          31
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 5,
+        "colors_pct": [
+          32,
+          33,
+          34
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 6,
+        "colors_pct": [
+          35,
+          36,
+          37
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 7,
+        "colors_pct": [
+          38,
+          39,
+          40
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 8,
+        "colors_pct": [
+          41,
+          42,
+          43
+        ],
+        "duration_rounds": 2
+      },
+      {
+        "name": "蚀天",
+        "effect": "降低对手防御",
+        "tier": 9,
+        "colors_pct": [
+          44,
+          45,
+          46
+        ],
+        "duration_rounds": 2
+      }
+    ],
+    "conflicts": [
+      {
+        "name": "墨魂",
+        "field": "一品紫色百分比",
+        "matrix": 1.8,
+        "other_panel": 1.6
+      },
+      {
+        "name": "天问",
+        "field": "普通防御是否受益",
+        "matrix": "五行防御",
+        "other_panel": "普通防御及五行防御"
+      },
+      {
+        "name": "灭魂",
+        "field": "抗性涵盖元素",
+        "matrix": "五行防御",
+        "other_panel": "六系抗性"
+      }
+    ],
+    "forms": [
+      {
+        "name": "剑刀枪",
+        "damage_pct": 10
+      },
+      {
+        "name": "锤印塔",
+        "stun_chance_pct": 2,
+        "rounds": 1,
+        "uses": 1
+      },
+      {
+        "name": "幡图镜",
+        "trigger_chance_points": 3
+      },
+      {
+        "name": "如意莲花瓶",
+        "heal_pct": 10
+      }
+    ]
+  }
+]

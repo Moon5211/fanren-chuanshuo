@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import sqlite3
+from inner_training import catalog as inner_catalog
 from collections import Counter
 from pathlib import Path
 
@@ -84,6 +85,13 @@ def export(check):
         for row in records(db, "SELECT * FROM guide_assets ORDER BY guide_id,ordinal"):
             links.setdefault(row["file"], []).append(row)
         originals = list(records(db, "SELECT * FROM images ORDER BY id"))
+        image_tables = []
+        for filename in ("image_tables.json", "pet_tables.json", "proficiency_table.json", "officer_tables.json",
+                         "treasure_tables.json", "wine_table.json"):
+            parsed = json.loads((ROOT / "research" / filename).read_text(encoding="utf-8"))
+            image_tables.extend(parsed if isinstance(parsed, list) else [parsed])
+        inner_review = json.loads((ROOT / "research/inner_training.json").read_text(encoding="utf-8"))
+        image_tables.append(inner_review)
         curated = ROOT / "research" / "reviewed.json"
         evidence = json.loads(curated.read_text(encoding="utf-8"))
         indexed_images = {item["id"]: item for item in originals}
@@ -94,6 +102,7 @@ def export(check):
             row["sources"] = links.get(next((r[0] for r in db.execute("SELECT file FROM assets WHERE sha256=?", (original["sha256"],))), None), [])
             row["confidence"] = "高（图中文字抄录）；当前游戏适用性待核实"
         reviewed_ids = {row["source_image"] for row in evidence}
+        reviewed_ids.update(row["source_image"] for row in image_tables)
         for table in ("map_thresholds", "spirit_array"):
             reviewed_ids.update(row[0] for row in db.execute(f"SELECT DISTINCT source_image FROM {table}"))
         asset_by_hash = dict(db.execute("SELECT sha256,file FROM assets"))
@@ -101,10 +110,34 @@ def export(check):
             item["asset"] = asset_by_hash.get(item["sha256"])
             item["guide_references"] = links.get(item["asset"], [])
         reviewed_assets = {item["asset"] for item in originals if item["id"] in reviewed_ids and item["asset"]}
+        reviewed_tables = {}
+        def count_fields(value):
+            if isinstance(value, dict):
+                return sum(count_fields(v) for v in value.values())
+            if isinstance(value, list):
+                return sum(count_fields(v) for v in value)
+            return int(value is not None)
+        for table in image_tables:
+            original = indexed_images[table["source_image"]]
+            payload = {k:v for k,v in table.items() if k not in
+                       ("source_image","title","review","image_review","scope","unresolved_regions")}
+            table["verified_field_count"] = count_fields(payload)
+            table["original"] = original["file"]
+            table["image_url"] = original["url"]
+            table["guide_references"] = links.get(original["asset"], [])
+            table["image_validation"] = "目视核对原图"
+            if original["asset"]:
+                reviewed_tables[original["asset"]] = table
+        full_assets = {file for file, table in reviewed_tables.items() if table.get("review") == "完整结构化"}
         images = []
         for item in records(db, "SELECT * FROM assets ORDER BY file"):
             item["guide_references"] = links.get(item["file"], [])
-            item["review_status"] = "部分字段已核对" if item["file"] in reviewed_assets else "待逐图结构化复核"
+            table = reviewed_tables.get(item["file"], {})
+            item["review_status"] = ("完整结构化" if item["file"] in full_assets else
+                                     "部分字段已核对" if item["file"] in reviewed_assets else "待逐图结构化复核")
+            item["new_verified_field_count"] = table.get("verified_field_count", 0)
+            item["image_validation"] = table.get("image_validation", "核对范围见对应原数据记录" if item["file"] in reviewed_assets else "未逐图核对")
+            item["unresolved_regions"] = table.get("unresolved_regions", ["剩余字段待逐项核对"] if item["file"] in reviewed_assets else ["整图待核对"])
             images.append(item)
         source_index = write("source_index.json", {"guides": sources, "apk": {"version": APK, "metadata": apk_metadata},
                             "numbered_images": shards("sources/numbered", originals),
@@ -156,21 +189,39 @@ def export(check):
             counts[key] = len(rows)
             joins[key] = shards(f"verified/{key}", rows)
         joins["reviewed"] = shards("verified/reviewed", evidence)
-        joins["pending_images"] = shards("quality/pending_images", ({"file": row["file"], "status": row["review_status"]} for row in images))
+        joins["image_tables"] = shards("verified/image_tables", image_tables)
+        joins["inner_training"] = shards("skills/inner_training", inner_catalog(db))
+        pet_table = next(row for row in image_tables if row["source_image"] == 41)
+        pet_review = []
+        for item in pet_table["records"]:
+            matches = list(records(db, """SELECT _ID,_Name,_Word1,_Effect1,_Chance,_Xing
+                FROM apk_tablepetdecision WHERE _Name=? ORDER BY _Xing,_ID""", (item["name"],)))
+            pet_review.append({"image": item, "source_image": 41, "apk_candidates": matches,
+                               "units": "原图百分数与APK原始编码分别保留，换算待逐技能确认"})
+        joins["pet_technique_comparison"] = shards("pets/technique_comparison", pet_review)
+        joins["liquid_conversion"] = shards("exploration/liquid_conversion", records(db, """
+            SELECT i._Name AS name,e._ID AS item_id,e._Number AS liquid,e._Type AS type_code
+            FROM apk_tablelingyeexchange e JOIN apk_tableitem i ON i._ID=e._ID ORDER BY e._ID"""))
+        joins["pending_images"] = shards("quality/pending_images", ({"file": row["file"], "status": row["review_status"]} for row in images if row["file"] not in full_assets))
         audit = json.loads((ROOT / "research/external.json").read_text(encoding="utf-8"))
         joins["external"] = write("sources/external.json", audit)
         joins["combat_evidence"] = write("combat/model_evidence.json",
             json.loads((ROOT / "research/combat_evidence.json").read_text(encoding="utf-8")))
         joins["exploration_samples"] = write("exploration/samples.json",
             json.loads((ROOT / "research/exploration_samples.json").read_text(encoding="utf-8")))
+        semantic_audit = json.loads((ROOT / "research/apk_audit.json").read_text(encoding="utf-8"))
+        joins["apk_audit"] = write("sources/apk_audit.json", semantic_audit)
         quality = write("data_quality.json", {
             "guides": len(sources), "guide_images": len(images),
-            "images_fully_structured": 0, "images_partially_reviewed": len(reviewed_assets),
-            "images_pending_full_review": len(images),
+            "images_fully_structured": len(full_assets), "images_partially_reviewed": len(reviewed_assets - full_assets),
+            "images_pending_full_review": len(images) - len(full_assets),
+            "round_2_image_tables": len(image_tables),
+            "round_2_image_fields": sum(row["verified_field_count"] for row in image_tables),
             "new_reviewed_records": len(evidence), "reused_records": dict(counts),
             "apk_tables": sum(map(len, catalog.values())),
             "apk_rows": sum(t["row_count"] for ts in catalog.values() for t in ts),
-            "apk_tables_semantically_reviewed": None,
+            "apk_tables_semantically_reviewed": len(semantic_audit["reviewed_tables"]),
+            "apk_semantic_review_scope": "至少有已确认含义或关系的关键字段，详见核查清单",
             "missing": ["守关阵容、各波血防、攻击类型", "当前版本暴击闪避转换及技能结算顺序", "出窍完整掉率"],
             "conflicts": joins["conflicts"], "qualification": "全量导出不等于完成语义审核。OCR 不计入结构化完成率。",
         })

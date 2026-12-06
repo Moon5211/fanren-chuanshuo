@@ -12,6 +12,9 @@ def project_yields(totals, observed_rounds, daily_rounds, *, keep=None, conversi
     converted = {name: max(0, daily[name] - keep.get(name, 0)) * ratio
                  for name, ratio in conversion.items() if name in daily}
     return {"per_round": per_round, "daily_projection": daily,
+            "per_100_rounds": {name: rate * 100 for name, rate in per_round.items()},
+            "converted_by_material": converted,
+            "remaining_after_reserve": {name: max(0, amount - keep.get(name, 0)) for name, amount in daily.items()},
             "converted_subtotal": sum(converted.values()),
             "missing_conversion_or_sample": sorted(daily.keys() ^ conversion.keys())}
 

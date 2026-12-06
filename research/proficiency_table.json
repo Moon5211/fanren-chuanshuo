@@ -1,0 +1,417 @@
+{
+  "source_image": 33,
+  "title": "丹器草阵符熟练度及典籍",
+  "review": "完整结构化",
+  "scope": "攻略图历史数据，仙四升仙五起为作者推测",
+  "unresolved_regions": [],
+  "upgrades": [
+    {
+      "from": "学徒",
+      "to": "一品",
+      "cost": 64,
+      "estimated": false
+    },
+    {
+      "from": "一品",
+      "to": "二品",
+      "cost": 256,
+      "estimated": false
+    },
+    {
+      "from": "二品",
+      "to": "三品",
+      "cost": 480,
+      "estimated": false
+    },
+    {
+      "from": "三品",
+      "to": "四品",
+      "cost": 1152,
+      "estimated": false
+    },
+    {
+      "from": "四品",
+      "to": "五品",
+      "cost": 2688,
+      "estimated": false
+    },
+    {
+      "from": "五品",
+      "to": "六品",
+      "cost": 4608,
+      "estimated": false
+    },
+    {
+      "from": "六品",
+      "to": "七品",
+      "cost": 9776,
+      "estimated": false
+    },
+    {
+      "from": "七品",
+      "to": "八品",
+      "cost": 22960,
+      "estimated": false
+    },
+    {
+      "from": "八品",
+      "to": "九品",
+      "cost": 51384,
+      "estimated": false
+    },
+    {
+      "from": "九品",
+      "to": "仙一",
+      "cost": 94992,
+      "estimated": false
+    },
+    {
+      "from": "仙一",
+      "to": "仙二",
+      "cost": 142488,
+      "estimated": false
+    },
+    {
+      "from": "仙二",
+      "to": "仙三",
+      "cost": 213732,
+      "estimated": false
+    },
+    {
+      "from": "仙三",
+      "to": "仙四",
+      "cost": 320598,
+      "estimated": false
+    },
+    {
+      "from": "仙四",
+      "to": "仙五",
+      "cost": 480897,
+      "estimated": true
+    },
+    {
+      "from": "仙五",
+      "to": "仙六",
+      "cost": 721346,
+      "estimated": true
+    },
+    {
+      "from": "仙六",
+      "to": "仙七",
+      "cost": 1082019,
+      "estimated": true
+    },
+    {
+      "from": "仙七",
+      "to": "仙八",
+      "cost": 1623029,
+      "estimated": true
+    },
+    {
+      "from": "仙八",
+      "to": "仙九",
+      "cost": 2434544,
+      "estimated": true
+    },
+    {
+      "from": "仙九",
+      "to": "神一",
+      "cost": 3651816,
+      "estimated": true
+    },
+    {
+      "from": "神一",
+      "to": "神二",
+      "cost": 5477724,
+      "estimated": true
+    },
+    {
+      "from": "神二",
+      "to": "神三",
+      "cost": 8216586,
+      "estimated": true
+    },
+    {
+      "from": "神三",
+      "to": "神四",
+      "cost": 12324879,
+      "estimated": true
+    },
+    {
+      "from": "神四",
+      "to": "神五",
+      "cost": 18487319,
+      "estimated": true
+    },
+    {
+      "from": "神五",
+      "to": "神六",
+      "cost": 27730979,
+      "estimated": true
+    },
+    {
+      "from": "神六",
+      "to": "神七",
+      "cost": 41596469,
+      "estimated": true
+    },
+    {
+      "from": "神七",
+      "to": "神八",
+      "cost": 62394704,
+      "estimated": true
+    },
+    {
+      "from": "神八",
+      "to": "神九",
+      "cost": 93592056,
+      "estimated": true
+    }
+  ],
+  "books": [
+    {
+      "tier": "7星",
+      "price": 100000,
+      "proficiency": 1950,
+      "alchemy_locations": [
+        "梵度",
+        "妙成",
+        "元载",
+        "赤明"
+      ],
+      "forging_locations": [
+        "玉隆",
+        "无思",
+        "灵明",
+        "太安"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "8星",
+      "price": 200000,
+      "proficiency": 4500,
+      "alchemy_locations": [
+        "荣华",
+        "玄胎",
+        "太黄",
+        "大罗"
+      ],
+      "forging_locations": [
+        "荣华",
+        "玄明",
+        "太明",
+        "大罗"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "9星",
+      "price": 300000,
+      "proficiency": 10200,
+      "alchemy_locations": [
+        "枉死",
+        "火山",
+        "白骨",
+        "乱魂"
+      ],
+      "forging_locations": [
+        "始皇",
+        "极风",
+        "光明",
+        "虚无"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "1红星",
+      "price": 400000,
+      "proficiency": 18900,
+      "alchemy_locations": [
+        "黑绳",
+        "七曜",
+        "火焰",
+        "皇笳"
+      ],
+      "forging_locations": [
+        "黑绳",
+        "剧毒",
+        "寂静",
+        "皇笳"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "2红星",
+      "price": 500000,
+      "proficiency": 28500,
+      "alchemy_locations": [
+        "血莲",
+        "太皇",
+        "恐惧",
+        "哀嚎"
+      ],
+      "forging_locations": [
+        "诅咒",
+        "血池",
+        "太极",
+        "深渊"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "3红星",
+      "price": 600000,
+      "proficiency": 42000,
+      "alchemy_locations": [
+        "阴灵",
+        "朱雀",
+        "极乐",
+        "冥冬"
+      ],
+      "forging_locations": [
+        "欲界",
+        "怨魂",
+        "白虎",
+        "黑暗"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "4红星",
+      "price": 700000,
+      "proficiency": 63000,
+      "alchemy_locations": [
+        "永夜",
+        "毁灭",
+        "大焚",
+        "寒冰"
+      ],
+      "forging_locations": [
+        "永夜",
+        "毁灭",
+        "大焚",
+        "寒冰"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "5红星",
+      "price": 800000,
+      "proficiency": 96000,
+      "alchemy_locations": [
+        "小魔",
+        "东极",
+        "阿鼻",
+        "魔佛"
+      ],
+      "forging_locations": [
+        "小魔",
+        "东极",
+        "阿鼻",
+        "魔佛"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "6红星",
+      "price": 900000,
+      "proficiency": 144000,
+      "alchemy_locations": [
+        "西极",
+        "阴阳",
+        "异度",
+        "南极"
+      ],
+      "forging_locations": [
+        "西极",
+        "阴阳",
+        "异度",
+        "南极"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "7红星",
+      "price": 1000000,
+      "proficiency": 216000,
+      "alchemy_locations": [
+        "红莲",
+        "血魔",
+        "北极",
+        "青莲"
+      ],
+      "forging_locations": [
+        "红莲",
+        "血魔",
+        "北极",
+        "青莲"
+      ],
+      "each_location_books": 1
+    },
+    {
+      "tier": "8红星",
+      "price": 1100000,
+      "proficiency": 324000,
+      "alchemy_locations": [
+        "皇地",
+        "无间"
+      ],
+      "forging_locations": [
+        "皇地",
+        "无间"
+      ],
+      "each_location_books": 2
+    },
+    {
+      "tier": "9红星",
+      "price": 1200000,
+      "proficiency": 480000,
+      "alchemy_locations": [
+        "魔神",
+        "玉皇"
+      ],
+      "forging_locations": [
+        "魔神",
+        "玉皇"
+      ],
+      "each_location_books": 2
+    }
+  ],
+  "read_hours": 30,
+  "exclusions": [
+    "凡界",
+    "奇珍会"
+  ],
+  "total_proficiency": {
+    "alchemy": 5716200,
+    "forging": 5716200,
+    "herbs": 11318100
+  },
+  "herbs": {
+    "shop": "仙界33天坊市",
+    "rule": "单本不同，越后增长越多"
+  },
+  "methods": {
+    "formation_talisman": {
+      "location": "仙宗",
+      "cost": [
+        "贡献",
+        "灵石"
+      ],
+      "gain_initial_per_game_year": [
+        1,
+        5
+      ],
+      "gain_increment_per_rank": 1
+    },
+    "alchemy_forging": [
+      "推衍室",
+      "仙宗遗址",
+      "典籍"
+    ],
+    "herbs": [
+      "培育术"
+    ]
+  }
+}

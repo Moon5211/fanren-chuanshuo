@@ -1,5 +1,7 @@
 # 凡人传说数据资料库
 
+第二轮新增 [公式与图表复核](research/第二轮复核.md)。JSON 入口的 `indexes.inner_training` 提供内修成本及增益。战斗模型通过 `rules.profile` 选择 `baseline`、`historical`、`candidate` 或显式校准场景。首三个都属于条件模型。
+
 ## GitHub JSON 与战斗模型
 
 从 [data/latest.json](data/latest.json) 读取总入口，通过主题索引定位分片，再按来源索引确认原图和版本。每份生成 JSON 不超过 60,000 字节。`python tools/export_data.py` 同步 SQLite，`python tools/export_data.py --check` 核实产物与当前源一致。

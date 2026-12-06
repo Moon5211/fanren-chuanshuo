@@ -1,0 +1,146 @@
+[
+  {
+    "source_image": 17,
+    "title": "仙宗仙道塔抗性及奖励",
+    "review": "完整结构化",
+    "scope": "历史攻略图的规则原意，当前线上机制待实测",
+    "unresolved_regions": [],
+    "floor_material_cycle": [
+      {
+        "cycle_position": 1,
+        "material": "朱雀果"
+      },
+      {
+        "cycle_position": 2,
+        "material": "天青菊"
+      },
+      {
+        "cycle_position": 3,
+        "material": "活气果"
+      },
+      {
+        "cycle_position": 4,
+        "material": "龙鳞果"
+      },
+      {
+        "cycle_position": 5,
+        "material": "长生果"
+      },
+      {
+        "cycle_position": 6,
+        "material": "醉龙草"
+      },
+      {
+        "cycle_position": 7,
+        "material": "万年铁精"
+      },
+      {
+        "cycle_position": 8,
+        "material": "墨烛铁"
+      },
+      {
+        "cycle_position": 9,
+        "material": "不周石"
+      },
+      {
+        "cycle_position": 10,
+        "material": "七星石"
+      },
+      {
+        "cycle_position": 11,
+        "material": "星蓝石"
+      }
+    ],
+    "immunity_by_last_digit": {
+      "0": [
+        "土",
+        "雷"
+      ],
+      "1": [],
+      "2": [],
+      "3": [
+        "金",
+        "木"
+      ],
+      "4": [
+        "水",
+        "火"
+      ],
+      "5": [
+        "土",
+        "雷"
+      ],
+      "6": [],
+      "7": [],
+      "8": [
+        "金",
+        "木"
+      ],
+      "9": [
+        "水",
+        "火"
+      ]
+    },
+    "immunity_scope": "对应属性法术与法宝无伤害",
+    "spirit_stone": {
+      "initial": 5000,
+      "every_floors": 50,
+      "increment": 5000
+    },
+    "material_quantity": {
+      "initial": 50,
+      "every_floors": 11,
+      "increment": 25
+    },
+    "bonus_on_last_digit": {
+      "digit": 5,
+      "item": "仙术令",
+      "quantity": 10
+    },
+    "milestones": [
+      {
+        "floor": 10,
+        "item": "火云戒",
+        "quantity": 1
+      },
+      {
+        "floor": 20,
+        "item": "火髓",
+        "quantity": 100
+      },
+      {
+        "floor": 30,
+        "item": "火云戒图纸",
+        "quantity": 1
+      },
+      {
+        "floor": 40,
+        "item": "火髓",
+        "quantity": 150
+      },
+      {
+        "floor": 50,
+        "item": "火云戒图纸",
+        "quantity": 1
+      },
+      {
+        "floor": 60,
+        "item": "火髓",
+        "quantity": 200
+      },
+      {
+        "floor": 200,
+        "item": "通天秘诀",
+        "quantity": 1,
+        "initial_effect": 200
+      }
+    ],
+    "after_floor_60": {
+      "sequence": [
+        "图纸",
+        "火髓"
+      ],
+      "fire_marrow_increment": 50
+    }
+  }
+]

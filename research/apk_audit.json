@@ -108,6 +108,38 @@
     {
       "table": "tablelingyeexchange",
       "finding": "_ID 连物品 ID，复核人参1、血精草4、天青菊6、朱雀果8、龙鳞果8（每个材料获得的普通灵液）。"
+    },
+    {
+      "table": "tabletravelmap",
+      "finding": "验收四图的 _mapid2 分域序列与 tablethreeworldpower 逐项相同，指向 tablemap._ID；分域顺序不代表一场战斗的波次。"
+    },
+    {
+      "table": "tablethreeworldtourmonster",
+      "finding": "90/90 行 _NPC 精确连到同名 NPC；属于游历狩猎，_Show 是展示词条或奖励编号候选，未将其解释为守关怪配置。"
+    },
+    {
+      "table": "tablethreeworldtoureventchance",
+      "finding": "_MapID 表示机缘所属界，前两行梵度1011、玉隆1012与势力地图ID相符；无普通守关阵容字段。"
+    },
+    {
+      "table": "tablesmallworldtravelevent",
+      "finding": "_Text 为小世界之灵游历分支文案，_NPC 的小整数不能仅凭与 NPC ID 数字重号视为守关引用。"
+    },
+    {
+      "table": "tablehellguimenguanboss",
+      "finding": "_Npc 指向内部关卡 NPC，_TaskID 为关内关联任务序列，_Reward1 为奖励组合；不能与枉死地狱分域挑战混用。"
+    },
+    {
+      "table": "tableherbalgarden",
+      "finding": "_ID、_Number、_Yaotong、_Mu/_Cao/_Tie 对应52核心图中的50号灵药园级数、药田、道童与升级材料，公开逐行比对。"
+    },
+    {
+      "table": "tabledaotongroom",
+      "finding": "_Number 为道童容量，_Level 为聚灵阵要求，成本按51号原图逐行比对。"
+    },
+    {
+      "table": "tabletuiyanroom",
+      "finding": "_Cost1 以物品ID,数量配对编码，54/55/56与52号原图木材、灵草、玄铁三列交叉核对。"
     }
   ],
   "missing": [

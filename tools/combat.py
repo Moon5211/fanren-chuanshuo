@@ -143,7 +143,10 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
         else:
             damage_done += actual
         if trace:
-            events.append({"round": total_rounds, "action": name, "damage": actual})
+            events.append({"wave": wave + 1, "round": total_rounds, "action": name,
+                           "actor": "player" if attacker is hero else "pet" if attacker is companion else "enemy",
+                           "target": "player" if target is hero else "pet" if target is companion else "enemy",
+                           "damage": actual, "uncapped_damage": amount})
 
     def turn(attacker, target):
         if attacker.stunned:

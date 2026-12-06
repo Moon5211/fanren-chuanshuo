@@ -1,6 +1,6 @@
 # 凡人传说数据资料库
 
-第二轮新增 [公式与图表复核](research/第二轮复核.md)。JSON 入口的 `indexes.inner_training` 提供内修成本及增益。战斗模型通过 `rules.profile` 选择 `baseline`、`historical`、`candidate` 或显式校准场景。首三个都属于条件模型。
+第三轮增加 [核心图、战报和出窍复核](research/第三轮复核.md)。从 `data/latest.json` 的 `indexes` 读取 `core_image_review`、`inner_training`、`apk_relation_checks` 或 `exploration_summary`。战斗模型通过 `rules.profile` 选择 `baseline`、`historical`、`candidate` 或显式校准场景。首三个都属于条件模型。第二轮的历史对照见 [公式与图表复核](research/第二轮复核.md)。
 
 ## GitHub JSON 与战斗模型
 

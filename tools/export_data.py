@@ -2,8 +2,11 @@
 import argparse
 import hashlib
 import json
+import re
 import sqlite3
 from inner_training import catalog as inner_catalog
+from apk_relations import audit as relation_audit, building_matches
+from exploration_yield import batches as exploration_batches, summarize as exploration_summary
 from collections import Counter
 from pathlib import Path
 
@@ -86,12 +89,15 @@ def export(check):
             links.setdefault(row["file"], []).append(row)
         originals = list(records(db, "SELECT * FROM images ORDER BY id"))
         image_tables = []
+        core_tables = json.loads((ROOT / "research/core_verified.json").read_text(encoding="utf-8"))
         for filename in ("image_tables.json", "pet_tables.json", "proficiency_table.json", "officer_tables.json",
                          "treasure_tables.json", "wine_table.json"):
             parsed = json.loads((ROOT / "research" / filename).read_text(encoding="utf-8"))
             image_tables.extend(parsed if isinstance(parsed, list) else [parsed])
         inner_review = json.loads((ROOT / "research/inner_training.json").read_text(encoding="utf-8"))
         image_tables.append(inner_review)
+        earlier_image_tables = list(image_tables)
+        image_tables.extend(core_tables)
         curated = ROOT / "research" / "reviewed.json"
         evidence = json.loads(curated.read_text(encoding="utf-8"))
         indexed_images = {item["id"]: item for item in originals}
@@ -120,7 +126,7 @@ def export(check):
         for table in image_tables:
             original = indexed_images[table["source_image"]]
             payload = {k:v for k,v in table.items() if k not in
-                       ("source_image","title","review","image_review","scope","unresolved_regions")}
+                       ("source_image","title","review","image_review","scope","unresolved_regions","units")}
             table["verified_field_count"] = count_fields(payload)
             table["original"] = original["file"]
             table["image_url"] = original["url"]
@@ -178,6 +184,17 @@ def export(check):
                 LEFT JOIN apk_tableitem b ON b._ID=r._needitemid2
                 LEFT JOIN apk_tableitem c ON c._ID=r._needitemid3
                 ORDER BY r.rowid"""))
+        talismans = []
+        for row in records(db, """SELECT f._ID AS formula_id,f._quality AS quality,f._Time AS craft_time_raw,
+                f._Mo AS ink,f._Difficult AS difficulty_raw,i._ID AS item_id,i._Name AS name,i._Desc AS description
+                FROM apk_tablefuzhuan f JOIN apk_tableitem i ON i._ID=f._itemid ORDER BY f._ID"""):
+            match = re.search(r"一年时间内加持自身(攻击|防御|生命|血量|闪避|速度|暴击|[金木水火土雷]抗)(\d+)点", row["description"])
+            if match:
+                row.update(stat="生命" if match[1] == "血量" else match[1], points=int(match[2]), duration_game_years=1,
+                           applies_to_pvp=False if "PVP的功能无效果" in row["description"] else None,
+                           source=APK)
+            talismans.append(row)
+        joins["talisman_stat_buffs"] = shards("talismans/stat_buffs", talismans)
         joins["officers_map_id"] = shards("relations/officers_map_id", records(db, """
             SELECT o.*,p._name AS territory_name FROM apk_tablethreeworldofficer o
             LEFT JOIN apk_tablethreeworldpower p ON p._mapid1=o._mapid ORDER BY o.rowid"""))
@@ -191,6 +208,23 @@ def export(check):
         joins["reviewed"] = shards("verified/reviewed", evidence)
         joins["image_tables"] = shards("verified/image_tables", image_tables)
         joins["inner_training"] = shards("skills/inner_training", inner_catalog(db))
+        core_review = json.loads((ROOT / "research/core_review.json").read_text(encoding="utf-8"))
+        core = []
+        for index, topic in enumerate(core_review, 1):
+            original = indexed_images[index]
+            table = reviewed_tables.get(original["asset"], {})
+            complete = original["asset"] in full_assets
+            core.append({"source_image": index, "topic": topic, "original": original["file"],
+                         "image_url": original["url"], "guide_references": original["guide_references"],
+                         "sha256": original["sha256"], "version": None,
+                         "confidence": "整图目视抄录，版本适用性待核实" if complete else "未核对的字段没有数据置信度",
+                         "status": "完整结构化" if complete else "部分字段已核对" if index in reviewed_ids else "缩略图已判读主题",
+                         "verified_field_count": table.get("verified_field_count", 0),
+                         "units": table.get("units"),
+                         "checked_region": table.get("image_review", "已有核对记录" if index in reviewed_ids else "缩略图版式与主题"),
+                         "unchecked_regions": table.get("unresolved_regions", [] if complete else ["原尺寸数值及脚注待逐格确认"])})
+        joins["core_image_review"] = shards("quality/core_images", core)
+        joins["building_image_crosscheck"] = shards("buildings/image_apk_crosscheck", building_matches(db, image_tables))
         pet_table = next(row for row in image_tables if row["source_image"] == 41)
         pet_review = []
         for item in pet_table["records"]:
@@ -207,20 +241,46 @@ def export(check):
         joins["external"] = write("sources/external.json", audit)
         joins["combat_evidence"] = write("combat/model_evidence.json",
             json.loads((ROOT / "research/combat_evidence.json").read_text(encoding="utf-8")))
-        joins["exploration_samples"] = write("exploration/samples.json",
-            json.loads((ROOT / "research/exploration_samples.json").read_text(encoding="utf-8")))
+        exploration = json.loads((ROOT / "research/exploration_samples.json").read_text(encoding="utf-8"))
+        joins["exploration_samples"] = write("exploration/samples.json", exploration)
+        joins["exploration_summary"] = shards("exploration/observed_yield",
+            ({"map": name, **summary} for name, summary in exploration_summary(exploration_batches(exploration), 336).items()))
         semantic_audit = json.loads((ROOT / "research/apk_audit.json").read_text(encoding="utf-8"))
         joins["apk_audit"] = write("sources/apk_audit.json", semantic_audit)
+        relation_report = relation_audit(db)
+        joins["apk_relation_checks"] = write("sources/apk_relation_checks.json", relation_report)
+        path_by_table = {table["table_name"]: table["parts"] for tables in catalog.values() for table in tables}
+        curated_domains = {
+            "exploration": ("tabletravelmap", "tablemapexploreevent1", "tablemapexploreevent2",
+                            "tablemapexploreevent3", "tablethreeworldtourmonster"),
+            "alchemy": ("tableelixirsformula",),
+            "buildings": ("tableherbalgarden", "tabledaotongroom", "tabletuiyanroom"),
+            "skills": ("tableinnertraining", "tablelevel"),
+            "talismans": ("tablefuzhuan",),
+        }
+        joins["apk_domain_navigation"] = write("sources/domain_navigation.json", {
+            domain: {table: path_by_table["apk_" + table] for table in tables}
+            for domain, tables in curated_domains.items()})
         quality = write("data_quality.json", {
             "guides": len(sources), "guide_images": len(images),
             "images_fully_structured": len(full_assets), "images_partially_reviewed": len(reviewed_assets - full_assets),
             "images_pending_full_review": len(images) - len(full_assets),
-            "round_2_image_tables": len(image_tables),
-            "round_2_image_fields": sum(row["verified_field_count"] for row in image_tables),
+            "round_2_image_tables": len(earlier_image_tables),
+            "round_2_image_fields": sum(row["verified_field_count"] for row in earlier_image_tables),
+            "round_3_core_images_triaged": len(core),
+            "round_3_core_images_fully_structured": sum(row["status"] == "完整结构化" for row in core),
+            "round_3_newly_structured_images": sum(row["review"] == "完整结构化" for row in core_tables),
+            "round_3_transcribed_image_records": sum(len(row["records"]) for row in core_tables),
+            "round_3_reused_image_records": sum(row.get("reused_existing_records", 0) for row in core_tables),
+            "round_3_transcribed_image_fields": sum(row["verified_field_count"] for row in core_tables),
+            "round_3_new_exploration_batches": len(exploration["additional_batches"]),
+            "round_3_new_exploration_material_totals": sum(len(batch["totals"]) for batch in exploration["additional_batches"]),
+            "round_3_talisman_stat_buffs": sum("stat" in row for row in talismans),
             "new_reviewed_records": len(evidence), "reused_records": dict(counts),
             "apk_tables": sum(map(len, catalog.values())),
             "apk_rows": sum(t["row_count"] for ts in catalog.values() for t in ts),
             "apk_tables_semantically_reviewed": len(semantic_audit["reviewed_tables"]),
+            "apk_schema_tables_screened": relation_report["apk_schema_tables_scanned"],
             "apk_semantic_review_scope": "至少有已确认含义或关系的关键字段，详见核查清单",
             "missing": ["守关阵容、各波血防、攻击类型", "当前版本暴击闪避转换及技能结算顺序", "出窍完整掉率"],
             "conflicts": joins["conflicts"], "qualification": "全量导出不等于完成语义审核。OCR 不计入结构化完成率。",

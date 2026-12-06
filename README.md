@@ -1,5 +1,11 @@
 # 凡人传说数据资料库
 
+## GitHub JSON 与战斗模型
+
+从 [data/latest.json](data/latest.json) 读取总入口，通过主题索引定位分片，再按来源索引确认原图和版本。每份生成 JSON 不超过 60,000 字节。`python tools/export_data.py` 同步 SQLite，`python tools/export_data.py --check` 核实产物与当前源一致。
+
+从 [战斗验证](research/战斗验证.md) 可查模型字段、外部资料核查、私有验收与数据缺口。运行 `python -m unittest discover -s tests` 验证场景计算。
+
 ## 当前入口 · 2026-11-28
 
 先看 [资料导航](导航.md)，按主题打开原图和离线攻略。当前实际覆盖以 [质量报告](质量报告.json) 为准：63篇攻略、658张攻略配图，其中645张有可检索OCR；48项已目视核对的过图参考、27项聚灵节点；455张APK表、122,797条静态配置。早期记录中的覆盖数字属于历史快照。

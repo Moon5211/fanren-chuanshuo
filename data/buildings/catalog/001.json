@@ -1,0 +1,1 @@
+[{"table_name":"apk_tablejulingzhen","source_table":"tablejulingzhen","topic":"聚灵阵 产出","row_count":1000,"columns":[{"cid":0,"name":"_Level","type":"INTEGER","notnull":0,"dflt_value":null,"pk":0},{"cid":1,"name":"_Yield","type":"INTEGER","notnull":0,"dflt_value":null,"pk":0}],"parts":["buildings/tablejulingzhen/001.json"]}]

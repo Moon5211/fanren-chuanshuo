@@ -1,9 +1,16 @@
 import argparse,json,sqlite3,pathlib
-p=argparse.ArgumentParser(description='凡人传说资料库检索：输出原文命中与来源，不自动将作者观点视为事实。');p.add_argument('keyword');p.add_argument('--limit',type=int,default=5);args=p.parse_args()
+p=argparse.ArgumentParser(description='凡人传说资料库检索：输出原文命中与来源，不自动将作者观点视为事实。');p.add_argument('keyword');p.add_argument('--limit',type=int,default=5)
+p.add_argument('--private-preferences',type=pathlib.Path,help='本地查询偏好 JSON')
+args=p.parse_args()
 root=pathlib.Path(__file__).resolve().parent
 original_keyword=args.keyword.strip()
 if not original_keyword or not 1 <= args.limit <= 50:
     p.error('关键词不能为空，--limit 必须在 1–50 之间。')
+if args.private_preferences:
+    preference=json.loads(args.private_preferences.read_text(encoding='utf-8')).get(original_keyword)
+    if preference is not None:
+        print(json.dumps({'input_keyword':original_keyword,'private_image_preference':preference},ensure_ascii=False))
+        p.exit()
 aliases=json.loads((root/'检索别名.json').read_text(encoding='utf-8'))
 args.keyword=aliases.get(original_keyword,original_keyword)
 db=root/'凡人传说.sqlite3'

@@ -63,7 +63,7 @@
     },
     {
       "table": "tablepetdecision",
-      "finding": "兽诀描述与 _Effect1..10 小样本核对，分开记录概率、等级定值和类别。_Chance 可能零而描述内有常量。"
+      "finding": "兽诀描述与 _Effect1..10 小样本核对，分开记录概率、等级定值和类别。_Chance 可能零而描述内有常量。 兽诀91和96的描述同为每回合10%触发，一级_Effect1为50/60，历史APK编码口径与5%/6%观察一致；不据此认定当前实际触发率。"
     },
     {
       "table": "tablepettalent",
@@ -140,6 +140,22 @@
     {
       "table": "tabletuiyanroom",
       "finding": "_Cost1 以物品ID,数量配对编码，54/55/56与52号原图木材、灵草、玄铁三列交叉核对。"
+    },
+    {
+      "table": "tablethreeworldgongcaodian",
+      "finding": "任务2164→_Merit 7，描述明确为荣华天，_Npcs 九个槽位均指向3578荣华天域外天魔；槽位不作实战阵容解释。"
+    },
+    {
+      "table": "tablexuantiantreasure",
+      "finding": "_Item对照tableitem，天引罗盘1963 _Get为40；不把 _Need=91 机械连接到当前版本境界。3.2玩家攻略给出散仙1。"
+    },
+    {
+      "table": "tableelixirsformula",
+      "finding": "攻防丹配方由 _itemid 唯一关联常规丹药说明，原料ID逐项关联材料名称与对应数量；一至六品均导出非丹毒上限及属性点。"
+    },
+    {
+      "table": "tabledemonarea",
+      "finding": "40行 _Type2 物种列表连到 tablepetrace，排列与 39 号图总体吻合。地区与天赋候选不同字段。"
     }
   ],
   "missing": [

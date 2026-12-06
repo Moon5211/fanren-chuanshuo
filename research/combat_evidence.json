@@ -43,6 +43,47 @@
       "key": "personal_case",
       "status": "尚未验证",
       "scope": "实际地图战报缺少准确阵容、生命、防御和元素伤害记录"
+    },
+    {
+      "key": "calibrated_landed_physical",
+      "window": [
+        -5,
+        5
+      ],
+      "unbroken_window": [
+        1,
+        5
+      ],
+      "status": "局部校准候选",
+      "scope": "有效普攻与攻防差的观测支持有正有负。完整分布和未破防观察条件等候独立验证。"
+    },
+    {
+      "key": "calibrated_physical_critical",
+      "value": 2,
+      "status": "局部校准候选",
+      "scope": "从显示伤害扣除显示元素伤害后的比例。暴击在减防前还是后、元素是否暴击仍待验证。"
+    },
+    {
+      "key": "pet_technique_scale",
+      "status": "历史APK与局部量级一致",
+      "values": {
+        "怒意狂击": {
+          "id": 91,
+          "effect1_raw": 50,
+          "rank_1_bonus_fraction": 0.05
+        },
+        "狂暴打击": {
+          "id": 96,
+          "effect1_raw": 60,
+          "rank_1_bonus_fraction": 0.06
+        }
+      },
+      "scope": "tablepetdecision，实际客户端触发概率不由局部战报估计。"
+    },
+    {
+      "key": "talisman_coexistence",
+      "status": "尚未验证",
+      "scope": "乾天、坤地和子午按已证单项效果，组合只能当情景；适用玩法范围未穷尽。"
     }
   ]
 }

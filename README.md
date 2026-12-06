@@ -1,6 +1,6 @@
 # 凡人传说数据资料库
 
-第三轮增加 [核心图、战报和出窍复核](research/第三轮复核.md)。从 `data/latest.json` 的 `indexes` 读取 `core_image_review`、`inner_training`、`apk_relation_checks` 或 `exploration_summary`。战斗模型通过 `rules.profile` 选择 `baseline`、`historical`、`candidate` 或显式校准场景。首三个都属于条件模型。第二轮的历史对照见 [公式与图表复核](research/第二轮复核.md)。
+第四轮增加 [局部战报校准与发育决策](research/第四轮复核.md)。从 `data/latest.json` 的 `indexes` 读取核心图、内修、APK关联、出窍、攻防丹和秘藏数据。战斗模型通过 `rules.profile` 选择 `baseline`、`historical`、`candidate` 或 `calibrated`。所有配置都是条件模型，局部校准的伤害规则不能代替整场验证。早期证据见 [第三轮复核](research/第三轮复核.md)。
 
 ## GitHub JSON 与战斗模型
 

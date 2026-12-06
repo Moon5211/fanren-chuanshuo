@@ -13,7 +13,9 @@ PROFILES = {
     "historical": {"proc_mode": "cumulative", "physical_jitter": (1, 5),
                    "spell_physical": True, "pet_follows_owner": True, "pet_true_damage": True},
     "candidate": {"spell_physical": True, "pet_follows_owner": True, "pet_true_damage": True},
-    "calibrated": {},
+    "calibrated": {"spell_physical": True, "pet_follows_owner": True, "pet_true_damage": True,
+                   "physical_jitter": (-5, 5), "unbroken_jitter": (1, 5),
+                   "pet_jitter": (-5, 5), "physical_crit_multiplier": 2, "element_crit_multiplier": 1},
 }
 
 
@@ -90,10 +92,19 @@ def damage(amount, target, bypass, element, floor):
     return max(floor, math.floor(max(0, amount - mitigation) * (1 - reduction)))
 
 
+def observed_physical_bounds(base, *, floating=(-5, 5), unbroken=(1, 5)):
+    """Conditional support for a landed hit before reduction and HP truncation."""
+    if base <= 0:
+        return unbroken
+    return tuple(max(1, math.floor(base + bound)) for bound in floating)
+
+
 def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle",
          carry_hp=True, carry_effects=True, min_damage=1, pet_target_chance=0,
          trace=False, profile="baseline", proc_mode=None, physical_jitter=None,
-         spell_physical=None, pet_follows_owner=None, pet_true_damage=None):
+         spell_physical=None, pet_follows_owner=None, pet_true_damage=None,
+         unbroken_jitter=None, pet_jitter=None, physical_crit_multiplier=None,
+         element_crit_multiplier=None):
     """Each enemy is a wave. The caller chooses carryover and round-limit rules."""
     if not enemies or round_limit < 1 or round_scope not in ("battle", "wave"):
         raise ValueError("Invalid round limit, scope or enemy list")
@@ -107,7 +118,17 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
     spell_physical = spell_physical if spell_physical is not None else defaults.get("spell_physical", False)
     pet_follows_owner = pet_follows_owner if pet_follows_owner is not None else defaults.get("pet_follows_owner", False)
     pet_true_damage = pet_true_damage if pet_true_damage is not None else defaults.get("pet_true_damage", False)
-    if proc_mode not in ("cumulative", "independent") or len(physical_jitter) != 2 or not 0 <= physical_jitter[0] <= physical_jitter[1]:
+    unbroken_jitter = unbroken_jitter if unbroken_jitter is not None else defaults.get("unbroken_jitter")
+    pet_jitter = pet_jitter if pet_jitter is not None else defaults.get("pet_jitter")
+    if physical_crit_multiplier is None:
+        physical_crit_multiplier = defaults.get("physical_crit_multiplier")
+    if element_crit_multiplier is None:
+        element_crit_multiplier = defaults.get("element_crit_multiplier")
+    ranges = (physical_jitter, unbroken_jitter, pet_jitter)
+    if proc_mode not in ("cumulative", "independent") or any(
+        len(bounds) != 2 or any(type(v) is not int for v in bounds) or bounds[0] > bounds[1]
+        for bounds in ranges if bounds is not None
+    ):
         raise ValueError("Invalid proc mode or physical jitter")
     hero = State(player)
     companion = State(pet) if pet else None
@@ -118,11 +139,30 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
     def strike(attacker, target, amount, bypass=False, element=None, name="basic",
                penetration=0, physical_component=0):
         nonlocal player_damage_taken, pet_damage_taken, damage_done
-        if rng.random() < target.actor.dodge_rate:
+        evaded = rng.random() < target.actor.dodge_rate
+        is_critical = False
+        physical = elemental = None
+        if evaded:
             amount = 0
         else:
-            critical = attacker.actor.crit_multiplier if rng.random() < attacker.actor.crit_rate else 1
-            if element and (physical_component or penetration) or physical_jitter[1] or attacker is companion and pet_true_damage:
+            is_critical = rng.random() < attacker.actor.crit_rate
+            critical = attacker.actor.crit_multiplier if is_critical else 1
+            if unbroken_jitter is not None:
+                is_pet = attacker is companion
+                has_physical = not element or physical_component > 0
+                raw = amount if not element else physical_component
+                defense = 0 if bypass or is_pet and pet_true_damage else target.actor.defense
+                physical_multiplier = (physical_crit_multiplier or critical) if is_critical else 1
+                # The calibrated multiplier applies to the post-defense physical component.
+                base = max(0, raw - defense) * physical_multiplier
+                bounds = observed_physical_bounds(base, floating=pet_jitter if is_pet and pet_jitter else physical_jitter,
+                                                  unbroken=unbroken_jitter)
+                physical = rng.randint(*bounds) if has_physical else 0
+                elemental_multiplier = (element_crit_multiplier or critical) if is_critical else 1
+                elemental = max(0, amount * elemental_multiplier - max(0, target.actor.resist.get(element, 0) - penetration)) if element else 0
+                reduction = min(1, target.actor.reduction + target.reduction)
+                amount = max(min_damage, math.floor((physical + elemental) * (1 - reduction)))
+            elif element and (physical_component or penetration) or physical_jitter[1] or attacker is companion and pet_true_damage:
                 true = attacker is companion and pet_true_damage and element is None
                 physical = amount if element is None else physical_component
                 physical_defense = 0 if bypass or true else target.actor.defense
@@ -146,7 +186,9 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
             events.append({"wave": wave + 1, "round": total_rounds, "action": name,
                            "actor": "player" if attacker is hero else "pet" if attacker is companion else "enemy",
                            "target": "player" if target is hero else "pet" if target is companion else "enemy",
-                           "damage": actual, "uncapped_damage": amount})
+                           "damage": actual, "uncapped_damage": amount, "critical": is_critical,
+                           "evaded": evaded, "hp_capped": actual < amount,
+                           "physical_before_reduction": physical, "element_before_reduction": elemental})
 
     def turn(attacker, target):
         if attacker.stunned:
@@ -240,6 +282,7 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
             break
         waves_cleared += 1
     result = {"win": waves_cleared == len(enemies), "rounds": total_rounds,
+              "outcome": "win" if waves_cleared == len(enemies) else "death" if hero.hp <= 0 else "timeout",
               "waves_cleared": waves_cleared, "remaining_hp": hero.hp,
               "damage_taken": player_damage_taken, "pet_damage_taken": pet_damage_taken,
               "damage_done": damage_done, "remaining_enemy_hp": enemy.hp}

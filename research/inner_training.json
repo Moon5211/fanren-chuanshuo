@@ -104,7 +104,15 @@
   "image_review": "部分结构化",
   "unresolved_regions": [
     "右侧每重成本和小计为原图舍入文本，未逐格录入；使用APK精确值。",
-    "底部总补内修修为未复核。",
+    "底部总修为已目视核对并保留与APK的冲突。右侧各档历史舍入值仍待完全逐格录入。",
     "图中个别后期名称字形和减伤类别排序与APK的拼写/语义未逐项交叉确认，同 ID 的分类以APK描述为准。"
-  ]
+  ],
+  "source_total_xp_as_displayed": 29840677745000,
+  "apk_total_xp_for_same_98_rows": 30765680048312,
+  "source_cost_conflict": {
+    "name": "太乙",
+    "tier_nine_source_raw": "6166.68669亿",
+    "source_tier_six_raw": "6166.68669亿",
+    "note": "原图第九重重复第六重，合计也和APK不同；保留原读数供复核。"
+  }
 }

@@ -90,6 +90,7 @@ def export(check):
         originals = list(records(db, "SELECT * FROM images ORDER BY id"))
         image_tables = []
         core_tables = json.loads((ROOT / "research/core_verified.json").read_text(encoding="utf-8"))
+        round_four_tables = json.loads((ROOT / "research/round4_images.json").read_text(encoding="utf-8"))
         for filename in ("image_tables.json", "pet_tables.json", "proficiency_table.json", "officer_tables.json",
                          "treasure_tables.json", "wine_table.json"):
             parsed = json.loads((ROOT / "research" / filename).read_text(encoding="utf-8"))
@@ -98,6 +99,7 @@ def export(check):
         image_tables.append(inner_review)
         earlier_image_tables = list(image_tables)
         image_tables.extend(core_tables)
+        image_tables.extend(round_four_tables)
         curated = ROOT / "research" / "reviewed.json"
         evidence = json.loads(curated.read_text(encoding="utf-8"))
         indexed_images = {item["id"]: item for item in originals}
@@ -195,9 +197,47 @@ def export(check):
                            source=APK)
             talismans.append(row)
         joins["talisman_stat_buffs"] = shards("talismans/stat_buffs", talismans)
+        pills = []
+        for row in records(db, """SELECT f.*,i._ID AS item_id,i._Name AS name,i._Desc AS description,
+                    a._Name AS mat1,b._Name AS mat2,c._Name AS mat3
+                FROM apk_tableelixirsformula f JOIN apk_tableitem i ON i._ID=f._itemid
+                JOIN apk_tableitem a ON a._ID=f._needitemid1 JOIN apk_tableitem b ON b._ID=f._needitemid2
+                JOIN apk_tableitem c ON c._ID=f._needitemid3
+                WHERE i._Name IN ('一品洗髓丹','二品洗髓丹','三品洗髓丹','四品洗髓丹','五品洗髓丹','六品洗髓丹',
+                                  '一品浑天丹','二品浑天丹','三品浑天丹','四品浑天丹','五品浑天丹','六品浑天丹')
+                ORDER BY i._ID"""):
+            gain = re.search(r"永久增加(\d+)点(攻击|防御).*?超过(\d+)颗",row["description"])
+            if gain:
+                pills.append({"item_id": row["item_id"], "name": row["name"], "points": int(gain[1]),
+                              "stat": gain[2], "safe_use_count": int(gain[3]), "source": APK,
+                              "craft_time_raw": row["_Time"], "ingredients": {
+                                  row[f"mat{i}"]: row[f"_needitemnum{i}"] for i in (1,2,3)}})
+        joins["pill_decisions"] = shards("alchemy/decisions", pills)
+        treasure_table = next(row for row in image_tables if row["source_image"] == 11)
+        pill_xp = {}
+        for row in records(db, "SELECT _ID,_Desc FROM apk_tableitem WHERE _ID BETWEEN 25 AND 33 ORDER BY _ID"):
+            pill_xp[row["_ID"]-24] = int(re.fullmatch(r"增加(\d+)点修为", row["_Desc"])[1])
+        joins["treasure_decisions"] = write("treasures/decisions.json", {"levels": treasure_table["common_levels"],
+            "pill_xp": pill_xp, "level_costs_source_image": 11, "pill_xp_source": APK,
+            "compass_cost_apk_raw": db.execute("SELECT _Get FROM apk_tablexuantiantreasure WHERE _Item=1963").fetchone()[0],
+            "compass_need_apk_raw": db.execute("SELECT _Need FROM apk_tablexuantiantreasure WHERE _Item=1963").fetchone()[0],
+            "compass_unlock_note": "3.2攻略为散仙1；早期APK _Need 原值保留，不能直接套为当前入口解锁",
+            "compass_source": "https://www.taptap.cn/moment/676554726136876456"})
         joins["officers_map_id"] = shards("relations/officers_map_id", records(db, """
             SELECT o.*,p._name AS territory_name FROM apk_tablethreeworldofficer o
             LEFT JOIN apk_tablethreeworldpower p ON p._mapid1=o._mapid ORDER BY o.rowid"""))
+        merit_rows = []
+        for row in records(db, """SELECT * FROM apk_tablethreeworldgongcaodian WHERE _Npcs<>'' ORDER BY _TaskID"""):
+            npc_ids = [int(value) for value in row["_Npcs"].split(";") if value.isdecimal()]
+            distinct_ids = sorted(set(npc_ids))
+            placeholders = ",".join("?" for _ in distinct_ids)
+            npcs = list(records(db,
+                f"SELECT _npcid,_name,_level FROM apk_tablenpc WHERE _npcid IN ({placeholders}) ORDER BY _npcid",
+                distinct_ids))
+            merit_rows.append({"task_id": row["_TaskID"], "title": row["_Title"], "merit": row["_Merit"],
+                               "description": row["_Desc"], "npc_id_slots": npc_ids, "npc_candidates": npcs,
+                               "source": APK, "scope": "模板引用槽位，槽位重复不能当作已证实的出场次数"})
+        joins["merit_npc_references"] = shards("merit/npc_references", merit_rows)
         counts = Counter()
         for key, table in (("map_thresholds", "map_thresholds"), ("spirit_array", "spirit_array"),
                            ("buildings", "building_reference"), ("conflicts", "conflicts"),
@@ -268,7 +308,8 @@ def export(check):
             "round_2_image_tables": len(earlier_image_tables),
             "round_2_image_fields": sum(row["verified_field_count"] for row in earlier_image_tables),
             "round_3_core_images_triaged": len(core),
-            "round_3_core_images_fully_structured": sum(row["status"] == "完整结构化" for row in core),
+            "round_3_core_images_fully_structured": sum(
+                row.get("review") == "完整结构化" for row in earlier_image_tables + core_tables),
             "round_3_newly_structured_images": sum(row["review"] == "完整结构化" for row in core_tables),
             "round_3_transcribed_image_records": sum(len(row["records"]) for row in core_tables),
             "round_3_reused_image_records": sum(row.get("reused_existing_records", 0) for row in core_tables),
@@ -276,6 +317,10 @@ def export(check):
             "round_3_new_exploration_batches": len(exploration["additional_batches"]),
             "round_3_new_exploration_material_totals": sum(len(batch["totals"]) for batch in exploration["additional_batches"]),
             "round_3_talisman_stat_buffs": sum("stat" in row for row in talismans),
+            "round_4_core_images_fully_structured": sum(row["status"] == "完整结构化" for row in core),
+            "round_4_newly_structured_images": sum(row["review"] == "完整结构化" for row in round_four_tables),
+            "round_4_new_image_records": sum(len(row["records"]) for row in round_four_tables),
+            "round_4_pill_decision_rows": len(pills),
             "new_reviewed_records": len(evidence), "reused_records": dict(counts),
             "apk_tables": sum(map(len, catalog.values())),
             "apk_rows": sum(t["row_count"] for ts in catalog.values() for t in ts),

@@ -56,6 +56,51 @@ def _named(values, context):
     return result, labels
 
 
+_INVENTORY_FIELDS = ("before", "after", "consumed", "other_income")
+
+
+def _inventory_sample(row):
+    """Convert one audited, single-map stock interval to ordinary observed totals.
+
+    Explicit zeros distinguish no changes from missing measurements. The four
+    inputs use the same units; no stone fees or currency conversions belong here.
+    """
+    if "totals" in row:
+        raise ValueError("库存明细与 totals 不能同时填写")
+    if row.get("single_map") is not True or row.get("complete") is not True:
+        raise ValueError("确认单图且收支无漏记后，填写 single_map=true 和 complete=true")
+    area = _label(row.get("map"))
+    if any(sep in area for sep in "、,，/+＋→|;；\n"):
+        raise ValueError("库存记录只能填写一张地图")
+    counts = {}
+    for key in _INVENTORY_FIELDS:
+        values = row.get(key)
+        if not isinstance(values, dict) or not values:
+            raise ValueError(f"库存明细 {key} 须逐项填写，已确认无变化请填 0")
+        amounts, names = _named(values, key)
+        if any(type(n) is not int or n<0 for n in amounts.values()):
+            raise ValueError(f"库存明细 {key} 须为非负整数")
+        if key == "before":
+            labels = names
+        elif amounts.keys() != labels.keys():
+            raise ValueError(f"库存明细 {key} 的材料须与 before 一致，缺项不能按 0 处理")
+        counts[key] = amounts
+    if "灵石" in labels or "stone_basis" in row:
+        raise ValueError("请将灵石单列为 totals 并注明 stone_basis，避免出窍费用重复计入")
+    totals = {}
+    for item, label in labels.items():
+        amount = (counts["after"][item] - counts["before"][item]
+                  + counts["consumed"][item] - counts["other_income"][item])
+        if amount < 0:
+            raise ValueError(f"{item} 还原的出窍掉落为负，请核对期间的收支")
+        totals[label] = amount
+    # The planner normalizes again after selecting batches. Keep the caller's
+    # original measurements untouched, and return only one input representation.
+    sample = {k:v for k,v in row.items() if k not in _INVENTORY_FIELDS}
+    sample["totals"] = totals
+    return sample
+
+
 def _disputed(evidence):
     """Only exclude items omitted from the accepted totals for that batch."""
     excluded = defaultdict(set)
@@ -110,12 +155,16 @@ def stone_bases(samples, fees=()):
 
 
 def normalized_samples(rows, *, labels=None, evidence=None):
-    """Canonicalize before deduplication. Missing items have no denominator."""
+    """Accept totals or complete inventory deltas. Untracked items have no denominator."""
     result, seen_ids, observed = [], set(), {}
     for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("Each observation must be a batch object")
         if row.get("eligible_for_rate", True) is not True:
             raise ValueError("This record is not eligible_for_rate and cannot be averaged")
-        if not row.get("source") or not row.get("map") or not row.get("totals"):
+        if any(key in row for key in _INVENTORY_FIELDS):
+            row = _inventory_sample(row)
+        if not row.get("source") or not row.get("map") or not isinstance(row.get("totals"), dict) or not row["totals"]:
             raise ValueError("Each sample requires a map, source and observed totals")
         source, area = source_key(row["source"]), _canonical(row["map"])
         totals, spellings = _named(row["totals"], "a single sample")
@@ -216,7 +265,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("evidence", type=Path)
     parser.add_argument("--daily-rounds", type=int, required=True)
-    parser.add_argument("--scenario", type=Path, help="JSON recipe, inventory, weights, cost_per_round and additional_batches")
+    parser.add_argument("--scenario", type=Path, help="JSON recipe, inventory, weights, cost_per_round and additional_batches. "
+                        "Use totals or before, after, consumed, other_income with single_map=true and complete=true.")
     args = parser.parse_args(argv)
     evidence = json.loads(args.evidence.read_text(encoding="utf-8"))
     scenario = json.loads(args.scenario.read_text(encoding="utf-8")) if args.scenario else {}

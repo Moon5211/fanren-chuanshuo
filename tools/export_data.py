@@ -47,15 +47,16 @@ from round5_maps import map_indexes, REVIEWED_TABLES as MAP_AUDIT
 from round5_tables import REVIEWED_TABLES as TABLE_AUDIT
 from collections import Counter
 from pathlib import Path
+from public_facts import checked_facts, render as render_public
+from yield_estimates import build as build_yield_estimates
+from skill_time_evidence import build as build_skill_times
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 LIMIT = 60000
 # Raw sequences, even when consistent, have no demonstrated gameplay effect.
 STRUCTURE_ONLY = {
-    "table"+name:"单列连续编号。当前无直接读取证据，无法从此表确认效果或定价。"
-    for name in ("mizangdaoxuanfu","mizangjinghunyu","mizangjingxinliantai",
-                 "mizangwuzitianshu","mizangzijingping","shenshipoint")
+    "tableshenshipoint":"单列连续编号。当前无直接读取证据，无法从此表确认效果或定价。"
 }
 STRUCTURE_ONLY.update({
     "tabledemonbasematrix":"名称相符的阵灵说明不能证明阵表数值与生效幅度的对应关系。",
@@ -513,6 +514,10 @@ def export(check):
         joins["pending_images"] = shards("quality/pending_images", ({"file": row["file"], "status": row["review_status"]} for row in images if row["file"] not in full_assets and row["file"] not in linked))
         audit = json.loads((ROOT / "research/external.json").read_text(encoding="utf-8"))
         joins["external"] = write("sources/external.json", audit)
+        public = checked_facts(db)
+        joins["public_guide_facts"] = shards("sources/public_guide_facts", public)
+        search = json.loads((ROOT / "research/public_search.json").read_text(encoding="utf-8"))
+        joins["public_search"] = write("sources/public_search.json", search)
         sources_checked = json.loads((ROOT / "research/round5_external.json").read_text(encoding="utf-8"))
         joins["version_evidence"] = write("sources/version_evidence.json",sources_checked)
         joins["inner_presets"] = write("skills/inner_presets.json", presets(inner,sources_checked))
@@ -520,6 +525,9 @@ def export(check):
             json.loads((ROOT / "research/combat_evidence.json").read_text(encoding="utf-8")))
         exploration = json.loads((ROOT / "research/exploration_samples.json").read_text(encoding="utf-8"))
         joins["exploration_samples"] = write("exploration/samples.json", exploration)
+        estimates = build_yield_estimates(exploration)
+        joins["exploration_estimates"] = shards("exploration/estimates", estimates)
+        joins["skill_time_evidence"] = shards("skills/time_evidence", build_skill_times(db))
         observed = exploration_summary(exploration_batches(exploration), 336)
         joins["exploration_summary"] = shards("exploration/observed_yield",
             ({"map": name, **summary} for name, summary in observed.items()))
@@ -688,13 +696,15 @@ def export(check):
                 by_name[r["table"]].setdefault("crosschecks",[]).append(r["finding"])
         semantic_audit["related_conflicts"] = joins["decision_conflicts"]
         path_by_table = {t["table_name"]: t["parts"] for rows in catalog.values() for t in rows}
+        count_readers = {r["table"] for r in sections["xuantian_partial"]}
         for r in client_tables:
             r["source_parts"] = path_by_table["apk_"+r["name"]]
             r["review"] = by_name.get(r["name"])
             if not r["review"]:
                 r["pending"] = pending_notes.get(r["name"],"尚未核实关键字段含义。")
             r["audit_basis"] = ("仅结构或语义待核" if not r["review"] else
-                "有字段读取证据" if r["readers"] else "仅跨表或原图对照")
+                "有字段读取证据" if r["readers"] else
+                "客户端读取整表行数" if r["name"] in count_readers else "仅跨表或原图对照")
         if not pending_notes.keys() <= {r["name"] for r in client_tables if not r["review"]}:
             raise ValueError("Reconcile structural and semantic audits")
         joins["client_tables"] = shards("decision/client_tables", client_tables)
@@ -749,8 +759,13 @@ def export(check):
             "round_3_transcribed_image_records": sum(len(row["records"]) for row in core_tables),
             "round_3_reused_image_records": sum(row.get("reused_existing_records", 0) for row in core_tables),
             "round_3_transcribed_image_fields": sum(row["verified_field_count"] for row in core_tables),
-            "round_3_new_exploration_batches": len(exploration["additional_batches"]),
-            "round_3_new_exploration_material_totals": sum(len(batch["totals"]) for batch in exploration["additional_batches"]),
+            "round_3_new_exploration_batches": sum(b.get("added_round",3)==3 for b in exploration["additional_batches"]),
+            "round_3_new_exploration_material_totals": sum(len(b["totals"]) for b in exploration["additional_batches"] if b.get("added_round",3)==3),
+            "exploration_estimates_not_for_planning":len(estimates),
+            "exploration_combined_crosschecks":sum(row["crosscheck"] is not None for row in estimates),
+            "public_guide_facts":len(public), "public_guide_sources":len({r["url"] for r in public}),
+            "public_search_topics":len(search["topics"]),
+            "exploration_sample_batches":sum(1 for _ in exploration_batches(exploration)),
             "round_3_talisman_stat_buffs": sum("stat" in row for row in talismans),
             "round_4_core_images_fully_structured": len(previous_full),
             "round_5_core_images_fully_structured": sum(row["status"] == "完整结构化" for row in core),
@@ -807,6 +822,9 @@ def export(check):
             "new_reviewed_records": len(evidence), "reused_records": dict(counts),
             "apk_tables": sum(map(len, catalog.values())),
             "apk_rows": sum(t["row_count"] for ts in catalog.values() for t in ts),
+            "public_supplement": {"facts": len(public), "pages": len({r["url"] for r in public}),
+                                  "by_basis": dict(Counter(r["basis"] for r in public)),
+                                  "scope": "补充规则及有条件的估计，均不作为新增出窍结算样本。"},
             "apk_tables_semantically_reviewed": len(semantic_audit["reviewed_tables"]),
             "apk_schema_tables_screened": relation_report["apk_schema_tables_scanned"],
             "apk_semantic_review_scope": "至少有已确认含义或关系的关键字段，详见核查清单",
@@ -826,6 +844,13 @@ def export(check):
     build(check)
     from chat_reference import render
     from planner import Catalog
+    guide = ROOT / "公开攻略补充.md"
+    guide_content = render_public(public)
+    if check:
+        if not guide.exists() or guide.read_text(encoding="utf8") != guide_content:
+            raise SystemExit("公开攻略补充与数据库不同，请重新导出")
+    else:
+        guide.write_text(guide_content,encoding="utf8",newline="\n")
     portable = ROOT / "金仙前速查.md"
     content = render(Catalog(DATA))
     if check:

@@ -1,7 +1,7 @@
 """Cross-check Kunlun screenshots with static Android 1.1.6 tables.
 
-All image ordinals below refer to one public TapTap post.  A matching game
-label is not evidence that a player tested the configured server behaviour.
+Image ordinals refer to SOURCE unless a second guide is identified. A matching
+game label is not evidence that a player tested the configured server behaviour.
 """
 from collections import Counter, defaultdict, deque
 import json
@@ -39,7 +39,54 @@ def _pairs(raw):
     return [tuple(map(int, group.split(','))) for group in raw.split(';') if group]
 
 
+def _kunlun_facts(db):
+    """Old databases predate the optional public observations table."""
+    if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='public_guide_facts'").fetchone():
+        return {}
+    cur = db.execute("""SELECT id, metric, value, unit, condition, basis, url, author,
+                               published, version, checked
+                        FROM public_guide_facts WHERE id GLOB 'kl_*'""")
+    columns = [c[0] for c in cur.description]
+    return {row[0]: dict(zip(columns, row)) for row in cur}
+
+
+def _second_guide(facts, floor, attack, hp):
+    keys = {'entry': 'kl_entry'} if floor == 1 else {
+        'boss_attack': f'kl_atk_{floor}', 'boss_hp': f'kl_hp_{floor}',
+        'suggested_attack': f'kl_damage_{floor}'}
+    observed = {field: facts[key] for field, key in keys.items() if key in facts}
+    if not observed:
+        return None
+    source = next(iter(observed.values()))
+    if any(row['url'] != source['url'] for row in observed.values()):
+        raise ValueError(f'灵缈园第{floor}层第二份攻略来源混用')
+    result = dict(source=source['url'], author=source['author'], published=source['published'],
+                  version=source['version'], checked=source['checked'],
+                  fact_ids={k: row['id'] for k, row in observed.items()})
+    if floor == 1:
+        # The first row is crossed out on the chart. Only cite the text.
+        result.update(entry={k: source[k] for k in ('metric','value','unit','condition','basis')},
+                      scope='首层按攻略正文说明，图中首行已划去，不计算守卫输出需求。')
+        return result
+    values = dict.fromkeys(keys)
+    for field, row in observed.items():
+        if row['unit'] != '点' or type(row['value']) is not int or row['value'] <= 0:
+            raise ValueError(f"灵缈园攻略 {row['id']} 需正整数点数")
+        values[field] = row['value']
+    other_hp, other_atk, suggested = (values[k] for k in ('boss_hp','boss_attack','suggested_attack'))
+    result.update(values, image=2, unit='点',
+                  avg_damage_50=other_hp / 50 if other_hp is not None else None,
+                  hp_conflict=other_hp != hp if other_hp is not None else None,
+                  attack_conflict=other_atk != attack if other_atk is not None else None,
+                  suggestion_matches_avg=(suggested * 50 == other_hp
+                                          if other_hp is not None and suggested is not None else None),
+                  scope='图2逐行取值，与原攻略图3同层比较。过图攻击是作者建议，是否含宠物不明。'
+                        '第5层起血量与图头每层增280万的说法矛盾，未按规律补值。')
+    return result
+
+
 def _floors(db, guide):
+    facts = _kunlun_facts(db)
     notes = {r['floor']:r for r in guide[4]['records']}
     reference = {r['floor']:r for r in guide[3]['records']}
     selectors = {r['floor']:r for r in guide[5]['records']}
@@ -56,14 +103,20 @@ def _floors(db, guide):
             raise ValueError(f'无效灵缈园境界 {raw}')
         selector = selectors[floor]['challenge_condition']
         note = notes.get(floor)
+        attack = ref['boss_attack_wan'] * 10000
         hp = ref['boss_health_wan'] * 10000
         alt = note and note.get('boss_health')
         rows.append(dict(floor=floor, raw_level=raw, required_realm=realm if raw else None,
                          guide_entry=guide[3]['guide_context']['entry_realm'] if floor==1 else None,
                          selector_agrees=selector==realm if selector else None,
                          npc_id_by_name=npc, npc_level=level, npc=label if npc else None,
-                         guide_boss_attack=ref['boss_attack_wan'] * 10000, guide_boss_hp=hp,
+                         guide_boss_attack=attack, guide_boss_hp=hp,
                          guide_setup=note, hp_conflict_if_wan=hp!=alt*10000 if alt else None,
+                         guide_avg_damage_50=hp / 50 if floor > 1 else None,
+                         setup_avg_damage_50_if_wan=alt * 10000 / 50 if alt and floor > 1 else None,
+                         second_guide=_second_guide(facts, floor, attack, hp),
+                         damage_scope='假设单个满血目标不回血，打满50回合。生命÷50是全队所需平均有效伤害（点/回合），'
+                                      '不等同于人物面板攻击或保证通关的门槛。' if floor > 1 else None,
                          source=SOURCE, images=[3,4,5], unit='攻血为点，guide_setup保留原文缩写，单位万仅为推测。',
                          scope='正文说大乘直接进第一层，不用18万攻击作为入场门槛。' if floor==1 else
                                '按攻略层号关联，NPC未含攻防血。图4配置是个例，不代替实测最低门槛。'))

@@ -101,15 +101,39 @@ function renderWorld(){
   const extra=kind==="guard"?"　模板 "+r[4]+" · "+r[5]+" 级<br>配置前置　"+r[6]:kind==="office"&&r[3]!==null?"　图 15 另记攻击 "+fmt(r[3]):"";
   const pressure=gap>5?"单次普通承伤情景 "+fmt(gap-5)+" – "+fmt(gap+5):"接近或超过参考攻击，保底伤害需实测";
   const minimum=need=>need<=0?"无符":db.buffs.find(b=>b[1]>=need)?.[0]??"超过表内档位";
-  const rows=[10,20,30,40,50].map(n=>{
+  const counts=[10,20,30,40,50];
+  const budget=(n,reference)=>{
     const cap=Math.floor((hp-1)/n);
-    const need=Math.max(0,attack+5-cap);
+    if(cap<5) return [n,fmt(cap),"保底待核","待核","待核"];
+    const need=Math.max(0,reference+5-cap);
     return [n,fmt(cap),fmt(need),fmt(Math.max(0,need-def)),minimum(need-base)];
-  });
+  };
   const cost=buff?buff[0]+" · "+Object.entries(buff[3]).map(([name,n])=>name+" "+n).join("、")+"、灵墨 "+buff[2]+"。只对部分玩法有效。":"没有计入防符。";
   const note="按攻防差加 5、保底取 5 的情景，留至少 1 点生命。最低档从裸防单独算，不叠符。仅供普通受击压力对照，未核实符在该玩法是否生效，未计特殊伤害、暴击和波次。"+cost;
+  const pair=kind==="guard"?db.guardPairs[areas[$("area").selectedIndex]+r[0]]:
+             kind==="special"?db.guardPairs[r[0]]:null;
+  if(pair){
+    const a15=pair.attacks["15"], a05=pair.attacks["5"];
+    const perHit=a=>fmt(Math.max(1,a-def-5))+" – "+fmt(Math.max(5,a-def+5));
+    const rows=[], conflicts=[];
+    for(const n of counts){
+      const left=budget(n,a15), right=budget(n,a05);
+      if(left[4]!==right[4]) conflicts.push(n);
+      rows.push([n,"图 15",...left.slice(1)],[n,"图 05",...right.slice(1)]);
+    }
+    const delta=pair.difference;
+    const diff=delta?"图 05 比图 15 "+(delta>0?"高":"低")+" "+fmt(Math.abs(delta))+" 点":"两图参考攻击相同";
+    const warning=conflicts.length?"受击 "+conflicts.join("、")+" 次时，两图最低档不同。":"";
+    return show("图 15 · 守关末位推算",fmt(a15),"图 05 · 分域参考",fmt(a05),
+      title+"　生命 "+fmt(r[2])+extra+"<br>当前计算防御 "+fmt(def)+"　"+diff+
+      "<br>单次普通承伤　图 15 "+perHit(a15)+"　图 05 "+perHit(a05),
+      "同名分域的两种承伤情景",
+      '<p class="note">'+warning+'对手身份和攻击值待核，不能据此直接选符。</p>'+
+      table(["有效受击","来源","每次上限","防御参考","仍需补防","情景最低档"],rows),
+      pair.scope+"<br>"+note,link("15")+link("5"));
+  }
   return show("参考攻击",fmt(attack),"当前计算防御",fmt(def),title+"　生命 "+fmt(r[2])+extra+"<br>"+pressure,
-    "能承受多少次普通攻击",table(["有效受击","每次上限","防御参考","仍需补防","情景最低档"],rows.map(r=>hp<=r[0]*5?[r[0],r[1],"保底待核","待核","待核"]:r)),
+    "能承受多少次普通攻击",table(["有效受击","每次上限","防御参考","仍需补防","情景最低档"],counts.map(n=>budget(n,attack))),
     note,link(kind==="special"?"5":kind==="guard"?"15":"16"));
 }
 function prepPill(){

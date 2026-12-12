@@ -1,0 +1,228 @@
+{
+  "name": "普通自动出窍的地图选择、预览与结算显示",
+  "source": "Android APK 1.1.6 · game.dll",
+  "sha256": "690b8ae0659dc6071ca644887c15611f23384976886600ad977026792107ba7e",
+  "apk_sha256": "820726caa7651cc14beaa924c559e9faba2649589834f853bccb18a399ac5643",
+  "scope": "离线核对旧客户端。路径 il 为方法体内十六进制偏移。能追溯界面读取哪些数据，未确定奖励的生成位置、概率算法或现行版本规则。",
+  "unlock": {
+    "rule": "first_area_passed",
+    "index": 0,
+    "conditions": "仅核对普通自动出窍大图列表的通关条件。TableMap 按 _ID2 连续分组，取组内第一个 _ID 的通关标志。按本包表序和 TableTravelMap._mapid2 交叉验证，四域大图首项为东域。另受隐藏设置、玩法开启、次数和资源限制。不能外推至试炼、游历或其他玩法。",
+    "checked_groups": 77,
+    "world_groups": 67,
+    "group_ids": [
+      1001,
+      1077
+    ],
+    "group_ids_unit": "已核四域大图编号范围，含两端"
+  },
+  "preview": {
+    "quantity_known": false,
+    "weights_known": false,
+    "scope": "返回的 dropItems 用于预览物品号。图标渲染数量参数为零，不能据此判为零产出。passRewardItems、minCoins、maxCoins 与预览列表分开。"
+  },
+  "settlement": {
+    "source": "普通自动出窍结果返回的步骤和物品数量",
+    "generation_known": false,
+    "mean_known": false,
+    "scope": "客户端日志按传入的物品号和数量显示。此链没有给出单轮权重或长期均值。估计均值需要同图实际轮数、累计产出和其他收支记录。"
+  },
+  "example": {
+    "name": "极风天",
+    "group_id": 1026,
+    "area_ids": [
+      1101,
+      1102,
+      1103,
+      1104
+    ],
+    "first_area": 1101,
+    "cost_per_round": 500,
+    "cost_unit": "灵石",
+    "target_item_ids": [
+      66,
+      769
+    ],
+    "target_item_names": [
+      "千年人参",
+      "龙鳞果"
+    ],
+    "warning": "1026 为大图编号。错误地按 TableMap._ID=1026 连接三张探索事件表，会读到丹霞洞西域的探索奖励。"
+  },
+  "modes": {
+    "normal": "普通出窍从普通结果回传读取步骤与物品，日志展示实际数量。",
+    "secret": "特殊处理器的直接调用来自秘境探索结果。读取另一份传入记录，不用它估算极风天。",
+    "reservation": "预约界面核对所选大图、轮数、耗时和灵石，不提供单轮掉落权重。未确认预约实际产量等同普通出窍。",
+    "offline": "离线收益界面展示传入物品列表。未确认这份汇总可归属某张地图或某一轮。"
+  },
+  "direct_check": {
+    "targets": [
+      "MapInfo.dropItems",
+      "UIMapQuickPassMain.outputs",
+      "AutoMapProcessor.items",
+      "AutoMapProcessor.allsteps",
+      "UIOfflineEarnings.data",
+      "AutoExplorerProcessor.GetItemDesc",
+      "NormalAutoMapProcessor.Set",
+      "SpecialAutoMapProcessor.Set"
+    ],
+    "direct_references": 31,
+    "matched_methods": 16,
+    "additional_ui_methods": 6,
+    "preview_writer_tokens": [
+      "0x06002BC7",
+      "0x06002BC8"
+    ],
+    "result_writer_tokens": [
+      "0x06002E0A",
+      "0x06002E0D"
+    ],
+    "scope": "对旧程序集的指定成员反查直接字段读写和直接调用。仅见两处预览写入，普通与秘境各一处写入步骤和物品。未见极风天或两药的专用计算。不能排除间接写入、其他模块或版本差异。"
+  },
+  "paths": [
+    {
+      "method": "SystemMap.Init",
+      "token": "0x06002B95",
+      "il": "0010,0044–0088",
+      "finding": "GetAll<TableMap> 按连续 _ID2 聚合 _ID，保留分域顺序。"
+    },
+    {
+      "method": "SystemMap.GetSmallMapIdByArea",
+      "token": "0x06002BAE",
+      "il": "0006–0017,0025",
+      "finding": "TableTravelMap._mapid2 以分号拆分，按分域索引选择。"
+    },
+    {
+      "method": "UIMapQuickPassMain.UpdateMapList",
+      "token": "0x06005311",
+      "il": "0019,0045–004B",
+      "finding": "查询已通关大图，按 bigMapID 匹配。"
+    },
+    {
+      "method": "SystemMap.GetAllPassedBigMaps",
+      "token": "0x06002B9D",
+      "il": "004A–0071",
+      "finding": "大图去重，检查 IsBigMapPassed 及隐藏设置。"
+    },
+    {
+      "method": "SystemMap.IsBigMapPassed",
+      "token": "0x06002BA1",
+      "il": "0006–001D",
+      "finding": "已建非空组使用索引 0 的分域调用 IsMapPassed。"
+    },
+    {
+      "method": "SystemMap.IsMapPassed",
+      "token": "0x06002B9E",
+      "il": "0006–0016",
+      "finding": "对非零且已记录的分域读取 MapInfo.passed。"
+    },
+    {
+      "method": "UIMapQuickPassMain.UpdateTurnTimes",
+      "token": "0x06005312",
+      "il": "00A9–00C1",
+      "finding": "灵石预估为 TableMap._Cost × _Step × 轮数。"
+    },
+    {
+      "method": "UIMapQuickPassMain.UpdateSelectMapInfo",
+      "token": "0x06005310",
+      "il": "0081,00A5–00AA",
+      "finding": "填充选图信息，将 MapInfo.dropItems 赋给预览列表。"
+    },
+    {
+      "method": "MapInfo.FillData",
+      "token": "0x06002BD2",
+      "il": "0001–0013",
+      "finding": "首次未填充时按分域 mapID 请求单图信息。"
+    },
+    {
+      "method": "SystemMap.S2CSingleMapInfo",
+      "token": "0x06002BC8",
+      "il": "004D–0052,00A3–00C2",
+      "finding": "单图信息回传后填入预览、通关奖励、灵石上下界和完成标志。"
+    },
+    {
+      "method": "UIMapQuickPassMain.ItemRenderFun_listOutputs",
+      "token": "0x0600530A",
+      "il": "0007–0013",
+      "finding": "按索引读取物品编号，SetItemParm 的 num 参数为 0。"
+    },
+    {
+      "method": "SystemMap.S2CQuickPassResult",
+      "token": "0x06002BCD",
+      "il": "000B–001C",
+      "finding": "将自动出窍结果交给普通地图处理器并启动展示。"
+    },
+    {
+      "method": "NormalAutoMapProcessor.Set",
+      "token": "0x06002E0A",
+      "il": "0017–003C,005B–006C",
+      "finding": "按 TableMap 取大图号与名称。allsteps、items 来自传入结果。"
+    },
+    {
+      "method": "UIMapQuickPassing.UpdateOnStep",
+      "token": "0x0600532A",
+      "il": "001C–0021",
+      "finding": "进度更新时取日志。"
+    },
+    {
+      "method": "AutoExplorerProcessor.GetLogs",
+      "token": "0x06002DFA",
+      "il": "002E,0059–005E",
+      "finding": "按进度解析并追加日志。"
+    },
+    {
+      "method": "AutoMapProcessor.ParseLog",
+      "token": "0x06002E08",
+      "il": "0194–0199",
+      "finding": "日志物品段把 items 交给 GetItemDesc。"
+    },
+    {
+      "method": "AutoExplorerProcessor.GetItemDesc",
+      "token": "0x06002E00",
+      "il": "002B–0046,0062–006C",
+      "finding": "由物品号查询 TableItem 的颜色和名称，取结果中的数量格式化。"
+    },
+    {
+      "method": "SystemMap.S2CMapPassInfo",
+      "token": "0x06002BC7",
+      "il": "0000–0014,00B3–00D8",
+      "finding": "整图通关信息回传设置 curMap。仅在当前图非零且索引命中时，将附带的物品编号列表写入该图 dropItems。"
+    },
+    {
+      "method": "SystemSecretPlace.S2CSecretPlaceExplorerResult",
+      "token": "0x06002C0F",
+      "il": "0015",
+      "finding": "将秘境探索结果交给特殊处理器。"
+    },
+    {
+      "method": "SpecialAutoMapProcessor.Set",
+      "token": "0x06002E0D",
+      "il": "0017–0037,005A–006C",
+      "finding": "查地图号和名称。步骤与物品从传入结果获取。"
+    },
+    {
+      "method": "UIMapQuickPassReservation.UpdateTurnTimes",
+      "token": "0x06003817",
+      "il": "0052–005D,006E–0086",
+      "finding": "预约耗时使用 _Step。预约灵石仍按 _Cost × _Step × 轮数估算。"
+    },
+    {
+      "method": "UIMapQuickPassReservation.RefreshData",
+      "token": "0x0600381C",
+      "il": "0050–0090",
+      "finding": "按大图编号匹配 TableMap._ID2，显示 _Name2。"
+    },
+    {
+      "method": "UIOfflineEarnings.OnOpen",
+      "token": "0x06003FBA",
+      "il": "0001–0009,00E3–00E8",
+      "finding": "从打开界面时传入的数据取物品清单。"
+    },
+    {
+      "method": "UIOfflineEarnings.ItemRenderFun_list",
+      "token": "0x06003FBC",
+      "il": "0007–0013",
+      "finding": "将列表项交给物品渲染组件。"
+    }
+  ]
+}

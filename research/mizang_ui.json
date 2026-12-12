@@ -1,0 +1,275 @@
+{
+  "name": "玄天秘藏首购、判满与升阶界面",
+  "source": "Android APK 1.1.6 · game.dll",
+  "sha256": "690b8ae0659dc6071ca644887c15611f23384976886600ad977026792107ba7e",
+  "apk_sha256": "820726caa7651cc14beaa924c559e9faba2649589834f853bccb18a399ac5643",
+  "scope": "离线静态核对客户端界面。单列表仅证实集合行数参与判满，逐档消耗、收益、进度初值、实际扣款及现行版本仍需另核。",
+  "audit": "按 token 定位方法，读取 get_all_il 指令引用的 MethodSpec 泛型实参。紫晶瓶在 IL_0001 调用 get_level，IL_0011–001A 比较数量。其余四项在 IL_0016–001F 比较数量，判满量和 get_level 各自 IL_0006 的字段引用可比对同异。路径 il 均为十六进制偏移。 id_token 标识 get_treasureId，游戏页面编号与秘藏编号需分开。",
+  "domains": [
+    {
+      "id": 1,
+      "name": "紫晶瓶",
+      "table": "tablemizangzijingping",
+      "column": "_Level",
+      "threshold": 16,
+      "compared_to_display_level": true,
+      "display_level_cap": 16,
+      "method": "XuanTianMiZangZiJingPing.get_isMax",
+      "token": "0x06002D52",
+      "get_all_il": "IL_000C",
+      "generic_type": "TableMiZangZiJingPing",
+      "level_token": "0x06002D53",
+      "condition": "level >= row_count",
+      "upgrade_gate": "realm",
+      "gate_token": "0x06004E45",
+      "notes": "直接调用 get_level。主界面显示本档金丹，升阶预览另读下一档物品和数量。",
+      "id_token": "0x06002D54"
+    },
+    {
+      "id": 2,
+      "name": "净心莲台",
+      "table": "tablemizangjingxinliantai",
+      "column": "_Level",
+      "threshold": 18,
+      "compared_to_display_level": true,
+      "display_level_cap": 18,
+      "method": "XuanTianMiZangJingXinLianTai.get_isMax",
+      "token": "0x06002D6D",
+      "get_all_il": "IL_0011",
+      "generic_type": "TableMiZangJingXinLianTai",
+      "level_token": "0x06002D6E",
+      "condition": "level >= row_count",
+      "upgrade_gate": "realm",
+      "gate_token": "0x06004E35",
+      "notes": "满级与显示读取同一字段。游戏年为界面向上取整值。",
+      "id_token": "0x06002D6F"
+    },
+    {
+      "id": 3,
+      "name": "无字天书",
+      "table": "tablemizangwuzitianshu",
+      "column": "_ID",
+      "threshold": 50,
+      "compared_to_display_level": false,
+      "display_level_cap": null,
+      "method": "XuanTianMiZangWuZiTianShu.get_isMax",
+      "token": "0x06002D64",
+      "get_all_il": "IL_0011",
+      "generic_type": "TableMiZangWuZiTianShu",
+      "level_token": "0x06002D65",
+      "condition": "progress >= row_count",
+      "upgrade_gate": "realm",
+      "gate_token": "0x06004D23",
+      "notes": "判满量与显示等级引用不同字段。领悟时按 get_bookId 取功法，无法确定首兑是否计入进度。",
+      "id_token": "0x06002D66"
+    },
+    {
+      "id": 4,
+      "name": "道玄符",
+      "table": "tablemizangdaoxuanfu",
+      "column": "_ID",
+      "threshold": 18,
+      "compared_to_display_level": false,
+      "display_level_cap": null,
+      "method": "XuanTianMiZangDaoXuanFu.get_isMax",
+      "token": "0x06002D5B",
+      "get_all_il": "IL_0011",
+      "generic_type": "TableMiZangDaoXuanFu",
+      "level_token": "0x06002D5C",
+      "condition": "progress >= row_count",
+      "upgrade_gate": "alchemy",
+      "gate_token": "0x06004D19",
+      "notes": "判满量与显示等级引用不同字段。领悟时按 get_danfangId 取丹方，门槛为炼丹师等级。",
+      "id_token": "0x06002D5D"
+    },
+    {
+      "id": 5,
+      "name": "净魂玉",
+      "table": "tablemizangjinghunyu",
+      "column": "_Level",
+      "threshold": 18,
+      "compared_to_display_level": true,
+      "display_level_cap": 18,
+      "method": "XuanTianMiZangJingHunYu.get_isMax",
+      "token": "0x06002D76",
+      "get_all_il": "IL_0011",
+      "generic_type": "TableMiZangJingHunYu",
+      "level_token": "0x06002D77",
+      "condition": "level >= row_count",
+      "upgrade_gate": "realm",
+      "gate_token": "0x06004E2D",
+      "notes": "满级与显示读取同一字段。当前 subTimes 与下一档预览分开。",
+      "id_token": "0x06002D78"
+    }
+  ],
+  "exchange": {
+    "table": "tablexuantiantreasure",
+    "trial_column": "_Need",
+    "current_floor_operator": ">",
+    "cleared_floor_operator": ">=",
+    "cost_column": "_Get",
+    "balance_operator": ">=",
+    "currency": "玄天灵液",
+    "bag_slots": 1,
+    "initial_star_column": "_Level",
+    "scope": "按顺序通关时，当前试炼关与已通最高关使用不同比较符。首购报价与后续领悟或升级分开。"
+  },
+  "display": {
+    "stars_per_group": 9,
+    "preview_step": 1,
+    "preview_ids": [
+      1,
+      2,
+      5
+    ],
+    "lotus_game_year_minutes_initial": 15,
+    "lotus_rounding": "ceil",
+    "scope": "主界面显示当前档，三件升阶弹窗显示下一档。莲台显示值按分钟换算并向上取整。"
+  },
+  "paths": [
+    {
+      "method": "UIXuanTianExchange.OnClickButtons",
+      "token": "0x06004E4E",
+      "il": "004C,005F–0064,0094–00B3,00B5–00BB",
+      "finding": "按秘藏查总表，先查试炼，再查 zhenYe 余额及背包一格。"
+    },
+    {
+      "method": "XuanTianData.IsFloorPassed",
+      "token": "0x06002CE3",
+      "il": "0001–0007",
+      "finding": "shiLianFloor 严格大于所需层才判定通过。"
+    },
+    {
+      "method": "UIXuanTianTrial.InitPanel",
+      "token": "0x060051DA",
+      "il": "0022,0053–005E,006D–006E",
+      "finding": "同一当前层用于显示和查询 TableXuanTanTrial。"
+    },
+    {
+      "method": "UIXuanTianExchange.UpdateByPage",
+      "token": "0x06004E52",
+      "il": "0089–009F,00F6–00FB,011A–0120",
+      "finding": "_Get 为报价，_Need 为试炼关，_Level 用于兑换展示星级。"
+    },
+    {
+      "method": "XuanTianMiZangData.get_floor",
+      "token": "0x06002D4D",
+      "il": "0001,000C",
+      "finding": "_Chognshu 为秘藏所在层。"
+    },
+    {
+      "method": "QualityStars.SetStarLevel",
+      "token": "0x060053A1",
+      "il": "0000–000B,001F–0026,0032–0035",
+      "finding": "先将等级减一，再限定到 0 至 26，按 9 整除、取余显示。"
+    },
+    {
+      "method": "XuanTianMiZangTianYinLuoPan.get_level",
+      "token": "0x06002D9E",
+      "il": "0001–000B",
+      "finding": "天引罗盘 curLevel 大于零时显示等级 18，否则 0，不能推成 18 步升级。"
+    },
+    {
+      "method": "GameUtils.CheckLvIsOk",
+      "token": "0x06005829",
+      "il": "000A–001A",
+      "finding": "CheckLvIsOk 比较人物等级与当前需求。"
+    },
+    {
+      "method": "UIMiZangTipsZiJingPing.OnOpen",
+      "token": "0x06004E43",
+      "il": "001E–0023,006C–0074,0086,00A1",
+      "finding": "紫晶瓶预览下一星、金丹物品与数量。"
+    },
+    {
+      "method": "UIMiZangTipsZiJingPing.OnClickButtons",
+      "token": "0x06004E45",
+      "il": "0019–001E,002F–004E",
+      "finding": "紫晶瓶按人物等级和当前玄天灵液需求检查。"
+    },
+    {
+      "method": "UIMiZangTipsJingXingLianTai.OnOpen",
+      "token": "0x06004E33",
+      "il": "004B–0053,006E–0073",
+      "finding": "净心莲台预览下一星和换算后的游戏年。"
+    },
+    {
+      "method": "UIMiZangTipsJingXingLianTai.OnClickButtons",
+      "token": "0x06004E35",
+      "il": "001F–0024,0035–004F",
+      "finding": "净心莲台按人物等级和当前玄天灵液需求检查。"
+    },
+    {
+      "method": "XuanTianMiZangJingXinLianTai.get_subYears",
+      "token": "0x06002D6A",
+      "il": "0006–000B",
+      "finding": "当前缩短分钟数调用 ToGameYearCeilByMinute。"
+    },
+    {
+      "method": "GameUtils.ToGameYearCeilByMinute",
+      "token": "0x0600584B",
+      "il": "0003–0009",
+      "finding": "分钟数除以 MinutesOfGameYear 后向上取整。"
+    },
+    {
+      "method": "Defines..cctor",
+      "token": "0x060000A0",
+      "il": "00A5–00AA",
+      "finding": "MinutesOfGameYear 初值 15。"
+    },
+    {
+      "method": "UIMiZangTipsJingHunYu.OnOpen",
+      "token": "0x06004E2B",
+      "il": "004B–0053,006E",
+      "finding": "净魂玉预览下一星及对应次数。"
+    },
+    {
+      "method": "UIMiZangTipsJingHunYu.OnClickButtons",
+      "token": "0x06004E2D",
+      "il": "001F–0024,0035–004F",
+      "finding": "净魂玉按人物等级和当前玄天灵液需求检查。"
+    },
+    {
+      "method": "MiZangPage3WuZiTianShu.OnClickButtons",
+      "token": "0x06004D23",
+      "il": "0039–0049,0055–006F",
+      "finding": "天书核对人物等级、玄天灵液。"
+    },
+    {
+      "method": "MiZangPage3WuZiTianShu.UpdateAll",
+      "token": "0x06004D24",
+      "il": "0080–0091,017E–018C",
+      "finding": "get_bookId 查询 TableGongFa，判满切换完成界面。"
+    },
+    {
+      "method": "MiZangPage2DaoXuanFu.OnClickButtons",
+      "token": "0x06004D19",
+      "il": "0028–0038,0044–005E",
+      "finding": "道玄符以 GetAlchemyLv 对比 get_danshi，再核对玄天灵液。"
+    },
+    {
+      "method": "MiZangPage2DaoXuanFu.UpdateAll",
+      "token": "0x06004D1A",
+      "il": "003A–004B,0085–0096,016F–017D",
+      "finding": "get_danfangId 查询 TableElixirsFormula，get_danshi 查询 TablePharmacist，判满切换完成界面。"
+    },
+    {
+      "method": "MiZangPage1ZiJingPing.UpdataStates",
+      "token": "0x06004D40",
+      "il": "005C–0062,0078–007D,0098",
+      "finding": "紫晶瓶展示本星、当前物品及数量。"
+    },
+    {
+      "method": "MiZangPage4JingXinLianTai.UpdateAll",
+      "token": "0x06004D2E",
+      "il": "0035,0050–0056",
+      "finding": "净心莲台展示当前缩短年数及星级。"
+    },
+    {
+      "method": "MiZangPage5JingHunYu.UpdateAll",
+      "token": "0x06004D38",
+      "il": "0035,0050–0056",
+      "finding": "净魂玉展示当前次数及星级。"
+    }
+  ]
+}

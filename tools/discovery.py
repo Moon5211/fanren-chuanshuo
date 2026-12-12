@@ -14,6 +14,7 @@ TOPICS = {
     "三界机缘":[13,18], "仙宗秘诀":[25], "奇珍会":[7], "玄天试炼":[10], "炼体":[14],
     "妖宠":[39,40,41], "本命法宝":[42], "炼丹":[47], "炼器":[48], "酿酒":[49]}
 DOMAINS = {
+    "攻略补充":["public_guide_facts","public_search"],
     "金仙前":["pre_jinxian","gear_gates","pill_decisions","treasure_steps","ascend_breakthroughs","ascend_pills","inner_ranks","merit_routes","sect_ranks","stage_unlocks","heart_routes","pet_aptitude"],
     "妖宠资质":["pet_aptitude"],
     "器纹":["gear_runes","gear_rune_ui","gear_rune_panels"],
@@ -25,14 +26,15 @@ DOMAINS = {
     "法术精研":["spell_study","combat_effects","combat_apk_rules"],
     "地图":["region_guards","world_offices","world_shops","stage_unlocks","spirit_field_comparison","spirit_field_rewards","attribute_sites","ruin_sites","ruin_nodes",
           "ruin_reward_groups","tianxuan_nodes","tianxuan_skills","mortal_encounters","map_walks"],
-    "功法":["skill_upgrades","heart_routes","insight_costs","root_effects"], "炼体":["body_manuals"],
+    "功法":["skill_upgrades","heart_routes","insight_costs","root_effects","skill_time_evidence"], "炼体":["body_manuals"],
+    "出窍折价":["exploration_estimates"],
     "心法来源":["heart_routes","insight_costs"],
     "修为":["inner_training","inner_ranks","inner_presets","core_image_review"],"炼制":["stat_pills","craft_recipes","craft_manuals","craft_ranks","craft_offers","herb_seeds","wine_costs"],
     "门派":["sect_market","sect_ranks","sect_crafting"], "战斗":["combat_effects","combat_apk_rules","talisman_stat_buffs","merit_opponents","client_numeric_evidence"],
     "妖宠":["pet_blood_growth","pet_technique_comparison"],
     "洞府":["spirit_production","farm_capacity","attendant_costs","formation_costs"],
     "秘藏":["cauldron","treasure_decisions","treasure_steps","xuantian_treasures","xuantian_growth"], "本命法宝":["artifact_effects","artifact_symbols"],
-    "出窍":["exploration_summary","exploration_samples","exploration_costs","map_event_rewards","herb_sources","liquid_conversion"], "试炼":["unlock_rewards"],
+    "出窍":["exploration_summary","exploration_samples","exploration_costs","quickpass_ui","map_event_rewards","herb_sources","liquid_conversion"], "试炼":["unlock_rewards"],
     "迷雾之海":["combat_apk_rules"],"版本":["version_evidence","decision_conflicts","apk_audit","client_tables"]}
 
 DOMAIN_PREFIXES = {
@@ -138,6 +140,10 @@ def lookup(root, query, limit=5):
         idx["domains"].update(read(idx["extra_domains"]))
     query = query.strip()
     keyword = idx["aliases"].get(query,query)
+    if re.search(r"(?:天|冥|魔)\d",keyword):
+        names = {r["index"]:r["map"] for p in joins.get("exploration_estimates",()) for r in read(p)}
+        keyword = re.sub(r"(?<![\u4e00-\u9fff])(?:天|冥|魔)\d+(?!轮|次|天|品|级|层|星|功德|\d)",
+                         lambda m:names.get(m[0],m[0]),keyword)
     keyword = re.sub(r"(?<!\d)(1\d|[1-9])品",lambda m: GRADES[int(m[1])]+"品",keyword)
     keyword = re.sub(r"(始皇天|枉死地狱|荣华天|极风天|火山地狱)([东西南北])$",r"\1\2域",keyword)
     candidates = [row for part,(lo,hi) in idx["name_ranges"].items() if lo <= keyword <= hi
@@ -203,15 +209,12 @@ def lookup(root, query, limit=5):
                           "link":row.get("image_url"),"post":row.get("source_post"),"review":row["review"],
                           "units":row["units"],"unresolved_regions":row["unresolved_regions"],
                           "matches":row.get("record_count",len(sample)),"rows":sample[:limit],"parts":parts})
-    yield_rows = []
-    for path in joins["exploration_summary"]:
-        for row in read(path):
-            if row["map"] == keyword or row["map"] in keyword or ("天一" in keyword and row["map"]=="梵度天"):
-                selected = {k:v for k,v in row["materials"].items()
-                            if k in keyword or ALIASES.get(k,k) in keyword or row["map"]==keyword}
-                if not selected:
-                    continue
-                yield_rows.append({"map":row["map"],"observed":selected, "source":"data/"+path})
+    yield_rows = exploration_lookup(keyword, joins, read)
+    estimates = []
+    if any(w in keyword for w in ("折价","灵石推测","出窍推算","灵石估算")):
+        estimates = [r for p in joins["exploration_estimates"] for r in read(p)
+                     if r["map"] in keyword or keyword=="出窍折价"
+                     or r["map"]=="梵度天" and keyword.startswith("天一")]
     if keyword.isdigit() or keyword.startswith("聚灵阵"):
         level = re.search(r"\d+",keyword)
         if level:
@@ -223,6 +226,61 @@ def lookup(root, query, limit=5):
                 for r in read(part):
                     if r["level"]==int(level[0]):
                         found.append({"kind":"聚灵阵产出原值（不代表升级消耗）","source":"data/"+part,"value":r})
+    supplemental = []
+    if len(keyword)>=2:
+        for path in joins.get("public_guide_facts",()):
+            for row in read(path):
+                if (yield_rows or re.match(r"^(天|冥|魔)\d",keyword)) and row["topic"]=="出窍":
+                    continue
+                terms = (row["subject"], row["metric"])
+                if row["topic"]==keyword or any(keyword in term or term in keyword for term in terms):
+                    supplemental.append(row)
+        supplemental.sort(key=lambda r:(r["subject"]!=keyword, r["subject"] not in keyword,
+                                        r["metric"]!=keyword, r["metric"] not in keyword,
+                                        -len(r["subject"]) if r["subject"] in keyword else 0,
+                                        r["basis"]!="版本公告", r["basis"]=="条件推算",
+                                        len(r["subject"])))
     return {"keyword":keyword, "scope":idx["source"],"matches":found,"images":images,"exploration":yield_rows,
+            "guide_facts":supplemental[:limit],"non_planning_estimates":estimates[:limit],
             "domain":idx["domains"].get(keyword,{}),
             "unit_reference":idx["fields"] if any(x["kind"]=="materials" for x in found) else {}}
+
+
+def exploration_lookup(keyword, joins, read):
+    """Look up a named map even when only its cost is known. Keep reported zeroes."""
+    # Match explicit names first so 极风天一轮 and 玄胎天100轮 keep their 天.
+    maps = [(r,p) for p in joins.get("exploration_costs",()) for r in read(p)]
+    names = {r["name"] for r,_ in maps} | {r["area_name"] for r,_ in maps if r.get("area_name")}
+    pattern = "|".join(re.escape(n) for n in sorted(names,key=lambda n:(-len(n),n)))
+    if not pattern:
+        return []
+    query = re.sub(pattern+r"|天1(?!\d)|天一(?![星层品])", lambda m: ALIASES.get(m[0],m[0]), keyword)
+    targets = {}
+    for cost,path in maps:
+        if cost["name"] in query or cost.get("area_name",cost["name"]) in query:
+            targets[cost["name"]] = (cost, path)
+    if not targets:
+        return []
+    rows = {r["map"]:(r["materials"],path)
+            for path in joins["exploration_summary"] for r in read(path)}
+    material_names = {ALIASES.get(s,s) for items,_ in rows.values() for s in items}
+    material_names.update(r["name"] for path in joins.get("herb_sources",()) for r in read(path))
+    wanted = {m for m in material_names if m in query}
+    wanted.update(v for k,v in ALIASES.items() if v in material_names and k in query)
+    result = []
+    for area,(cost,cost_path) in targets.items():
+        items,source = rows.get(area,({},None))
+        all_items = (area == query or cost.get("area_name")==query or
+                     any(w in query for w in ("出窍","掉落","产出","收益","药材","资源")))
+        if not wanted and not all_items:
+            continue
+        selected = {k:v for k,v in items.items() if not wanted or ALIASES.get(k,k) in wanted}
+        missing = sorted(wanted.difference(ALIASES.get(k,k) for k in selected))
+        result.append(dict(map=area,observed=selected,missing_materials=missing,
+                           source="data/"+source if selected else None,
+                           cost_source="data/"+cost_path,stones_per_round=cost["stones_per_round"],
+                           pass_condition=cost.get("pass_condition"),group_id=cost["group_id"],
+                           rule_sources=["data/"+p for p in joins.get("quickpass_ui",())],
+                           scope="自动出窍。样本缺项不作零，未用游历、种植或同星地图代替。"
+                                 + ("没有该图已核对的结算批次。" if not source else "")))
+    return result

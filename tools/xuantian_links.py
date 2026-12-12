@@ -1,5 +1,7 @@
 """Keep trial conditions, logbook shortcuts and historical guide upgrades separate."""
 from collections import Counter, defaultdict
+import json
+from pathlib import Path
 import re
 if __package__:
     from .decision_data import APK, pairs
@@ -158,6 +160,8 @@ def build_xuantian_links(db):
         rings.append(dict(name=items[item],id=i,table="tablexuantanringreward",source=APK,
                           item_id=item,quantity=n,scope="玄天灵戒界面关联奖励。非每日收益，未推断刷新或获取概率。"))
     checked("xuantanringreward","UIXuanTianRing.InitData 读取 _Reward，10 项原值都是一个物品编号及数量。区分物品 55 灵草和 68 血精草。")
+    ui=json.loads((Path(__file__).resolve().parents[1]/"research/mizang_ui.json").read_text(encoding="utf8"))
+    checked("xuantiantreasure","旧包兑换界面查已通过试炼层数 ≥ _Need、玄天灵液 ≥ _Get 和背包一格。当前试炼关须严格大于 _Need。_Level 用于首兑星级显示。")
     domains=[]
     for t,treasure,col in (("mizangzijingping",1,"_Level"),("mizangjingxinliantai",2,"_Level"),
                            ("mizangwuzitianshu",3,"_ID"),("mizangdaoxuanfu",4,"_ID"),("mizangjinghunyu",5,"_Level")):
@@ -165,8 +169,15 @@ def build_xuantian_links(db):
         nums=[v[0] for v in source]
         if list(source[0].keys())!=[col] or nums!=list(range(1,len(nums)+1)):
             raise ValueError(("Mizang structure changed",t))
-        domains.append(dict(name=treasures[treasure],source=APK,table="table"+t,column=col,values=nums,
-                            scope="按名称对应。只有单列顺序值，不确定实际星级上限。没有消耗或产出字段。"))
+        row,=(r for r in ui["domains"] if r["id"]==treasure)
+        if (row["table"]!="table"+t or row["generic_type"].lower()!=row["table"] or row["column"]!=col
+                or row["name"]!=treasures[treasure] or row["threshold"]!=len(nums)
+                or row["display_level_cap"]!=(len(nums) if row["compared_to_display_level"] else None)):
+            raise ValueError(("Mizang count evidence changed",t))
+        scope=("显示等级" if row["compared_to_display_level"] else "内部进度（与显示等级分开）")
+        finding=f'{row["method"]} 用 GetAll<{row["generic_type"]}> 的行数判满，{scope}达到 {len(nums)} 即判满。无单档价格或增益字段。'
+        checked(t,finding)
+        domains.append(dict(row,source=APK,values=nums,scope=finding,evidence="xuantian_ui"))
     vault=list(_vault(db,items))
     checked("tianxuanbaoku","MortalSecretTreasureItem.Show 读取物品、数量、成本、限次。18 项经物品 ID 逐项核对，四张戒指图纸按 _MinAttack 接炼器配方。")
     jewels=[]
@@ -174,6 +185,6 @@ def build_xuantian_links(db):
         jewels.append(dict(name=name,id=i,icon=icon,source=APK,table="tablezaohuazhu",
                            scope="造化珠升级及玉碟界面显示。编号不等于修复顺序，品级参数另见 xuantian_beads。"))
     checked("zaohuazhu","UIXuanTianMiZangZaoHuaZhuItemRender1.Update 读取名称及图标。九枚珠的显示编号与十八品升级参数分开，未跨表按序号硬接。")
-    # Schema-only evidence is intentionally not counted as semantic review.
     return dict(xuantian_trial_route=trial_rows,xuantian_daily=daily,xuantian_ring=rings,
+                xuantian_ui=[ui],
                 xuantian_partial=domains,xuantian_jewels=jewels,tianxuan_vault=vault),checks

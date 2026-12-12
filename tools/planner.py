@@ -19,7 +19,7 @@ if __package__:
     from .treasure_budget import treasure_budget
     from .inner_route import inner_route
     from .merit_switch import merit_switch
-    from .skill_points import skill_points
+    from .skill_points import skill_points, skill_running
     from .skill_allocation import allocate_skills
     from .pet_links import growth_budget, aptitude_plan
     from .challenge_compare import challenge_compare
@@ -32,6 +32,7 @@ if __package__:
     from .development import compare_treasures
     from .progression import manual_plan, rank_plan
     from .exploration_yield import batches, summarize, normalized_samples, stone_bases
+    from .round_race import compare_rounds
     from .inner_optimizer import compare as inner_compare
 else:
     from ascend_links import ascend_budget
@@ -46,7 +47,7 @@ else:
     from treasure_budget import treasure_budget
     from inner_route import inner_route
     from merit_switch import merit_switch
-    from skill_points import skill_points
+    from skill_points import skill_points, skill_running
     from skill_allocation import allocate_skills
     from pet_links import growth_budget, aptitude_plan
     from challenge_compare import challenge_compare
@@ -59,6 +60,7 @@ else:
     from development import compare_treasures
     from progression import manual_plan, rank_plan
     from exploration_yield import batches, summarize, normalized_samples, stone_bases
+    from round_race import compare_rounds
     from inner_optimizer import compare as inner_compare
 
 DAY = 86400
@@ -241,9 +243,8 @@ def prepare(config, cat, *, available=None):
         elif row.get("kind")=="elixirs":
             pending[key] = "固定日常只预留材料，缺丹房或占用时长"
     for key, entry in config.get("pills",{}).items():
-        if entry.get("used") is None:
-            pending[key] = "缺已服用数量"
-            continue
+        if not isinstance(entry,dict) or entry.get("used") is None:
+            raise ValueError(f"{key} 缺已服用数量 used，尚未服用请填 0")
         row = known_pills[key]
         used = amount(entry["used"],integer=True)
         target = amount(entry.get("target",row["safe_use_count"]),integer=True)
@@ -329,12 +330,12 @@ def herb_exchanges(cat, enabled):
     return exchange, limits
 
 
-def resource_window(need, stock, yields, daily, exchange, limits, max_days=365):
-    """At most one fixed exchange quota over the full period; no guessed refresh."""
+def resource_window(need, stock, yields, daily, exchange, limits, max_days=365, *, at_deadline=False):
+    """One fixed quota. Optionally defer the entire target payment to the last day."""
     relevant = list(sorted(set(need)|set(daily)))
     required = Counter({k:max(0,v-stock[k]) for k,v in need.items()})
     unknown = sorted(k for k in relevant if k not in yields and (required[k] or daily[k]))
-    if not need:
+    if not need and not at_deadline:
         return {"days":0,"stock_gap":{},"missing_daily_data":[],"exchange_lots":{}}
     failed = None
     running, quotas, daily_lots = stock.copy(),limits.copy(),Counter()
@@ -347,6 +348,8 @@ def resource_window(need, stock, yields, daily, exchange, limits, max_days=365):
                         "daily_shortfall_day":days,"short_before_exchange": {
                             k:round(daily[k]-running[k],4) for k in daily if daily[k]>running[k]}}
             daily_lots.update(trades)
+        if at_deadline and days < max_days:
+            continue
         bank = running.copy()
         paid = take(bank,need,exchange,quotas.copy())
         if paid is not None:
@@ -358,7 +361,8 @@ def resource_window(need, stock, yields, daily, exchange, limits, max_days=365):
             "short_before_exchange_at_limit": failed, "day_limit":max_days}
 
 
-def pill_thresholds(need, stock, daily, other, exchange, limits, budgets, measured, days):
+def pill_thresholds(need, stock, daily, other, exchange, limits, budgets, measured, days,
+                    *, projections=None):
     """Solo-map necessary average yields. No inference from other maps or generic grass.
 
     Only the six audited one-hop trades are eligible. Each has a distinct donor,
@@ -400,11 +404,30 @@ def pill_thresholds(need, stock, daily, other, exchange, limits, budgets, measur
             row["remaining_gap_at_measured_mean"] = (None if direct is None and required>0
                                                     else max(0,required-rounds*(direct or 0)))
             rows[name] = row
-        maps[area] = {"total_rounds":rounds, "materials":rows}
+        # Cumulative donor surplus can hide a shortfall in an earlier daily
+        # payment. Reuse the ledger and its exact fee-adjusted supply.
+        projection = (projections or {}).get(area)
+        timing = dict(earliest_ready_day=None, ready_by_deadline=None,
+                      ready_after_daily_through_deadline=None, daily_shortfall_day=None)
+        if projection is not None:
+            first = projection["pill_resource_only"]["days"]
+            last = resource_window(need, stock, Counter(projection["supply"]), daily,
+                                   exchange, limits, days, at_deadline=True)
+            early = first is not None and first <= days
+            missing = last["missing_daily_data"]
+            timing.update(earliest_ready_day=first if early else None,
+                          ready_by_deadline=True if early else (None if missing else False),
+                          ready_after_daily_through_deadline=True if last["days"] is not None
+                          else (None if missing else False),
+                          daily_shortfall_day=last.get("daily_shortfall_day"),
+                          missing_daily_data=missing)
+        maps[area] = {"total_rounds":rounds, "materials":rows, **timing}
     return {"days":days, "maps":maps,
             "scope":"单图备料必要均值，非掉落预测。未测为 null。只抵扣库存、日入及本图已测的上游余量，"
                     "整批兑换共用一次初始限额。全额兑换列仅为上游充足情景。"
-                    "不保证日常扣款时点、灵石预算、炼制成功或完工日期。"}
+                    "ready_by_deadline 表示截至该日曾可备齐，含期初库存。ready_after_daily_through_deadline "
+                    "要求每日先扣日常，到截止日再付目标。daily_shortfall_day 为仅按已知供给的首次日常缺口日。"
+                    "缺观测且供给不足或无单图推算时留空。未核实炼制成功或完工日期。"}
 
 
 def market_window(cat, sect, budget, purchase_caps, need, stock, daily, supply,
@@ -931,7 +954,7 @@ def plan_actions(config, cat=None):
     cat=cat or Catalog()
     names={"gear","trials","ascend","soul","mentors","pet","ring","tea","queue","wine","seed","furnace","sword_fitness",
            "pre_jinxian","encounter","gear_gate","supply","treasure","inner_route","merit_switch","skill_budget",
-           "challenge","aptitude","rune_compare","reforge"}
+           "challenge","aptitude","rune_compare","reforge","skill_running"}
     if not isinstance(config,dict) or not names.intersection(config) or set(config)-names-{"inventory","keep"}:
         raise ValueError("请指定行动，库存与保留量分别填写 inventory、keep")
     def sections(*keys):
@@ -956,6 +979,7 @@ def plan_actions(config, cat=None):
         "inner_route":lambda args:inner_route(cat,**args),
         "merit_switch":lambda args:merit_switch(cat,**args),
         "skill_budget":lambda args:allocate_skills(cat,**args),
+        "skill_running":lambda args:skill_running(**args),
         "furnace":lambda args:compare_furnaces(cat,stock,**args),
         "sword_fitness":lambda args:sword_fitness_budget(cat.get("sword_fitness"),**args),
         "seed":lambda args:seed_action(cat,stock,**args),
@@ -991,8 +1015,9 @@ def map_resources(cat, config, need, stock, daily, other, exchange, limits, pend
     """Project one common material basket. Separate daily upkeep from fixed reserves."""
     rounds = amount(config.get("daily_rounds",0),integer=True)
     evidence = cat.get("exploration_samples")
-    samples = [] if config.get("only_input_batches") else list(batches(evidence))
-    samples.extend(config.get("additional_batches",[]))
+    samples = ([] if config.get("only_input_batches") else
+               [dict(r, _origin="public") for r in batches(evidence)])
+    samples.extend(dict(r, _origin="input") for r in config.get("additional_batches",[]))
     samples = normalized_samples(samples,evidence=evidence)
     if "same_batch" in config:
         requested = config["same_batch"]
@@ -1002,6 +1027,9 @@ def map_resources(cat, config, need, stock, daily, other, exchange, limits, pend
         if len(together)<2 or len(together)!=len(requested):
             raise ValueError("same_batch 至少指定两种不重复的材料")
         samples = [r for r in samples if together.issubset(r["totals"])]
+    origins = {}
+    for row in samples:
+        origins.setdefault(row["map"], set()).add(row["_origin"])
     costs = cat.named("exploration_costs") if "exploration_costs" in cat.keys else {}
     fees = amounts(config.get("cost_per_round",{}))
     bases = stone_bases(samples,fees)
@@ -1044,6 +1072,7 @@ def map_resources(cat, config, need, stock, daily, other, exchange, limits, pend
         elif basis is None and area in fees:
             yields["灵石"] -= budget["stone_expense_per_day"]
         projection = {"supply":dict(yields), "rounds":{area:active},
+            "sample_origins":sorted(origins.get(area, ())),
             "observation":observed, "unobserved_targets":sorted(set(need)-set(observed)),
             "zero_in_observed_batches":sorted(k for k in need if k in observed and not observed[k]["per_round"]),
             "sample_rounds":{k:r["rounds"] for k,r in observed.items()},
@@ -1196,7 +1225,7 @@ def evaluate(config, cat=None):
         target_days = earliest-1
     if target_days and not stocked:
         out["pill_thresholds"] = pill_thresholds(need,stock,daily,other,exchange,limits,
-                                                 budgets,measured,target_days)
+                                                 budgets,measured,target_days,projections=detail)
     if "contribution_budget" in config:
         sect=config.get("sect_exchange")
         if sect not in ("仙宗","神宗") or not (need or stocked):
@@ -1214,6 +1243,13 @@ def evaluate(config, cat=None):
                   "仅支持当前贡献和额度下六条两级兑换链，不计跨宗、刷新、种植或未来贡献。"
                   "仙宗可直接买中间药，神宗先买上游药再换中间药。与单跳基准独立比较，预算案不改原排程。"
                   "by_round 只用于单图无外部日入和日耗时，按均值线性推算。提前到上一日末与节省整日轮数分别计算。")
+        if "round_baseline" in config:
+            out["round_race"] = compare_rounds(
+                quotes, config["round_baseline"], projections=detail, areas=budgets,
+                input_maps=[a for a,r in detail.items() if "input" in r.get("sample_origins",())],
+                public_maps=[a for a,r in detail.items() if "public" in r.get("sample_origins",())])
+    elif "round_baseline" in config:
+        raise ValueError("round_baseline 须显式填写 contribution_budget，零贡献请填 0")
     elif "purchase_lots" in config:
         raise ValueError("purchase_lots 需要 contribution_budget")
     if config.get("inner_panel"):

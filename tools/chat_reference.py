@@ -110,7 +110,8 @@ def render(cat):
           ["丹药", "每颗", "安全数", "每炉材料"],
           [(p["name"], f"{p['stat']}+{p['points']}", p["safe_use_count"], ingredients(p["ingredients"])) for p in pills])
     drops = data("exploration_samples")
-    costs = {r["name"]: r["stones_per_round"] for r in data("exploration_costs")}
+    area_data = data("exploration_costs")
+    costs = {r["name"]: r["stones_per_round"] for r in area_data}
     sample_rows = []
     for name, batch in drops["maps"].items():
         sample_rows.append((f"[{name}]({drops['source']})", drops["author"], batch["rounds"],
@@ -127,6 +128,19 @@ def render(cat):
           "洞府灵草和药材分开。南雅梵度天100轮的血精草、朱雀果库存差之和292与作者汇总192冲突，"
           "这批血精草不参与均值。始皇天300轮缺药材，枉死地狱无完整批次，不能据此判断三星更赚。",
           ["地图及出处", "作者", "轮数", "每轮灵石成本", "该批实测总量"], sample_rows)
+    observed = {r["map"]:r["materials"] for r in data("exploration_summary")}
+    def rate(name, item):
+        sample = observed.get(name,{}).get(item)
+        return ("待测" if sample is None else
+                f"{sample['per_100_rounds']:.2f}（{sample['rounds']}轮）")
+    table("一至三星出窍药材（quickpass_ui、exploration_summary）",
+          "旧包普通出窍列表取首域通关标记，还要满足玩法、次数和资源条件。客户端从返回信息读取预览物品号和实际结算，"
+          "未查到每图数量分布。三界游历采集的50不能算成出窍数量。各列是直接掉落样本折算的每百轮数量，括号内为各自样本量。"
+          "待测表示缺少有效样本。0表示该批报告为零。仙宗另可用10天青菊换10千年人参、10龙鳞果换10清灵草，换出材料需从库存扣除。",
+          ["地图", "星", "列表通关条件", "灵石/轮", "千年人参", "天青菊", "龙鳞果", "血精草", "朱雀果"],
+          [(r["name"],r["world_stars"],r["pass_condition"],r["stones_per_round"],
+            *(rate(r["name"],item) for item in ("人参","天青菊","龙鳞果","血精草","朱雀果")))
+           for r in area_data if r.get("world_stars") in (1,2,3)])
     buffs = defaultdict(list)
     for t in data("talisman_stat_buffs"):
         if t["quality"] <= 14:
@@ -176,7 +190,9 @@ def render(cat):
           "按地图和点数匹配的候选，不能套用到守关、星君或界主。假设单场满血无回血，所需均伤取总血量除以有效机会并向上取整，"
           "包含人宠所有实际扣血。未知敌防、触发数和存活时长时不承诺胜率。",
           ["功德", "地图", "任务", "攻参考", "血参考", "50次所需均伤", "40次所需均伤"], sorted(tasks))
-    table("玄天秘藏（xuantian_treasures）", "境界下限按依次通关推算，只代表前置条件之一。玄天灵液和普通灵液分开记。",
+    table("玄天秘藏（xuantian_treasures）", "境界下限按依次通关推算，只代表前置条件之一。玄天灵液和普通灵液分开记。"
+          "旧包首购须已通过对应层，当前挑战层须更高，背包还需一格。旧包紫晶瓶、净心莲台、净魂玉按显示等级分别达到16、18、18判满。"
+          "无字天书50和道玄符18按内部进度判满，不能作为显示等级。见 xuantian_ui。",
           ["秘藏", "试炼层", "本层要求", "此前境界下限", "玄天灵液", "另见条件"],
           [(r["name"], r["trial"], r["trial_text"], r["realm_if_sequential"] or "未定",
             r["cost"], "、".join(r["other_visible_requirements"]) or "未列") for r in data("xuantian_treasures")

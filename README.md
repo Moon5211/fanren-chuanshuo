@@ -2,6 +2,10 @@
 
 ## 直接使用 · 2026-12-13
 
+**新增攻略**　[公开攻略补充](公开攻略补充.md) 按主题列出证据、版本和限制。查询 `python 查询.py 造化玉碟 --decision-only` 可看单件及连兑条件。用 `天16龙鳞果` 查实测，用 `天16折价` 查原作者估算，不能混用。外搜记录在 [public_search](research/public_search.json)，核对新增来源后追加到 [public_facts](research/public_facts.json)，依次跑 `python tools/public_facts.py`、`python tools/export_data.py` 和 `python tools/export_data.py --check`。原记录发生变化时导入会中止。
+
+**功法**　`skill_time_evidence` 给出旧包两个星级档的升重时间与运转栏公式。用 `plan_actions({"skill_running":{"initial":34,"increment":34,"rank":9,"root_percent":150}})` 分开看常驻、运转及角色总增的两种假设。旧版先计灵根再截断，心法、攻诀的运转显示为常驻栏乘五。角色总属性是否额外叠加须用切换前后的同条件面板验证。单次挑战先比较截止前能兑现的提升，别用唯一次数试打。
+
 **普通聊天**　优先读[金仙前速查](金仙前速查.md)。如已授权 GitHub 连接，可指定 `Moon5211/fanren-chuanshuo` 的 `main` 分支，先读速查，再按 [data/latest.json](data/latest.json) 的 `indexes` 选取主题分片。未连接时可直接上传速查文件。该文件由 `python tools/export_data.py` 同步生成，`--check` 会核对与公开分片的一致性。上传副本须手动更新，账号和战报均不在此文件中。
 
 **金仙前**　[14 个境界速查](data/decision/pre_jinxian/001.json) 从练气 1 阶至天仙 10 阶，目标可到金仙 1 阶。按 `first_id` 与 `last_id` 找境界，`xp_by_step` 按当前阶排列。图 01 的 `guide_topics` 是攻略分组，具体阶数另查 `inner`、`shops`、`sect_positions` 和 `merit_level_refs`。例如真元要求洞真 3 阶，珍宝阁二层旧包要求元婴 1 阶。未列明确境界的功德任务仍保存在 `merit_routes`。

@@ -189,6 +189,24 @@
       "validation": "原图逐列核对；原图列名草、铁、灵石碎片按游戏常用列名规范为洞府灵草、玄铁、灵识碎片；灵石为毛收入"
     },
     {
+      "map": "太安天",
+      "added_round": 12,
+      "rounds": 300,
+      "totals": {
+        "灵石": 265158,
+        "洞府灵草": 6037,
+        "玄铁": 6071,
+        "灵识碎片": 32908
+      },
+      "source": "https://www.taptap.cn/moment/781661767859178644",
+      "image": "https://img2-tc.tapimg.com/moment/etag/FnU1XOKvscCKJMjH2kxHTq5ivgS4_20260313230411.png/_tap_ugc.jpg",
+      "sha256": "bcda7f90c5d2f2cba813a876ba647393a6f85a77124e63bb949ce42322d1b9ad",
+      "author": "大仙灵在线吃瓜",
+      "version": null,
+      "stone_basis": "gross",
+      "validation": "2026-12-13两次读图复核。草和铁按洞府资源，原图灵石碎片按正文归入灵识碎片。灵石为毛收入，未报单味药材。"
+    },
+    {
       "map": "荣华天",
       "rounds": 200,
       "totals": {

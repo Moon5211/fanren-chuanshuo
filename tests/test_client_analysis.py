@@ -43,9 +43,18 @@ class ClientTests(unittest.TestCase):
         self.assertEqual(fitness["audit_basis"], "仅跨表或原图对照")
         self.assertEqual(fitness["review"]["source"], "https://www.taptap.cn/moment/730529854058924822")
         self.assertNotIn("pending",fitness)
-        for n in ("shenshipoint","mizangdaoxuanfu","xuanhuangmudian","yuanchunlundao","yaochiflowerupgrade"):
+        for n in ("shenshipoint","demonbasematrix","xuanhuangmudian","yuanchunlundao","yaochiflowerupgrade"):
             self.assertIsNone(tables["table"+n]["review"])
             self.assertTrue(tables["table"+n]["pending"])
+        ui, = self.c.get("xuantian_ui")
+        self.assertEqual(len(ui["domains"]),5)
+        for d in self.c.get("xuantian_partial"):
+            r=tables[d["table"]]
+            self.assertEqual(r["audit_basis"],"客户端读取整表行数")
+            self.assertFalse(r["readers"])
+            self.assertEqual((r["rows"],d["threshold"]), (len(d["values"]),len(d["values"])))
+            self.assertIn(d["method"],r["review"]["finding"])
+            self.assertEqual(d["display_level_cap"] is None, d["name"] in ("道玄符","无字天书"))
         self.assertIn("MortalSecretTreasureItem.Show",tables["tabletianxuanbaoku"]["readers"]["_Need"])
 
     def test_no_fake_breakthrough_recipes(self):

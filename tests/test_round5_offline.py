@@ -7,6 +7,7 @@ import unittest
 
 from tools.offline import ROOT, Catalog, snapshot, page
 from tools.discovery import lookup
+from tools.encounter_budget import encounter_budget
 
 
 class OfflineTests(unittest.TestCase):
@@ -48,9 +49,26 @@ class OfflineTests(unittest.TestCase):
             self.assertIn(title,hits[0]['name'])
             self.assertEqual(len(hits[0]['rows']),1)
 
+    def test_guard_pairs_match_budget_sources_only(self):
+        pairs = snapshot(self.catalog)["guardPairs"]
+        self.assertNotIn("血莲地狱东域", pairs)
+        self.assertEqual(pairs["血池地狱东域"]["attacks"], {"15":405978, "5":371000})
+        self.assertEqual(pairs["血池地狱东域"]["difference"], -34978)
+        self.assertEqual(pairs["枉死地狱东域"]["difference"], 980)
+        for guard in self.catalog.get("region_guards"):
+            pair = encounter_budget(self.catalog, map_id=guard["map_id"], attack=100, defense=300,
+                                    hp=400, actions=5)["guard_comparison"]
+            name = guard["name"]
+            if pair is None:
+                self.assertNotIn(name, pairs)
+            else:
+                self.assertEqual(pairs[name], dict(
+                    attacks={str(r["source_image"]):r["attack"] for r in pair["candidates"]},
+                    scope=pair["scope"], difference=pair["difference_05_minus_15"]))
+
     @unittest.skipUnless(shutil.which("node"),"Node.js absent")
     def test_offline_calculation_boundaries(self):
-        js = self.html.split('<script>')[1].split('</script>')[0]
+        js = page(self.catalog).split('<script>')[1].split('</script>')[0]
         bootstrap = """
 const assert = require('node:assert/strict');
 const inputs = {snapshot:{textContent:require('fs').readFileSync(0,'utf8')}};
@@ -71,6 +89,27 @@ number('def',232223);assert.match(renderWorld(),/无符/);number('def',200000);
 index('talis',0);assert.match(renderWorld(),/200,000/);
 number('hp',50);assert.match(renderWorld(),/保底待核/);
 number('hp',0);assert.throws(renderWorld,/hp/);number('hp',1);
+number('def',370000);number('hp',100000);
+index('area',areas.indexOf("血池地狱"));index('enemy',0);
+const guard=renderWorld();
+inputs.kind.value="special";index('enemy',db.special.findIndex(r=>r[0]==="血池地狱东域"));
+const special=renderWorld();
+for (const html of [guard,special]){
+  assert.match(html,/图 05 比图 15 低 34,978 点/);
+  assert.match(html,/图 15 35,973 – 35,983　图 05 995 – 1,005/);
+  assert.ok(html.includes("<td>50</td><td>图 15</td><td>1,999</td><td>403,984</td><td>33,984</td><td>八品坤地符</td>"));
+  assert.ok(html.includes("<td>50</td><td>图 05</td><td>1,999</td><td>369,006</td><td>0</td><td>无符</td>"));
+  assert.match(html,/两图最低档不同/);assert.match(html,/不能据此直接选符/);
+  assert.match(html,/血池和血莲/);assert.match(html,/原图 05/);assert.match(html,/原图 15/);
+}
+index('talis',8);assert.match(renderWorld(),/图 15 1 – 5　图 05 1 – 5/);
+assert.match(renderWorld(),/两图最低档不同/);
+number('hp',250);assert.match(renderWorld(),/保底待核/);
+inputs.kind.value="guard";index('talis',0);index('area',areas.indexOf("血莲地狱"));index('enemy',0);
+assert.doesNotMatch(renderWorld(),/同名分域|371,000|405,978/);
+index('area',areas.indexOf("枉死地狱"));assert.match(renderWorld(),/图 05 比图 15 高 980 点/);
+inputs.kind.value="office";assert.doesNotMatch(renderWorld(),/同名分域/);
+number('hp',1);
 for (const mode of ["guard","special","office"]){
   inputs.kind.value=mode;
   for(let a=0;a<(mode==="special"?1:areas.length);a++){

@@ -8,6 +8,12 @@ from pathlib import Path
 from statistics import mean
 
 ELEMENTS = ("金", "木", "水", "火", "土", "雷")
+# Version 1.2, 仙兽坊 (2), (13). The source identifies the mitigation
+# channel and active-skill exclusion, not a formula or skill priority.
+# https://game.xiaomi.com/viewpoint/1154299525_1686557585177_100
+PET_ACTIVE = ("pet_technique", "pet_talent")
+PET_SUBTRACT_NOTE = ("1.2 公告区分妖防与普通防御。妖伤按目标妖防逐击相减仅为模型假设，"
+                     "暴击顺序、浮动、最低伤害及通用减伤沿用所选情景，均未据此核实。")
 PROFILES = {
     "baseline": {},
     "historical": {"proc_mode": "cumulative", "physical_jitter": (1, 5),
@@ -153,6 +159,7 @@ class Actor:
     basic_bypass_defense: bool = False
     crit_rating: int | None = None
     dodge_rating: int | None = None
+    pet_defense: float | None = None  # Target's 妖防. Unknown is not zero.
 
     def __post_init__(self):
         if (not _numeric(self.attack, self.defense, self.hp, self.speed, self.basic_scale,
@@ -161,6 +168,8 @@ class Actor:
             raise ValueError("Invalid panel")
         if any(not 0 <= x <= 1 for x in (self.crit_rate, self.dodge_rate, self.reduction)):
             raise ValueError("Effective rates must be between 0 and 1")
+        if self.pet_defense is not None and not _numeric(self.pet_defense):
+            raise ValueError("Invalid pet_defense")
 
 
 class State:
@@ -218,8 +227,15 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
          spell_physical=None, pet_follows_owner=None, pet_true_damage=None,
          unbroken_jitter=None, pet_jitter=None, physical_crit_multiplier=None,
          element_crit_multiplier=None, pet_after_dodge=True, pet_after_stun=True,
-         consume_on_dodge=True, secondary_on_dodge=False):
-    """Each enemy is a wave. The caller chooses carryover and round-limit rules."""
+         consume_on_dodge=True, secondary_on_dodge=False, pet_defense_mode=None):
+    """Each enemy is a wave. The caller chooses carryover and round-limit rules.
+
+    None retains legacy profile behavior. 'subtract' models non-elemental pet
+    hits with a separate enemy.pet_defense in every wave. It assumes a flat
+    subtraction, not an empirically established damage formula. The legacy
+    bypass flags concern ordinary defense only. For active pet effects use
+    category='pet_technique' or 'pet_talent'; one can trigger per round.
+    """
     if not enemies or type(round_limit) is not int or round_limit < 1 or round_scope not in ("battle", "wave"):
         raise ValueError("Invalid round limit, scope or enemy list")
     if not _numeric(min_damage) or not 0 <= pet_target_chance <= 1:
@@ -227,6 +243,16 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
     defaults = PROFILES.get(profile)
     if defaults is None:
         raise ValueError("Unknown profile")
+    if pet_defense_mode not in (None, "subtract"):
+        raise ValueError("Unknown pet_defense_mode")
+    if pet_defense_mode == "subtract":
+        if pet_true_damage:
+            raise ValueError("pet_true_damage conflicts with subtracting pet_defense")
+        if pet and any(not _numeric(enemy.pet_defense) for enemy in enemies):
+            raise ValueError("Explicit enemy pet_defense required in every wave")
+        if pet and any(skill.element and skill.kind == "damage" for skill in pet.effects):
+            raise ValueError("Elemental pet damage is not modeled with pet_defense")
+        pet_true_damage = False
     proc_mode = proc_mode if proc_mode is not None else defaults.get("proc_mode", "independent")
     physical_jitter = physical_jitter if physical_jitter is not None else defaults.get("physical_jitter", (0, 0))
     spell_physical = spell_physical if spell_physical is not None else defaults.get("spell_physical", False)
@@ -273,7 +299,10 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
             has_physical = not element or physical_component > 0
             raw = amount if not element else physical_component
             true_damage = is_pet and pet_true_damage
-            defense = 0 if bypass or true_damage else target.stat("防御", target.actor.defense, total_rounds)
+            if is_pet and pet_defense_mode == "subtract":
+                defense = target.actor.pet_defense
+            else:
+                defense = 0 if bypass or true_damage else target.stat("防御", target.actor.defense, total_rounds)
             physical_multiplier = (physical_crit_multiplier or critical) if is_critical else 1
             elemental_multiplier = (element_crit_multiplier or critical) if is_critical else 1
             if unbroken_jitter is not None:
@@ -339,7 +368,7 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
         if attacker.stunned:
             attacker.stunned -= 1
         else:
-            replaced = physical_used = False
+            replaced = physical_used = pet_active_used = False
             groups = set()
             mode = proc_mode
             if mode == "catalog_priority":
@@ -356,6 +385,9 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
             for index, skill in enumerate(attacker.actor.effects):
                 if target.hp <= 0:
                     break
+                active_pet = attacker is companion and skill.category in PET_ACTIVE
+                if active_pet and pet_active_used:
+                    continue
                 if skill.replaces_basic and replaced or skill.group and skill.group in groups:
                     continue
                 if not eligible(attacker, index, skill):
@@ -368,6 +400,7 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
                     triggered = rng.random() < skill.chance
                 if not triggered:
                     continue
+                pet_active_used |= active_pet
                 if skill.group:
                     groups.add(skill.group)
                 replaced |= skill.replaces_basic or roll is not None or bool(skill.element and spell_physical)
@@ -417,7 +450,9 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
         return (not stunned or pet_after_stun) and (not attempted or landed or pet_after_dodge)
 
     for wave, actor in enumerate(enemies):
-        if wave:
+        allowance = round_limit - total_rounds if round_scope == "battle" else round_limit
+        # Keep the pending enemy in the timeout report, but only reset on entry.
+        if wave and allowance > 0:
             for state in (hero, companion):
                 if state is None:
                     continue
@@ -431,7 +466,6 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
         enemy = State(actor)
         participants = [hero] + ([companion] if companion and not pet_follows_owner else []) + [enemy]
         order = sorted(participants, key=lambda s: s.actor.speed, reverse=True)
-        allowance = round_limit - total_rounds if round_scope == "battle" else round_limit
         wave_start = total_rounds
         entry_hp = hero.hp
         for _ in range(allowance):
@@ -462,6 +496,8 @@ def duel(player, enemies, rng, *, pet=None, round_limit=50, round_scope="battle"
               "waves_cleared": waves_cleared, "remaining_hp": hero.hp,
               "damage_taken": player_damage_taken, "pet_damage_taken": pet_damage_taken,
               "damage_done": damage_done, "remaining_enemy_hp": enemy.hp}
+    if pet and pet_defense_mode == "subtract":
+        result.update(pet_defense_mode=pet_defense_mode, pet_defense_assumption=PET_SUBTRACT_NOTE)
     if trace:
         result["events"] = events
         result["turn_log"] = turn_log
@@ -482,6 +518,7 @@ def evaluate(player, enemies, *, trials=1, seed=0, calibrated=False, **kwargs):
         "scenario_win_fraction": len(wins) / trials,
         "outcome_counts": {key: sum(r["outcome"] == key for r in results) for key in ("death", "timeout", "win")},
         "win_probability": None,
+        **{k: results[0][k] for k in ("pet_defense_mode", "pet_defense_assumption") if k in results[0]},
         "probability_status": "命中与伤害区间的局部校准不等于胜率校准。样本比例仅适用于输入场景。",
         "expected_kill_rounds_given_win": mean(r["rounds"] for r in wins) if wins else None,
         **{key: mean(r[key] for r in results)

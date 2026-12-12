@@ -31,7 +31,7 @@ def main():
             errors.append({'sqlite_integrity':full[:6],'foreign_keys':fk[:6]})
         tables = ['guides', 'assets', 'asset_tokens', 'map_thresholds', 'spirit_array',
                   'logic_rules', 'advice_corrections', 'source_reviews', 'gameplay_systems',
-                  'video_sources', 'apk_catalog', 'apk_verified']
+                  'video_sources', 'apk_catalog', 'apk_verified', 'public_guide_facts']
         counts = {t: c.execute(f'SELECT count(*) FROM {t}').fetchone()[0] for t in tables}
         apk_rows = 0
         for name, expected in c.execute('SELECT table_name,row_count FROM apk_catalog'):

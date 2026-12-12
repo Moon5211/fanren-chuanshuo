@@ -32,7 +32,10 @@ class ChatReference(unittest.TestCase):
         self.assertEqual(len(self.rows("妖宠潜力")),9)
         self.assertEqual(len(self.rows("境界修为与渡劫丹")),14)
         self.assertEqual(len(self.rows("属性丹")),42)
-        self.assertEqual(len(self.rows("出窍原始批次")),8)
+        samples = self.rows("出窍原始批次")
+        self.assertEqual(len(samples),9)
+        taian, = [r for r in samples if r[0].startswith("[太安天]")]
+        self.assertEqual(taian[2:], ["300", "500", "灵石×265158、洞府灵草×6037、玄铁×6071、灵识碎片×32908"])
         self.assertIn(["五品符","23000","50"],self.rows("属性符"))
         self.assertEqual(len(self.rows("功德任务")),10)
         self.assertEqual(len(self.rows("一至三星初始界主")),22)

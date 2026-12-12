@@ -5,9 +5,11 @@ from pathlib import Path
 if __package__:
     from .planner import Catalog, herb_exchanges, stone_bases, batches
     from .discovery import ALIASES
+    from .encounter_budget import encounter_budget
 else:
     from planner import Catalog, herb_exchanges, stone_bases, batches
     from discovery import ALIASES
+    from encounter_budget import encounter_budget
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -28,6 +30,19 @@ def snapshot(c):
                                          r.get("alternate_15",{}).get("attack_reference")])
     special = [[r["target"],r["attack"],r.get("hp"),r.get("purpose")] for r in tables[5]["records"]
                if type(r.get("attack")) is int]
+    # Let the public budget validate identity and provenance. Only source facts
+    # go into the page, never the placeholder panel or its survival projections.
+    names = {row[0] for row in special}
+    guard_pairs = {}
+    for guard in c.get("region_guards"):
+        if guard["name"] not in names:
+            continue
+        pair = encounter_budget(c, map_id=guard["map_id"], attack=0, defense=0, hp=1,
+                                actions=1, enemy_hits=0)["guard_comparison"]
+        if pair:
+            guard_pairs[pair["area"]] = {
+                "scope": pair["scope"], "difference": pair["difference_05_minus_15"],
+                "attacks": {str(row["source_image"]): row["attack"] for row in pair["candidates"]}}
     inner = [[r["name"],r["unlock"],r["effect"],r["costs"],r["gain_per_level_linear_scenario"],r["effect_conflict"]]
              for r in c.get("inner_training")]
     meds = [[r["name"],r["stat"],r["points"],r["safe_use_count"],r["ingredients"]]
@@ -39,7 +54,8 @@ def snapshot(c):
     bases = stone_bases(batches(c.get("exploration_samples")))
     source = {str(r["source_image"]):r["original"] for r in c.get("core_image_review")}
     links = {str(r["source_image"]):r["image_url"] for r in c.get("core_image_review")}
-    return {"worlds":worlds,"special":special,"inner":inner,"meds":meds,"maps":maps,"buffs":buffs,
+    return {"worlds":worlds,"special":special,"guardPairs":guard_pairs,
+            "inner":inner,"meds":meds,"maps":maps,"buffs":buffs,
             "trade":trade,"limits":dict(limits),"source":source,"links":links,"costs":costs,"bases":bases,
             "sources":sorted({url for r in c.get("exploration_summary") for v in r["materials"].values()
                               for url in v["sources"]})}

@@ -1,0 +1,24 @@
+[
+  {
+    "file": "assets/aab22f80c1ddc6ed402f3be8.png",
+    "canonical": "images/03.jpg",
+    "canonical_asset": "assets/3b1638ce10fd98acb5639bb9.jpg",
+    "source_image": 3,
+    "sha256": "49b0c555fcd0b5bb332c9b4667f82a2fdfa8e324474888cce8093ce9dcdc1868",
+    "canonical_sha256": "6f3b9c4191df991bf4581f8644a2bad1ed34b31411990d2214299df23749e54b",
+    "evidence": "385812935169018213 第11图与 385816438130084654 第2图共用同一文件。左右14+13行逐格比对 verified_spirit_array.json 的聚灵、肉、铁、草共108值全同，左右末行为187和297。双三次缩放至1080×713后双向核查，灰度低于96的像素在对图3×3邻域均有低于160的像素。同文件另见 691232380681194979 第24图，仅记一次引用。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/387516f36e097cb589009696.png",
+    "canonical": "images/13.jpg",
+    "canonical_asset": "assets/db126f43cdd912370b377784.jpg",
+    "source_image": 13,
+    "sha256": "9033127566fdc18fd64732ee729356a83c61d4298e0744330b52a17496c4287c",
+    "canonical_sha256": "0f67d3acdf8e9327d56aa61590db1fa9db2f6c1bd6d41e42411b4cd1cf75d442",
+    "evidence": "385812935169018213 第20图。核心13保持宽度按行高对齐至1080×1047，逐行并排核对三界3栏各30名，每栏防御、攻击、生命、暴击、闪避各6名，依次为500、400、300档。桃林仙君同在攻击500组首位，末行心龙、淡泊、烟森道人对应闪避。凡界右栏玉阳至金溪5名防御200，受元至南谷5名攻击200。两标题、100个位置及17个属性分组一致，字形、行高和表头底色不同。",
+    "equivalent": true,
+    "corrections": []
+  }
+]

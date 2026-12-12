@@ -1,0 +1,1934 @@
+[
+  {
+    "file": "assets/05234d1bb9d6c4ede7676981.png",
+    "sha256": "1fa703feb28be58017d0792a8f6efd77792fc0694eaf4b17f6042b69346d06c9",
+    "guide_id": "679351615408308304",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FucFRSd-DUVRpmGXFaqFiiF3Us72.png",
+    "source_post": "https://www.taptap.cn/moment/679351615408308304",
+    "author": "月下ᝰ",
+    "post_edited_unix": 1753078234,
+    "version": null,
+    "scope": "原帖称游仙入场，大门挑战参考防御29万，备10万灵石，胜后退还。委托所得声望用于寺庙与炼体池，金珠兑神通、银珠兑炼体诀。声望字段仅来自 apk_tablejileworld，卷值对照 apk_tabletrainbodybook._Effect。",
+    "title": "极乐界炼体诀·第一重与寺庙声望",
+    "units": "卷一至十按列，属性和声望按点，book_ids 为闭区间",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      1614,
+      721
+    ],
+    "image_review": "逐行核十卷、黄格及最右推荐。雷音只标四五，原文说明缺帝仙属性。",
+    "unresolved_regions": [
+      "雷音十格原图空白，旧包数值单列。"
+    ],
+    "unverified_mechanics": [
+      "门槛与返还仅为原帖说法，未验证失败扣费或必胜条件。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "temple": "烂陀禅寺",
+        "realm": "游仙",
+        "first_stage": [
+          39,
+          40,
+          39,
+          38,
+          38,
+          42,
+          41,
+          42,
+          40,
+          40
+        ],
+        "highlighted": [
+          6,
+          8
+        ],
+        "apk": {
+          "temple_id": 1,
+          "level_id": 111,
+          "reputation": 0,
+          "lian_reputation": 500,
+          "book_ids": [
+            2,
+            11
+          ],
+          "effects": [
+            39,
+            40,
+            39,
+            38,
+            38,
+            42,
+            41,
+            42,
+            40,
+            40
+          ]
+        }
+      },
+      {
+        "temple": "光照禅寺",
+        "realm": "地仙",
+        "first_stage": [
+          49,
+          48,
+          52,
+          52,
+          49,
+          48,
+          51,
+          52,
+          49,
+          48
+        ],
+        "highlighted": [
+          3,
+          4,
+          8
+        ],
+        "apk": {
+          "temple_id": 2,
+          "level_id": 121,
+          "reputation": 1000,
+          "lian_reputation": 1750,
+          "book_ids": [
+            12,
+            21
+          ],
+          "effects": [
+            49,
+            48,
+            52,
+            52,
+            49,
+            48,
+            51,
+            52,
+            49,
+            48
+          ]
+        }
+      },
+      {
+        "temple": "金鳞禅寺",
+        "realm": "天仙",
+        "first_stage": [
+          61,
+          60,
+          60,
+          61,
+          60,
+          61,
+          61,
+          58,
+          60,
+          60
+        ],
+        "highlighted": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "apk": {
+          "temple_id": 3,
+          "level_id": 131,
+          "reputation": 2500,
+          "lian_reputation": 3250,
+          "book_ids": [
+            22,
+            31
+          ],
+          "effects": [
+            61,
+            60,
+            60,
+            61,
+            60,
+            61,
+            61,
+            58,
+            60,
+            60
+          ]
+        }
+      },
+      {
+        "temple": "大悲禅寺",
+        "realm": "金仙",
+        "first_stage": [
+          68,
+          71,
+          72,
+          72,
+          68,
+          70,
+          72,
+          68,
+          72,
+          69
+        ],
+        "highlighted": [
+          3,
+          4,
+          7,
+          9
+        ],
+        "apk": {
+          "temple_id": 4,
+          "level_id": 141,
+          "reputation": 4000,
+          "lian_reputation": 5000,
+          "book_ids": [
+            32,
+            41
+          ],
+          "effects": [
+            68,
+            71,
+            72,
+            72,
+            68,
+            70,
+            72,
+            68,
+            72,
+            69
+          ]
+        }
+      },
+      {
+        "temple": "往生禅寺",
+        "realm": "大罗金仙",
+        "first_stage": [
+          80,
+          80,
+          78,
+          79,
+          80,
+          82,
+          78,
+          82,
+          78,
+          82
+        ],
+        "highlighted": [
+          6,
+          8,
+          10
+        ],
+        "apk": {
+          "temple_id": 5,
+          "level_id": 151,
+          "reputation": 6000,
+          "lian_reputation": 7250,
+          "book_ids": [
+            42,
+            51
+          ],
+          "effects": [
+            80,
+            80,
+            78,
+            79,
+            80,
+            82,
+            78,
+            82,
+            78,
+            82
+          ]
+        }
+      },
+      {
+        "temple": "陀罗禅寺",
+        "realm": "玄仙",
+        "first_stage": [
+          92,
+          89,
+          90,
+          92,
+          90,
+          92,
+          89,
+          90,
+          88,
+          91
+        ],
+        "highlighted": [
+          1,
+          4,
+          6
+        ],
+        "apk": {
+          "temple_id": 6,
+          "level_id": 161,
+          "reputation": 8500,
+          "lian_reputation": 10000,
+          "book_ids": [
+            52,
+            61
+          ],
+          "effects": [
+            92,
+            89,
+            90,
+            92,
+            90,
+            92,
+            89,
+            90,
+            88,
+            91
+          ]
+        }
+      },
+      {
+        "temple": "轮回禅寺",
+        "realm": "仙君",
+        "first_stage": [
+          101,
+          101,
+          100,
+          100,
+          101,
+          101,
+          101,
+          98,
+          101,
+          99
+        ],
+        "highlighted": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          9
+        ],
+        "apk": {
+          "temple_id": 7,
+          "level_id": 171,
+          "reputation": 11500,
+          "lian_reputation": 13250,
+          "book_ids": [
+            62,
+            71
+          ],
+          "effects": [
+            101,
+            101,
+            100,
+            100,
+            101,
+            101,
+            101,
+            98,
+            101,
+            99
+          ]
+        }
+      },
+      {
+        "temple": "涅盘禅寺",
+        "realm": "仙尊",
+        "first_stage": [
+          109,
+          111,
+          108,
+          112,
+          108,
+          110,
+          108,
+          109,
+          109,
+          112
+        ],
+        "highlighted": [
+          4,
+          10
+        ],
+        "apk": {
+          "temple_id": 8,
+          "level_id": 181,
+          "reputation": 15000,
+          "lian_reputation": 17000,
+          "book_ids": [
+            72,
+            81
+          ],
+          "effects": [
+            109,
+            111,
+            108,
+            112,
+            108,
+            110,
+            108,
+            109,
+            109,
+            112
+          ]
+        }
+      },
+      {
+        "temple": "波旬禅寺",
+        "realm": "准帝仙",
+        "first_stage": [
+          121,
+          120,
+          120,
+          120,
+          118,
+          121,
+          121,
+          118,
+          120,
+          119
+        ],
+        "highlighted": [
+          1,
+          6,
+          7
+        ],
+        "apk": {
+          "temple_id": 9,
+          "level_id": 191,
+          "reputation": 19000,
+          "lian_reputation": 21250,
+          "book_ids": [
+            82,
+            91
+          ],
+          "effects": [
+            121,
+            120,
+            120,
+            120,
+            118,
+            121,
+            121,
+            118,
+            120,
+            119
+          ]
+        }
+      },
+      {
+        "temple": "雷音禅寺",
+        "realm": "帝仙",
+        "first_stage": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "highlighted": [
+          4,
+          5
+        ],
+        "apk": {
+          "temple_id": 10,
+          "level_id": 201,
+          "reputation": 23500,
+          "lian_reputation": 26000,
+          "book_ids": [
+            92,
+            101
+          ],
+          "effects": [
+            130,
+            130,
+            129,
+            132,
+            132,
+            129,
+            129,
+            130,
+            130,
+            129
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/10a21b531fd42ab14ef2b7b6.png",
+    "sha256": "95d7bf1cea8a91d2d5684b2a7de24450e2e78d76caea5a269e798a0389369c81",
+    "guide_id": "679351615408308304",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fg4CHDoa7D7Dzthjh2dF8667gNbU.png",
+    "source_post": "https://www.taptap.cn/moment/679351615408308304",
+    "author": "月下ᝰ",
+    "post_edited_unix": 1753078234,
+    "version": null,
+    "scope": "图中最多携带3个，按八转金身1阶、一转涅槃1阶、一转不灭依次开位。apk_tablebodymagicpowerbig._Effect 保留原值。",
+    "title": "极乐界肉身大神通·第一重",
+    "units": "百分比、每战次数、携带位",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      1941,
+      664
+    ],
+    "image_review": "左列十名与中列效果逐行核对。明光神掌右栏写法术法宝，中栏只写法宝，旧包文案含两者。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "明光神掌触发范围有分歧。魔禅手图写提高1%，旧包原值30，未统一换算。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "name": "金刚不坏",
+        "first_stage": "眩晕状态下3%概率抵抗眩晕",
+        "apk_id": 1,
+        "apk_effect_raw": 30,
+        "apk_word": "眩晕状态下有[color=#4e8d35]{0}[/color]的概率抵抗眩晕效果。"
+      },
+      {
+        "name": "明王诀",
+        "first_stage": "法术减伤1%",
+        "apk_id": 2,
+        "apk_effect_raw": 10,
+        "apk_word": "受到法术伤害减少[color=#4e8d35]{0}[/color]。"
+      },
+      {
+        "name": "金禅甲",
+        "first_stage": "法宝减伤1%",
+        "apk_id": 3,
+        "apk_effect_raw": 10,
+        "apk_word": "受到法宝伤害减少[color=#4e8d35]{0}[/color]。"
+      },
+      {
+        "name": "魔禅手",
+        "first_stage": "10%几率实际伤害提高1%，每战最多1次",
+        "apk_id": 4,
+        "apk_effect_raw": 30,
+        "apk_word": "10%几率发动造成的实际伤害提高[color=#4e8d35]{0}[/color]，每场战斗最多触发1次。"
+      },
+      {
+        "name": "大悲禅手",
+        "first_stage": "1%几率当回合攻击无视敌方五行防御，每战最多2次",
+        "apk_id": 5,
+        "apk_effect_raw": 10,
+        "apk_word": "[color=#4e8d35]{0}[/color]几率该回合攻击无视敌方五行防御，每场战斗最多触发2次。"
+      },
+      {
+        "name": "大日明光气",
+        "first_stage": "10%几率恢复自身最大生命的0.5%，每战最多2次",
+        "apk_id": 6,
+        "apk_effect_raw": 5,
+        "apk_word": "10%几率恢复自身[color=#4e8d35]{0}[/color]最大生命值，每场战斗最多触发2次。"
+      },
+      {
+        "name": "净莲宝体",
+        "first_stage": "妖宠减伤1%",
+        "apk_id": 7,
+        "apk_effect_raw": 10,
+        "apk_word": "受到妖宠伤害减少[color=#4e8d35]{0}[/color]。"
+      },
+      {
+        "name": "明光神掌",
+        "first_stage": "触发法宝伤害时5%几率追加自身攻击2%的对应属性伤害，每战最多1次",
+        "apk_id": 8,
+        "apk_effect_raw": 20,
+        "apk_word": "触发法术法宝时，5%几率触发，附加自身攻击[color=#4e8d35]{0}[/color]的对应属性伤害，每场战斗最多触发1次。"
+      },
+      {
+        "name": "因果转业",
+        "first_stage": "10%几率额外反弹上一回合所受伤害的1%给对方，每战1次",
+        "apk_id": 9,
+        "apk_effect_raw": 10,
+        "apk_word": "10%几率额外反弹上一回合所受伤害的[color=#4e8d35]{0}[/color]给对方，每场战斗触发1次。"
+      },
+      {
+        "name": "大日明光体",
+        "first_stage": "法术、法宝、宠物减伤1%",
+        "apk_id": 10,
+        "apk_effect_raw": 10,
+        "apk_word": "受到法术，法宝，宠物伤害减少[color=#4e8d35]{0}[/color]。"
+      }
+    ]
+  },
+  {
+    "file": "assets/06450ddf430f8f73d276e629.png",
+    "sha256": "0b91d34d21468f214243121a49ec7735f62f301585244aed4d9a7598e1d08c05",
+    "guide_id": "679351615408308304",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsIw12oBB876BIsbPAzySBP4PpK_.png",
+    "source_post": "https://www.taptap.cn/moment/679351615408308304",
+    "author": "月下ᝰ",
+    "post_edited_unix": 1753078234,
+    "version": null,
+    "scope": "图称集齐自动掌握，最低篇等级决定大神通等级。大神通需运转，小神通无需运转，升级耗炼体气血。",
+    "title": "极乐界肉身小神通·顺序和生效条件",
+    "units": "每个大神通11篇，位置从1起",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      1613,
+      302
+    ],
+    "image_review": "上段逐项读顺序，下段读规则。对照 apk_tablebodymagicpowersmall 的 _DaID 1至10、_Place 和 _Type。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "未实测运转及升级结算。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "place": 1,
+        "attribute": "攻击",
+        "apk_type": 2
+      },
+      {
+        "place": 2,
+        "attribute": "防御",
+        "apk_type": 3
+      },
+      {
+        "place": 3,
+        "attribute": "血量",
+        "apk_type": 4
+      },
+      {
+        "place": 4,
+        "attribute": "闪避",
+        "apk_type": 5
+      },
+      {
+        "place": 5,
+        "attribute": "暴击",
+        "apk_type": 7
+      },
+      {
+        "place": 6,
+        "attribute": "金抗",
+        "apk_type": 8
+      },
+      {
+        "place": 7,
+        "attribute": "木抗",
+        "apk_type": 9
+      },
+      {
+        "place": 8,
+        "attribute": "水抗",
+        "apk_type": 10
+      },
+      {
+        "place": 9,
+        "attribute": "火抗",
+        "apk_type": 11
+      },
+      {
+        "place": 10,
+        "attribute": "土抗",
+        "apk_type": 12
+      },
+      {
+        "place": 11,
+        "attribute": "雷抗",
+        "apk_type": 13
+      }
+    ]
+  },
+  {
+    "file": "assets/7c08002b52a2ffe1c63ff90f.jpg",
+    "sha256": "dac0f7527ae6717829b5af4b1bec31cb189e218aaaac2d92ec59800c27544ece",
+    "guide_id": "679351615408308304",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lknZjKaFXJvlu_hjEJ5wf-KtzpuT.jpg",
+    "source_post": "https://www.taptap.cn/moment/679351615408308304",
+    "author": "月下ᝰ",
+    "post_edited_unix": 1753078234,
+    "version": null,
+    "scope": "八屏分别展示各脉打通属性，穴数和修为对照 apk_tablebodychannel._Xue、_Exp。",
+    "title": "奇经八脉·各脉打通提升",
+    "units": "穴位数、属性点、每次修炼额外修为点",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      6480,
+      1800
+    ],
+    "image_review": "每810像素一屏，核对进度、下方六行双列及底注。",
+    "unresolved_regions": [
+      "未逐个核对上半部穴位名。"
+    ],
+    "unverified_mechanics": [
+      "未确认属性是否固定或能否叠加。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "阴跷",
+        "apk_id": 1,
+        "points": 23,
+        "extra_xp": 2000,
+        "stats": {
+          "攻击": 2114,
+          "防御": 2076,
+          "闪避": 2082,
+          "暴击": 2092,
+          "速度": 2101,
+          "生命": 6302,
+          "金抗": 1043,
+          "木抗": 1048,
+          "水抗": 1056,
+          "火抗": 1062,
+          "土抗": 1066,
+          "雷抗": 490
+        }
+      },
+      {
+        "name": "阳跷",
+        "apk_id": 2,
+        "points": 27,
+        "extra_xp": 3000,
+        "stats": {
+          "攻击": 3891,
+          "防御": 3898,
+          "闪避": 2493,
+          "暴击": 2519,
+          "速度": 2505,
+          "生命": 7499,
+          "金抗": 1230,
+          "木抗": 1250,
+          "水抗": 1253,
+          "火抗": 1238,
+          "土抗": 1216,
+          "雷抗": 1803
+        }
+      },
+      {
+        "name": "阴维",
+        "apk_id": 3,
+        "points": 25,
+        "extra_xp": 4000,
+        "stats": {
+          "攻击": 3107,
+          "防御": 3109,
+          "闪避": 2884,
+          "暴击": 2902,
+          "速度": 2899,
+          "生命": 13496,
+          "金抗": 1432,
+          "木抗": 1448,
+          "水抗": 1442,
+          "火抗": 1425,
+          "土抗": 1457,
+          "雷抗": 1416
+        }
+      },
+      {
+        "name": "阳维",
+        "apk_id": 4,
+        "points": 25,
+        "extra_xp": 5000,
+        "stats": {
+          "攻击": 3490,
+          "防御": 3508,
+          "闪避": 5125,
+          "暴击": 3287,
+          "速度": 3295,
+          "生命": 10535,
+          "金抗": 1650,
+          "木抗": 1651,
+          "水抗": 1662,
+          "火抗": 1644,
+          "土抗": 1637,
+          "雷抗": 1665
+        }
+      },
+      {
+        "name": "冲脉",
+        "apk_id": 5,
+        "points": 24,
+        "extra_xp": 6000,
+        "stats": {
+          "攻击": 3936,
+          "防御": 3920,
+          "闪避": 3921,
+          "暴击": 3717,
+          "速度": 3685,
+          "生命": 11716,
+          "金抗": 1874,
+          "木抗": 1872,
+          "水抗": 1842,
+          "火抗": 1847,
+          "土抗": 1851,
+          "雷抗": 1838
+        }
+      },
+      {
+        "name": "带脉",
+        "apk_id": 6,
+        "points": 18,
+        "extra_xp": 7000,
+        "stats": {
+          "攻击": 2083,
+          "防御": 2080,
+          "闪避": 2105,
+          "暴击": 4098,
+          "速度": 4081,
+          "生命": 6289,
+          "金抗": 2043,
+          "木抗": 2057,
+          "水抗": 2033,
+          "火抗": 2065,
+          "土抗": 987,
+          "雷抗": 1016
+        }
+      },
+      {
+        "name": "任脉",
+        "apk_id": 7,
+        "points": 24,
+        "extra_xp": 8000,
+        "stats": {
+          "攻击": 4488,
+          "防御": 4517,
+          "闪避": 4503,
+          "暴击": 4505,
+          "速度": 4521,
+          "生命": 13484,
+          "金抗": 2276,
+          "木抗": 2261,
+          "水抗": 2216,
+          "火抗": 2254,
+          "土抗": 2114,
+          "雷抗": 2151
+        }
+      },
+      {
+        "name": "督脉",
+        "apk_id": 8,
+        "points": 29,
+        "extra_xp": 9000,
+        "stats": {
+          "攻击": 7505,
+          "防御": 7529,
+          "闪避": 4905,
+          "暴击": 4889,
+          "速度": 4892,
+          "生命": 22512,
+          "金抗": 2440,
+          "木抗": 2453,
+          "水抗": 2421,
+          "火抗": 2464,
+          "土抗": 3578,
+          "雷抗": 3618
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/dc68f51fc7f0cf14a649f9cc.png",
+    "sha256": "2f30d38c5175756114699c7cdb98ad0883a0bfd7ef5b391b946442e1054cb6ee",
+    "guide_id": "579656921561172060",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkQ8dkrfdh6k3EC06E0TEC7hSqTL_20260608102422.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "scope": "对读 research/evidence7_heavens.json 帖742423143037012314图1至3。81个古藏格、9个道境格和属性、5个旗格均相符，仅作旁证。道境另核 apk_tabletianyuanmaproad._Sjian=1。",
+    "title": "天渊·三图古藏、道境与旗序对读",
+    "units": "各图格号，旗序按北西中东南",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      567,
+      239
+    ],
+    "image_review": "按晖明、焚炎、丹阳分块，左九格与右侧道境独立读取。底行旗子未明写归属，丹阳来自旧图。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "焚炎人字25格本图木水金火土，旧图水土火木金，禁止自动推荐。未给出收益量。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "map_id": 3,
+        "name": "晖明天渊",
+        "treasure": "天级古藏",
+        "routes": [
+          17,
+          28,
+          47,
+          69,
+          86,
+          100,
+          110,
+          134,
+          139
+        ],
+        "realm": "天字道境",
+        "route": 133,
+        "attribute": "防御",
+        "formation": [
+          "火",
+          "土",
+          "金",
+          "木",
+          "水"
+        ],
+        "prior_formation": [
+          "火",
+          "土",
+          "金",
+          "木",
+          "水"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 3,
+        "name": "晖明天渊",
+        "treasure": "地级古藏",
+        "routes": [
+          8,
+          22,
+          41,
+          51,
+          62,
+          78,
+          80,
+          116,
+          128
+        ],
+        "realm": "地字道境",
+        "route": 95,
+        "attribute": "攻击",
+        "formation": [
+          "火",
+          "木",
+          "水",
+          "金",
+          "土"
+        ],
+        "prior_formation": [
+          "火",
+          "木",
+          "水",
+          "金",
+          "土"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 3,
+        "name": "晖明天渊",
+        "treasure": "人级古藏",
+        "routes": [
+          1,
+          13,
+          31,
+          34,
+          56,
+          73,
+          92,
+          105,
+          121
+        ],
+        "realm": "人字道境",
+        "route": 37,
+        "attribute": "生命",
+        "formation": [
+          "土",
+          "金",
+          "火",
+          "木",
+          "水"
+        ],
+        "prior_formation": [
+          "土",
+          "金",
+          "火",
+          "木",
+          "水"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 2,
+        "name": "焚炎天渊",
+        "treasure": "天级古藏",
+        "routes": [
+          22,
+          27,
+          44,
+          69,
+          79,
+          93,
+          112,
+          128,
+          133
+        ],
+        "realm": "天字道境",
+        "route": 81,
+        "attribute": "防御",
+        "formation": [
+          "水",
+          "金",
+          "火",
+          "木",
+          "土"
+        ],
+        "prior_formation": [
+          "水",
+          "金",
+          "火",
+          "木",
+          "土"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 2,
+        "name": "焚炎天渊",
+        "treasure": "地级古藏",
+        "routes": [
+          9,
+          18,
+          50,
+          56,
+          65,
+          89,
+          97,
+          108,
+          122
+        ],
+        "realm": "地字道境",
+        "route": 119,
+        "attribute": "攻击",
+        "formation": [
+          "木",
+          "火",
+          "土",
+          "金",
+          "水"
+        ],
+        "prior_formation": [
+          "木",
+          "火",
+          "土",
+          "金",
+          "水"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 2,
+        "name": "焚炎天渊",
+        "treasure": "人级古藏",
+        "routes": [
+          5,
+          14,
+          35,
+          39,
+          60,
+          74,
+          85,
+          104,
+          136
+        ],
+        "realm": "人字道境",
+        "route": 25,
+        "attribute": "生命",
+        "formation": [
+          "木",
+          "水",
+          "金",
+          "火",
+          "土"
+        ],
+        "prior_formation": [
+          "水",
+          "土",
+          "火",
+          "木",
+          "金"
+        ],
+        "agreement": false
+      },
+      {
+        "map_id": 1,
+        "name": "丹阳天渊",
+        "treasure": "天级古藏",
+        "routes": [
+          5,
+          14,
+          18,
+          26,
+          44,
+          87,
+          101,
+          123,
+          138
+        ],
+        "realm": "天字道境",
+        "route": 127,
+        "attribute": "防御",
+        "formation": [
+          "金",
+          "土",
+          "水",
+          "木",
+          "火"
+        ],
+        "prior_formation": [
+          "金",
+          "土",
+          "水",
+          "木",
+          "火"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 1,
+        "name": "丹阳天渊",
+        "treasure": "地级古藏",
+        "routes": [
+          22,
+          34,
+          55,
+          65,
+          106,
+          111,
+          118,
+          129,
+          133
+        ],
+        "realm": "地字道境",
+        "route": 11,
+        "attribute": "攻击",
+        "formation": [
+          "金",
+          "水",
+          "土",
+          "木",
+          "火"
+        ],
+        "prior_formation": [
+          "金",
+          "水",
+          "土",
+          "木",
+          "火"
+        ],
+        "agreement": true
+      },
+      {
+        "map_id": 1,
+        "name": "丹阳天渊",
+        "treasure": "人级古藏",
+        "routes": [
+          8,
+          40,
+          47,
+          51,
+          60,
+          69,
+          78,
+          94,
+          115
+        ],
+        "realm": "人字道境",
+        "route": 90,
+        "attribute": "生命",
+        "formation": [
+          "木",
+          "水",
+          "金",
+          "火",
+          "土"
+        ],
+        "prior_formation": [
+          "木",
+          "水",
+          "金",
+          "火",
+          "土"
+        ],
+        "agreement": true
+      },
+      {
+        "name": "旗子",
+        "routes": [
+          30,
+          64,
+          80,
+          116,
+          133
+        ],
+        "map_id_from_prior": 1
+      }
+    ],
+    "formation_columns": [
+      "北",
+      "西",
+      "中",
+      "东",
+      "南"
+    ]
+  },
+  {
+    "file": "assets/64c009eb0fcc188849963a74.png",
+    "sha256": "f489bf0eb89098e3af55978be588ecd7003ee9eadda8cb5a97a2afa290210a25",
+    "guide_id": "579656921561172060",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fh7dLoheuxjgzJVtjFwyB-XUj381_20260421091835.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "scope": "顶部自左至右为混天鼎、上古秘法、上古道境、神迹古藏、天渊宝库。地名核对 apk_tabletianyuan，ID不代表解锁顺序。",
+    "title": "天渊总览·九区位置和功能入口",
+    "units": "552×983截图左上为原点，标签中心约值，右下为正方向",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      552,
+      983
+    ],
+    "image_review": "仅核对入口与地图标签，太玄靠左边缘。说明称天渊为九重天背面，未列具体条件。",
+    "unresolved_regions": [
+      "不收录个人进度、悟道状态或底栏数值。"
+    ],
+    "unverified_mechanics": [
+      "图中未给出入场、挑战消耗、区域解锁或收益公式。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "丹阳天渊",
+        "apk_id": 1,
+        "label_center_px": [
+          22,
+          835
+        ]
+      },
+      {
+        "name": "焚炎天渊",
+        "apk_id": 2,
+        "label_center_px": [
+          513,
+          797
+        ]
+      },
+      {
+        "name": "晖明天渊",
+        "apk_id": 3,
+        "label_center_px": [
+          76,
+          693
+        ]
+      },
+      {
+        "name": "皓元天渊",
+        "apk_id": 4,
+        "label_center_px": [
+          462,
+          636
+        ]
+      },
+      {
+        "name": "元灵天渊",
+        "apk_id": 5,
+        "label_center_px": [
+          277,
+          598
+        ]
+      },
+      {
+        "name": "太玄天渊",
+        "apk_id": 6,
+        "label_center_px": [
+          8,
+          569
+        ]
+      },
+      {
+        "name": "洞元天渊",
+        "apk_id": 7,
+        "label_center_px": [
+          108,
+          491
+        ]
+      },
+      {
+        "name": "合景天渊",
+        "apk_id": 8,
+        "label_center_px": [
+          515,
+          437
+        ]
+      },
+      {
+        "name": "中极天渊",
+        "apk_id": 9,
+        "label_center_px": [
+          214,
+          389
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/9368af425eaea9202bda481d.png",
+    "sha256": "575bcbbd3c84537bda7a66824d7689659cbc4a77fc28a3e70681c32b2cf033e7",
+    "guide_id": "579656921561172060",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpujfQJpKHWQjDKA_GlTC_cUKFa3_20251208153906.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "scope": "按原帖云玄祖地段及图4编号解读。apk_tablehuangyuzudi 仅核地名、分组与每地64格。",
+    "title": "祖地·十八处坐标表",
+    "units": "每对为列、行，均从1至8",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      410,
+      343
+    ],
+    "image_review": "上九行对应旧包_Map 2，下九行对应_Map 1。按五个无标题列原序保留。",
+    "unresolved_regions": [
+      "离尘第4列空白，第5列仍为3,8。"
+    ],
+    "unverified_mechanics": [
+      "各列用途、奖励和刷新条件未标明。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "万源祖地",
+        "apk_id": 12,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      },
+      {
+        "name": "玄弥祖地",
+        "apk_id": 11,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "name": "玄离祖地",
+        "apk_id": 10,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "name": "元玉祖地",
+        "apk_id": 15,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "沙玄祖地",
+        "apk_id": 16,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "苍庭祖地",
+        "apk_id": 18,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            1,
+            7
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "紫阳祖地",
+        "apk_id": 13,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            6,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "劫元祖地",
+        "apk_id": 14,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            1,
+            6
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "金光祖地",
+        "apk_id": 17,
+        "apk_map": 2,
+        "coordinates": [
+          [
+            1,
+            8
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            8
+          ]
+        ]
+      },
+      {
+        "name": "云玄祖地",
+        "apk_id": 1,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "乾虚祖地",
+        "apk_id": 3,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "白渊祖地",
+        "apk_id": 2,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "灵幽祖地",
+        "apk_id": 5,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            1,
+            3
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "紫穹祖地",
+        "apk_id": 6,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "离尘祖地",
+        "apk_id": 4,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            8
+          ],
+          null,
+          [
+            3,
+            8
+          ]
+        ]
+      },
+      {
+        "name": "云仑祖地",
+        "apk_id": 8,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            6,
+            6
+          ]
+        ]
+      },
+      {
+        "name": "太墉祖地",
+        "apk_id": 9,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "name": "菩元祖地",
+        "apk_id": 7,
+        "apk_map": 1,
+        "coordinates": [
+          [
+            2,
+            8
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/da21201445593b5a65080e75.png",
+    "sha256": "96985ef96a9f2ee68a092bb07b226c6cbdf65886da336a78dae4536fe3e64326",
+    "guide_id": "579656921561172060",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fpd_12tSk-g3Sc9KzjueDz7FJZvt_20250830093122.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "scope": "只用于解释同帖图3，非天渊格号。",
+    "title": "祖地·八列错位编号图",
+    "units": "首数列、次数行，1至8",
+    "confidence": "公开原图目视转录。APK 仅对照 Android 1.1.6 静态配置，未实测当前服。",
+    "image_size_px": [
+      585,
+      369
+    ],
+    "image_review": "逐列从上到下核对64对编号，偶数列向下错开，格子仍从1开始。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "未推断邻接或通关路线。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "column": 1,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": false
+      },
+      {
+        "column": 2,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": true
+      },
+      {
+        "column": 3,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": false
+      },
+      {
+        "column": 4,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": true
+      },
+      {
+        "column": 5,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": false
+      },
+      {
+        "column": 6,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": true
+      },
+      {
+        "column": 7,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": false
+      },
+      {
+        "column": 8,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "lower": true
+      }
+    ]
+  }
+]

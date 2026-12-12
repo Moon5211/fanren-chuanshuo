@@ -1,0 +1,899 @@
+[
+  {
+    "file": "assets/00ee9ef4d4f9542e7c9412f8.png",
+    "sha256": "9386b091446192931eb741d772b75ab72a5331fccf501d72cd4e4f11915aa5e0",
+    "guide_id": "385812935169018213",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lpDexEhnBc1OqbBVP_43sjyKDBs6.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "食物正值为增加，负值为消耗。与旧包 _cost 比较绝对值，方向读图。段65仅作同主题背景。",
+    "title": "灵田四类资源与仆役收支",
+    "units": "储量、木材为份，仆役为人，食物按每人每次计",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      4320,
+      2340
+    ],
+    "image_review": "第二屏 x1080–2160 y410–1880，逐行读取储量分母、所需木材和仆役上限。",
+    "unresolved_regions": [
+      "其余三屏及动态库存、队列未收录。"
+    ],
+    "unverified_mechanics": [
+      "未推算满仓时间或自动分配策略。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 65,
+        "guides_text_line_1based": 50
+      }
+    ],
+    "records": [
+      {
+        "name": "食物",
+        "level": 3,
+        "capacity": 2970,
+        "upgrade_wood": 891,
+        "servant_limit": 11,
+        "food_change_per_servant": 1,
+        "apk": {
+          "spiritfield_id": 3,
+          "name": "3级兽场"
+        }
+      },
+      {
+        "name": "木材",
+        "level": 3,
+        "capacity": 1620,
+        "upgrade_wood": 810,
+        "servant_limit": 6,
+        "food_change_per_servant": -2,
+        "apk": {
+          "spiritfield_id": 303,
+          "name": "3级树林"
+        }
+      },
+      {
+        "name": "灵草",
+        "level": 1,
+        "capacity": 90,
+        "upgrade_wood": 54,
+        "servant_limit": 1,
+        "food_change_per_servant": -4,
+        "apk": {
+          "spiritfield_id": 601,
+          "name": "1级药园"
+        }
+      },
+      {
+        "name": "玄铁",
+        "level": 1,
+        "capacity": 90,
+        "upgrade_wood": 54,
+        "servant_limit": 1,
+        "food_change_per_servant": -4,
+        "apk": {
+          "spiritfield_id": 901,
+          "name": "1级矿坑"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/d0be97298aa42bd89424ba8c.png",
+    "sha256": "f076219b4f5ebc33a8faa69e93da60e281001183c447cf7ecb1b648435731ef1",
+    "guide_id": "385812935169018213",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lm7yWVKna73FC55Pft-XDmLAAc9S.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "按三屏分别读取。聚气术 _Level2 对应练气3阶，与原文一致。圆满数值只取图示，旧包文案含占位符。",
+    "title": "练气、筑基、金丹内修圆满效果",
+    "units": "属性为点，自动修炼为开关，cost1 为旧包首级原值",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      3240,
+      2340
+    ],
+    "image_review": "y205–1192，核对选中境界与三组3、5、4个节点。",
+    "unresolved_regions": [
+      "下方总修为及角色属性不收录。"
+    ],
+    "unverified_mechanics": [
+      "未核实逐级收益、叠加及渡劫概率。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 25,
+        "guides_text_line_1based": 22
+      },
+      {
+        "paragraphs_index": 26,
+        "guides_text_line_1based": 23
+      }
+    ],
+    "records": [
+      {
+        "name": "聚气术",
+        "realm": "练气",
+        "state": "圆满",
+        "effect": "自动修炼",
+        "bonus_points": null,
+        "apk": {
+          "innertraining_id": 1,
+          "level2": 3,
+          "level_name": "练气3阶",
+          "max_level": 1,
+          "cost1": 100
+        }
+      },
+      {
+        "name": "凝气术",
+        "realm": "练气",
+        "state": "圆满",
+        "effect": "修炼速度",
+        "bonus_points": 10,
+        "apk": {
+          "innertraining_id": 2,
+          "level2": 5,
+          "level_name": "练气5阶",
+          "max_level": 10,
+          "cost1": 10
+        }
+      },
+      {
+        "name": "化气术",
+        "realm": "练气",
+        "state": "圆满",
+        "effect": "修炼速度",
+        "bonus_points": 20,
+        "apk": {
+          "innertraining_id": 3,
+          "level2": 7,
+          "level_name": "练气7阶",
+          "max_level": 10,
+          "cost1": 20
+        }
+      },
+      {
+        "name": "金元之基",
+        "realm": "筑基",
+        "state": "圆满",
+        "effect": "攻击",
+        "bonus_points": 740,
+        "apk": {
+          "innertraining_id": 4,
+          "level2": 11,
+          "level_name": "筑基1阶",
+          "max_level": 10,
+          "cost1": 193
+        }
+      },
+      {
+        "name": "木元之基",
+        "realm": "筑基",
+        "state": "圆满",
+        "effect": "生命",
+        "bonus_points": 760,
+        "apk": {
+          "innertraining_id": 5,
+          "level2": 13,
+          "level_name": "筑基3阶",
+          "max_level": 10,
+          "cost1": 387
+        }
+      },
+      {
+        "name": "水元之基",
+        "realm": "筑基",
+        "state": "圆满",
+        "effect": "修炼速度",
+        "bonus_points": 30,
+        "apk": {
+          "innertraining_id": 6,
+          "level2": 15,
+          "level_name": "筑基5阶",
+          "max_level": 10,
+          "cost1": 581
+        }
+      },
+      {
+        "name": "火元之基",
+        "realm": "筑基",
+        "state": "圆满",
+        "effect": "暴击",
+        "bonus_points": 730,
+        "apk": {
+          "innertraining_id": 7,
+          "level2": 17,
+          "level_name": "筑基7阶",
+          "max_level": 10,
+          "cost1": 774
+        }
+      },
+      {
+        "name": "土元之基",
+        "realm": "筑基",
+        "state": "圆满",
+        "effect": "防御",
+        "bonus_points": 750,
+        "apk": {
+          "innertraining_id": 8,
+          "level2": 19,
+          "level_name": "筑基9阶",
+          "max_level": 10,
+          "cost1": 968
+        }
+      },
+      {
+        "name": "丹胎",
+        "realm": "金丹",
+        "state": "圆满",
+        "effect": "修炼速度",
+        "bonus_points": 80,
+        "apk": {
+          "innertraining_id": 9,
+          "level2": 22,
+          "level_name": "金丹2阶",
+          "max_level": 10,
+          "cost1": 5455
+        }
+      },
+      {
+        "name": "丹元",
+        "realm": "金丹",
+        "state": "圆满",
+        "effect": "防御",
+        "bonus_points": 1110,
+        "apk": {
+          "innertraining_id": 10,
+          "level2": 24,
+          "level_name": "金丹4阶",
+          "max_level": 10,
+          "cost1": 10910
+        }
+      },
+      {
+        "name": "丹煞",
+        "realm": "金丹",
+        "state": "圆满",
+        "effect": "攻击",
+        "bonus_points": 1080,
+        "apk": {
+          "innertraining_id": 11,
+          "level2": 26,
+          "level_name": "金丹6阶",
+          "max_level": 10,
+          "cost1": 16365
+        }
+      },
+      {
+        "name": "丹灵",
+        "realm": "金丹",
+        "state": "圆满",
+        "effect": "生命",
+        "bonus_points": 1130,
+        "apk": {
+          "innertraining_id": 12,
+          "level2": 28,
+          "level_name": "金丹8阶",
+          "max_level": 10,
+          "cost1": 21820
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/f6e4215aaf3b45d19b9e7015.png",
+    "sha256": "cb45689a814d846b901e17524c4a234cc369727bae5fd34e9d5935239f950bb8",
+    "guide_id": "385812935169018213",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/ljRb8tI_50m4DbY9feNfU8c-04H-.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "按牌匾中心横坐标排序，颜色只描述画面。",
+    "title": "门派建筑入口",
+    "units": "横序从左至右计",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      2160,
+      1464
+    ],
+    "image_review": "y220–1010，按左右拼图通读竖牌。",
+    "unresolved_regions": [
+      "边缘菜单与动态状态未录。"
+    ],
+    "unverified_mechanics": [
+      "牌色不直接解释为解锁条件。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 55,
+        "guides_text_line_1based": 43
+      }
+    ],
+    "records": [
+      {
+        "name": "试炼塔",
+        "x_order": 1,
+        "plaque": "金"
+      },
+      {
+        "name": "宗门福地",
+        "x_order": 2,
+        "plaque": "蓝"
+      },
+      {
+        "name": "门派大比",
+        "x_order": 3,
+        "plaque": "金"
+      },
+      {
+        "name": "门派宝库",
+        "x_order": 4,
+        "plaque": "金"
+      },
+      {
+        "name": "事务堂",
+        "x_order": 5,
+        "plaque": "金"
+      },
+      {
+        "name": "练功房",
+        "x_order": 6,
+        "plaque": "金"
+      },
+      {
+        "name": "宗门大殿",
+        "x_order": 7,
+        "plaque": "金"
+      },
+      {
+        "name": "藏经阁",
+        "x_order": 8,
+        "plaque": "金"
+      },
+      {
+        "name": "讲道堂",
+        "x_order": 9,
+        "plaque": "金"
+      },
+      {
+        "name": "宗门炼丹房",
+        "x_order": 10,
+        "plaque": "金"
+      },
+      {
+        "name": "宗门炼器室",
+        "x_order": 11,
+        "plaque": "金"
+      }
+    ]
+  },
+  {
+    "file": "assets/d8dd089ac9980ade657dd53c.png",
+    "sha256": "88fa37e28f7a1b5450b412b3b7ece57e0daa7d2983214cca7ffffed136030664",
+    "guide_id": "385812935169018213",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lrdSEkuZMEmP15rLZ79iA93WqI2E.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "按牌匾中心横坐标排序，颜色只描述画面。",
+    "title": "洞府建筑入口",
+    "units": "横序从左至右计",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      2160,
+      1943
+    ],
+    "image_review": "y315–1410，按左右拼图通读竖牌。",
+    "unresolved_regions": [
+      "边缘菜单与动态状态未录。"
+    ],
+    "unverified_mechanics": [
+      "牌色不直接解释为解锁条件。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 63,
+        "guides_text_line_1based": 49
+      },
+      {
+        "paragraphs_index": 75,
+        "guides_text_line_1based": 58
+      }
+    ],
+    "records": [
+      {
+        "name": "灵药园",
+        "x_order": 1,
+        "plaque": "金"
+      },
+      {
+        "name": "洞府大阵",
+        "x_order": 2,
+        "plaque": "蓝"
+      },
+      {
+        "name": "悟道室",
+        "x_order": 3,
+        "plaque": "金"
+      },
+      {
+        "name": "炼丹房",
+        "x_order": 4,
+        "plaque": "金"
+      },
+      {
+        "name": "仙居",
+        "x_order": 5,
+        "plaque": "蓝"
+      },
+      {
+        "name": "炼器室",
+        "x_order": 6,
+        "plaque": "金"
+      },
+      {
+        "name": "五行聚灵阵",
+        "x_order": 7,
+        "plaque": "金"
+      },
+      {
+        "name": "养魂室",
+        "x_order": 8,
+        "plaque": "蓝"
+      },
+      {
+        "name": "道童居",
+        "x_order": 9,
+        "plaque": "蓝"
+      },
+      {
+        "name": "书阁",
+        "x_order": 10,
+        "plaque": "金"
+      },
+      {
+        "name": "洗髓池",
+        "x_order": 11,
+        "plaque": "蓝"
+      }
+    ]
+  },
+  {
+    "file": "assets/b55039db4b9e6e3cbac81541.png",
+    "sha256": "d4d636aaa8202250f299ffd4287a63d13241fcab5bdb0477c616e90cdee19951",
+    "guide_id": "385812935169018213",
+    "ordinal": 12,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqxM0EPzNnwfRTx2E9AgMSnPKfOt.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "左侧大能真意和中右无名功法分开读取。旧包候选组仅说明存在该功法。",
+    "title": "悟道室感悟与无名功法示例",
+    "units": "年、次、修为点",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      3240,
+      2340
+    ],
+    "image_review": "三屏 y840–1470，核对按钮下限次说明及两段结果。",
+    "unresolved_regions": [
+      "上方说明及下方物品栏未核全。"
+    ],
+    "unverified_mechanics": [
+      "不能确定图中书卷品级、固定收益或成功概率。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 75,
+        "guides_text_line_1based": 58
+      }
+    ],
+    "records": [
+      {
+        "name": "大能真意感悟",
+        "years": 100,
+        "times": 1
+      },
+      {
+        "name": "无名功法启发示例",
+        "xp": 162
+      },
+      {
+        "name": "无名功法领悟示例",
+        "skill": "斩棘遁术",
+        "apk": {
+          "gongfa_id": 213,
+          "candidate_item_id": 278,
+          "candidate_item": "无名功法[三]"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/4f6d53b2004acd68c5126ebf.png",
+    "sha256": "b659164f6a48734df90e7dc1469cce7a6b2a8a1436350df3c9a522b65398c2a2",
+    "guide_id": "385812935169018213",
+    "ordinal": 13,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lk5_Xx4e7n5bt__KrW44aIXCtFHX.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "地图编号取图，四域按旧包 _Name2 归组。红框为攻略标注。",
+    "title": "仙缘地图编号、秘境及标注入口",
+    "units": "图号1至10，旧包地图编号单列",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      2160,
+      1922
+    ],
+    "image_review": "全宽 y150–1922，核对地图、竖牌及右下角。",
+    "unresolved_regions": [
+      "顶部状态与左下角导航未纳入。"
+    ],
+    "unverified_mechanics": [
+      "地图颜色及编号不推导通关要求。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 79,
+        "guides_text_line_1based": 61
+      }
+    ],
+    "records": [
+      {
+        "name": "地肺山",
+        "number": 1,
+        "apk": {
+          "map_ids": [
+            1001,
+            1002,
+            1003,
+            1004
+          ]
+        }
+      },
+      {
+        "name": "盖竹山",
+        "number": 2,
+        "apk": {
+          "map_ids": [
+            1005,
+            1006,
+            1007,
+            1008
+          ]
+        }
+      },
+      {
+        "name": "南田山",
+        "number": 3,
+        "apk": {
+          "map_ids": [
+            1009,
+            1010,
+            1011,
+            1012
+          ]
+        }
+      },
+      {
+        "name": "玉溜山",
+        "number": 4,
+        "apk": {
+          "map_ids": [
+            1013,
+            1014,
+            1015,
+            1016
+          ]
+        }
+      },
+      {
+        "name": "清屿山",
+        "number": 5,
+        "apk": {
+          "map_ids": [
+            1017,
+            1018,
+            1019,
+            1020
+          ]
+        }
+      },
+      {
+        "name": "郁木洞",
+        "number": 6,
+        "apk": {
+          "map_ids": [
+            1021,
+            1022,
+            1023,
+            1024
+          ]
+        }
+      },
+      {
+        "name": "丹霞洞",
+        "number": 7,
+        "apk": {
+          "map_ids": [
+            1025,
+            1026,
+            1027,
+            1028
+          ]
+        }
+      },
+      {
+        "name": "君山",
+        "number": 8,
+        "apk": {
+          "map_ids": [
+            1029,
+            1030,
+            1031,
+            1032
+          ]
+        }
+      },
+      {
+        "name": "大若岩",
+        "number": 9,
+        "apk": {
+          "map_ids": [
+            1033,
+            1034,
+            1035,
+            1036
+          ]
+        }
+      },
+      {
+        "name": "焦源山",
+        "number": 10,
+        "apk": {
+          "map_ids": [
+            1037,
+            1038,
+            1039,
+            1040
+          ]
+        }
+      },
+      {
+        "name": "云梦泽",
+        "red_box": true,
+        "apk": {
+          "secretplace_id": 1
+        }
+      },
+      {
+        "name": "古剑冢",
+        "red_box": false,
+        "apk": {
+          "secretplace_id": 2
+        }
+      },
+      {
+        "name": "黑水湖",
+        "red_box": false,
+        "apk": {
+          "secretplace_id": 3
+        }
+      },
+      {
+        "name": "大雪山",
+        "red_box": false,
+        "apk": {
+          "secretplace_id": 4
+        }
+      },
+      {
+        "name": "不周山",
+        "red_box": false,
+        "apk": {
+          "secretplace_id": 5
+        }
+      },
+      {
+        "name": "天玄秘境",
+        "red_box": true
+      },
+      {
+        "name": "游历凡间",
+        "red_box": true
+      }
+    ]
+  },
+  {
+    "file": "assets/0c928c8a87d73870b6f3d06b.png",
+    "sha256": "05252bf0de4c7a3d5a55cb187db51faa8d76458ef71959e28954e9d800843a5d",
+    "guide_id": "385812935169018213",
+    "ordinal": 19,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtyDScvGwmt93vPg9BeKwQ7eXCk1.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "只录右侧消息，物品按旧包名称核对，地图只核对东域名称。",
+    "title": "游历凡间区域机缘消息",
+    "units": "按可见消息逐行计",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      2160,
+      2340
+    ],
+    "image_review": "x1080–2160 y420–1740 自上而下五行。",
+    "unresolved_regions": [
+      "首行城名首字存疑，城名留空。左侧结果省略。"
+    ],
+    "unverified_mechanics": [
+      "同物品多地出现不代表固定刷新或可重复领取。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 107,
+        "guides_text_line_1based": 80
+      }
+    ],
+    "records": [
+      {
+        "row": 1,
+        "name": "讲道",
+        "region": "盖竹山东域",
+        "city": null,
+        "action": "前往",
+        "apk": {
+          "map_id": 1005,
+          "item_id": null
+        }
+      },
+      {
+        "row": 2,
+        "name": "蓝晶石",
+        "region": "盖竹山东域",
+        "city": "甲辰城",
+        "action": "前往",
+        "apk": {
+          "map_id": 1005,
+          "item_id": 94
+        }
+      },
+      {
+        "row": 3,
+        "name": "千年人参",
+        "region": "盖竹山东域",
+        "city": "乙辰城",
+        "action": "前往",
+        "apk": {
+          "map_id": 1005,
+          "item_id": 66
+        }
+      },
+      {
+        "row": 4,
+        "name": "千年人参",
+        "region": "盖竹山东域",
+        "city": "丁巳城",
+        "action": "前往",
+        "apk": {
+          "map_id": 1005,
+          "item_id": 66
+        }
+      },
+      {
+        "row": 5,
+        "name": "千年人参",
+        "region": "盖竹山东域",
+        "city": "戊午城",
+        "action": "前往",
+        "apk": {
+          "map_id": 1005,
+          "item_id": 66
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/ce07b400774c5f897e187b5d.png",
+    "sha256": "217708c530833d0ea6cb7142d80927f1cf572244af4116e971879c67796a8c10",
+    "guide_id": "385812935169018213",
+    "ordinal": 25,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lovcd-n6n4ylrV_RrQ19GY76NqgX.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "右屏三个选择按钮各标消耗1点灵力，另有“什么也不做”。旧包按名称与妖兽提示列候选。",
+    "title": "天玄秘境灵地三选项",
+    "units": "灵力点",
+    "confidence": "公开原图选区目核，未标版本。apk 字段仅指 Android 1.1.6 静态配置，未验证当前线上版本。",
+    "image_size_px": [
+      2160,
+      2340
+    ],
+    "image_review": "右屏 x1080–2160 y420–1810，核对三列提示、红框和消耗。",
+    "unresolved_regions": [
+      "左侧地图未结构化，顶部遮挡处不录。"
+    ],
+    "unverified_mechanics": [
+      "研读灵碑未在该事件表定位。未确定层数、奖励量及战斗结果，红框不作推荐。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 133,
+        "guides_text_line_1based": 96
+      }
+    ],
+    "records": [
+      {
+        "column": 1,
+        "name": "研读灵碑",
+        "reward_type": "功法",
+        "monster_warning": false,
+        "spirit_cost": 1,
+        "red_box": true,
+        "apk": {
+          "tianxuanevent_candidates": []
+        }
+      },
+      {
+        "column": 2,
+        "name": "收集草药",
+        "reward_type": "草药",
+        "monster_warning": true,
+        "spirit_cost": 1,
+        "red_box": false,
+        "apk": {
+          "tianxuanevent_candidates": [
+            8,
+            18,
+            28,
+            38,
+            48,
+            58
+          ]
+        }
+      },
+      {
+        "column": 3,
+        "name": "收集仙石",
+        "reward_type": "仙石",
+        "monster_warning": true,
+        "spirit_cost": 1,
+        "red_box": true,
+        "apk": {
+          "tianxuanevent_candidates": [
+            6,
+            16,
+            26,
+            36,
+            46,
+            56
+          ]
+        }
+      }
+    ]
+  }
+]

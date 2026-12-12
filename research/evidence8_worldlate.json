@@ -1,0 +1,572 @@
+[
+  {
+    "file": "assets/55332ff971a3c9dcd990d79c.jpg",
+    "sha256": "a445425a8a59b2de899d207d20247780a9a1ff748cf36bf08d1d78b5cd061592",
+    "guide_id": "714142182449087672",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgUj6xQBC-nXVJQoJIXg0UQ5KTJk_20250908150134.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "图示入口，开启条件来自正文第1、2节。",
+    "title": "玉京城两殿入口",
+    "units": "道源殿等级",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "城内右侧与右下殿名，对照左上道源殿。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "未逐项转录其他建筑和页首说明。"
+    ],
+    "unverified_mechanics": [
+      "入口可见不能证明已满足开启要求。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "明道殿",
+        "position": "右下",
+        "post_required_daoyuan_level": 50
+      },
+      {
+        "name": "创法殿",
+        "position": "右侧",
+        "post_required_daoyuan_level": 50
+      }
+    ]
+  },
+  {
+    "file": "assets/1eb1b0b8f6e78943b36a266b.jpg",
+    "sha256": "86b9355a8348ae3c7a45ed0000fd4607b3816845638af583ebd53300f2d1353f",
+    "guide_id": "714142182449087672",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpFwp5i_T5Iq6Bnsw-JzTWE9kNJg_20250908150410.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "仅比较图2、3的当前升级要求。正文第1节给出1、19、37品开放道花位。",
+    "title": "明道殿·未入品",
+    "units": "荒域之源按点，效率按点/5秒，增幅按百分数，果按颗",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "上部品级、中部三槽、下部总计与六行明细，含提升按钮上方所需数量。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "未逐字转录页首背景介绍。"
+    ],
+    "unverified_mechanics": [
+      "两图同时存在道花与用果差异，不能分离总效率公式或外推后续升级消耗。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "明道殿",
+        "grade": 0,
+        "locked_slots": 3,
+        "base_per_5s": 0,
+        "flower_bonus_pct": 0,
+        "lord_bonus_pct": 30,
+        "fruit_count": 0,
+        "fruit_limit": 20,
+        "fruit_bonus_pct": 0,
+        "total_per_5s": 0,
+        "source_have": 0,
+        "source_required": 30,
+        "calculated_shortfall": 30
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tablehuangyumingdaodian._Grade→_Dhua，0品0位、1–18品1位、19–36品2位、37–180品3位。apk_tableitem 17663 荒域之源。"
+    }
+  },
+  {
+    "file": "assets/f7e4cb23234188e255bc0a07.jpg",
+    "sha256": "371abca212a09e67123f3bcdf6519fd6399d28b89766dda2ee13a89676997ce6",
+    "guide_id": "714142182449087672",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjY81f897upQHEvqsOTrHWqe_bt-_20250908150429.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "仅比较图2、3的当前升级要求。正文第1节给出1、19、37品开放道花位。",
+    "title": "明道殿·一品与道花上阵",
+    "units": "荒域之源按点，效率按点/5秒，增幅按百分数，果按颗",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "上部品级、中部三槽、下部总计与六行明细，含提升按钮上方所需数量。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "未逐字转录页首背景介绍。"
+    ],
+    "unverified_mechanics": [
+      "两图同时存在道花与用果差异，不能分离总效率公式或外推后续升级消耗。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "明道殿",
+        "grade": 1,
+        "locked_slots": 2,
+        "base_per_5s": 1000,
+        "flower_bonus_pct": 100,
+        "lord_bonus_pct": 30,
+        "fruit_count": 10,
+        "fruit_limit": 20,
+        "fruit_bonus_pct": 60,
+        "total_per_5s": 6340,
+        "source_have": 16,
+        "source_required": 110,
+        "calculated_shortfall": 94,
+        "flower_quality": 1,
+        "flower_level": 3,
+        "flower_per_5s": 450,
+        "calculated_cost_difference_vs_image2": 80
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tablehuangyumingdaodian._Grade→_Dhua，0品0位、1–18品1位、19–36品2位、37–180品3位。apk_tableitem 17663 荒域之源。"
+    }
+  },
+  {
+    "file": "assets/fddeb6535d690244da2cc655.jpg",
+    "sha256": "cc1f1fce5cb34d0fdbbffd6c3696bf9173a9b47be74f6f759befcf09407f4694",
+    "guide_id": "714142182449087672",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgefGKq_zVmyAbubgbasZyETgxYy_20250908150924.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "单颗说明来自弹窗，货币名称和购买10颗见正文第1、2节。整批费用按单价不变推算。",
+    "title": "归墟之果·购买与炼化",
+    "units": "上灵/颗，属性按点，增幅按百分数",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "核对商品说明、单价、数量选择和下方货架。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "未核背景其他商品及余额。"
+    ],
+    "unverified_mechanics": [
+      "数量选择上限不证明商店刷新周期或跨期总限购。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "归墟之果",
+        "price": 60,
+        "quantity_selected": 1,
+        "quantity_max": 10,
+        "refine_max": 20,
+        "vine_max": 10,
+        "attack": 300,
+        "defense": 300,
+        "cultivation": 300,
+        "hall_and_deployed_flower_base_pct": 6,
+        "created_spell_pct": 1,
+        "calculated_price_for_10": 600,
+        "calculated_hall_bonus_for_10_pct": 60
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tableitem 17666 的 _UseLimit、_GoldPrice 和 _Desc 与图示相符，图3服用10颗显示60%。"
+    }
+  },
+  {
+    "file": "assets/1d91384ce1e29b16ca4a50b0.jpg",
+    "sha256": "8b4d9c2320ce20a3829fa44ecd1e2e6111610894a151ed859a4efde24ef45ce8",
+    "guide_id": "714142182449087672",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkXmM4OppxeTfi-OXzFo_OkB3X5u_20250908151055.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "正文第2节称修复十二次可创一本，15本为此阶段面板上限。图中说明荒法不受聚灵阵影响。",
+    "title": "创法殿·修复道蕴",
+    "units": "旧道碎片按片，道意产出按百年，荒法按本",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "顶部四项计数，中下部修复按钮及条件。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "未收录下部属性快照。"
+    ],
+    "unverified_mechanics": [
+      "未证明每次固定100片，不能推算整轮总价或攻防血各5本。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "修复道蕴",
+        "repairs": 0,
+        "repairs_required": 12,
+        "created": 0,
+        "created_limit": 15,
+        "dao_per_century": 0,
+        "dao_have": 0,
+        "dao_capacity": 0,
+        "fragment_have": 0,
+        "fragment_required": 100,
+        "calculated_shortfall": 100
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tablehuangyuchuangfadian 按_ID有十二地支，apk_tableitem 17665 说明碎片用于修复。"
+    }
+  },
+  {
+    "file": "assets/aa0c96fc8232c57a5f6510ba.jpg",
+    "sha256": "251e667cc094e501a669507247480917c89cdcab000ec63b8ce649b526e8ef3b",
+    "guide_id": "714142182449087672",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgk8S2DDJCdzi4_DV2wi8z_QKE_H_20250908151834.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "以选中本源为准，其余四项均显示0%。图6与图8选择不同本源。",
+    "title": "本源之道·五行之源",
+    "units": "品级、对应源总等级、道意点、所属荒法增幅百分数",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "弹窗五瓣及下方品级、增幅、总等级和道意两组当前值/要求值。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "遮暗底图未纳入。"
+    ],
+    "unverified_mechanics": [
+      "两项要求须分别判断。不能据不同本源样例推出通用品级公式或升级后的增量。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "五行之源",
+        "grade": 0,
+        "bonus_pct": 0,
+        "level_sum": 163,
+        "level_required": 25,
+        "dao_have": 0,
+        "dao_required": 150,
+        "calculated_level_surplus": 138,
+        "calculated_dao_shortfall": 150,
+        "calculated_meets_both": false
+      }
+    ]
+  },
+  {
+    "file": "assets/4e64120a0fb8cb2a24ebcaaf.jpg",
+    "sha256": "51b4ff81f6e9fe9db4b88c2bf02cd0830396f857a99fbb2bba955cec851e4bea",
+    "guide_id": "714142182449087672",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvLdSo6R-JfDBO-LM7fBPcrkYvfx_20250910105444.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "图示攻击页另有防御、生命页签。正文称书页显示基础值。",
+    "title": "已创荒法·阴阳攻击类完善",
+    "units": "攻击按点，完善度按级，道意按点",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "核对弹窗右上道意与攻击页首本属性、所属本源、完善度和按钮。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "遮暗底图未纳入。"
+    ],
+    "unverified_mechanics": [
+      "只核算本次完善，无法确认下一次费用和属性增量，不能与图8拼成连续操作。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "无名攻法1",
+        "origin": "阴阳",
+        "attack": 500,
+        "progress": 1,
+        "limit": 10,
+        "dao_have": 260,
+        "dao_required": 100,
+        "calculated_after_one": 160
+      }
+    ]
+  },
+  {
+    "file": "assets/f48c1a259829f53e7bc27921.jpg",
+    "sha256": "ab426a296779c92e99e3baa5407a0325d72897be97d04879954039e22b444d29",
+    "guide_id": "714142182449087672",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FotecpBzks6ErWauLQUaPkdCOIP0_20250910105512.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "以选中本源为准，其余四项均显示0%。图6与图8选择不同本源。",
+    "title": "本源之道·阴阳之源",
+    "units": "品级、对应源总等级、道意点、所属荒法增幅百分数",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "弹窗五瓣及下方品级、增幅、总等级和道意两组当前值/要求值。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "遮暗底图未纳入。"
+    ],
+    "unverified_mechanics": [
+      "两项要求须分别判断。不能据不同本源样例推出通用品级公式或升级后的增量。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "阴阳之源",
+        "grade": 1,
+        "bonus_pct": 10.5,
+        "level_sum": 167,
+        "level_required": 50,
+        "dao_have": 10,
+        "dao_required": 300,
+        "calculated_level_surplus": 117,
+        "calculated_dao_shortfall": 290,
+        "calculated_meets_both": false
+      }
+    ]
+  },
+  {
+    "file": "assets/d5d010d2f29c806f7414b91a.jpg",
+    "sha256": "f88d23d42cdb926cb243ac23f3379c4733975ec99a86a324811c2a196a0d3722",
+    "guide_id": "714142182449087672",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgd6UcYDOX0F7iQPw3GLOiJd6BKd_20250908152343.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "正文第3节要求道源殿50级并击败旧道之灵。进入下一区须拿完前区奖励且探索完对应荒域。",
+    "title": "归墟之渊·古藤未复苏",
+    "units": "探索按次/百年，旧道法则按缕",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "顶部探索次数及古藤复苏提示，下部隐玄之渊。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "地图左右边缘名称有截断。"
+    ],
+    "unverified_mechanics": [
+      "正文每日一次与图示百年计数分开保存，不能据此换算真实重置时间。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "未复苏",
+        "explore_remaining": 1,
+        "explore_limit": 1,
+        "law_absorbed": 0,
+        "law_required": 50,
+        "calculated_gap": 50,
+        "post_daoyuan_level": 50,
+        "post_gate": "旧道之灵",
+        "post_daily_explorations": 1
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tableguixugutengupgrade ID 1 未复苏，apk_tableguixuzhiyuan 共10区，ID 1 隐玄之渊，apk_tableitem 17668 旧道法则。"
+    }
+  },
+  {
+    "file": "assets/569c2fd0d4742656712d53c3.png",
+    "sha256": "ac2b63886dcb4ef33d49cee5a0490c846a2a80b96d3b06fea8531beebe8503fc",
+    "guide_id": "714142182449087672",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fm-C8ibWMYBxXOy5-eibW2U2zhtm_20250908162302.png",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "攻略配色表，图11核对可选集合，图12核对木系绿色一例。",
+    "title": "天机盘·五行与区域颜色",
+    "units": "每行一个系、两种颜色",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "原尺寸逐行核对全部5行3列，保留左右列顺序。",
+    "image_size_px": [
+      1219,
+      333
+    ],
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "两列没有优先级标注，其他组合的实测评级未知。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "row": 1,
+        "name": "金",
+        "color_left": "金色",
+        "color_right": "银色"
+      },
+      {
+        "row": 2,
+        "name": "木",
+        "color_left": "青色",
+        "color_right": "绿色"
+      },
+      {
+        "row": 3,
+        "name": "水",
+        "color_left": "蓝色",
+        "color_right": "灰色"
+      },
+      {
+        "row": 4,
+        "name": "火",
+        "color_left": "红色",
+        "color_right": "紫色"
+      },
+      {
+        "row": 5,
+        "name": "土",
+        "color_left": "黄色",
+        "color_right": "褐色"
+      }
+    ]
+  },
+  {
+    "file": "assets/09e57492e0498edd57eaefb8.jpg",
+    "sha256": "ef9cad3f7e9da9318ca22fdf48b2ffe0b8541327d127c0a7bd5c83fb8bd270ab",
+    "guide_id": "714142182449087672",
+    "ordinal": 11,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpkNp7jgxALGKH_IU2l8cqzXGV2G_20250908152701.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "确定猜测后可按线索和预设自动探索。",
+    "title": "天机盘·自动探索预设",
+    "units": "推演按次/百年",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "弹窗顶部次数、说明、五系页签、两排区域及确认按钮。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "遮暗地图未核。"
+    ],
+    "unverified_mechanics": [
+      "推演次数与探索次数为不同字段，未证实可勾选数量上限。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "天机盘推衍天机",
+        "remaining": 1,
+        "limit": 1,
+        "tabs": [
+          "金",
+          "木",
+          "水",
+          "火",
+          "土"
+        ],
+        "top": [
+          "银色",
+          "青色",
+          "红色",
+          "黄色",
+          "灰色"
+        ],
+        "bottom": [
+          "蓝色",
+          "褐色",
+          "金色",
+          "绿色",
+          "紫色"
+        ],
+        "selected_tab": "金",
+        "checked": []
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tableitem 17667 天机盘描述支持探索线索用途。"
+    }
+  },
+  {
+    "file": "assets/f3263b827d5d30b05da82765.jpg",
+    "sha256": "f741cd3290e38bffbeebb4cb2873b6365d686fffb1d9a5a0778fa498ec1e8b1c",
+    "guide_id": "714142182449087672",
+    "ordinal": 12,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuO0liIScwnUmkj1QX1GgzaHt2F8_20250908153029.jpg",
+    "source_post": "https://www.taptap.cn/moment/714142182449087672",
+    "author": "姑射神人",
+    "post_edited_unix": 1757644923,
+    "version": "3.1",
+    "scope": "图9与本图为两种状态。下方仅摘录单次探索的线索、颜色、评级和奖励。",
+    "title": "隐玄之渊·古藤生茎期与木系探索",
+    "units": "产出按点/百年，法则按缕，探索按次/百年，机缘按百分数",
+    "confidence": "版本取自公开帖标题。图中数值目视核对，正文条件和算术推导另标。旧包仅指 Android 1.1.6，不代表当前服。",
+    "image_review": "顶部古藤计数、下部机缘余量、启用勾选及底部奖励。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "unresolved_regions": [
+      "左右边缘区域标签不完整。"
+    ],
+    "unverified_mechanics": [
+      "探索上限差3次，不能单独归因于古藤。产出上下限不能推出均值，单次奖励不能推出掉率。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "隐玄段生茎期",
+        "stage": 5,
+        "stage_limit": 18,
+        "law_absorbed": 42,
+        "law_required": 100,
+        "calculated_gap": 58,
+        "source_min": 53,
+        "source_max": 58,
+        "source_counter": 0,
+        "source_counter_limit": 2784,
+        "explore_remaining": 0,
+        "explore_limit": 4,
+        "calculated_limit_difference_vs_image9": 3
+      },
+      {
+        "name": "隐玄之渊",
+        "chance_left_pct": 98,
+        "preset_enabled": true,
+        "clue": "木",
+        "color": "绿色",
+        "rating": "优",
+        "rewards": {
+          "荒域之源": 4,
+          "旧道碎片": 43,
+          "旧道法则": 39
+        }
+      }
+    ],
+    "apk_check": {
+      "source": "apk_tableguixugutengupgrade 隐玄段生茎期 _Star 1–18，ID 6 对应5。"
+    }
+  }
+]

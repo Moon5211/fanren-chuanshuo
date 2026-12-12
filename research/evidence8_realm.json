@@ -1,0 +1,689 @@
+[
+  {
+    "file": "assets/f3cef9e6bdfb1f10a1f5cf15.jpg",
+    "sha256": "51b437fc724e4810d13865b2f858566a0e848deb832b05a80a961fb1b8e560f3",
+    "guide_id": "691737728827523257",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrQiUssEK7Fb2B0B79p4UYhSI4tz.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "开启随机且已开出的本元不重复。激活后获得三种属性增益之一并增加探索度，未指明能自选。",
+    "title": "玉京坊市·玄武本元匣",
+    "units": "灵石、个、点",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及y1070–2110购买弹窗",
+    "unresolved_regions": [
+      "背景货架未录"
+    ],
+    "unverified_mechanics": [
+      "未验证各属性概率"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "玄武本元匣",
+        "unit_price": 1500000,
+        "apk": {
+          "shop_index": 1,
+          "item_id": 16702,
+          "description": "每使用1个可随机获得一个玄武本元，每激活1个玄武本元，可增加400点攻击或防御，或2000点生命，同时每次探索无尽荒域时增加1点探索度。最多可获得18个玄武本元，已经通过开启此匣获得的玄武本元，后续将不会再获得。"
+        },
+        "selected": 18,
+        "selectable": 18,
+        "total": 27000000,
+        "unit_price_source": "总价除以选中数",
+        "activation_options": {
+          "攻击": 400,
+          "防御": 400,
+          "生命": 2000
+        },
+        "exploration_per_activation": 1,
+        "limit": 18
+      }
+    ]
+  },
+  {
+    "file": "assets/e1ee66591d51e02990ef8e7a.jpg",
+    "sha256": "ab3368398fa3fb8ef94e74b53bd1401f3d641c14183f8eb03f3b63337d0e84fb",
+    "guide_id": "691737728827523257",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvMRLSyaGH8fag3uipkPXiaT6SZu.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "图示库存与单价。道玄石使用上限10见旧包说明。",
+    "title": "玉京玄黄祠·首排",
+    "units": "玄黄之气/件、件",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及y730–1550三栏",
+    "unresolved_regions": [
+      "下方道花未逐项录入"
+    ],
+    "unverified_mechanics": [
+      "未核补货周期"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "玄黄源晶",
+        "stock": 50,
+        "unit_price": 50,
+        "apk": {
+          "shop_index": 2,
+          "item_id": 16695,
+          "description": "由最为纯净的玄黄之气凝结而成，是大道祭台祭道之时不可或缺的祭品，十分珍贵。"
+        }
+      },
+      {
+        "name": "白虎本元匣",
+        "stock": 18,
+        "unit_price": 1000,
+        "apk": {
+          "shop_index": 2,
+          "item_id": 16700,
+          "description": "每使用1个可随机获得一个白虎本元，每激活1个白虎本元，可增加400点攻击或防御，或2000点生命，同时每次探索无尽荒域时增加1点探索度。最多可获得18个白虎本元，已经通过开启此匣获得的白虎本元，后续将不会再获得。"
+        }
+      },
+      {
+        "name": "道玄石",
+        "stock": 10,
+        "unit_price": 1000,
+        "apk": {
+          "shop_index": 2,
+          "item_id": 16705,
+          "description": "无尽荒域的大道碎片凝结而成，有助于对荒域道源的理解，每使用1颗，每日可永久增加1次神游太虚的次数，同时每次探索无尽荒域时，额外增加1点探索度。最多可使用10枚道玄石。"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/d2ef301e7dd451faec424271.jpg",
+    "sha256": "1d25f81667c021176ab48b68cc36eb558401758aeca80eafdef6e684acdf84c0",
+    "guide_id": "691737728827523257",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvCmjon-3uwtoQmtyRmbfu3vlR8E.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "方舟已拥有仍显示标价。旧包按每百年分别增加免费探索、祖灵挑战各一次。",
+    "title": "玉京奇珍会·探索与祖灵",
+    "units": "上品灵石/件、件",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及y2400–3020末排",
+    "unresolved_regions": [
+      "上方货架未逐项核"
+    ],
+    "unverified_mechanics": [
+      "帖文按每天描述，未验证与百年换算或二层条件"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "道花·道寂",
+        "stock": 1,
+        "unit_price": 300,
+        "apk": {
+          "shop_index": 3,
+          "item_id": 16729,
+          "description": "大道法则凝结而成的特殊道花，无需以大道碎片蕴结，使用后可直接获得道花：道寂。初始可获得：500攻击、500防御、2500生命、125金抗、125木抗。"
+        }
+      },
+      {
+        "name": "极品混沌方舟",
+        "stock": 0,
+        "unit_price": 100,
+        "apk": {
+          "shop_index": 3,
+          "item_id": 16905,
+          "description": "一种极为罕见的混沌之宝，此宝有助于在无尽荒域之中探索游历。使用后，将额外增加1次每百年无尽荒域的免费探索次数。"
+        }
+      },
+      {
+        "name": "大荒灵诀",
+        "stock": 1,
+        "unit_price": 100,
+        "apk": {
+          "shop_index": 3,
+          "item_id": 16906,
+          "description": "可解析荒域祖地本源的秘术，掌握此术后，每百年可额外增加1次免费挑战荒域祖灵的次数。"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/352ee49c96539e089a6ce217.jpg",
+    "sha256": "017011bca0929e8e9a56a1c7d72888381af0e6d8fdc2f978045cad213cb29be4",
+    "guide_id": "691737728827523257",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgMOoXeJNTr_Xdm79HqLRaV0R0O2.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "帖文第1节称白玉京入场需仙尊且通关九天十地元灵天，再过天道。此图只显示入域后界面。",
+    "title": "隐玄之域·探索入口",
+    "units": "节点、次、探索度",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及顶部计数、隐玄关和底部开始探索",
+    "unresolved_regions": [
+      "边缘节点及行程日志未全录"
+    ],
+    "unverified_mechanics": [
+      "未核入场战力、次数购买成本和默认次数"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "隐玄关",
+        "nodes_shown": "4/100",
+        "exploration_display": "0/5",
+        "apk": {
+          "map_id": 1,
+          "node_id": 1,
+          "type": 1,
+          "jid": 1
+        }
+      },
+      {
+        "name": "魔神万凶",
+        "remaining_distance": 583,
+        "apk": {
+          "map_id": 1,
+          "node_id": 20,
+          "type": 6,
+          "jid": 5
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/caa7fe15defe0868fe87dafa.jpg",
+    "sha256": "79a4330b1fb15710bc7c84835c576c529e15660a9b52af0e751a8108a96dbf9d",
+    "guide_id": "691737728827523257",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmRU0O9W4ObGH5072550P-q-VYBu.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "击败虚灵后可神游探索。",
+    "title": "太虚之地·灵神之地",
+    "units": "百年内剩余挑战次数/上限",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及y720–2520挑战弹窗",
+    "unresolved_regions": [
+      "遮罩后地图未录"
+    ],
+    "unverified_mechanics": [
+      "未核神游消耗、掉率"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "灵神虚灵",
+        "remaining": 5,
+        "limit": 5,
+        "apk": {
+          "map_id": 1,
+          "node_id": 3,
+          "type": 4,
+          "jid": 1,
+          "table": "taixuzhidi",
+          "npc_id": 15381,
+          "npc_name": "灵神虚灵"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/2a8f0342f44a6454226a9ce2.jpg",
+    "sha256": "1f107337ab1122b3ca77acb595578ae48e2107d6d7ac8a08961ef144b6139802",
+    "guide_id": "691737728827523257",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fin0TT0CUoDVjy47RjB1bRNl6Gva.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "一星，任职神君每百年有供奉。中央按职位名记录。",
+    "title": "赤玄道殿·三神君",
+    "units": "玄黄之气/百年、次",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及上部说明与三列职位下方图标",
+    "unresolved_regions": [
+      "底部规则未全核"
+    ],
+    "unverified_mechanics": [
+      "未核对手实时属性及供奉实际结算"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "赤玄道殿",
+        "challenge_display": "4/5",
+        "apk": {
+          "map_id": 1,
+          "node_id": 5,
+          "type": 3,
+          "jid": 2
+        }
+      },
+      {
+        "name": "赤玄·解厄神君",
+        "icon_value": 82,
+        "apk": {
+          "officer_id": 20004,
+          "node_id": 5,
+          "npc_id": 15634
+        }
+      },
+      {
+        "name": "赤玄·赦罪神君",
+        "icon_value": 87,
+        "apk": {
+          "officer_id": 20005,
+          "node_id": 5,
+          "npc_id": 15635
+        }
+      },
+      {
+        "name": "赤玄·赐福神君",
+        "icon_value": 92,
+        "apk": {
+          "officer_id": 20006,
+          "node_id": 5,
+          "npc_id": 15636
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/ac755ef0bfbdacae5a464d2c.jpg",
+    "sha256": "e4e3b4daea32536b934092d947de89fd321e110818b1b5ec21933e189f867a46",
+    "guide_id": "691737728827523257",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrsvmMUKdqa8uTzoFV0DI7ChtW68.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "说明称每次击败后对手增强。",
+    "title": "上古神魔·魔神金蝉",
+    "units": "百年剩余次数/上限、袋",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及顶部红字、下方奖励路径与挑战键",
+    "unresolved_regions": [
+      "奖励袋内容未展开"
+    ],
+    "unverified_mechanics": [
+      "不能由五袋推出固定五日结算"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "魔神金蝉",
+        "remaining": 0,
+        "limit": 1,
+        "bags": 5,
+        "claimed_marks": 2,
+        "apk": {
+          "map_id": 1,
+          "node_id": 4,
+          "type": 6,
+          "jid": 1,
+          "table": "huangyushenmo",
+          "npc_id": 17521,
+          "npc_name": "魔神金蝉"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/72e8d0d5333f09d62ca8d05c.jpg",
+    "sha256": "be884c0666c76d1a7d73678225cab6bf5dcccc08c71698ae3eca1d140ae029b6",
+    "guide_id": "691737728827523257",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgOQLkW0G_bzZKBmqaCK7OPsmsnq.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "每胜一次获一次祖地探索机会，祖灵随之增强。",
+    "title": "云玄祖地·祖灵挑战",
+    "units": "次",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及顶部红字、计数与挑战键",
+    "unresolved_regions": [
+      "加号购买面板未展示"
+    ],
+    "unverified_mechanics": [
+      "百年挑战栏未写剩余，不推断0代表耗尽或未用"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "云玄祖灵",
+        "challenge_display": "0/6",
+        "remaining_exploration": 0,
+        "exploration_per_win": 1,
+        "apk": {
+          "map_id": 1,
+          "node_id": 6,
+          "type": 5,
+          "jid": 1,
+          "table": "huangyuzudi",
+          "npc_id": 17791,
+          "npc_name": "云玄祖灵"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/4116b643b720681afe7188ba.jpg",
+    "sha256": "5620f3fdfa2506db3962ccb768fc48b71e09b0bde8d0f5db3b648523468c1ed9",
+    "guide_id": "691737728827523257",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvihEhSJeUQmb4hbq49EGBulPCb_.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "道主可任免八天君。图标数值仅作显示值。",
+    "title": "青阳道庭·道主与八天君",
+    "units": "星、图标旁数值",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及顶部说明、争夺按钮及下方八职位",
+    "unresolved_regions": [
+      "底部征服进度和日志未录"
+    ],
+    "unverified_mechanics": [
+      "未核道主争夺消耗、任免与分配公式"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "青阳道主",
+        "stars": 1,
+        "apk": {
+          "map_id": 1,
+          "node_id": 8,
+          "type": 2,
+          "jid": 1
+        }
+      },
+      {
+        "name": "青阳·玄灵天君",
+        "icon_value": 95,
+        "apk": {
+          "officer_id": 10001,
+          "node_id": 8,
+          "npc_id": 16711
+        }
+      },
+      {
+        "name": "青阳·普化天君",
+        "icon_value": 100,
+        "apk": {
+          "officer_id": 10002,
+          "node_id": 8,
+          "npc_id": 16712
+        }
+      },
+      {
+        "name": "青阳·承法天君",
+        "icon_value": 105,
+        "apk": {
+          "officer_id": 10003,
+          "node_id": 8,
+          "npc_id": 16713
+        }
+      },
+      {
+        "name": "青阳·东华天君",
+        "icon_value": 110,
+        "apk": {
+          "officer_id": 10004,
+          "node_id": 8,
+          "npc_id": 16714
+        }
+      },
+      {
+        "name": "青阳·长生天君",
+        "icon_value": 115,
+        "apk": {
+          "officer_id": 10005,
+          "node_id": 8,
+          "npc_id": 16715
+        }
+      },
+      {
+        "name": "青阳·太乙天君",
+        "icon_value": 120,
+        "apk": {
+          "officer_id": 10006,
+          "node_id": 8,
+          "npc_id": 16716
+        }
+      },
+      {
+        "name": "青阳·勾陈天君",
+        "icon_value": 125,
+        "apk": {
+          "officer_id": 10007,
+          "node_id": 8,
+          "npc_id": 16717
+        }
+      },
+      {
+        "name": "青阳·紫微天君",
+        "icon_value": 130,
+        "apk": {
+          "officer_id": 10008,
+          "node_id": 8,
+          "npc_id": 16718
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/afbff7ce018928e43b670839.jpg",
+    "sha256": "dd3d7f98cbd61c7c61f0c0611482dd78a045196acf6610dc0578d7b7baa4a671",
+    "guide_id": "691737728827523257",
+    "ordinal": 11,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjtiE3gc7jronShXgzYT27bEfLbE.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "一品道花，仅取选中项材料分母。",
+    "title": "瑶池·灵乾五行之源提升",
+    "units": "一级属性点、源晶个数",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及y645–2530五个属性、选中标记与提升栏",
+    "unresolved_regions": [
+      "未录背景列表与持有量"
+    ],
+    "unverified_mechanics": [
+      "未核三色图标物品ID、升级后数值和后续等级消耗"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "灵乾",
+        "grade": 1,
+        "level": 1,
+        "attributes": {
+          "防御": 500,
+          "生命": 2500,
+          "火抗": 125,
+          "土抗": 125,
+          "雷抗": 125
+        },
+        "apk": {
+          "flower_id": 1071,
+          "text_codes": "2;5;10;11;12;"
+        },
+        "selected_source": "五行之源",
+        "defense_display": 500,
+        "required_by_icon": {
+          "红": 100,
+          "绿": 50,
+          "紫": 50
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/07f5aa4100475d2708a2ca46.jpg",
+    "sha256": "7446b74345d51874b1ee369371d1c661311518bf031730815b75251e071629af",
+    "guide_id": "691737728827523257",
+    "ordinal": 12,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fs8UnRca8M-4nuRmly9iebDxcPfD.jpg",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "author": "姑射神人",
+    "post_edited_unix": 1782114056,
+    "version": null,
+    "scope": "按上排左至右再下排左至右记录。灵乾与图11同花，勿累计。",
+    "title": "瑶池·一品道花属性",
+    "units": "属性点，五项均1级",
+    "confidence": "公开原图局部目视，帖名标3.0，截图版本未明。apk字段仅对照Android 1.1.6静态配置，未验证当前服。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "image_review": "核对页眉及y600–2150两排五卡",
+    "unresolved_regions": [
+      "背景与排序控件未展开"
+    ],
+    "unverified_mechanics": [
+      "旧包只比对名称、品级与编码，未反推编码公式"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "灵乾",
+        "grade": 1,
+        "level": 1,
+        "attributes": {
+          "防御": 500,
+          "生命": 2500,
+          "火抗": 125,
+          "土抗": 125,
+          "雷抗": 125
+        },
+        "apk": {
+          "flower_id": 1071,
+          "text_codes": "2;5;10;11;12;"
+        }
+      },
+      {
+        "name": "灵玉",
+        "grade": 1,
+        "level": 1,
+        "attributes": {
+          "木抗": 125,
+          "防御": 500,
+          "生命": 2500,
+          "火抗": 125,
+          "金抗": 125
+        },
+        "apk": {
+          "flower_id": 1072,
+          "text_codes": "2;5;7;8;10;"
+        }
+      },
+      {
+        "name": "灵皇",
+        "grade": 1,
+        "level": 1,
+        "attributes": {
+          "雷抗": 125,
+          "水抗": 125,
+          "防御": 500,
+          "生命": 2500,
+          "土抗": 125
+        },
+        "apk": {
+          "flower_id": 1073,
+          "text_codes": "2;5;9;11;12;"
+        }
+      },
+      {
+        "name": "灵霄",
+        "grade": 1,
+        "level": 1,
+        "attributes": {
+          "火抗": 125,
+          "金抗": 125,
+          "雷抗": 125,
+          "防御": 500,
+          "生命": 2500
+        },
+        "apk": {
+          "flower_id": 1074,
+          "text_codes": "2;5;7;10;12;"
+        }
+      },
+      {
+        "name": "灵泉",
+        "grade": 1,
+        "level": 1,
+        "attributes": {
+          "生命": 2500,
+          "土抗": 125,
+          "木抗": 125,
+          "水抗": 125,
+          "防御": 500
+        },
+        "apk": {
+          "flower_id": 1075,
+          "text_codes": "2;5;8;9;11;"
+        }
+      }
+    ]
+  }
+]

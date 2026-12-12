@@ -1,0 +1,8560 @@
+[
+  {
+    "file": "assets/025cf0eeeb6ecf45d17cc48f.png",
+    "sha256": "43a9efa1cb0cabcb08c59549e43a67c8e70b81fb1f146ef1c8ab67e080458de7",
+    "guide_id": "406784100133766389",
+    "ordinal": 1,
+    "title": "三界与神界·重要Boss属性",
+    "review": "完整结构化",
+    "units": "攻击、血量、法伤折为点，功德为点",
+    "scope": "图中为攻略参考，防御超过敌攻也需考虑50回合内清空血量、法宝与法术触发。不得用作保证通关或掉落结论。图1遗址通关目标与图11秘境坐标分列。出窍单轮灵石按apk_tablemap步数乘步费。功德按apk_tablethreeworldgongcaodian同奖励统计候选，无法据此锁定任务。",
+    "image_review": "左中右三组分别按通关类型计行，合并属性向下展开，合并目标的多项意义用斜线并列。 龙宫查中栏2、27、40及右栏5，原图与旧包第1/3/4/6海名交叉核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkX-5CXJDlyBUgRmv-EMhMFHO7dO.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "panel": "左",
+        "row": 1,
+        "target": "2品灵地核心",
+        "attack": 88000,
+        "hp": 1970000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 2
+      },
+      {
+        "panel": "左",
+        "row": 2,
+        "target": "仙界之门",
+        "attack": 95000,
+        "hp": 3000000,
+        "spell_damage": null,
+        "purpose": "自己上天"
+      },
+      {
+        "panel": "左",
+        "row": 3,
+        "target": "妙成天北域",
+        "attack": 98000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "1星仙宗遗址"
+      },
+      {
+        "panel": "左",
+        "row": 4,
+        "target": "接引使任务",
+        "attack": 99000,
+        "hp": 3000000,
+        "spell_damage": null,
+        "purpose": "接引他人"
+      },
+      {
+        "panel": "左",
+        "row": 5,
+        "target": "梵度天npc界主",
+        "attack": 101300,
+        "hp": 3000000,
+        "spell_damage": null,
+        "purpose": "1星天界主"
+      },
+      {
+        "panel": "左",
+        "row": 6,
+        "target": "3品灵地核心",
+        "attack": 117000,
+        "hp": 2687500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 3
+      },
+      {
+        "panel": "左",
+        "row": 7,
+        "target": "梵度天6功德",
+        "attack": 120000,
+        "hp": 4800000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 6,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 8
+      },
+      {
+        "panel": "左",
+        "row": 8,
+        "target": "荣华天东域",
+        "attack": 152000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "2星天出窍",
+        "stars": 2,
+        "apk_map_id": 1073,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "左",
+        "row": 9,
+        "target": "荣华天北域",
+        "attack": 160000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "2星仙宗遗址"
+      },
+      {
+        "panel": "左",
+        "row": 10,
+        "target": "妖界之门",
+        "attack": 160000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "进入妖界"
+      },
+      {
+        "panel": "左",
+        "row": 11,
+        "target": "4品灵地核心",
+        "attack": 168000,
+        "hp": 3937500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 4
+      },
+      {
+        "panel": "左",
+        "row": 12,
+        "target": "灵缈园1层",
+        "attack": 180000,
+        "hp": 7200000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "左",
+        "row": 13,
+        "target": "5品灵地核心",
+        "attack": 188000,
+        "hp": 4437500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 5
+      },
+      {
+        "panel": "左",
+        "row": 14,
+        "target": "冥界之门",
+        "attack": 190000,
+        "hp": 6000000,
+        "spell_damage": null,
+        "purpose": "进入冥界"
+      },
+      {
+        "panel": "左",
+        "row": 15,
+        "target": "荣华天7功德",
+        "attack": 208000,
+        "hp": 8300000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 7,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 6
+      },
+      {
+        "panel": "左",
+        "row": 16,
+        "target": "枉死地狱东域",
+        "attack": 217000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "3星天出窍",
+        "stars": 3,
+        "apk_map_id": 1173,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "左",
+        "row": 17,
+        "target": "始皇天北域",
+        "attack": 235000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "3星仙宗遗址"
+      },
+      {
+        "panel": "左",
+        "row": 18,
+        "target": "6品灵地核心",
+        "attack": 237000,
+        "hp": 5687500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 6
+      },
+      {
+        "panel": "左",
+        "row": 19,
+        "target": "灵缈园2层",
+        "attack": 250000,
+        "hp": 10000000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "左",
+        "row": 20,
+        "target": "荣华天npc界主",
+        "attack": 268000,
+        "hp": 7320000,
+        "spell_damage": null,
+        "purpose": "2星天界主"
+      },
+      {
+        "panel": "左",
+        "row": 21,
+        "target": "枉死地狱8功德",
+        "attack": 274000,
+        "hp": 10960000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 8,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 8
+      },
+      {
+        "panel": "左",
+        "row": 22,
+        "target": "7品灵地核心",
+        "attack": 277000,
+        "hp": 6687500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 7
+      },
+      {
+        "panel": "左",
+        "row": 23,
+        "target": "魔界之门",
+        "attack": 290000,
+        "hp": 9000000,
+        "spell_damage": null,
+        "purpose": "进入魔界"
+      },
+      {
+        "panel": "左",
+        "row": 24,
+        "target": "黑绳地狱东域",
+        "attack": 300000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "4星天出窍",
+        "stars": 4,
+        "apk_map_id": 1189,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "左",
+        "row": 25,
+        "target": "极乐界之门",
+        "attack": 300000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "进入极乐界"
+      },
+      {
+        "panel": "左",
+        "row": 26,
+        "target": "灵缈园3层",
+        "attack": 320000,
+        "hp": 12800000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "左",
+        "row": 27,
+        "target": "剧毒魔界北域",
+        "attack": 323000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "天引罗盘"
+      },
+      {
+        "panel": "左",
+        "row": 28,
+        "target": "8品灵地核心",
+        "attack": 327000,
+        "hp": 7937500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 8
+      },
+      {
+        "panel": "左",
+        "row": 29,
+        "target": "七曜天北域",
+        "attack": 334000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "4星仙宗遗址"
+      },
+      {
+        "panel": "左",
+        "row": 30,
+        "target": "9品灵地核心",
+        "attack": 357000,
+        "hp": 8687500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 9
+      },
+      {
+        "panel": "左",
+        "row": 31,
+        "target": "黑绳地狱9功德",
+        "attack": 362000,
+        "hp": 14260000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 9,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 6
+      },
+      {
+        "panel": "左",
+        "row": 32,
+        "target": "血池地狱东域",
+        "attack": 371000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "5星天出窍",
+        "stars": 5,
+        "apk_map_id": 1201,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "左",
+        "row": 33,
+        "target": "10品灵地核心",
+        "attack": 387000,
+        "hp": 9437500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 10
+      },
+      {
+        "panel": "左",
+        "row": 34,
+        "target": "灵缈园4层",
+        "attack": 390000,
+        "hp": 15600000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "左",
+        "row": 35,
+        "target": "枉死地狱npc界主",
+        "attack": 392000,
+        "hp": 10560000,
+        "spell_damage": null,
+        "purpose": "3星天界主"
+      },
+      {
+        "panel": "左",
+        "row": 36,
+        "target": "沐天妖王",
+        "attack": 400000,
+        "hp": 13600000,
+        "spell_damage": null,
+        "purpose": "1星妖国奖励"
+      },
+      {
+        "panel": "左",
+        "row": 37,
+        "target": "太皇天北域",
+        "attack": 403000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "5星仙宗遗址/醉仙葫"
+      },
+      {
+        "panel": "左",
+        "row": 38,
+        "target": "仙宗npc掌门",
+        "attack": 410000,
+        "hp": null,
+        "spell_damage": 120000,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "左",
+        "row": 39,
+        "target": "11品灵地核心",
+        "attack": 417000,
+        "hp": 10187500,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 11
+      },
+      {
+        "panel": "左",
+        "row": 40,
+        "target": "血莲地狱10功德",
+        "attack": 428000,
+        "hp": 17120000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 10,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 9
+      },
+      {
+        "panel": "左",
+        "row": 41,
+        "target": "灵缈园5层",
+        "attack": 460000,
+        "hp": 18400000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "左",
+        "row": 42,
+        "target": "阴灵地狱东域",
+        "attack": 475000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "6星天出窍",
+        "stars": 6,
+        "apk_map_id": 1209,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "左",
+        "row": 43,
+        "target": "12品灵地核心",
+        "attack": 477000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 12
+      },
+      {
+        "panel": "左",
+        "row": 44,
+        "target": "欲界北域",
+        "attack": 497000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "魔神坛/天命坛"
+      },
+      {
+        "panel": "中",
+        "row": 1,
+        "target": "流波妖王",
+        "attack": 501000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "2星妖国奖励"
+      },
+      {
+        "panel": "中",
+        "row": 2,
+        "target": "漄海龙宫强者",
+        "attack": 501000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "1星龙族奖励"
+      },
+      {
+        "panel": "中",
+        "row": 3,
+        "target": "13品灵地核心",
+        "attack": 507000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 13
+      },
+      {
+        "panel": "中",
+        "row": 4,
+        "target": "朱雀天北域",
+        "attack": 509000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "6星仙宗遗址"
+      },
+      {
+        "panel": "中",
+        "row": 5,
+        "target": "阴灵地狱11功德",
+        "attack": 527000,
+        "hp": 21000000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 11,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 9
+      },
+      {
+        "panel": "中",
+        "row": 6,
+        "target": "灵缈园6层",
+        "attack": 530000,
+        "hp": 21000000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "中",
+        "row": 7,
+        "target": "黑绳地狱npc界主",
+        "attack": 558000,
+        "hp": 17360000,
+        "spell_damage": null,
+        "purpose": "4星天界主"
+      },
+      {
+        "panel": "中",
+        "row": 8,
+        "target": "14品灵地核心",
+        "attack": 567000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 14
+      },
+      {
+        "panel": "中",
+        "row": 9,
+        "target": "永夜地狱东域",
+        "attack": 585000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "7星天出窍",
+        "stars": 7,
+        "apk_map_id": 1221,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "中",
+        "row": 10,
+        "target": "15品灵地核心",
+        "attack": 597000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 15
+      },
+      {
+        "panel": "中",
+        "row": 11,
+        "target": "灵缈园7层",
+        "attack": 600000,
+        "hp": 24000000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "中",
+        "row": 12,
+        "target": "大焚天北域",
+        "attack": 619000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "7星仙宗遗址"
+      },
+      {
+        "panel": "中",
+        "row": 13,
+        "target": "永夜地狱12功德",
+        "attack": 626000,
+        "hp": 25040000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 12,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 8
+      },
+      {
+        "panel": "中",
+        "row": 14,
+        "target": "16品灵地核心",
+        "attack": 627000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 16
+      },
+      {
+        "panel": "中",
+        "row": 15,
+        "target": "北山妖王",
+        "attack": 653000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "3星妖国奖励"
+      },
+      {
+        "panel": "中",
+        "row": 16,
+        "target": "汜海龙宫强者",
+        "attack": 653000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "2星龙族奖励"
+      },
+      {
+        "panel": "中",
+        "row": 17,
+        "target": "灵缈园8层",
+        "attack": 670000,
+        "hp": 26800000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "中",
+        "row": 18,
+        "target": "血莲地狱npc界主",
+        "attack": 681000,
+        "hp": 21140000,
+        "spell_damage": null,
+        "purpose": "5星天界主"
+      },
+      {
+        "panel": "中",
+        "row": 19,
+        "target": "西极天东域",
+        "attack": 685000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "8星天出窍",
+        "stars": 8,
+        "apk_map_id": 1153,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "中",
+        "row": 20,
+        "target": "17品灵地核心",
+        "attack": 687000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 17
+      },
+      {
+        "panel": "中",
+        "row": 21,
+        "target": "仙道塔200层",
+        "attack": 691000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "通天秘诀"
+      },
+      {
+        "panel": "中",
+        "row": 22,
+        "target": "西极天北域",
+        "attack": 694000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "8星仙宗遗址"
+      },
+      {
+        "panel": "中",
+        "row": 23,
+        "target": "西极天13功德",
+        "attack": 714000,
+        "hp": 28500000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 13,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 10
+      },
+      {
+        "panel": "中",
+        "row": 24,
+        "target": "18品灵地核心",
+        "attack": 717000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "grade": 18
+      },
+      {
+        "panel": "中",
+        "row": 25,
+        "target": "灵缈园9层",
+        "attack": 740000,
+        "hp": 29600000,
+        "spell_damage": null,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "中",
+        "row": 26,
+        "target": "羲和妖王",
+        "attack": 805000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "4星妖国奖励"
+      },
+      {
+        "panel": "中",
+        "row": 27,
+        "target": "洵海龙宫强者",
+        "attack": 805000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "3星龙族奖励"
+      },
+      {
+        "panel": "中",
+        "row": 28,
+        "target": "玄冥关鬼王",
+        "attack": 809000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第1个鬼门关"
+      },
+      {
+        "panel": "中",
+        "row": 29,
+        "target": "无间炼狱东域",
+        "attack": 814000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "9星天出窍",
+        "stars": 9,
+        "apk_map_id": 1245,
+        "apk_steps": 100,
+        "apk_step_cost": 5,
+        "derived_round_cost": 500
+      },
+      {
+        "panel": "中",
+        "row": 30,
+        "target": "无间炼狱14功德",
+        "attack": 824000,
+        "hp": 32900000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 14,
+        "apk_candidate_title": "抵御域外天魔",
+        "apk_same_merit_count": 3
+      },
+      {
+        "panel": "中",
+        "row": 31,
+        "target": "普明关鬼王",
+        "attack": 829000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第2个鬼门关"
+      },
+      {
+        "panel": "中",
+        "row": 32,
+        "target": "纣绝关鬼王",
+        "attack": 849000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第3个鬼门关"
+      },
+      {
+        "panel": "中",
+        "row": 33,
+        "target": "玉皇天北域",
+        "attack": 850000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "9星仙宗遗址/三界毕业"
+      },
+      {
+        "panel": "中",
+        "row": 34,
+        "target": "无间炼狱15功德",
+        "attack": 857000,
+        "hp": 34280000,
+        "spell_damage": null,
+        "purpose": "收益↑",
+        "merit": 15,
+        "apk_candidate_title": "抵御域外天魔王",
+        "apk_same_merit_count": 3
+      },
+      {
+        "panel": "中",
+        "row": 35,
+        "target": "阴灵地狱npc界主",
+        "attack": 867000,
+        "hp": 26810000,
+        "spell_damage": null,
+        "purpose": "6星天界主"
+      },
+      {
+        "panel": "中",
+        "row": 36,
+        "target": "太和关鬼王",
+        "attack": 884000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第4个鬼门关"
+      },
+      {
+        "panel": "中",
+        "row": 37,
+        "target": "九天十地之门",
+        "attack": 900000,
+        "hp": 20000000,
+        "spell_damage": null,
+        "purpose": "神界"
+      },
+      {
+        "panel": "中",
+        "row": 38,
+        "target": "纠伦关鬼王",
+        "attack": 940000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第5个鬼门关"
+      },
+      {
+        "panel": "中",
+        "row": 39,
+        "target": "浮玉妖王",
+        "attack": 946000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "5星妖国奖励"
+      },
+      {
+        "panel": "中",
+        "row": 40,
+        "target": "汋海龙宫强者",
+        "attack": 946000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "4星龙族奖励"
+      },
+      {
+        "panel": "中",
+        "row": 41,
+        "target": "明晨关鬼王",
+        "attack": 1021000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第6个鬼门关"
+      },
+      {
+        "panel": "中",
+        "row": 42,
+        "target": "永夜地狱界主",
+        "attack": 1053000,
+        "hp": 37120000,
+        "spell_damage": null,
+        "purpose": "7星天界主"
+      },
+      {
+        "panel": "中",
+        "row": 43,
+        "target": "南禺妖王",
+        "attack": 1092000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "6星妖国奖励"
+      },
+      {
+        "panel": "中",
+        "row": 44,
+        "target": "涣海龙宫强者",
+        "attack": 1092000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "5星龙族奖励"
+      },
+      {
+        "panel": "右",
+        "row": 1,
+        "target": "流火界七杀",
+        "attack": 1092000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "2星神界出窍",
+        "stars": 2
+      },
+      {
+        "panel": "右",
+        "row": 2,
+        "target": "神华关鬼王",
+        "attack": 1110000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第7个鬼门关"
+      },
+      {
+        "panel": "右",
+        "row": 3,
+        "target": "西极天界主",
+        "attack": 1219000,
+        "hp": 42880000,
+        "spell_damage": null,
+        "purpose": "8星天界主"
+      },
+      {
+        "panel": "右",
+        "row": 4,
+        "target": "乐游妖王",
+        "attack": 1239000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "7星妖国奖励"
+      },
+      {
+        "panel": "右",
+        "row": 5,
+        "target": "漓海龙宫强者",
+        "attack": 1239000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "6星龙族奖励"
+      },
+      {
+        "panel": "右",
+        "row": 6,
+        "target": "丹云界大帝",
+        "attack": 1255000,
+        "hp": 46850000,
+        "spell_damage": null,
+        "purpose": "1星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 7,
+        "target": "碧真关鬼王",
+        "attack": 1280000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第8个鬼门关"
+      },
+      {
+        "panel": "右",
+        "row": 8,
+        "target": "飞星界七杀",
+        "attack": 1302000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "3星神界出窍",
+        "stars": 3
+      },
+      {
+        "panel": "右",
+        "row": 9,
+        "target": "离耳妖王",
+        "attack": 1381000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "8星妖国奖励"
+      },
+      {
+        "panel": "右",
+        "row": 10,
+        "target": "混海龙宫强者",
+        "attack": 1381000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "7星龙族奖励"
+      },
+      {
+        "panel": "右",
+        "row": 11,
+        "target": "无间炼狱界主",
+        "attack": 1425000,
+        "hp": 61250000,
+        "spell_damage": null,
+        "purpose": "9星天界主"
+      },
+      {
+        "panel": "右",
+        "row": 12,
+        "target": "魔神界界主",
+        "attack": 1446000,
+        "hp": 62850000,
+        "spell_damage": null,
+        "purpose": "9星天界主"
+      },
+      {
+        "panel": "右",
+        "row": 13,
+        "target": "玉皇天界主",
+        "attack": 1467000,
+        "hp": 64400000,
+        "spell_damage": null,
+        "purpose": "9星天界主"
+      },
+      {
+        "panel": "右",
+        "row": 14,
+        "target": "七非关鬼王",
+        "attack": 1470000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第9个鬼门关"
+      },
+      {
+        "panel": "右",
+        "row": 15,
+        "target": "流火界大帝",
+        "attack": 1555000,
+        "hp": 66850000,
+        "spell_damage": null,
+        "purpose": "2星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 16,
+        "target": "玉真界七杀",
+        "attack": 1512000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "4星神界出窍",
+        "stars": 4
+      },
+      {
+        "panel": "右",
+        "row": 17,
+        "target": "丹阳天帝君",
+        "attack": 1600000,
+        "hp": 80000000,
+        "spell_damage": null,
+        "purpose": "1星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 18,
+        "target": "肃英关鬼王",
+        "attack": 1680000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "第10个鬼门关"
+      },
+      {
+        "panel": "右",
+        "row": 19,
+        "target": "飞灵界七杀",
+        "attack": 1722000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "5星神界出窍",
+        "stars": 5
+      },
+      {
+        "panel": "右",
+        "row": 20,
+        "target": "神宗npc掌门",
+        "attack": null,
+        "hp": 3000000,
+        "spell_damage": 400000,
+        "purpose": "收益↑"
+      },
+      {
+        "panel": "右",
+        "row": 21,
+        "target": "飞星界大帝",
+        "attack": 1855000,
+        "hp": 86850000,
+        "spell_damage": null,
+        "purpose": "3星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 22,
+        "target": "焚炎天帝君",
+        "attack": 1900000,
+        "hp": 96900000,
+        "spell_damage": null,
+        "purpose": "2星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 23,
+        "target": "天幻界七杀",
+        "attack": 1932000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "6星神界出窍",
+        "stars": 6
+      },
+      {
+        "panel": "右",
+        "row": 24,
+        "target": "启道界出窍",
+        "attack": 2142000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "7星神界出窍",
+        "stars": 7
+      },
+      {
+        "panel": "右",
+        "row": 25,
+        "target": "玉真界大帝",
+        "attack": 2155000,
+        "hp": 107000000,
+        "spell_damage": null,
+        "purpose": "4星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 26,
+        "target": "晖明天帝君",
+        "attack": 2200000,
+        "hp": 96000000,
+        "spell_damage": null,
+        "purpose": "3星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 27,
+        "target": "玄魄界七杀",
+        "attack": 2352000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "8星神界出窍",
+        "stars": 8
+      },
+      {
+        "panel": "右",
+        "row": 28,
+        "target": "飞灵界大帝",
+        "attack": 2455000,
+        "hp": 127000000,
+        "spell_damage": null,
+        "purpose": "5星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 29,
+        "target": "皓元天帝君",
+        "attack": 2500000,
+        "hp": 112000000,
+        "spell_damage": null,
+        "purpose": "4星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 30,
+        "target": "虚神界七杀",
+        "attack": 2562000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "9星神界出窍",
+        "stars": 9
+      },
+      {
+        "panel": "右",
+        "row": 31,
+        "target": "天幻大帝",
+        "attack": 2755000,
+        "hp": 147000000,
+        "spell_damage": null,
+        "purpose": "6星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 32,
+        "target": "天极界天同",
+        "attack": 2770000,
+        "hp": null,
+        "spell_damage": null,
+        "purpose": "神界毕业"
+      },
+      {
+        "panel": "右",
+        "row": 33,
+        "target": "元灵天帝君",
+        "attack": 2800000,
+        "hp": 128000000,
+        "spell_damage": null,
+        "purpose": "5星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 34,
+        "target": "无尽荒域守门",
+        "attack": 3000000,
+        "hp": 165000000,
+        "spell_damage": null,
+        "purpose": "未削弱"
+      },
+      {
+        "panel": "右",
+        "row": 35,
+        "target": "启道界大帝",
+        "attack": 3055000,
+        "hp": 167000000,
+        "spell_damage": null,
+        "purpose": "7星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 36,
+        "target": "太玄天帝君",
+        "attack": 3100000,
+        "hp": 144000000,
+        "spell_damage": null,
+        "purpose": "6星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 37,
+        "target": "玄魄界大帝",
+        "attack": 3355000,
+        "hp": 187000000,
+        "spell_damage": null,
+        "purpose": "8星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 38,
+        "target": "洞元天帝君",
+        "attack": 3400000,
+        "hp": 160000000,
+        "spell_damage": null,
+        "purpose": "7星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 39,
+        "target": "虚神界大帝",
+        "attack": 3655000,
+        "hp": 207000000,
+        "spell_damage": null,
+        "purpose": "9星大帝"
+      },
+      {
+        "panel": "右",
+        "row": 40,
+        "target": "合景天帝君",
+        "attack": 3700000,
+        "hp": 176000000,
+        "spell_damage": null,
+        "purpose": "8星帝君"
+      },
+      {
+        "panel": "右",
+        "row": 41,
+        "target": "中极天帝君",
+        "attack": 4000000,
+        "hp": 192000000,
+        "spell_damage": null,
+        "purpose": "9星帝君"
+      }
+    ],
+    "round_limit": 50,
+    "header_note": {
+      "world": "梵度天",
+      "field_grade": 1,
+      "merit_task": 4,
+      "condition": "上天且攻击达图示参考值",
+      "reference_attack": 37000
+    },
+    "canonical_review": {
+      "source_image": 5,
+      "evidence": "高清同表，顶部共同参考与三栏129项的攻击、法伤、生命逐行对齐。龙宫难辨字以高清格与对应旧包地名复核。"
+    }
+  },
+  {
+    "file": "assets/79ff3422fbc4e0e5e773be76.png",
+    "sha256": "aac0c36b0b5d174426987a304e2be82d0f6aded17e343283718d5cbc1a277633",
+    "guide_id": "406784100133766389",
+    "ordinal": 2,
+    "title": "五系灵地品级与位置",
+    "review": "完整结构化",
+    "units": "品级为整数，坐标按域内干支",
+    "scope": "逐行对照 apk_tablethreeworldtourspirtfield 各系 _Level、_Place 与 apk_tablemap。位置号减一后个位取甲至癸，十位以上取子至亥。仅覆盖梵度天至大罗天。",
+    "image_review": "两行表头以下69行，依次金木水火土，每组品级、位置两列，橙底为各天末行。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvZUkNPZwC7Plyaw86vMiX377Wx1.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "row": 1,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 1,
+        "location": "梵度天南域己午域",
+        "highlight": false,
+        "apk_id": 1,
+        "apk_place": "1043,66;"
+      },
+      {
+        "row": 1,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 1,
+        "location": "梵度天北域乙午域",
+        "highlight": false,
+        "apk_id": 1,
+        "apk_place": "1044,62;"
+      },
+      {
+        "row": 1,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 1,
+        "location": "梵度天西域丁寅域",
+        "highlight": false,
+        "apk_id": 1,
+        "apk_place": "1042,24;"
+      },
+      {
+        "row": 1,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 1,
+        "location": "梵度天北域戊亥域",
+        "highlight": false,
+        "apk_id": 1,
+        "apk_place": "1044,115;"
+      },
+      {
+        "row": 1,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 1,
+        "location": "梵度天西域己辰域",
+        "highlight": false,
+        "apk_id": 1,
+        "apk_place": "1042,46;"
+      },
+      {
+        "row": 2,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "梵度天南域庚辰域",
+        "highlight": false,
+        "apk_id": 2,
+        "apk_place": "1043,47;"
+      },
+      {
+        "row": 2,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "梵度天东域乙申域",
+        "highlight": false,
+        "apk_id": 2,
+        "apk_place": "1041,82;"
+      },
+      {
+        "row": 2,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "梵度天西域壬辰域",
+        "highlight": false,
+        "apk_id": 2,
+        "apk_place": "1042,49;"
+      },
+      {
+        "row": 2,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "梵度天东域乙戌域",
+        "highlight": false,
+        "apk_id": 2,
+        "apk_place": "1041,102;"
+      },
+      {
+        "row": 2,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "梵度天南域甲戌域",
+        "highlight": false,
+        "apk_id": 2,
+        "apk_place": "1043,101;"
+      },
+      {
+        "row": 3,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "梵度天北域甲戌域",
+        "highlight": false,
+        "apk_id": 3,
+        "apk_place": "1044,101;"
+      },
+      {
+        "row": 3,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "梵度天东域甲子域",
+        "highlight": false,
+        "apk_id": 3,
+        "apk_place": "1041,1;"
+      },
+      {
+        "row": 3,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "梵度天西域壬酉域",
+        "highlight": false,
+        "apk_id": 3,
+        "apk_place": "1042,99;"
+      },
+      {
+        "row": 3,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "梵度天南域丙亥域",
+        "highlight": false,
+        "apk_id": 3,
+        "apk_place": "1043,113;"
+      },
+      {
+        "row": 3,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "梵度天西域庚午域",
+        "highlight": false,
+        "apk_id": 3,
+        "apk_place": "1042,67;"
+      },
+      {
+        "row": 4,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "梵度天西域甲寅域",
+        "highlight": true,
+        "apk_id": 4,
+        "apk_place": "1042,21;"
+      },
+      {
+        "row": 4,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "梵度天南域庚申域",
+        "highlight": true,
+        "apk_id": 4,
+        "apk_place": "1043,87;"
+      },
+      {
+        "row": 4,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "梵度天南域丁卯域",
+        "highlight": true,
+        "apk_id": 4,
+        "apk_place": "1043,34;"
+      },
+      {
+        "row": 4,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "梵度天东域戊辰域",
+        "highlight": true,
+        "apk_id": 4,
+        "apk_place": "1041,45;"
+      },
+      {
+        "row": 4,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "梵度天东域癸巳域",
+        "highlight": true,
+        "apk_id": 4,
+        "apk_place": "1041,60;"
+      },
+      {
+        "row": 5,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "玉隆天东域戊丑域",
+        "highlight": false,
+        "apk_id": 5,
+        "apk_place": "1045,15;"
+      },
+      {
+        "row": 5,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "玉隆天北域庚丑域",
+        "highlight": false,
+        "apk_id": 5,
+        "apk_place": "1048,17;"
+      },
+      {
+        "row": 5,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "玉隆天西域癸卯域",
+        "highlight": false,
+        "apk_id": 5,
+        "apk_place": "1046,40;"
+      },
+      {
+        "row": 5,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "玉隆天东域丙亥域",
+        "highlight": false,
+        "apk_id": 5,
+        "apk_place": "1045,113;"
+      },
+      {
+        "row": 5,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "玉隆天西域甲戌域",
+        "highlight": false,
+        "apk_id": 5,
+        "apk_place": "1046,101;"
+      },
+      {
+        "row": 6,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "玉隆天东域丁午域",
+        "highlight": false,
+        "apk_id": 6,
+        "apk_place": "1045,64;"
+      },
+      {
+        "row": 6,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "玉隆天南域丙寅域",
+        "highlight": false,
+        "apk_id": 6,
+        "apk_place": "1047,23;"
+      },
+      {
+        "row": 6,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "玉隆天北域庚巳域",
+        "highlight": false,
+        "apk_id": 6,
+        "apk_place": "1048,57;"
+      },
+      {
+        "row": 6,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "玉隆天北域甲申域",
+        "highlight": false,
+        "apk_id": 6,
+        "apk_place": "1048,81;"
+      },
+      {
+        "row": 6,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "玉隆天西域乙丑域",
+        "highlight": false,
+        "apk_id": 6,
+        "apk_place": "1046,12;"
+      },
+      {
+        "row": 7,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "玉隆天西域乙巳域",
+        "highlight": false,
+        "apk_id": 7,
+        "apk_place": "1046,52;"
+      },
+      {
+        "row": 7,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "玉隆天东域丙戌域",
+        "highlight": false,
+        "apk_id": 7,
+        "apk_place": "1045,103;"
+      },
+      {
+        "row": 7,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "玉隆天东域丁亥域",
+        "highlight": false,
+        "apk_id": 7,
+        "apk_place": "1045,114;"
+      },
+      {
+        "row": 7,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "玉隆天南域甲子域",
+        "highlight": false,
+        "apk_id": 7,
+        "apk_place": "1047,1;"
+      },
+      {
+        "row": 7,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "玉隆天南域己亥域",
+        "highlight": false,
+        "apk_id": 7,
+        "apk_place": "1047,116;"
+      },
+      {
+        "row": 8,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "玉隆天北域丁戌域",
+        "highlight": false,
+        "apk_id": 8,
+        "apk_place": "1048,104;"
+      },
+      {
+        "row": 8,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "玉隆天西域癸丑域",
+        "highlight": false,
+        "apk_id": 8,
+        "apk_place": "1046,20;"
+      },
+      {
+        "row": 8,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "玉隆天东域乙卯域",
+        "highlight": false,
+        "apk_id": 8,
+        "apk_place": "1045,32;"
+      },
+      {
+        "row": 8,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "玉隆天东域壬子域",
+        "highlight": false,
+        "apk_id": 8,
+        "apk_place": "1045,9;"
+      },
+      {
+        "row": 8,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "玉隆天南域癸亥域",
+        "highlight": false,
+        "apk_id": 8,
+        "apk_place": "1047,120;"
+      },
+      {
+        "row": 9,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "玉隆天东域甲未域",
+        "highlight": true,
+        "apk_id": 9,
+        "apk_place": "1045,71;"
+      },
+      {
+        "row": 9,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "玉隆天东域癸未域",
+        "highlight": true,
+        "apk_id": 9,
+        "apk_place": "1045,80;"
+      },
+      {
+        "row": 9,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "玉隆天东域丙未域",
+        "highlight": true,
+        "apk_id": 9,
+        "apk_place": "1045,73;"
+      },
+      {
+        "row": 9,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "玉隆天西域辛丑域",
+        "highlight": true,
+        "apk_id": 9,
+        "apk_place": "1046,18;"
+      },
+      {
+        "row": 9,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "玉隆天东域癸午域",
+        "highlight": true,
+        "apk_id": 9,
+        "apk_place": "1045,70;"
+      },
+      {
+        "row": 10,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "妙成天北域丁戌域",
+        "highlight": false,
+        "apk_id": 10,
+        "apk_place": "1052,104;"
+      },
+      {
+        "row": 10,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "妙成天北域己寅域",
+        "highlight": false,
+        "apk_id": 10,
+        "apk_place": "1052,26;"
+      },
+      {
+        "row": 10,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "妙成天西域戊子域",
+        "highlight": false,
+        "apk_id": 10,
+        "apk_place": "1050,5;"
+      },
+      {
+        "row": 10,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "妙成天南域己卯域",
+        "highlight": false,
+        "apk_id": 10,
+        "apk_place": "1051,36;"
+      },
+      {
+        "row": 10,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "妙成天东域甲辰域",
+        "highlight": false,
+        "apk_id": 10,
+        "apk_place": "1049,41;"
+      },
+      {
+        "row": 11,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "妙成天北域辛戌域",
+        "highlight": false,
+        "apk_id": 11,
+        "apk_place": "1052,108;"
+      },
+      {
+        "row": 11,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "妙成天西域甲午域",
+        "highlight": false,
+        "apk_id": 11,
+        "apk_place": "1050,61;"
+      },
+      {
+        "row": 11,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "妙成天西域丙丑域",
+        "highlight": false,
+        "apk_id": 11,
+        "apk_place": "1050,13;"
+      },
+      {
+        "row": 11,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "妙成天南域壬亥域",
+        "highlight": false,
+        "apk_id": 11,
+        "apk_place": "1051,119;"
+      },
+      {
+        "row": 11,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "妙成天北域丁未域",
+        "highlight": false,
+        "apk_id": 11,
+        "apk_place": "1052,74;"
+      },
+      {
+        "row": 12,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "妙成天北域庚巳域",
+        "highlight": false,
+        "apk_id": 12,
+        "apk_place": "1052,57;"
+      },
+      {
+        "row": 12,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "妙成天北域甲卯域",
+        "highlight": false,
+        "apk_id": 12,
+        "apk_place": "1052,31;"
+      },
+      {
+        "row": 12,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "妙成天南域丙亥域",
+        "highlight": false,
+        "apk_id": 12,
+        "apk_place": "1051,113;"
+      },
+      {
+        "row": 12,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "妙成天北域癸子域",
+        "highlight": false,
+        "apk_id": 12,
+        "apk_place": "1052,10;"
+      },
+      {
+        "row": 12,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "妙成天南域丙卯域",
+        "highlight": false,
+        "apk_id": 12,
+        "apk_place": "1051,33;"
+      },
+      {
+        "row": 13,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "妙成天西域己午域",
+        "highlight": false,
+        "apk_id": 13,
+        "apk_place": "1050,66;"
+      },
+      {
+        "row": 13,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "妙成天东域辛子域",
+        "highlight": false,
+        "apk_id": 13,
+        "apk_place": "1049,8;"
+      },
+      {
+        "row": 13,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "妙成天东域己申域",
+        "highlight": false,
+        "apk_id": 13,
+        "apk_place": "1049,86;"
+      },
+      {
+        "row": 13,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "妙成天西域辛亥域",
+        "highlight": false,
+        "apk_id": 13,
+        "apk_place": "1050,118;"
+      },
+      {
+        "row": 13,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "妙成天西域戊寅域",
+        "highlight": false,
+        "apk_id": 13,
+        "apk_place": "1050,25;"
+      },
+      {
+        "row": 14,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "妙成天西域壬寅域",
+        "highlight": true,
+        "apk_id": 14,
+        "apk_place": "1050,29;"
+      },
+      {
+        "row": 14,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "妙成天南域庚巳域",
+        "highlight": true,
+        "apk_id": 14,
+        "apk_place": "1051,57;"
+      },
+      {
+        "row": 14,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "妙成天西域辛卯域",
+        "highlight": true,
+        "apk_id": 14,
+        "apk_place": "1050,38;"
+      },
+      {
+        "row": 14,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "妙成天北域己卯域",
+        "highlight": true,
+        "apk_id": 14,
+        "apk_place": "1052,36;"
+      },
+      {
+        "row": 14,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "妙成天西域乙申域",
+        "highlight": true,
+        "apk_id": 14,
+        "apk_place": "1050,82;"
+      },
+      {
+        "row": 15,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "无思天西域丁申域",
+        "highlight": false,
+        "apk_id": 15,
+        "apk_place": "1054,84;"
+      },
+      {
+        "row": 15,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "无思天南域甲未域",
+        "highlight": false,
+        "apk_id": 15,
+        "apk_place": "1055,71;"
+      },
+      {
+        "row": 15,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "无思天北域庚未域",
+        "highlight": false,
+        "apk_id": 15,
+        "apk_place": "1056,77;"
+      },
+      {
+        "row": 15,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "无思天西域丙亥域",
+        "highlight": false,
+        "apk_id": 15,
+        "apk_place": "1054,113;"
+      },
+      {
+        "row": 15,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "无思天东域癸辰域",
+        "highlight": false,
+        "apk_id": 15,
+        "apk_place": "1053,50;"
+      },
+      {
+        "row": 16,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "无思天北域乙未域",
+        "highlight": false,
+        "apk_id": 16,
+        "apk_place": "1056,72;"
+      },
+      {
+        "row": 16,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "无思天北域庚戌域",
+        "highlight": false,
+        "apk_id": 16,
+        "apk_place": "1056,107;"
+      },
+      {
+        "row": 16,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "无思天北域癸午域",
+        "highlight": false,
+        "apk_id": 16,
+        "apk_place": "1056,70;"
+      },
+      {
+        "row": 16,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "无思天东域庚巳域",
+        "highlight": false,
+        "apk_id": 16,
+        "apk_place": "1053,57;"
+      },
+      {
+        "row": 16,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "无思天北域癸卯域",
+        "highlight": false,
+        "apk_id": 16,
+        "apk_place": "1056,40;"
+      },
+      {
+        "row": 17,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "无思天东域己辰域",
+        "highlight": false,
+        "apk_id": 17,
+        "apk_place": "1053,46;"
+      },
+      {
+        "row": 17,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "无思天东域丁亥域",
+        "highlight": false,
+        "apk_id": 17,
+        "apk_place": "1053,114;"
+      },
+      {
+        "row": 17,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "无思天南域庚子域",
+        "highlight": false,
+        "apk_id": 17,
+        "apk_place": "1055,7;"
+      },
+      {
+        "row": 17,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "无思天东域己申域",
+        "highlight": false,
+        "apk_id": 17,
+        "apk_place": "1053,86;"
+      },
+      {
+        "row": 17,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "无思天东域辛未域",
+        "highlight": false,
+        "apk_id": 17,
+        "apk_place": "1053,78;"
+      },
+      {
+        "row": 18,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "无思天南域丙辰域",
+        "highlight": false,
+        "apk_id": 18,
+        "apk_place": "1055,43;"
+      },
+      {
+        "row": 18,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "无思天南域癸寅域",
+        "highlight": false,
+        "apk_id": 18,
+        "apk_place": "1055,30;"
+      },
+      {
+        "row": 18,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "无思天东域庚寅域",
+        "highlight": false,
+        "apk_id": 18,
+        "apk_place": "1053,27;"
+      },
+      {
+        "row": 18,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "无思天北域乙巳域",
+        "highlight": false,
+        "apk_id": 18,
+        "apk_place": "1056,52;"
+      },
+      {
+        "row": 18,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "无思天南域乙辰域",
+        "highlight": false,
+        "apk_id": 18,
+        "apk_place": "1055,42;"
+      },
+      {
+        "row": 19,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "无思天西域戊巳域",
+        "highlight": true,
+        "apk_id": 19,
+        "apk_place": "1054,55;"
+      },
+      {
+        "row": 19,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "无思天南域己丑域",
+        "highlight": true,
+        "apk_id": 19,
+        "apk_place": "1055,16;"
+      },
+      {
+        "row": 19,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "无思天西域癸酉域",
+        "highlight": true,
+        "apk_id": 19,
+        "apk_place": "1054,100;"
+      },
+      {
+        "row": 19,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "无思天西域丙子域",
+        "highlight": true,
+        "apk_id": 19,
+        "apk_place": "1054,3;"
+      },
+      {
+        "row": 19,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "无思天南域戊午域",
+        "highlight": true,
+        "apk_id": 19,
+        "apk_place": "1055,65;"
+      },
+      {
+        "row": 20,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "元载天东域甲丑域",
+        "highlight": false,
+        "apk_id": 20,
+        "apk_place": "1057,11;"
+      },
+      {
+        "row": 20,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "元载天南域戊卯域",
+        "highlight": false,
+        "apk_id": 20,
+        "apk_place": "1059,35;"
+      },
+      {
+        "row": 20,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "元载天东域乙酉域",
+        "highlight": false,
+        "apk_id": 20,
+        "apk_place": "1057,92;"
+      },
+      {
+        "row": 20,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "元载天南域丁亥域",
+        "highlight": false,
+        "apk_id": 20,
+        "apk_place": "1059,114;"
+      },
+      {
+        "row": 20,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "元载天东域庚寅域",
+        "highlight": false,
+        "apk_id": 20,
+        "apk_place": "1057,27;"
+      },
+      {
+        "row": 21,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "元载天南域癸午域",
+        "highlight": false,
+        "apk_id": 21,
+        "apk_place": "1059,70;"
+      },
+      {
+        "row": 21,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "元载天西域丙戌域",
+        "highlight": false,
+        "apk_id": 21,
+        "apk_place": "1058,103;"
+      },
+      {
+        "row": 21,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "元载天西域庚酉域",
+        "highlight": false,
+        "apk_id": 21,
+        "apk_place": "1058,97;"
+      },
+      {
+        "row": 21,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "元载天北域乙酉域",
+        "highlight": false,
+        "apk_id": 21,
+        "apk_place": "1060,92;"
+      },
+      {
+        "row": 21,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "元载天东域壬亥域",
+        "highlight": false,
+        "apk_id": 21,
+        "apk_place": "1057,119;"
+      },
+      {
+        "row": 22,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "元载天东域癸午域",
+        "highlight": false,
+        "apk_id": 22,
+        "apk_place": "1057,70;"
+      },
+      {
+        "row": 22,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "元载天南域丙丑域",
+        "highlight": false,
+        "apk_id": 22,
+        "apk_place": "1059,13;"
+      },
+      {
+        "row": 22,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "元载天西域己子域",
+        "highlight": false,
+        "apk_id": 22,
+        "apk_place": "1058,6;"
+      },
+      {
+        "row": 22,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "元载天北域乙辰域",
+        "highlight": false,
+        "apk_id": 22,
+        "apk_place": "1060,42;"
+      },
+      {
+        "row": 22,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "元载天东域己酉域",
+        "highlight": false,
+        "apk_id": 22,
+        "apk_place": "1057,96;"
+      },
+      {
+        "row": 23,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "元载天东域戊戌域",
+        "highlight": false,
+        "apk_id": 23,
+        "apk_place": "1057,105;"
+      },
+      {
+        "row": 23,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "元载天南域己子域",
+        "highlight": false,
+        "apk_id": 23,
+        "apk_place": "1059,6;"
+      },
+      {
+        "row": 23,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "元载天西域乙丑域",
+        "highlight": false,
+        "apk_id": 23,
+        "apk_place": "1058,12;"
+      },
+      {
+        "row": 23,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "元载天西域甲子域",
+        "highlight": false,
+        "apk_id": 23,
+        "apk_place": "1058,1;"
+      },
+      {
+        "row": 23,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "元载天西域庚午域",
+        "highlight": false,
+        "apk_id": 23,
+        "apk_place": "1058,67;"
+      },
+      {
+        "row": 24,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "元载天东域戊亥域",
+        "highlight": true,
+        "apk_id": 24,
+        "apk_place": "1057,115;"
+      },
+      {
+        "row": 24,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "元载天南域辛巳域",
+        "highlight": true,
+        "apk_id": 24,
+        "apk_place": "1059,58;"
+      },
+      {
+        "row": 24,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "元载天东域乙戌域",
+        "highlight": true,
+        "apk_id": 24,
+        "apk_place": "1057,102;"
+      },
+      {
+        "row": 24,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "元载天西域癸巳域",
+        "highlight": true,
+        "apk_id": 24,
+        "apk_place": "1058,60;"
+      },
+      {
+        "row": 24,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "元载天东域庚未域",
+        "highlight": true,
+        "apk_id": 24,
+        "apk_place": "1057,77;"
+      },
+      {
+        "row": 25,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "灵明天南域辛申域",
+        "highlight": false,
+        "apk_id": 25,
+        "apk_place": "1063,88;"
+      },
+      {
+        "row": 25,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "灵明天西域辛子域",
+        "highlight": false,
+        "apk_id": 25,
+        "apk_place": "1062,8;"
+      },
+      {
+        "row": 25,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "灵明天南域辛辰域",
+        "highlight": false,
+        "apk_id": 25,
+        "apk_place": "1063,48;"
+      },
+      {
+        "row": 25,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "灵明天东域丁辰域",
+        "highlight": false,
+        "apk_id": 25,
+        "apk_place": "1061,44;"
+      },
+      {
+        "row": 25,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "灵明天东域己亥域",
+        "highlight": false,
+        "apk_id": 25,
+        "apk_place": "1061,116;"
+      },
+      {
+        "row": 26,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "灵明天北域丁卯域",
+        "highlight": false,
+        "apk_id": 26,
+        "apk_place": "1064,34;"
+      },
+      {
+        "row": 26,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "灵明天北域己子域",
+        "highlight": false,
+        "apk_id": 26,
+        "apk_place": "1064,6;"
+      },
+      {
+        "row": 26,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "灵明天东域甲寅域",
+        "highlight": false,
+        "apk_id": 26,
+        "apk_place": "1061,21;"
+      },
+      {
+        "row": 26,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "灵明天北域己辰域",
+        "highlight": false,
+        "apk_id": 26,
+        "apk_place": "1064,46;"
+      },
+      {
+        "row": 26,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "灵明天北域癸寅域",
+        "highlight": false,
+        "apk_id": 26,
+        "apk_place": "1064,30;"
+      },
+      {
+        "row": 27,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "灵明天东域辛丑域",
+        "highlight": false,
+        "apk_id": 27,
+        "apk_place": "1061,18;"
+      },
+      {
+        "row": 27,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "灵明天南域壬子域",
+        "highlight": false,
+        "apk_id": 27,
+        "apk_place": "1063,9;"
+      },
+      {
+        "row": 27,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "灵明天东域庚寅域",
+        "highlight": false,
+        "apk_id": 27,
+        "apk_place": "1061,27;"
+      },
+      {
+        "row": 27,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "灵明天南域甲申域",
+        "highlight": false,
+        "apk_id": 27,
+        "apk_place": "1063,81;"
+      },
+      {
+        "row": 27,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "灵明天南域庚子域",
+        "highlight": false,
+        "apk_id": 27,
+        "apk_place": "1063,7;"
+      },
+      {
+        "row": 28,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "灵明天东域乙申域",
+        "highlight": false,
+        "apk_id": 28,
+        "apk_place": "1061,82;"
+      },
+      {
+        "row": 28,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "灵明天东域戊亥域",
+        "highlight": false,
+        "apk_id": 28,
+        "apk_place": "1061,115;"
+      },
+      {
+        "row": 28,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "灵明天东域庚亥域",
+        "highlight": false,
+        "apk_id": 28,
+        "apk_place": "1061,117;"
+      },
+      {
+        "row": 28,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "灵明天北域丙申域",
+        "highlight": false,
+        "apk_id": 28,
+        "apk_place": "1064,83;"
+      },
+      {
+        "row": 28,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "灵明天南域壬申域",
+        "highlight": false,
+        "apk_id": 28,
+        "apk_place": "1063,89;"
+      },
+      {
+        "row": 29,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "灵明天东域甲辰域",
+        "highlight": true,
+        "apk_id": 29,
+        "apk_place": "1061,41;"
+      },
+      {
+        "row": 29,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "灵明天北域甲子域",
+        "highlight": true,
+        "apk_id": 29,
+        "apk_place": "1064,1;"
+      },
+      {
+        "row": 29,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "灵明天北域壬丑域",
+        "highlight": true,
+        "apk_id": 29,
+        "apk_place": "1064,19;"
+      },
+      {
+        "row": 29,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "灵明天西域癸巳域",
+        "highlight": true,
+        "apk_id": 29,
+        "apk_place": "1062,60;"
+      },
+      {
+        "row": 29,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "灵明天东域癸丑域",
+        "highlight": true,
+        "apk_id": 29,
+        "apk_place": "1061,20;"
+      },
+      {
+        "row": 30,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "赤明天南域乙寅域",
+        "highlight": false,
+        "apk_id": 30,
+        "apk_place": "1067,22;"
+      },
+      {
+        "row": 30,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "赤明天北域己子域",
+        "highlight": false,
+        "apk_id": 30,
+        "apk_place": "1068,6;"
+      },
+      {
+        "row": 30,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "赤明天东域甲辰域",
+        "highlight": false,
+        "apk_id": 30,
+        "apk_place": "1065,41;"
+      },
+      {
+        "row": 30,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "赤明天西域己寅域",
+        "highlight": false,
+        "apk_id": 30,
+        "apk_place": "1066,26;"
+      },
+      {
+        "row": 30,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "赤明天北域庚戌域",
+        "highlight": false,
+        "apk_id": 30,
+        "apk_place": "1068,107;"
+      },
+      {
+        "row": 31,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "赤明天东域戊午域",
+        "highlight": false,
+        "apk_id": 31,
+        "apk_place": "1065,65;"
+      },
+      {
+        "row": 31,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "赤明天北域辛卯域",
+        "highlight": false,
+        "apk_id": 31,
+        "apk_place": "1068,38;"
+      },
+      {
+        "row": 31,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "赤明天南域癸寅域",
+        "highlight": false,
+        "apk_id": 31,
+        "apk_place": "1067,30;"
+      },
+      {
+        "row": 31,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "赤明天北域己辰域",
+        "highlight": false,
+        "apk_id": 31,
+        "apk_place": "1068,46;"
+      },
+      {
+        "row": 31,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "赤明天西域甲未域",
+        "highlight": false,
+        "apk_id": 31,
+        "apk_place": "1066,71;"
+      },
+      {
+        "row": 32,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "赤明天西域辛丑域",
+        "highlight": false,
+        "apk_id": 32,
+        "apk_place": "1066,18;"
+      },
+      {
+        "row": 32,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "赤明天西域乙丑域",
+        "highlight": false,
+        "apk_id": 32,
+        "apk_place": "1066,12;"
+      },
+      {
+        "row": 32,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "赤明天北域丙申域",
+        "highlight": false,
+        "apk_id": 32,
+        "apk_place": "1068,83;"
+      },
+      {
+        "row": 32,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "赤明天南域乙卯域",
+        "highlight": false,
+        "apk_id": 32,
+        "apk_place": "1067,32;"
+      },
+      {
+        "row": 32,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "赤明天西域丙巳域",
+        "highlight": false,
+        "apk_id": 32,
+        "apk_place": "1066,53;"
+      },
+      {
+        "row": 33,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "赤明天北域乙戌域",
+        "highlight": false,
+        "apk_id": 33,
+        "apk_place": "1068,102;"
+      },
+      {
+        "row": 33,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "赤明天北域甲酉域",
+        "highlight": false,
+        "apk_id": 33,
+        "apk_place": "1068,91;"
+      },
+      {
+        "row": 33,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "赤明天南域乙午域",
+        "highlight": false,
+        "apk_id": 33,
+        "apk_place": "1067,62;"
+      },
+      {
+        "row": 33,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "赤明天南域戊卯域",
+        "highlight": false,
+        "apk_id": 33,
+        "apk_place": "1067,35;"
+      },
+      {
+        "row": 33,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "赤明天南域癸申域",
+        "highlight": false,
+        "apk_id": 33,
+        "apk_place": "1067,90;"
+      },
+      {
+        "row": 34,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "赤明天北域甲巳域",
+        "highlight": true,
+        "apk_id": 34,
+        "apk_place": "1068,51;"
+      },
+      {
+        "row": 34,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "赤明天西域甲亥域",
+        "highlight": true,
+        "apk_id": 34,
+        "apk_place": "1066,111;"
+      },
+      {
+        "row": 34,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "赤明天南域庚酉域",
+        "highlight": true,
+        "apk_id": 34,
+        "apk_place": "1067,97;"
+      },
+      {
+        "row": 34,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "赤明天西域庚巳域",
+        "highlight": true,
+        "apk_id": 34,
+        "apk_place": "1066,57;"
+      },
+      {
+        "row": 34,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "赤明天东域辛戌域",
+        "highlight": true,
+        "apk_id": 34,
+        "apk_place": "1065,108;"
+      },
+      {
+        "row": 35,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "太安天东域丁子域",
+        "highlight": false,
+        "apk_id": 35,
+        "apk_place": "1069,4;"
+      },
+      {
+        "row": 35,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "太安天西域戊巳域",
+        "highlight": false,
+        "apk_id": 35,
+        "apk_place": "1070,55;"
+      },
+      {
+        "row": 35,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "太安天南域甲戌域",
+        "highlight": false,
+        "apk_id": 35,
+        "apk_place": "1071,101;"
+      },
+      {
+        "row": 35,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "太安天东域癸未域",
+        "highlight": false,
+        "apk_id": 35,
+        "apk_place": "1069,80;"
+      },
+      {
+        "row": 35,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "太安天东域壬子域",
+        "highlight": false,
+        "apk_id": 35,
+        "apk_place": "1069,9;"
+      },
+      {
+        "row": 36,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "太安天东域丙申域",
+        "highlight": false,
+        "apk_id": 36,
+        "apk_place": "1069,83;"
+      },
+      {
+        "row": 36,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "太安天南域庚丑域",
+        "highlight": false,
+        "apk_id": 36,
+        "apk_place": "1071,17;"
+      },
+      {
+        "row": 36,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "太安天北域乙亥域",
+        "highlight": false,
+        "apk_id": 36,
+        "apk_place": "1072,112;"
+      },
+      {
+        "row": 36,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "太安天东域癸丑域",
+        "highlight": false,
+        "apk_id": 36,
+        "apk_place": "1069,20;"
+      },
+      {
+        "row": 36,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "太安天北域乙午域",
+        "highlight": false,
+        "apk_id": 36,
+        "apk_place": "1072,62;"
+      },
+      {
+        "row": 37,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "太安天西域戊丑域",
+        "highlight": false,
+        "apk_id": 37,
+        "apk_place": "1070,15;"
+      },
+      {
+        "row": 37,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "太安天东域己寅域",
+        "highlight": false,
+        "apk_id": 37,
+        "apk_place": "1069,26;"
+      },
+      {
+        "row": 37,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "太安天东域丁戌域",
+        "highlight": false,
+        "apk_id": 37,
+        "apk_place": "1069,104;"
+      },
+      {
+        "row": 37,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "太安天东域丁寅域",
+        "highlight": false,
+        "apk_id": 37,
+        "apk_place": "1069,24;"
+      },
+      {
+        "row": 37,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "太安天西域壬午域",
+        "highlight": false,
+        "apk_id": 37,
+        "apk_place": "1070,69;"
+      },
+      {
+        "row": 38,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 2,
+        "location": "太安天南域丙午域",
+        "highlight": false,
+        "apk_id": 38,
+        "apk_place": "1071,63;"
+      },
+      {
+        "row": 38,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 2,
+        "location": "太安天东域戊卯域",
+        "highlight": false,
+        "apk_id": 38,
+        "apk_place": "1069,35;"
+      },
+      {
+        "row": 38,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 2,
+        "location": "太安天北域乙辰域",
+        "highlight": false,
+        "apk_id": 38,
+        "apk_place": "1072,42;"
+      },
+      {
+        "row": 38,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 2,
+        "location": "太安天东域庚申域",
+        "highlight": false,
+        "apk_id": 38,
+        "apk_place": "1069,87;"
+      },
+      {
+        "row": 38,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 2,
+        "location": "太安天东域丁午域",
+        "highlight": false,
+        "apk_id": 38,
+        "apk_place": "1069,64;"
+      },
+      {
+        "row": 39,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "太安天北域乙酉域",
+        "highlight": true,
+        "apk_id": 39,
+        "apk_place": "1072,92;"
+      },
+      {
+        "row": 39,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "太安天南域辛亥域",
+        "highlight": true,
+        "apk_id": 39,
+        "apk_place": "1071,118;"
+      },
+      {
+        "row": 39,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "太安天东域庚午域",
+        "highlight": true,
+        "apk_id": 39,
+        "apk_place": "1069,67;"
+      },
+      {
+        "row": 39,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "太安天西域辛午域",
+        "highlight": true,
+        "apk_id": 39,
+        "apk_place": "1070,68;"
+      },
+      {
+        "row": 39,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "太安天北域丁戌域",
+        "highlight": true,
+        "apk_id": 39,
+        "apk_place": "1072,104;"
+      },
+      {
+        "row": 40,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "荣华天南域丙丑域",
+        "highlight": false,
+        "apk_id": 40,
+        "apk_place": "1075,13;"
+      },
+      {
+        "row": 40,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "荣华天北域戊未域",
+        "highlight": false,
+        "apk_id": 40,
+        "apk_place": "1076,75;"
+      },
+      {
+        "row": 40,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "荣华天北域辛辰域",
+        "highlight": false,
+        "apk_id": 40,
+        "apk_place": "1076,48;"
+      },
+      {
+        "row": 40,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "荣华天北域丁寅域",
+        "highlight": false,
+        "apk_id": 40,
+        "apk_place": "1076,24;"
+      },
+      {
+        "row": 40,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "荣华天东域乙亥域",
+        "highlight": false,
+        "apk_id": 40,
+        "apk_place": "1073,112;"
+      },
+      {
+        "row": 41,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "荣华天东域戊亥域",
+        "highlight": false,
+        "apk_id": 41,
+        "apk_place": "1073,115;"
+      },
+      {
+        "row": 41,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "荣华天北域丁子域",
+        "highlight": false,
+        "apk_id": 41,
+        "apk_place": "1076,4;"
+      },
+      {
+        "row": 41,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "荣华天南域甲亥域",
+        "highlight": false,
+        "apk_id": 41,
+        "apk_place": "1075,111;"
+      },
+      {
+        "row": 41,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "荣华天西域壬丑域",
+        "highlight": false,
+        "apk_id": 41,
+        "apk_place": "1074,19;"
+      },
+      {
+        "row": 41,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "荣华天东域丙巳域",
+        "highlight": false,
+        "apk_id": 41,
+        "apk_place": "1073,53;"
+      },
+      {
+        "row": 42,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "荣华天南域丙申域",
+        "highlight": false,
+        "apk_id": 42,
+        "apk_place": "1075,83;"
+      },
+      {
+        "row": 42,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "荣华天东域丁巳域",
+        "highlight": false,
+        "apk_id": 42,
+        "apk_place": "1073,54;"
+      },
+      {
+        "row": 42,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "荣华天东域庚辰域",
+        "highlight": false,
+        "apk_id": 42,
+        "apk_place": "1073,47;"
+      },
+      {
+        "row": 42,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "荣华天西域己辰域",
+        "highlight": false,
+        "apk_id": 42,
+        "apk_place": "1074,46;"
+      },
+      {
+        "row": 42,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "荣华天南域己子域",
+        "highlight": false,
+        "apk_id": 42,
+        "apk_place": "1075,6;"
+      },
+      {
+        "row": 43,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "荣华天东域庚未域",
+        "highlight": false,
+        "apk_id": 43,
+        "apk_place": "1073,77;"
+      },
+      {
+        "row": 43,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "荣华天东域辛卯域",
+        "highlight": false,
+        "apk_id": 43,
+        "apk_place": "1073,38;"
+      },
+      {
+        "row": 43,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "荣华天西域戊亥域",
+        "highlight": false,
+        "apk_id": 43,
+        "apk_place": "1074,115;"
+      },
+      {
+        "row": 43,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "荣华天东域壬未域",
+        "highlight": false,
+        "apk_id": 43,
+        "apk_place": "1073,79;"
+      },
+      {
+        "row": 43,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "荣华天北域辛申域",
+        "highlight": false,
+        "apk_id": 43,
+        "apk_place": "1076,88;"
+      },
+      {
+        "row": 44,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 5,
+        "location": "荣华天南域丁申域",
+        "highlight": true,
+        "apk_id": 44,
+        "apk_place": "1075,84;"
+      },
+      {
+        "row": 44,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 5,
+        "location": "荣华天西域丙戌域",
+        "highlight": true,
+        "apk_id": 44,
+        "apk_place": "1074,103;"
+      },
+      {
+        "row": 44,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 5,
+        "location": "荣华天西域己未域",
+        "highlight": true,
+        "apk_id": 44,
+        "apk_place": "1074,76;"
+      },
+      {
+        "row": 44,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 5,
+        "location": "荣华天西域己午域",
+        "highlight": true,
+        "apk_id": 44,
+        "apk_place": "1074,66;"
+      },
+      {
+        "row": 44,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 5,
+        "location": "荣华天南域甲戌域",
+        "highlight": true,
+        "apk_id": 44,
+        "apk_place": "1075,101;"
+      },
+      {
+        "row": 45,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "玄明天南域丙酉域",
+        "highlight": false,
+        "apk_id": 45,
+        "apk_place": "1079,93;"
+      },
+      {
+        "row": 45,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "玄明天东域丁未域",
+        "highlight": false,
+        "apk_id": 45,
+        "apk_place": "1077,74;"
+      },
+      {
+        "row": 45,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "玄明天西域丙午域",
+        "highlight": false,
+        "apk_id": 45,
+        "apk_place": "1078,63;"
+      },
+      {
+        "row": 45,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "玄明天南域戊巳域",
+        "highlight": false,
+        "apk_id": 45,
+        "apk_place": "1079,55;"
+      },
+      {
+        "row": 45,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "玄明天北域乙丑域",
+        "highlight": false,
+        "apk_id": 45,
+        "apk_place": "1080,12;"
+      },
+      {
+        "row": 46,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "玄明天西域戊未域",
+        "highlight": false,
+        "apk_id": 46,
+        "apk_place": "1078,75;"
+      },
+      {
+        "row": 46,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "玄明天西域丙酉域",
+        "highlight": false,
+        "apk_id": 46,
+        "apk_place": "1078,93;"
+      },
+      {
+        "row": 46,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "玄明天西域庚寅域",
+        "highlight": false,
+        "apk_id": 46,
+        "apk_place": "1078,27;"
+      },
+      {
+        "row": 46,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "玄明天北域己子域",
+        "highlight": false,
+        "apk_id": 46,
+        "apk_place": "1080,6;"
+      },
+      {
+        "row": 46,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "玄明天西域乙戌域",
+        "highlight": false,
+        "apk_id": 46,
+        "apk_place": "1078,102;"
+      },
+      {
+        "row": 47,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "玄明天东域庚卯域",
+        "highlight": false,
+        "apk_id": 47,
+        "apk_place": "1077,37;"
+      },
+      {
+        "row": 47,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "玄明天南域癸午域",
+        "highlight": false,
+        "apk_id": 47,
+        "apk_place": "1079,70;"
+      },
+      {
+        "row": 47,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "玄明天西域甲午域",
+        "highlight": false,
+        "apk_id": 47,
+        "apk_place": "1078,61;"
+      },
+      {
+        "row": 47,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "玄明天南域癸申域",
+        "highlight": false,
+        "apk_id": 47,
+        "apk_place": "1079,90;"
+      },
+      {
+        "row": 47,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "玄明天南域癸巳域",
+        "highlight": false,
+        "apk_id": 47,
+        "apk_place": "1079,60;"
+      },
+      {
+        "row": 48,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "玄明天西域乙辰域",
+        "highlight": false,
+        "apk_id": 48,
+        "apk_place": "1078,42;"
+      },
+      {
+        "row": 48,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "玄明天西域己申域",
+        "highlight": false,
+        "apk_id": 48,
+        "apk_place": "1078,86;"
+      },
+      {
+        "row": 48,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "玄明天西域甲未域",
+        "highlight": false,
+        "apk_id": 48,
+        "apk_place": "1078,71;"
+      },
+      {
+        "row": 48,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "玄明天西域己辰域",
+        "highlight": false,
+        "apk_id": 48,
+        "apk_place": "1078,46;"
+      },
+      {
+        "row": 48,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "玄明天南域乙子域",
+        "highlight": false,
+        "apk_id": 48,
+        "apk_place": "1079,2;"
+      },
+      {
+        "row": 49,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 5,
+        "location": "玄明天东域己寅域",
+        "highlight": true,
+        "apk_id": 49,
+        "apk_place": "1077,26;"
+      },
+      {
+        "row": 49,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 5,
+        "location": "玄明天北域庚辰域",
+        "highlight": true,
+        "apk_id": 49,
+        "apk_place": "1080,47;"
+      },
+      {
+        "row": 49,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 5,
+        "location": "玄明天东域己午域",
+        "highlight": true,
+        "apk_id": 49,
+        "apk_place": "1077,66;"
+      },
+      {
+        "row": 49,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 5,
+        "location": "玄明天南域乙酉域",
+        "highlight": true,
+        "apk_id": 49,
+        "apk_place": "1079,92;"
+      },
+      {
+        "row": 49,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 5,
+        "location": "玄明天西域戊卯域",
+        "highlight": true,
+        "apk_id": 49,
+        "apk_place": "1078,35;"
+      },
+      {
+        "row": 50,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "玄胎天东域乙亥域",
+        "highlight": false,
+        "apk_id": 50,
+        "apk_place": "1081,112;"
+      },
+      {
+        "row": 50,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "玄胎天南域癸酉域",
+        "highlight": false,
+        "apk_id": 50,
+        "apk_place": "1083,100;"
+      },
+      {
+        "row": 50,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "玄胎天西域辛申域",
+        "highlight": false,
+        "apk_id": 50,
+        "apk_place": "1082,88;"
+      },
+      {
+        "row": 50,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "玄胎天东域壬酉域",
+        "highlight": false,
+        "apk_id": 50,
+        "apk_place": "1081,99;"
+      },
+      {
+        "row": 50,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "玄胎天东域庚亥域",
+        "highlight": false,
+        "apk_id": 50,
+        "apk_place": "1081,117;"
+      },
+      {
+        "row": 51,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "玄胎天西域甲未域",
+        "highlight": false,
+        "apk_id": 51,
+        "apk_place": "1082,71;"
+      },
+      {
+        "row": 51,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "玄胎天南域丁卯域",
+        "highlight": false,
+        "apk_id": 51,
+        "apk_place": "1083,34;"
+      },
+      {
+        "row": 51,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "玄胎天西域辛卯域",
+        "highlight": false,
+        "apk_id": 51,
+        "apk_place": "1082,38;"
+      },
+      {
+        "row": 51,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "玄胎天南域辛寅域",
+        "highlight": false,
+        "apk_id": 51,
+        "apk_place": "1083,28;"
+      },
+      {
+        "row": 51,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "玄胎天北域壬寅域",
+        "highlight": false,
+        "apk_id": 51,
+        "apk_place": "1084,29;"
+      },
+      {
+        "row": 52,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "玄胎天东域庚子域",
+        "highlight": false,
+        "apk_id": 52,
+        "apk_place": "1081,7;"
+      },
+      {
+        "row": 52,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "玄胎天南域丁戌域",
+        "highlight": false,
+        "apk_id": 52,
+        "apk_place": "1083,104;"
+      },
+      {
+        "row": 52,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "玄胎天西域丙巳域",
+        "highlight": false,
+        "apk_id": 52,
+        "apk_place": "1082,53;"
+      },
+      {
+        "row": 52,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "玄胎天南域壬酉域",
+        "highlight": false,
+        "apk_id": 52,
+        "apk_place": "1083,99;"
+      },
+      {
+        "row": 52,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "玄胎天北域庚午域",
+        "highlight": false,
+        "apk_id": 52,
+        "apk_place": "1084,67;"
+      },
+      {
+        "row": 53,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "玄胎天北域戊巳域",
+        "highlight": false,
+        "apk_id": 53,
+        "apk_place": "1084,55;"
+      },
+      {
+        "row": 53,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "玄胎天北域戊午域",
+        "highlight": false,
+        "apk_id": 53,
+        "apk_place": "1084,65;"
+      },
+      {
+        "row": 53,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "玄胎天西域己酉域",
+        "highlight": false,
+        "apk_id": 53,
+        "apk_place": "1082,96;"
+      },
+      {
+        "row": 53,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "玄胎天南域庚亥域",
+        "highlight": false,
+        "apk_id": 53,
+        "apk_place": "1083,117;"
+      },
+      {
+        "row": 53,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "玄胎天北域己戌域",
+        "highlight": false,
+        "apk_id": 53,
+        "apk_place": "1084,106;"
+      },
+      {
+        "row": 54,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 5,
+        "location": "玄胎天东域乙丑域",
+        "highlight": true,
+        "apk_id": 54,
+        "apk_place": "1081,12;"
+      },
+      {
+        "row": 54,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 5,
+        "location": "玄胎天西域戊卯域",
+        "highlight": true,
+        "apk_id": 54,
+        "apk_place": "1082,35;"
+      },
+      {
+        "row": 54,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 5,
+        "location": "玄胎天西域壬丑域",
+        "highlight": true,
+        "apk_id": 54,
+        "apk_place": "1082,19;"
+      },
+      {
+        "row": 54,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 5,
+        "location": "玄胎天东域戊巳域",
+        "highlight": true,
+        "apk_id": 54,
+        "apk_place": "1081,55;"
+      },
+      {
+        "row": 54,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 5,
+        "location": "玄胎天北域癸丑域",
+        "highlight": true,
+        "apk_id": 54,
+        "apk_place": "1084,20;"
+      },
+      {
+        "row": 55,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "太明天西域丙寅域",
+        "highlight": false,
+        "apk_id": 55,
+        "apk_place": "1086,23;"
+      },
+      {
+        "row": 55,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "太明天北域己酉域",
+        "highlight": false,
+        "apk_id": 55,
+        "apk_place": "1088,96;"
+      },
+      {
+        "row": 55,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "太明天西域乙未域",
+        "highlight": false,
+        "apk_id": 55,
+        "apk_place": "1086,72;"
+      },
+      {
+        "row": 55,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "太明天东域己酉域",
+        "highlight": false,
+        "apk_id": 55,
+        "apk_place": "1085,96;"
+      },
+      {
+        "row": 55,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "太明天东域己丑域",
+        "highlight": false,
+        "apk_id": 55,
+        "apk_place": "1085,16;"
+      },
+      {
+        "row": 56,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "太明天东域丁巳域",
+        "highlight": false,
+        "apk_id": 56,
+        "apk_place": "1085,54;"
+      },
+      {
+        "row": 56,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "太明天北域乙寅域",
+        "highlight": false,
+        "apk_id": 56,
+        "apk_place": "1088,22;"
+      },
+      {
+        "row": 56,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "太明天北域壬申域",
+        "highlight": false,
+        "apk_id": 56,
+        "apk_place": "1088,89;"
+      },
+      {
+        "row": 56,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "太明天南域丁戌域",
+        "highlight": false,
+        "apk_id": 56,
+        "apk_place": "1087,104;"
+      },
+      {
+        "row": 56,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "太明天东域丙未域",
+        "highlight": false,
+        "apk_id": 56,
+        "apk_place": "1085,73;"
+      },
+      {
+        "row": 57,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "太明天东域丁午域",
+        "highlight": false,
+        "apk_id": 57,
+        "apk_place": "1085,64;"
+      },
+      {
+        "row": 57,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "太明天北域壬酉域",
+        "highlight": false,
+        "apk_id": 57,
+        "apk_place": "1088,99;"
+      },
+      {
+        "row": 57,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "太明天北域庚寅域",
+        "highlight": false,
+        "apk_id": 57,
+        "apk_place": "1088,27;"
+      },
+      {
+        "row": 57,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "太明天东域丙卯域",
+        "highlight": false,
+        "apk_id": 57,
+        "apk_place": "1085,33;"
+      },
+      {
+        "row": 57,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "太明天西域甲辰域",
+        "highlight": false,
+        "apk_id": 57,
+        "apk_place": "1086,41;"
+      },
+      {
+        "row": 58,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "太明天东域戊戌域",
+        "highlight": false,
+        "apk_id": 58,
+        "apk_place": "1085,105;"
+      },
+      {
+        "row": 58,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "太明天东域癸卯域",
+        "highlight": false,
+        "apk_id": 58,
+        "apk_place": "1085,40;"
+      },
+      {
+        "row": 58,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "太明天北域己丑域",
+        "highlight": false,
+        "apk_id": 58,
+        "apk_place": "1088,16;"
+      },
+      {
+        "row": 58,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "太明天西域庚卯域",
+        "highlight": false,
+        "apk_id": 58,
+        "apk_place": "1086,37;"
+      },
+      {
+        "row": 58,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "太明天东域辛寅域",
+        "highlight": false,
+        "apk_id": 58,
+        "apk_place": "1085,28;"
+      },
+      {
+        "row": 59,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 5,
+        "location": "太明天北域甲午域",
+        "highlight": true,
+        "apk_id": 59,
+        "apk_place": "1088,61;"
+      },
+      {
+        "row": 59,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 5,
+        "location": "太明天西域壬寅域",
+        "highlight": true,
+        "apk_id": 59,
+        "apk_place": "1086,29;"
+      },
+      {
+        "row": 59,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 5,
+        "location": "太明天北域辛寅域",
+        "highlight": true,
+        "apk_id": 59,
+        "apk_place": "1088,28;"
+      },
+      {
+        "row": 59,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 5,
+        "location": "太明天西域乙辰域",
+        "highlight": true,
+        "apk_id": 59,
+        "apk_place": "1086,42;"
+      },
+      {
+        "row": 59,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 5,
+        "location": "太明天北域乙午域",
+        "highlight": true,
+        "apk_id": 59,
+        "apk_place": "1088,62;"
+      },
+      {
+        "row": 60,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "太黄天北域辛酉域",
+        "highlight": false,
+        "apk_id": 60,
+        "apk_place": "1092,98;"
+      },
+      {
+        "row": 60,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "太黄天南域戊酉域",
+        "highlight": false,
+        "apk_id": 60,
+        "apk_place": "1091,95;"
+      },
+      {
+        "row": 60,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "太黄天西域壬卯域",
+        "highlight": false,
+        "apk_id": 60,
+        "apk_place": "1090,39;"
+      },
+      {
+        "row": 60,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "太黄天北域戊午域",
+        "highlight": false,
+        "apk_id": 60,
+        "apk_place": "1092,65;"
+      },
+      {
+        "row": 60,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "太黄天西域丙子域",
+        "highlight": false,
+        "apk_id": 60,
+        "apk_place": "1090,3;"
+      },
+      {
+        "row": 61,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "太黄天北域己亥域",
+        "highlight": false,
+        "apk_id": 61,
+        "apk_place": "1092,116;"
+      },
+      {
+        "row": 61,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "太黄天北域壬丑域",
+        "highlight": false,
+        "apk_id": 61,
+        "apk_place": "1092,19;"
+      },
+      {
+        "row": 61,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "太黄天北域丁丑域",
+        "highlight": false,
+        "apk_id": 61,
+        "apk_place": "1092,14;"
+      },
+      {
+        "row": 61,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "太黄天东域庚巳域",
+        "highlight": false,
+        "apk_id": 61,
+        "apk_place": "1089,57;"
+      },
+      {
+        "row": 61,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "太黄天西域壬午域",
+        "highlight": false,
+        "apk_id": 61,
+        "apk_place": "1090,69;"
+      },
+      {
+        "row": 62,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "太黄天北域戊寅域",
+        "highlight": false,
+        "apk_id": 62,
+        "apk_place": "1092,25;"
+      },
+      {
+        "row": 62,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "太黄天南域庚戌域",
+        "highlight": false,
+        "apk_id": 62,
+        "apk_place": "1091,107;"
+      },
+      {
+        "row": 62,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "太黄天西域壬酉域",
+        "highlight": false,
+        "apk_id": 62,
+        "apk_place": "1090,99;"
+      },
+      {
+        "row": 62,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "太黄天北域丁巳域",
+        "highlight": false,
+        "apk_id": 62,
+        "apk_place": "1092,54;"
+      },
+      {
+        "row": 62,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "太黄天东域壬戌域",
+        "highlight": false,
+        "apk_id": 62,
+        "apk_place": "1089,109;"
+      },
+      {
+        "row": 63,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "太黄天北域戊丑域",
+        "highlight": false,
+        "apk_id": 63,
+        "apk_place": "1092,15;"
+      },
+      {
+        "row": 63,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "太黄天西域丙丑域",
+        "highlight": false,
+        "apk_id": 63,
+        "apk_place": "1090,13;"
+      },
+      {
+        "row": 63,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "太黄天北域己寅域",
+        "highlight": false,
+        "apk_id": 63,
+        "apk_place": "1092,26;"
+      },
+      {
+        "row": 63,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "太黄天南域甲寅域",
+        "highlight": false,
+        "apk_id": 63,
+        "apk_place": "1091,21;"
+      },
+      {
+        "row": 63,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "太黄天南域壬巳域",
+        "highlight": false,
+        "apk_id": 63,
+        "apk_place": "1091,59;"
+      },
+      {
+        "row": 64,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 5,
+        "location": "太黄天北域壬申域",
+        "highlight": true,
+        "apk_id": 64,
+        "apk_place": "1092,89;"
+      },
+      {
+        "row": 64,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 5,
+        "location": "太黄天南域丁午域",
+        "highlight": true,
+        "apk_id": 64,
+        "apk_place": "1091,64;"
+      },
+      {
+        "row": 64,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 5,
+        "location": "太黄天东域丁丑域",
+        "highlight": true,
+        "apk_id": 64,
+        "apk_place": "1089,14;"
+      },
+      {
+        "row": 64,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 5,
+        "location": "太黄天南域丁寅域",
+        "highlight": true,
+        "apk_id": 64,
+        "apk_place": "1091,24;"
+      },
+      {
+        "row": 64,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 5,
+        "location": "太黄天北域戊子域",
+        "highlight": true,
+        "apk_id": 64,
+        "apk_place": "1092,5;"
+      },
+      {
+        "row": 65,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "大罗天西域庚卯域",
+        "highlight": false,
+        "apk_id": 65,
+        "apk_place": "1094,37;"
+      },
+      {
+        "row": 65,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "大罗天北域庚戌域",
+        "highlight": false,
+        "apk_id": 65,
+        "apk_place": "1096,107;"
+      },
+      {
+        "row": 65,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "大罗天北域辛寅域",
+        "highlight": false,
+        "apk_id": 65,
+        "apk_place": "1096,28;"
+      },
+      {
+        "row": 65,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "大罗天西域戊戌域",
+        "highlight": false,
+        "apk_id": 65,
+        "apk_place": "1094,105;"
+      },
+      {
+        "row": 65,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "大罗天南域丁丑域",
+        "highlight": false,
+        "apk_id": 65,
+        "apk_place": "1095,14;"
+      },
+      {
+        "row": 66,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 3,
+        "location": "大罗天东域癸卯域",
+        "highlight": false,
+        "apk_id": 66,
+        "apk_place": "1093,40;"
+      },
+      {
+        "row": 66,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 3,
+        "location": "大罗天北域壬戌域",
+        "highlight": false,
+        "apk_id": 66,
+        "apk_place": "1096,109;"
+      },
+      {
+        "row": 66,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 3,
+        "location": "大罗天北域甲亥域",
+        "highlight": false,
+        "apk_id": 66,
+        "apk_place": "1096,111;"
+      },
+      {
+        "row": 66,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 3,
+        "location": "大罗天东域乙午域",
+        "highlight": false,
+        "apk_id": 66,
+        "apk_place": "1093,62;"
+      },
+      {
+        "row": 66,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 3,
+        "location": "大罗天北域己戌域",
+        "highlight": false,
+        "apk_id": 66,
+        "apk_place": "1096,106;"
+      },
+      {
+        "row": 67,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "大罗天西域丁亥域",
+        "highlight": false,
+        "apk_id": 67,
+        "apk_place": "1094,114;"
+      },
+      {
+        "row": 67,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "大罗天东域己辰域",
+        "highlight": false,
+        "apk_id": 67,
+        "apk_place": "1093,46;"
+      },
+      {
+        "row": 67,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "大罗天东域辛申域",
+        "highlight": false,
+        "apk_id": 67,
+        "apk_place": "1093,88;"
+      },
+      {
+        "row": 67,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "大罗天东域甲酉域",
+        "highlight": false,
+        "apk_id": 67,
+        "apk_place": "1093,91;"
+      },
+      {
+        "row": 67,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "大罗天西域丙子域",
+        "highlight": false,
+        "apk_id": 67,
+        "apk_place": "1094,3;"
+      },
+      {
+        "row": 68,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 4,
+        "location": "大罗天东域戊巳域",
+        "highlight": false,
+        "apk_id": 68,
+        "apk_place": "1093,55;"
+      },
+      {
+        "row": 68,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 4,
+        "location": "大罗天北域丁巳域",
+        "highlight": false,
+        "apk_id": 68,
+        "apk_place": "1096,54;"
+      },
+      {
+        "row": 68,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 4,
+        "location": "大罗天南域癸巳域",
+        "highlight": false,
+        "apk_id": 68,
+        "apk_place": "1095,60;"
+      },
+      {
+        "row": 68,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 4,
+        "location": "大罗天北域壬丑域",
+        "highlight": false,
+        "apk_id": 68,
+        "apk_place": "1096,19;"
+      },
+      {
+        "row": 68,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 4,
+        "location": "大罗天北域辛辰域",
+        "highlight": false,
+        "apk_id": 68,
+        "apk_place": "1096,48;"
+      },
+      {
+        "row": 69,
+        "columns": [
+          1,
+          2
+        ],
+        "element": "金",
+        "grade": 5,
+        "location": "大罗天南域己卯域",
+        "highlight": true,
+        "apk_id": 69,
+        "apk_place": "1095,36;"
+      },
+      {
+        "row": 69,
+        "columns": [
+          3,
+          4
+        ],
+        "element": "木",
+        "grade": 5,
+        "location": "大罗天北域丁戌域",
+        "highlight": true,
+        "apk_id": 69,
+        "apk_place": "1096,104;"
+      },
+      {
+        "row": 69,
+        "columns": [
+          5,
+          6
+        ],
+        "element": "水",
+        "grade": 5,
+        "location": "大罗天东域辛卯域",
+        "highlight": true,
+        "apk_id": 69,
+        "apk_place": "1093,38;"
+      },
+      {
+        "row": 69,
+        "columns": [
+          7,
+          8
+        ],
+        "element": "火",
+        "grade": 5,
+        "location": "大罗天东域壬丑域",
+        "highlight": true,
+        "apk_id": 69,
+        "apk_place": "1093,19;"
+      },
+      {
+        "row": 69,
+        "columns": [
+          9,
+          10
+        ],
+        "element": "土",
+        "grade": 5,
+        "location": "大罗天东域己未域",
+        "highlight": true,
+        "apk_id": 69,
+        "apk_place": "1093,76;"
+      }
+    ],
+    "apk_table_suffixes": {
+      "金": "gold",
+      "木": "wood",
+      "水": "water",
+      "火": "fire",
+      "土": "earth"
+    }
+  },
+  {
+    "file": "assets/3087fee942e93a0d4185129c.png",
+    "sha256": "d12f769f02aec20b840dd6f65d66cd799c68fde53aa688587bb7ffab3b9dfaa0",
+    "guide_id": "406784100133766389",
+    "ordinal": 3,
+    "title": "灵识点开辟消耗",
+    "review": "完整结构化",
+    "units": "原图w按万折算，原表未标资源名称",
+    "scope": "按点序闭区间记录，特别保留20至29和30至40的分界。",
+    "image_review": "左右各9行，每侧点数区间与消耗两列。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsfJVQ1XNMX1pDgC13DQdVUpho2l.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "side": "左",
+        "row": 1,
+        "start": 1,
+        "end": 10,
+        "cost": 25600,
+        "cost_w": 2.56
+      },
+      {
+        "side": "左",
+        "row": 2,
+        "start": 11,
+        "end": 11,
+        "cost": 51200,
+        "cost_w": 5.12
+      },
+      {
+        "side": "左",
+        "row": 3,
+        "start": 12,
+        "end": 12,
+        "cost": 102400,
+        "cost_w": 10.24
+      },
+      {
+        "side": "左",
+        "row": 4,
+        "start": 13,
+        "end": 13,
+        "cost": 153600,
+        "cost_w": 15.36
+      },
+      {
+        "side": "左",
+        "row": 5,
+        "start": 14,
+        "end": 14,
+        "cost": 204800,
+        "cost_w": 20.48
+      },
+      {
+        "side": "左",
+        "row": 6,
+        "start": 15,
+        "end": 15,
+        "cost": 256000,
+        "cost_w": 25.6
+      },
+      {
+        "side": "左",
+        "row": 7,
+        "start": 16,
+        "end": 16,
+        "cost": 307200,
+        "cost_w": 30.72
+      },
+      {
+        "side": "左",
+        "row": 8,
+        "start": 17,
+        "end": 17,
+        "cost": 358400,
+        "cost_w": 35.84
+      },
+      {
+        "side": "左",
+        "row": 9,
+        "start": 18,
+        "end": 18,
+        "cost": 409600,
+        "cost_w": 40.96
+      },
+      {
+        "side": "右",
+        "row": 1,
+        "start": 19,
+        "end": 19,
+        "cost": 460800,
+        "cost_w": 46.08
+      },
+      {
+        "side": "右",
+        "row": 2,
+        "start": 20,
+        "end": 29,
+        "cost": 512000,
+        "cost_w": 51.2
+      },
+      {
+        "side": "右",
+        "row": 3,
+        "start": 30,
+        "end": 40,
+        "cost": 665600,
+        "cost_w": 66.56
+      },
+      {
+        "side": "右",
+        "row": 4,
+        "start": 41,
+        "end": 50,
+        "cost": 819200,
+        "cost_w": 81.92
+      },
+      {
+        "side": "右",
+        "row": 5,
+        "start": 51,
+        "end": 60,
+        "cost": 1000000,
+        "cost_w": 100.0
+      },
+      {
+        "side": "右",
+        "row": 6,
+        "start": 61,
+        "end": 70,
+        "cost": 1250000,
+        "cost_w": 125.0
+      },
+      {
+        "side": "右",
+        "row": 7,
+        "start": 71,
+        "end": 80,
+        "cost": 1500000,
+        "cost_w": 150.0
+      },
+      {
+        "side": "右",
+        "row": 8,
+        "start": 81,
+        "end": 90,
+        "cost": 2000000,
+        "cost_w": 200.0
+      },
+      {
+        "side": "右",
+        "row": 9,
+        "start": 91,
+        "end": 100,
+        "cost": 3000000,
+        "cost_w": 300.0
+      }
+    ],
+    "canonical_review": {
+      "source_image": 24,
+      "evidence": "同表缩放，两侧18组上下界与每点消耗逐行相同。"
+    }
+  },
+  {
+    "file": "assets/14304e0431bec9d64d2c8dfa.jpg",
+    "sha256": "1e58b01f932ded4a8b43975a48e4fd0cfb7c4fc0582abe0d930e172b9d422e88",
+    "guide_id": "406784100133766389",
+    "ordinal": 4,
+    "title": "梵度天·界主与游历入口",
+    "review": "部分字段已核对",
+    "units": "星、级、次",
+    "scope": "挑战界主入口与四域通关状态样例。",
+    "image_review": "上半宫殿及下半四域",
+    "unresolved_regions": [
+      "未展示挑战门槛及初始游历次数。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fr3CWIz2jfFMHpjYTrxQxcj4egQ8.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "world": "梵度天",
+        "title": "梵度大帝",
+        "stars": 1,
+        "luck_level": 3,
+        "challenge": "梵度天宫",
+        "reward": [
+          "占领",
+          "封号",
+          "权力"
+        ],
+        "offices": [
+          "星君殿",
+          "天将殿",
+          "仙官殿",
+          "功曹殿"
+        ],
+        "shops": [
+          "坊市",
+          "奇珍会",
+          "功德司"
+        ],
+        "passed": [
+          "东域",
+          "西域",
+          "南域",
+          "北域"
+        ],
+        "remaining_per_100_years": 0
+      }
+    ]
+  },
+  {
+    "file": "assets/72448448e362d8df79c7078f.jpg",
+    "sha256": "77f9ecb17c811f9f7ad749713fda29ac793c4f17952114d7b2161ae9897d0740",
+    "guide_id": "406784100133766389",
+    "ordinal": 5,
+    "title": "太安天宫·界主争夺",
+    "review": "部分字段已核对",
+    "units": "征服度点",
+    "scope": "只记挑战进度样例，不采集角色名。",
+    "image_review": "中部封号、挑战按钮及下部争夺列表",
+    "unresolved_regions": [
+      "未展开挑战规则，不能把进度分母作为获胜条件。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fji4w3Vmq59s2upTw04_LHdj6jg_.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "palace": "太安天宫",
+        "title": "太安大帝",
+        "action": "挑战界主",
+        "progress": 68,
+        "scale": 100,
+        "apk_map_id": 1018
+      }
+    ]
+  },
+  {
+    "file": "assets/d9f80856bcb04b072642bd83.jpg",
+    "sha256": "743b7dc6b34628502aead7a0d00f2d031925179f041a08e05055f286675ff364",
+    "guide_id": "406784100133766389",
+    "ordinal": 6,
+    "title": "灵明天·气运加持与星君事务",
+    "review": "部分字段已核对",
+    "units": "额外功德/百年，事务奖励为气运点",
+    "scope": "换界主保留气运，空缺期间停止累积。加持不含职务基础功德。对照 apk_tablethreeworldlucklevel 和 threeworldlucktask。",
+    "image_review": "上方四职从左到右，下方星君事务自上而下。",
+    "unresolved_regions": [
+      "首项标题在滚动区域外，按说明关联任务185。事务栏分数含义未展开。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmByPzcby4NbeXAF-AAJ57PIhtrt.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "role": "界主",
+        "extra_merit_per_100_years": 5,
+        "apk_column": "_UP1"
+      },
+      {
+        "role": "仙官",
+        "extra_merit_per_100_years": 3,
+        "apk_column": "_UP2"
+      },
+      {
+        "role": "星君",
+        "extra_merit_per_100_years": 2,
+        "apk_column": "_UP3"
+      },
+      {
+        "role": "天将",
+        "extra_merit_per_100_years": 1,
+        "apk_column": "_UP4"
+      },
+      {
+        "task": "值守大阵",
+        "apk_task_id": 185,
+        "requirement": "阵法学徒",
+        "luck_reward": 3,
+        "completed": false
+      },
+      {
+        "task": "培育仙草",
+        "apk_task_id": 186,
+        "requirement": "战胜所有敌人",
+        "luck_reward": 3,
+        "completed": false
+      },
+      {
+        "task": "平息魔祸",
+        "apk_task_id": 189,
+        "requirement": "战胜所有敌人",
+        "luck_reward": 4,
+        "completed": true
+      }
+    ],
+    "world": "灵明天",
+    "stars": 1,
+    "luck_level": 5,
+    "luck": 520,
+    "luck_target": 600,
+    "task_counters": {
+      "仙官": [
+        5,
+        10
+      ],
+      "界主": [
+        3,
+        3
+      ],
+      "星君": [
+        6,
+        13
+      ]
+    },
+    "star_tasks_completed_per_100_years": [
+      1,
+      1
+    ]
+  },
+  {
+    "file": "assets/aabfabe8461ed257c693004f.png",
+    "sha256": "902a089599a9ae54685522b28880fff580893e1705a31bdba10a327c2b74133f",
+    "guide_id": "406784100133766389",
+    "ordinal": 7,
+    "title": "悟道室·悟道茶与推衍",
+    "review": "部分字段已核对",
+    "units": "次/百年、道种枚、经验、防御点",
+    "scope": "两页道种数为不同画面，不能推算单次产出。",
+    "image_review": "左页两条路径及修炼按钮，右页功法详情与推衍按钮",
+    "unresolved_regions": [
+      "战斗路径未展开，其余自创功法无明细。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmF0Ji0cX9295f2w4trI05u6T8nA.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "panel": "左",
+        "path": "修炼之道",
+        "level": 0,
+        "remaining": 1,
+        "tea_owned": 0,
+        "tea_required": 1,
+        "max_per_100_years": 1,
+        "seeds": 0
+      },
+      {
+        "panel": "左",
+        "path": "战斗之道",
+        "level": 0,
+        "remaining": 1
+      },
+      {
+        "panel": "右",
+        "skill": "苏天心法",
+        "stars": 3,
+        "element": "土",
+        "exp": 6,
+        "target": 30,
+        "defense": 78,
+        "seeds": 1,
+        "seeds_per_attempt": 2
+      }
+    ]
+  },
+  {
+    "file": "assets/d18cb7d13c935a2e50d1965e.png",
+    "sha256": "5115694c16988de7a77f4f601d5b3864fe5736d5604b2b3842322c08f611dc5c",
+    "guide_id": "406784100133766389",
+    "ordinal": 8,
+    "title": "仙界三店·售价与库存",
+    "review": "部分字段已核对",
+    "units": "每格标价按所在店币种，库存按格内显示，时刻为小时",
+    "scope": "库存为拍摄时余量，已学和已拥有也可显示库存1。不能据此确定可重复购买、每次补货量或每日限购。物品学习、炼化与丹毒条件另列。",
+    "image_review": "左中右分别自上而下、从左至右。三处店头均写每日0点及12点进货。",
+    "unresolved_regions": [
+      "左下两格仅见价格数字顶端，留空。未显示单人购买限额与全部购买条件。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lvRfukSNdf60080RguEQB0Ke_FfP.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "panel": "左",
+        "row": 1,
+        "column": 1,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "灵识碎片",
+        "price": 1,
+        "stock": 9999,
+        "apk_item_id": 671,
+        "purchase_limit": null,
+        "fragments_per_pack": 1
+      },
+      {
+        "panel": "左",
+        "row": 1,
+        "column": 2,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "一品符纸",
+        "price": 100,
+        "stock": 100,
+        "apk_item_id": 739,
+        "purchase_limit": null
+      },
+      {
+        "panel": "左",
+        "row": 1,
+        "column": 3,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "一品符笔",
+        "price": 100000,
+        "stock": 1,
+        "apk_item_id": 748,
+        "purchase_limit": null,
+        "badge": "已拥有"
+      },
+      {
+        "panel": "左",
+        "row": 2,
+        "column": 1,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "一品灵墨",
+        "price": 10,
+        "stock": 9999,
+        "apk_item_id": 757,
+        "purchase_limit": null
+      },
+      {
+        "panel": "左",
+        "row": 2,
+        "column": 2,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "1000灵识碎片",
+        "price": 1000,
+        "stock": 999,
+        "apk_item_id": 934,
+        "purchase_limit": null,
+        "fragments_per_pack": 1000
+      },
+      {
+        "panel": "左",
+        "row": 2,
+        "column": 3,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "10000灵识碎片",
+        "price": 10000,
+        "stock": 969,
+        "apk_item_id": 935,
+        "purchase_limit": null,
+        "fragments_per_pack": 10000
+      },
+      {
+        "panel": "左",
+        "row": 3,
+        "column": 1,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "星元露",
+        "price": 1000,
+        "stock": 1,
+        "apk_item_id": 1165,
+        "purchase_limit": null,
+        "apk_refining_requirement": "洞虚期"
+      },
+      {
+        "panel": "左",
+        "row": 3,
+        "column": 2,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "梵度天丹书",
+        "price": 100000,
+        "stock": 1,
+        "apk_item_id": 1239,
+        "purchase_limit": null,
+        "badge": "已学"
+      },
+      {
+        "panel": "左",
+        "row": 3,
+        "column": 3,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "梵度培育术",
+        "price": 100000,
+        "stock": 1,
+        "apk_item_id": 1425,
+        "purchase_limit": null,
+        "badge": "已学"
+      },
+      {
+        "panel": "左",
+        "row": 4,
+        "column": 1,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "仙酒原浆",
+        "price": null,
+        "stock": 100,
+        "apk_item_id": 12293,
+        "purchase_limit": null
+      },
+      {
+        "panel": "左",
+        "row": 4,
+        "column": 2,
+        "shop": "梵度天坊市",
+        "currency": "灵石",
+        "item": "天青酿酒方",
+        "price": null,
+        "stock": 1,
+        "apk_item_id": 12327,
+        "purchase_limit": null,
+        "apk_learning_requirement": "九品灵酒师"
+      },
+      {
+        "panel": "中",
+        "row": 1,
+        "column": 1,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "四品仙丹",
+        "price": 400,
+        "stock": 14,
+        "apk_item_id": 13,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 1,
+        "column": 2,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "五品仙丹",
+        "price": 500,
+        "stock": 14,
+        "apk_item_id": 14,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 1,
+        "column": 3,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "六品仙丹",
+        "price": 600,
+        "stock": 14,
+        "apk_item_id": 15,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 2,
+        "column": 1,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "悟道茶",
+        "price": 100,
+        "stock": 8,
+        "apk_item_id": 238,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 2,
+        "column": 2,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "八品洗髓丹丹方",
+        "price": 600,
+        "stock": 1,
+        "apk_item_id": 358,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 2,
+        "column": 3,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "八品浑天丹丹方",
+        "price": 600,
+        "stock": 1,
+        "apk_item_id": 359,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 3,
+        "column": 1,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "八品灵动丹丹方",
+        "price": 600,
+        "stock": 1,
+        "apk_item_id": 361,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 3,
+        "column": 2,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "八品血煞丹丹方",
+        "price": 600,
+        "stock": 1,
+        "apk_item_id": 362,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 3,
+        "column": 3,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "八品风行丹丹方",
+        "price": 600,
+        "stock": 1,
+        "apk_item_id": 363,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 4,
+        "column": 1,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "仙术令",
+        "price": 50,
+        "stock": 100,
+        "apk_item_id": 669,
+        "purchase_limit": null
+      },
+      {
+        "panel": "中",
+        "row": 4,
+        "column": 2,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "洞玄灵宝妙诀.卷一",
+        "price": 1000,
+        "stock": 0,
+        "apk_item_id": 1974,
+        "purchase_limit": null,
+        "badge": "已学",
+        "buy_button": "灰色",
+        "apk_extra_ruin_explorations_per_100_years": 1
+      },
+      {
+        "panel": "中",
+        "row": 4,
+        "column": 3,
+        "shop": "荣华天功德司",
+        "currency": "功德",
+        "item": "二品上古洗髓仙丹",
+        "price": 330,
+        "stock": 100,
+        "apk_item_id": 5222,
+        "purchase_limit": null,
+        "apk_toxicity_above": 200
+      },
+      {
+        "panel": "右",
+        "row": 1,
+        "column": 1,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "四品仙丹",
+        "price": 40,
+        "stock": 14,
+        "apk_item_id": 13,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 1,
+        "column": 2,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "养魂丹",
+        "price": 3,
+        "stock": 100,
+        "apk_item_id": 183,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 1,
+        "column": 3,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "悟道茶",
+        "price": 10,
+        "stock": 10,
+        "apk_item_id": 238,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 2,
+        "column": 1,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "仙术令",
+        "price": 5,
+        "stock": 100,
+        "apk_item_id": 669,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 2,
+        "column": 2,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "万年九华草",
+        "price": 1,
+        "stock": 10,
+        "apk_item_id": 1138,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 2,
+        "column": 3,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "太乙仙丹",
+        "price": 50,
+        "stock": 1,
+        "apk_item_id": 1458,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 3,
+        "column": 1,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "妖髓丹",
+        "price": 10,
+        "stock": 100,
+        "apk_item_id": 1946,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 3,
+        "column": 2,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "化妖丹",
+        "price": 10,
+        "stock": 100,
+        "apk_item_id": 1947,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 3,
+        "column": 3,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "天妖髓（地品）",
+        "price": 20,
+        "stock": 100,
+        "apk_item_id": 1950,
+        "purchase_limit": null
+      },
+      {
+        "panel": "右",
+        "row": 4,
+        "column": 1,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "化灵丹",
+        "price": 10,
+        "stock": 100,
+        "apk_item_id": 1953,
+        "purchase_limit": null,
+        "price_note": "数字底边裁切，同屏对照1、3、0字形可辨。"
+      },
+      {
+        "panel": "右",
+        "row": 4,
+        "column": 2,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "一品上古洗髓仙丹",
+        "price": 30,
+        "stock": 100,
+        "apk_item_id": 5217,
+        "purchase_limit": null,
+        "apk_toxicity_above": 100,
+        "price_note": "数字底边裁切，同屏对照1、3、0字形可辨。"
+      },
+      {
+        "panel": "右",
+        "row": 4,
+        "column": 3,
+        "shop": "玉隆天奇珍会",
+        "currency": "上品灵石",
+        "item": "一品上古浑天仙丹",
+        "price": 30,
+        "stock": 100,
+        "apk_item_id": 5218,
+        "purchase_limit": null,
+        "apk_toxicity_above": 100,
+        "price_note": "数字底边裁切，同屏对照1、3、0字形可辨。"
+      }
+    ],
+    "restock_hours": [
+      0,
+      12
+    ],
+    "apk_shops": [
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 1,
+        "_type": 1,
+        "_name": "梵度天坊市",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1011,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 143,
+        "_type": 3,
+        "_name": "荣华天功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1019,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 69,
+        "_type": 2,
+        "_name": "玉隆天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1012,
+        "level_name": "分神1阶"
+      }
+    ],
+    "client_reads": {
+      "UIThreeWordShopPanel.OnOpen": [
+        "_name",
+        "_type"
+      ],
+      "UIThreeWordShopPanel.OnRefreshMoney": [
+        "_type"
+      ]
+    },
+    "apk_scope": "TableThreeWorldShop 的 _needlevel、_needreputation、_clientlevel 是店级配置。现有直接引用只见店名和类型，不足以确认执行门槛。"
+  },
+  {
+    "file": "assets/60d096370691b9c9bf27e10a.png",
+    "sha256": "0d137974beab7b8e56f38ea6a92fba2642e058351d61264421eae3fa7e7de566",
+    "guide_id": "406784100133766389",
+    "ordinal": 9,
+    "title": "特殊物品及获取位置",
+    "review": "完整结构化",
+    "units": "行号从物品首行起，使用上限按个",
+    "scope": "斜线保留两处候选，不能断定同时出售。妖国与APK妖域异名，须弥仙石图纸未注明品级，丹云天与九天表丹云异名。天命石限制为使用次数。",
+    "image_review": "两列12行，合并格依原跨度展开。第二行拆为三种丹。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoYDAzfUEE55lhga4Cf6eREsnXgf.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "row": 1,
+        "item": "天品灵墨",
+        "location": "梵度天功德司",
+        "shops": [
+          "梵度天功德司"
+        ],
+        "apk_item_id": 1978
+      },
+      {
+        "row": 2,
+        "item": "化灵丹",
+        "location": "玉隆天奇珍会",
+        "shops": [
+          "玉隆天奇珍会"
+        ],
+        "apk_item_id": 1953
+      },
+      {
+        "row": 2,
+        "item": "化妖丹",
+        "location": "玉隆天奇珍会",
+        "shops": [
+          "玉隆天奇珍会"
+        ],
+        "apk_item_id": 1947
+      },
+      {
+        "row": 2,
+        "item": "妖髓丹",
+        "location": "玉隆天奇珍会",
+        "shops": [
+          "玉隆天奇珍会"
+        ],
+        "apk_item_id": 1946
+      },
+      {
+        "row": 3,
+        "item": "天妖髓（地品）",
+        "location": "玉隆天奇珍会",
+        "shops": [
+          "玉隆天奇珍会"
+        ],
+        "apk_item_id": 1950
+      },
+      {
+        "row": 4,
+        "item": "洞玄灵宝妙诀卷1",
+        "location": "荣华天功德司/奇珍会",
+        "shops": [
+          "荣华天功德司",
+          "荣华天奇珍会"
+        ],
+        "apk_item_id": 1974
+      },
+      {
+        "row": 5,
+        "item": "定海珠",
+        "location": "荣华天功德司/奇珍会",
+        "shops": [
+          "荣华天功德司",
+          "荣华天奇珍会"
+        ],
+        "apk_item_id": 1959,
+        "apk_exploration_requirement": "洞真期且借助定海珠"
+      },
+      {
+        "row": 6,
+        "item": "化灵晶",
+        "location": "荣华天功德司/奇珍会",
+        "shops": [
+          "荣华天功德司",
+          "荣华天奇珍会"
+        ],
+        "apk_item_id": 11734
+      },
+      {
+        "row": 7,
+        "item": "妖国商人信物",
+        "location": "赤明天奇珍会",
+        "shops": [
+          "赤明天奇珍会"
+        ],
+        "apk_candidate": "妖域商人信物",
+        "apk_candidate_id": 1977,
+        "apk_description_shop": "赤明天奇珍会"
+      },
+      {
+        "row": 8,
+        "item": "须弥仙石图纸",
+        "location": "枉死地狱功德司",
+        "shops": [
+          "枉死地狱功德司"
+        ],
+        "apk_candidate_ids": [
+          1980,
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986,
+          1987,
+          1988
+        ]
+      },
+      {
+        "row": 9,
+        "item": "洞玄灵宝妙诀卷2",
+        "location": "始皇天功德司/奇珍会",
+        "shops": [
+          "始皇天功德司",
+          "始皇天奇珍会"
+        ],
+        "apk_item_id": 1975
+      },
+      {
+        "row": 10,
+        "item": "洞玄灵宝妙诀卷3",
+        "location": "七曜天功德司/奇珍会",
+        "shops": [
+          "七曜天功德司",
+          "七曜天奇珍会"
+        ],
+        "apk_item_id": 1976
+      },
+      {
+        "row": 11,
+        "item": "天命石",
+        "location": "太皇天奇珍会",
+        "shops": [
+          "太皇天奇珍会"
+        ],
+        "apk_item_id": 1992,
+        "apk_use_requires": "已激活天命坛",
+        "apk_max_uses": 3,
+        "apk_luck_per_use": 5000
+      },
+      {
+        "row": 12,
+        "item": "九天造化灵引溯源诀",
+        "location": "丹云天奇珍会",
+        "shops": [
+          "丹云天奇珍会"
+        ],
+        "apk_item_id": 16298,
+        "apk_shop_candidate": "丹云奇珍会"
+      }
+    ],
+    "apk_shops": [
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 153,
+        "_type": 3,
+        "_name": "七曜天功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1029,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 86,
+        "_type": 2,
+        "_name": "七曜天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1029,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 88,
+        "_type": 2,
+        "_name": "太皇天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1031,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 149,
+        "_type": 3,
+        "_name": "始皇天功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1025,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 82,
+        "_type": 2,
+        "_name": "始皇天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1025,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 168,
+        "_type": 3,
+        "_name": "枉死地狱功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1044,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 135,
+        "_type": 3,
+        "_name": "梵度天功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1011,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 69,
+        "_type": 2,
+        "_name": "玉隆天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1012,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 143,
+        "_type": 3,
+        "_name": "荣华天功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1019,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 76,
+        "_type": 2,
+        "_name": "荣华天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1019,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablethreeworldshop",
+        "_index": 74,
+        "_type": 2,
+        "_name": "赤明天奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1017,
+        "level_name": "分神1阶"
+      },
+      {
+        "table": "apk_tablenineheavenshop",
+        "_index": 91,
+        "_type": 2,
+        "_name": "丹云奇珍会",
+        "_needreputation": 0,
+        "_needlevel": 151,
+        "_clientlevel": 0,
+        "_mapid": 1,
+        "level_name": "大罗金仙1阶"
+      }
+    ],
+    "canonical_review": {
+      "source_image": 23,
+      "evidence": "12行共14件及获取地点相同，具体APK使用限制见复核记录。"
+    }
+  },
+  {
+    "file": "assets/9ebc8e05835dd6ccfe34cc7e.jpg",
+    "sha256": "c147fb94e594cdb5deb687b0aa951f1e61d5127632567f2c78b884505cf87172",
+    "guide_id": "406784100133766389",
+    "ordinal": 10,
+    "title": "一品金灵地·核心产出",
+    "review": "部分字段已核对",
+    "units": "母矿/百年，增益为百分数",
+    "scope": "至少驻守一名道童才有收获，每百年飞剑传书发放。apk_tablethreeworldtourspirtfieldgoldout 第1行两档分列，第一档按加成相加可复现画面，未验证其他组合的取整。",
+    "image_review": "顶部产量与底部三个驻守格、收获条件",
+    "unresolved_regions": [
+      "不能仅凭一个组合确定通用叠加方式或第二档适用位置。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhgU37Ejsjq4MVfmz-bnYMcpmzKQ.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "grade": 1,
+        "element": "金",
+        "position": "灵地核心",
+        "yield_per_100_years": 126,
+        "bonuses_pct": [
+          1,
+          2,
+          2
+        ],
+        "minimum_staff": 1,
+        "apk_item_id": 933,
+        "apk_reward1": 120,
+        "apk_reward2": 100
+      }
+    ]
+  },
+  {
+    "file": "assets/031934f2d86c43caf93ba8b7.png",
+    "sha256": "2305eb9564162b23cc92938a30fd72e78e96e3b5fc8d2ce97efd7b2a1c07c329",
+    "guide_id": "406784100133766389",
+    "ordinal": 11,
+    "title": "仙宗遗址、机缘与悟道圣地",
+    "review": "完整结构化",
+    "units": "属性点，探索次数按势力四域合计",
+    "scope": "遗址和机缘直达坐标，圣地随机，在对应势力四域探索合计达到21次时出现。一般同机缘属性，另有13例。六星白虎天暴击原图300，同品碧虚精粹为800，未证实坐标绑定。",
+    "image_review": "每星左右各四行，右侧说明1至4。火山地域、大梵天保留图字，对照APK火山地狱、大焚天。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fp-0OKCGTT3Ctl1YEFSgVkaQLaIO.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "stars": 1,
+        "side": "左",
+        "row": 1,
+        "position": "梵度天东域丁酉域",
+        "type": "攻击",
+        "points": 300
+      },
+      {
+        "stars": 1,
+        "side": "左",
+        "row": 2,
+        "position": "玉隆天西域丙酉域",
+        "type": "防御",
+        "points": 300
+      },
+      {
+        "stars": 1,
+        "side": "左",
+        "row": 3,
+        "position": "妙成天西域己酉域",
+        "type": "遗址",
+        "ruin": "极真宗"
+      },
+      {
+        "stars": 1,
+        "side": "左",
+        "row": 4,
+        "position": "妙成天南域丁丑域",
+        "type": "生命",
+        "points": 900
+      },
+      {
+        "stars": 1,
+        "side": "右",
+        "row": 1,
+        "position": "无思天东域丙亥域",
+        "type": "闪避",
+        "points": 300
+      },
+      {
+        "stars": 1,
+        "side": "右",
+        "row": 2,
+        "position": "元载天东域丁未域",
+        "type": "速度",
+        "points": 300
+      },
+      {
+        "stars": 1,
+        "side": "右",
+        "row": 3,
+        "position": "灵明天东域己丑域",
+        "type": "暴击",
+        "points": 300
+      },
+      {
+        "stars": 1,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 500,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 2,
+        "side": "左",
+        "row": 1,
+        "position": "荣华天西域乙辰域",
+        "type": "遗址",
+        "ruin": "清玄宗"
+      },
+      {
+        "stars": 2,
+        "side": "左",
+        "row": 2,
+        "position": "荣华天东域壬卯域",
+        "type": "攻击",
+        "points": 400
+      },
+      {
+        "stars": 2,
+        "side": "左",
+        "row": 3,
+        "position": "玄明天东域丙申域",
+        "type": "防御",
+        "points": 400
+      },
+      {
+        "stars": 2,
+        "side": "左",
+        "row": 4,
+        "position": "玄胎天南域辛辰域",
+        "type": "生命",
+        "points": 1200
+      },
+      {
+        "stars": 2,
+        "side": "右",
+        "row": 1,
+        "position": "太明天东域丁戌域",
+        "type": "闪避",
+        "points": 400
+      },
+      {
+        "stars": 2,
+        "side": "右",
+        "row": 2,
+        "position": "太黄天东域乙辰域",
+        "type": "速度",
+        "points": 400
+      },
+      {
+        "stars": 2,
+        "side": "右",
+        "row": 3,
+        "position": "太黄天北域乙子域",
+        "type": "暴击",
+        "points": 400
+      },
+      {
+        "stars": 2,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 800,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 3,
+        "side": "左",
+        "row": 1,
+        "position": "枉死地狱东域甲戌域",
+        "type": "攻击",
+        "points": 500
+      },
+      {
+        "stars": 3,
+        "side": "左",
+        "row": 2,
+        "position": "始皇天南域庚巳域",
+        "type": "遗址",
+        "ruin": "白帝宗"
+      },
+      {
+        "stars": 3,
+        "side": "左",
+        "row": 3,
+        "position": "火山地域南域乙巳域",
+        "type": "防御",
+        "points": 500
+      },
+      {
+        "stars": 3,
+        "side": "左",
+        "row": 4,
+        "position": "极风天东域庚子域",
+        "type": "生命",
+        "points": 1500
+      },
+      {
+        "stars": 3,
+        "side": "右",
+        "row": 1,
+        "position": "白骨地狱西域乙寅域",
+        "type": "闪避",
+        "points": 500
+      },
+      {
+        "stars": 3,
+        "side": "右",
+        "row": 2,
+        "position": "光明天东域甲巳域",
+        "type": "速度",
+        "points": 500
+      },
+      {
+        "stars": 3,
+        "side": "右",
+        "row": 3,
+        "position": "乱魂地狱北域辛丑域",
+        "type": "暴击",
+        "points": 500
+      },
+      {
+        "stars": 3,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 1100,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 4,
+        "side": "左",
+        "row": 1,
+        "position": "黑绳地狱北域己丑域",
+        "type": "攻击",
+        "points": 600
+      },
+      {
+        "stars": 4,
+        "side": "左",
+        "row": 2,
+        "position": "剧毒魔界南域甲巳域",
+        "type": "防御",
+        "points": 600
+      },
+      {
+        "stars": 4,
+        "side": "左",
+        "row": 3,
+        "position": "七曜天东域庚申域",
+        "type": "遗址",
+        "ruin": "血元宗"
+      },
+      {
+        "stars": 4,
+        "side": "左",
+        "row": 4,
+        "position": "七曜天东域丁子域",
+        "type": "生命",
+        "points": 1800
+      },
+      {
+        "stars": 4,
+        "side": "右",
+        "row": 1,
+        "position": "寂静地狱南域庚戌域",
+        "type": "闪避",
+        "points": 600
+      },
+      {
+        "stars": 4,
+        "side": "右",
+        "row": 2,
+        "position": "火焰魔界南域庚午域",
+        "type": "速度",
+        "points": 600
+      },
+      {
+        "stars": 4,
+        "side": "右",
+        "row": 3,
+        "position": "皇笳天西域丁子域",
+        "type": "暴击",
+        "points": 600
+      },
+      {
+        "stars": 4,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 1400,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 5,
+        "side": "左",
+        "row": 1,
+        "position": "血莲地狱东域戊巳域",
+        "type": "攻击",
+        "points": 700
+      },
+      {
+        "stars": 5,
+        "side": "左",
+        "row": 2,
+        "position": "诅咒魔界东域壬辰域",
+        "type": "防御",
+        "points": 700
+      },
+      {
+        "stars": 5,
+        "side": "左",
+        "row": 3,
+        "position": "太皇天北域甲寅域",
+        "type": "遗址",
+        "ruin": "幽神宗"
+      },
+      {
+        "stars": 5,
+        "side": "左",
+        "row": 4,
+        "position": "太皇天东域乙巳域",
+        "type": "生命",
+        "points": 2100
+      },
+      {
+        "stars": 5,
+        "side": "右",
+        "row": 1,
+        "position": "血池地狱西域己丑域",
+        "type": "闪避",
+        "points": 700
+      },
+      {
+        "stars": 5,
+        "side": "右",
+        "row": 2,
+        "position": "恐惧魔界东域甲申域",
+        "type": "速度",
+        "points": 700
+      },
+      {
+        "stars": 5,
+        "side": "右",
+        "row": 3,
+        "position": "太极天南域甲亥域",
+        "type": "暴击",
+        "points": 700
+      },
+      {
+        "stars": 5,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 1700,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 6,
+        "side": "左",
+        "row": 1,
+        "position": "阴灵地狱东域乙戌域",
+        "type": "攻击",
+        "points": 800
+      },
+      {
+        "stars": 6,
+        "side": "左",
+        "row": 2,
+        "position": "欲界南域丙申域",
+        "type": "防御",
+        "points": 800
+      },
+      {
+        "stars": 6,
+        "side": "左",
+        "row": 3,
+        "position": "朱雀天南域癸子域",
+        "type": "遗址",
+        "ruin": "星玄宗"
+      },
+      {
+        "stars": 6,
+        "side": "左",
+        "row": 4,
+        "position": "朱雀天西域庚申域",
+        "type": "生命",
+        "points": 2400
+      },
+      {
+        "stars": 6,
+        "side": "右",
+        "row": 1,
+        "position": "怨魂地狱东域甲巳域",
+        "type": "闪避",
+        "points": 800
+      },
+      {
+        "stars": 6,
+        "side": "右",
+        "row": 2,
+        "position": "极乐魔界西域壬申域",
+        "type": "速度",
+        "points": 800
+      },
+      {
+        "stars": 6,
+        "side": "右",
+        "row": 3,
+        "position": "白虎天南域己申域",
+        "type": "暴击",
+        "points": 300,
+        "apk_candidate_item_id": 1110,
+        "apk_candidate_points": 800
+      },
+      {
+        "stars": 6,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 2000,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 7,
+        "side": "左",
+        "row": 1,
+        "position": "永夜地狱西域丙卯域",
+        "type": "攻击",
+        "points": 900
+      },
+      {
+        "stars": 7,
+        "side": "左",
+        "row": 2,
+        "position": "毁灭魔界东域戊子域",
+        "type": "防御",
+        "points": 900
+      },
+      {
+        "stars": 7,
+        "side": "左",
+        "row": 3,
+        "position": "大焚天南域庚巳域",
+        "type": "遗址",
+        "ruin": "烈阳殿"
+      },
+      {
+        "stars": 7,
+        "side": "左",
+        "row": 4,
+        "position": "大梵天南域壬未域",
+        "type": "生命",
+        "points": 2700
+      },
+      {
+        "stars": 7,
+        "side": "右",
+        "row": 1,
+        "position": "寒冰地狱东域庚子域",
+        "type": "闪避",
+        "points": 900
+      },
+      {
+        "stars": 7,
+        "side": "右",
+        "row": 2,
+        "position": "小魔界南域乙子域",
+        "type": "速度",
+        "points": 900
+      },
+      {
+        "stars": 7,
+        "side": "右",
+        "row": 3,
+        "position": "东极天北域己卯域",
+        "type": "暴击",
+        "points": 900
+      },
+      {
+        "stars": 7,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 2300,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 8,
+        "side": "左",
+        "row": 1,
+        "position": "西极天东域癸卯域",
+        "type": "遗址",
+        "ruin": "离尘宗"
+      },
+      {
+        "stars": 8,
+        "side": "左",
+        "row": 2,
+        "position": "西极天东域辛戌域",
+        "type": "攻击",
+        "points": 1000
+      },
+      {
+        "stars": 8,
+        "side": "左",
+        "row": 3,
+        "position": "阴阳地狱西域乙辰域",
+        "type": "防御",
+        "points": 1000
+      },
+      {
+        "stars": 8,
+        "side": "左",
+        "row": 4,
+        "position": "异度魔界西域壬卯域",
+        "type": "生命",
+        "points": 3000
+      },
+      {
+        "stars": 8,
+        "side": "右",
+        "row": 1,
+        "position": "南极天北域己酉域",
+        "type": "闪避",
+        "points": 1000
+      },
+      {
+        "stars": 8,
+        "side": "右",
+        "row": 2,
+        "position": "红莲地狱南域丁申域",
+        "type": "速度",
+        "points": 1000
+      },
+      {
+        "stars": 8,
+        "side": "右",
+        "row": 3,
+        "position": "血魔界西域乙卯域",
+        "type": "暴击",
+        "points": 1000
+      },
+      {
+        "stars": 8,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 2600,
+        "hp_multiplier": 3
+      },
+      {
+        "stars": 9,
+        "side": "左",
+        "row": 1,
+        "position": "玉皇天北域壬亥域",
+        "type": "遗址",
+        "ruin": "四明宗"
+      },
+      {
+        "stars": 9,
+        "side": "左",
+        "row": 2,
+        "position": "玉皇天北域甲丑域",
+        "type": "防御",
+        "points": 1100
+      },
+      {
+        "stars": 9,
+        "side": "左",
+        "row": 3,
+        "position": "玉皇天西域甲卯域",
+        "type": "攻击",
+        "points": 1100
+      },
+      {
+        "stars": 9,
+        "side": "左",
+        "row": 4,
+        "position": "无间炼狱西域丙巳域",
+        "type": "生命",
+        "points": 3300
+      },
+      {
+        "stars": 9,
+        "side": "右",
+        "row": 1,
+        "position": "无间炼狱西域戊戌域",
+        "type": "闪避",
+        "points": 1100
+      },
+      {
+        "stars": 9,
+        "side": "右",
+        "row": 2,
+        "position": "魔神界北域癸午域",
+        "type": "速度",
+        "points": 1100
+      },
+      {
+        "stars": 9,
+        "side": "右",
+        "row": 3,
+        "position": "魔神界南域癸巳域",
+        "type": "暴击",
+        "points": 1100
+      },
+      {
+        "stars": 9,
+        "side": "右",
+        "row": 4,
+        "type": "悟道圣地",
+        "position": "随机",
+        "points": 2900,
+        "hp_multiplier": 3
+      },
+      {
+        "note": 3,
+        "exception_order": 1,
+        "world": "始皇天",
+        "holy_attribute": "防御"
+      },
+      {
+        "note": 3,
+        "exception_order": 2,
+        "world": "火山地狱",
+        "holy_attribute": "生命"
+      },
+      {
+        "note": 3,
+        "exception_order": 3,
+        "world": "无间炼狱",
+        "holy_attribute": "防御"
+      },
+      {
+        "note": 3,
+        "exception_order": 4,
+        "world": "魔神界",
+        "holy_attribute": "生命"
+      },
+      {
+        "note": 3,
+        "exception_order": 5,
+        "world": "玉皇天",
+        "holy_attribute": "攻击"
+      },
+      {
+        "note": 4,
+        "exception_order": 1,
+        "world": "太黄天",
+        "holy_attribute": "速度"
+      },
+      {
+        "note": 4,
+        "exception_order": 2,
+        "world": "大罗天",
+        "holy_attribute": "暴击"
+      },
+      {
+        "note": 4,
+        "exception_order": 3,
+        "world": "极风天",
+        "holy_attribute": "闪避"
+      },
+      {
+        "note": 4,
+        "exception_order": 4,
+        "world": "白骨地狱",
+        "holy_attribute": "速度"
+      },
+      {
+        "note": 4,
+        "exception_order": 5,
+        "world": "光明天",
+        "holy_attribute": "暴击"
+      },
+      {
+        "note": 4,
+        "exception_order": 6,
+        "world": "青莲地狱",
+        "holy_attribute": "闪避"
+      },
+      {
+        "note": 4,
+        "exception_order": 7,
+        "world": "天魔界",
+        "holy_attribute": "速度"
+      },
+      {
+        "note": 4,
+        "exception_order": 8,
+        "world": "皇地祇",
+        "holy_attribute": "暴击"
+      }
+    ],
+    "holy_trigger_total": 21,
+    "region_count": 4,
+    "holy_default": "同势力机缘属性",
+    "holy_health_multiplier": 3,
+    "canonical_review": {
+      "source_image": 18,
+      "evidence": "九星72条位置/条件、13个例外及21次、3倍条件相同，字形差异按原图保留。"
+    }
+  },
+  {
+    "file": "assets/5602a463a57c89998f51eb58.png",
+    "sha256": "499d93230f927fd09034147875d3ad3cdc879ad93bb25a8fada4e370291e912a",
+    "guide_id": "406784100133766389",
+    "ordinal": 12,
+    "title": "仙宗秘境·极真宗秘境至白帝宗秘境",
+    "review": "部分字段已核对",
+    "units": "灵石/次，百年内可探索次数，此间机缘计数",
+    "scope": "须清剿妖兽后探索。余次为截图值，机缘分数未说明是剩余还是已获。坐标来自 apk_tablefairygangruins，另与图11核对。",
+    "image_review": "三联顶部名称、说明、左侧余次与消耗、右侧机缘",
+    "unresolved_regions": [
+      "下部地图格点、设施与路线未逐格录入。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/ltl-LplGXTKpL3JG4jae5Skl6UBw.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "panel": "左",
+        "name": "极真宗秘境",
+        "cost_stones": 1000,
+        "remaining_per_100_years": 0,
+        "opportunities": 8,
+        "display_total": 43,
+        "apk_ruin_id": 1,
+        "apk_place": "1050,96;",
+        "apk_location": "妙成天西域己酉域"
+      },
+      {
+        "panel": "中",
+        "name": "清玄宗秘境",
+        "cost_stones": 2000,
+        "remaining_per_100_years": 0,
+        "opportunities": 10,
+        "display_total": 43,
+        "apk_ruin_id": 2,
+        "apk_place": "1074,42;",
+        "apk_location": "荣华天西域乙辰域"
+      },
+      {
+        "panel": "右",
+        "name": "白帝宗秘境",
+        "cost_stones": 3000,
+        "remaining_per_100_years": 0,
+        "opportunities": 8,
+        "display_total": 43,
+        "apk_ruin_id": 3,
+        "apk_place": "1099,57;",
+        "apk_location": "始皇天南域庚巳域"
+      }
+    ],
+    "canonical_review": {
+      "source_image": 19,
+      "evidence": "同组三图标题、费用、探索计数及格点图对应核心图19。"
+    }
+  },
+  {
+    "file": "assets/2fafa7c64c8711cdb8c04878.png",
+    "sha256": "bf202fa0f935ca137bafd86d20be81f46d81d9aff5fe3c2efa8e5bc22fcaa94c",
+    "guide_id": "406784100133766389",
+    "ordinal": 13,
+    "title": "仙宗秘境·血元宗秘境至星玄宗秘境",
+    "review": "部分字段已核对",
+    "units": "灵石/次，百年内可探索次数，此间机缘计数",
+    "scope": "须清剿妖兽后探索。余次为截图值，机缘分数未说明是剩余还是已获。坐标来自 apk_tablefairygangruins，另与图11核对。",
+    "image_review": "三联顶部名称、说明、左侧余次与消耗、右侧机缘",
+    "unresolved_regions": [
+      "下部地图格点、设施与路线未逐格录入。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lh11nYbYNuhmtllQMqL0BeZre0fK.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "panel": "左",
+        "name": "血元宗秘境",
+        "cost_stones": 4000,
+        "remaining_per_100_years": 0,
+        "opportunities": 7,
+        "display_total": 43,
+        "apk_ruin_id": 4,
+        "apk_place": "1113,87;",
+        "apk_location": "七曜天东域庚申域"
+      },
+      {
+        "panel": "中",
+        "name": "幽神宗秘境",
+        "cost_stones": 5000,
+        "remaining_per_100_years": 0,
+        "opportunities": 6,
+        "display_total": 43,
+        "apk_ruin_id": 5,
+        "apk_place": "1124,21;",
+        "apk_location": "太皇天北域甲寅域"
+      },
+      {
+        "panel": "右",
+        "name": "星玄宗秘境",
+        "cost_stones": 6000,
+        "remaining_per_100_years": 0,
+        "opportunities": 5,
+        "display_total": 43,
+        "apk_ruin_id": 6,
+        "apk_place": "1135,10;",
+        "apk_location": "朱雀天南域癸子域"
+      }
+    ],
+    "canonical_review": {
+      "source_image": 20,
+      "evidence": "同组三图标题、费用、探索计数及格点图对应核心图20。"
+    }
+  },
+  {
+    "file": "assets/bf8040928ad36ba5cbd941c8.png",
+    "sha256": "665c662fba32bfe83067dcc719f678d6053a0708384c445e690cad2a23416b1c",
+    "guide_id": "406784100133766389",
+    "ordinal": 14,
+    "title": "仙宗秘境·烈阳殿秘境至四明宗秘境",
+    "review": "部分字段已核对",
+    "units": "灵石/次，百年内可探索次数，此间机缘计数",
+    "scope": "须清剿妖兽后探索。余次为截图值，机缘分数未说明是剩余还是已获。坐标来自 apk_tablefairygangruins，另与图11核对。",
+    "image_review": "三联顶部名称、说明、左侧余次与消耗、右侧机缘",
+    "unresolved_regions": [
+      "下部地图格点、设施与路线未逐格录入。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/li6w807C3aQ6i9amuurQTVXMjYF-.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "panel": "左",
+        "name": "烈阳殿秘境",
+        "cost_stones": 7000,
+        "remaining_per_100_years": 0,
+        "opportunities": 5,
+        "display_total": 43,
+        "apk_ruin_id": 7,
+        "apk_place": "1147,57;",
+        "apk_location": "大焚天南域庚巳域"
+      },
+      {
+        "panel": "中",
+        "name": "离尘宗秘境",
+        "cost_stones": 8000,
+        "remaining_per_100_years": 0,
+        "opportunities": 4,
+        "display_total": 43,
+        "apk_ruin_id": 8,
+        "apk_place": "1153,40;",
+        "apk_location": "西极天东域癸卯域"
+      },
+      {
+        "panel": "右",
+        "name": "四明宗秘境",
+        "cost_stones": 9000,
+        "remaining_per_100_years": 0,
+        "opportunities": 2,
+        "display_total": 43,
+        "apk_ruin_id": 9,
+        "apk_place": "1172,119;",
+        "apk_location": "玉皇天北域壬亥域"
+      }
+    ],
+    "canonical_review": {
+      "source_image": 21,
+      "evidence": "同组三图标题、费用、探索计数及格点图对应核心图21。"
+    }
+  },
+  {
+    "file": "assets/fb8c0dc6f33331294219ccf4.jpg",
+    "sha256": "2ebf7ad8d88411c2daccadd3060d42b0d4a3008c48cf4058427d7419cef54e2e",
+    "guide_id": "406784100133766389",
+    "ordinal": 15,
+    "title": "悟道圣地·上古石碑",
+    "review": "部分字段已核对",
+    "units": "次/百年，灵石/次，防御点",
+    "scope": "对照 apk_tablethreeworldtourholyplace 中同名同星防御行。",
+    "image_review": "顶部名称及属性、中部次数、底部消耗",
+    "unresolved_regions": [
+      "次数标签未区分剩余与上限。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fg6gzy8RPFzq9nFaL2WMkXbMis6E.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "name": "上古石碑",
+        "stars": 1,
+        "attribute": "防御",
+        "points": 0,
+        "maximum": 500,
+        "times_per_100_years": 1,
+        "cost_stones": 10000,
+        "apk_id": 2
+      }
+    ]
+  },
+  {
+    "file": "assets/0a23db5913eb361c642d2b77.png",
+    "sha256": "b2246a41da1fd87479ca878aba0c981b1de5557abdcba61a330707253c4a410f",
+    "guide_id": "406784100133766389",
+    "ordinal": 16,
+    "title": "机缘事件与通臂猿王",
+    "review": "部分字段已核对",
+    "units": "血量点、百分数、次",
+    "scope": "左侧均在梵度天。右图另列，失败可再挑战，按个人贡献给予奖励。",
+    "image_review": "左侧消息四行，右侧说明、参与次数及血条",
+    "unresolved_regions": [
+      "右栏概率奖励仅见图标，名称、数量、概率与敌人位置不详。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlQFMisoepPUKF1hNEH6KwMzFGs7.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "row": 1,
+        "event": "青翼蝠王",
+        "position": "梵度天西域乙申域"
+      },
+      {
+        "row": 2,
+        "event": "灵气爆发",
+        "position": "梵度天南域丙未域"
+      },
+      {
+        "row": 3,
+        "event": "巨力熊王",
+        "position": "梵度天北域庚辰域"
+      },
+      {
+        "row": 4,
+        "event": "灵气爆发",
+        "position": "梵度天北域戊未域"
+      },
+      {
+        "panel": "右",
+        "event": "通臂猿王",
+        "hp": 76597124,
+        "max_hp": 80000000,
+        "percent": 96,
+        "remaining_per_100_years": 0,
+        "retry_on_loss": true
+      }
+    ]
+  },
+  {
+    "file": "assets/d12dbcfefeffacacd5ccaa8e.png",
+    "sha256": "358e3a8a5968100cac2835893d8b3fcba976d34b12e8d08d2ba7462db4c07805",
+    "guide_id": "406784100133766389",
+    "ordinal": 18,
+    "title": "仙宗仙道塔·抗性与奖励",
+    "review": "完整结构化",
+    "units": "层，灵石、材料、仙术令及火髓按个，效果为点",
+    "scope": "第8层图作墨蚀铁，APK 773作墨烛铁。图写后续交替，apk_tablegangxiandaota 仅1至199层按常规循环，200层单列通天秘诀。抗性来自攻略，奖励表不验证抗性。",
+    "image_review": "上表1至11层，中部五条黄底规则，下表10至60层与200层及末行抗水火。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrQ_k5T6d3G5mPX2FhzU2yk1AIwU.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "section": "材料循环",
+        "floor": 1,
+        "material": "朱雀果",
+        "apk_item_id": 766,
+        "apk_material": "朱雀果",
+        "resistance": "无"
+      },
+      {
+        "section": "材料循环",
+        "floor": 2,
+        "material": "天青菊",
+        "apk_item_id": 767,
+        "apk_material": "天青菊",
+        "resistance": "无"
+      },
+      {
+        "section": "材料循环",
+        "floor": 3,
+        "material": "活气果",
+        "apk_item_id": 768,
+        "apk_material": "活气果",
+        "resistance": "金木"
+      },
+      {
+        "section": "材料循环",
+        "floor": 4,
+        "material": "龙鳞果",
+        "apk_item_id": 769,
+        "apk_material": "龙鳞果",
+        "resistance": "水火"
+      },
+      {
+        "section": "材料循环",
+        "floor": 5,
+        "material": "长生果",
+        "apk_item_id": 770,
+        "apk_material": "长生果",
+        "resistance": "土雷"
+      },
+      {
+        "section": "材料循环",
+        "floor": 6,
+        "material": "醉龙草",
+        "apk_item_id": 771,
+        "apk_material": "醉龙草",
+        "resistance": "无"
+      },
+      {
+        "section": "材料循环",
+        "floor": 7,
+        "material": "万年铁精",
+        "apk_item_id": 772,
+        "apk_material": "万年铁精",
+        "resistance": "无"
+      },
+      {
+        "section": "材料循环",
+        "floor": 8,
+        "material": "墨蚀铁",
+        "apk_item_id": 773,
+        "apk_material": "墨烛铁",
+        "resistance": "金木"
+      },
+      {
+        "section": "材料循环",
+        "floor": 9,
+        "material": "不周石",
+        "apk_item_id": 774,
+        "apk_material": "不周石",
+        "resistance": "水火"
+      },
+      {
+        "section": "材料循环",
+        "floor": 10,
+        "material": "七星石",
+        "apk_item_id": 775,
+        "apk_material": "七星石",
+        "resistance": "土雷"
+      },
+      {
+        "section": "材料循环",
+        "floor": 11,
+        "material": "星蓝石",
+        "apk_item_id": 776,
+        "apk_material": "星蓝石",
+        "resistance": "无"
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 10,
+        "item": "火云戒"
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 20,
+        "item": "火髓",
+        "count": 100
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 30,
+        "item": "火云戒图纸"
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 40,
+        "item": "火髓",
+        "count": 150
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 50,
+        "item": "火云戒图纸"
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 60,
+        "item": "火髓",
+        "count": 200
+      },
+      {
+        "section": "特殊奖励",
+        "floor": 200,
+        "item": "通天秘诀",
+        "initial_effect": 200,
+        "apk_item_id": 2989
+      }
+    ],
+    "resistance_by_last_digit": {
+      "38": "金木",
+      "49": "水火",
+      "50": "土雷",
+      "1267": "无"
+    },
+    "water_fire_no_damage": [
+      "水火属性法术",
+      "水火属性法宝"
+    ],
+    "stone_rule": {
+      "initial": 5000,
+      "every_floors": 50,
+      "increment": 5000
+    },
+    "material_rule": {
+      "initial": 50,
+      "every_floors": 11,
+      "increment": 25,
+      "cycle": 11
+    },
+    "token_rule": {
+      "last_digit": 5,
+      "count": 10,
+      "item": "仙术令"
+    },
+    "special_sequence": {
+      "after_floor": 60,
+      "interval": 10,
+      "alternating": [
+        "图纸",
+        "火髓"
+      ],
+      "fire_increment": 50
+    },
+    "canonical_review": {
+      "source_image": 17,
+      "evidence": "同一奖励规则，墨蚀铁和旧包墨烛铁文字分歧另存。"
+    }
+  },
+  {
+    "file": "assets/d54033c6e7f570061e9482d3.jpg",
+    "sha256": "855e7b10789197a373154d762536f215d7bde7aa3d34f079a16f538915f5ad91",
+    "guide_id": "406784100133766389",
+    "ordinal": 19,
+    "title": "悟道碑·灵识消耗",
+    "review": "部分字段已核对",
+    "units": "灵识碎片、灵识点、悟道心得",
+    "scope": "境界越高每次碎片消耗越高，可获功法品级也越高。图示消耗仅为样例。",
+    "image_review": "上方说明和计数、底部消耗与优先类别",
+    "unresolved_regions": [
+      "未展示对应境界、各类别扣点数量和抽取概率。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoEd-DJnZ3O5yO2-nb7VvmjSXBXF.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "fragments": 35000,
+        "points": 15,
+        "capacity": 16,
+        "insight": 18,
+        "fragments_per_attempt": 20000,
+        "priority": "真诀",
+        "uses_points": [
+          "心法",
+          "攻诀"
+        ],
+        "other_skills_point_cost": 0
+      }
+    ]
+  },
+  {
+    "file": "assets/38a61cf6f8e5ad87ee236674.jpg",
+    "sha256": "b895c30f1a65d2a4d764580235cdfa17cbb01d26a5e1c4791ef563bf98942920",
+    "guide_id": "406784100133766389",
+    "ordinal": 20,
+    "title": "应门·宗内挑战与灵石返还",
+    "review": "部分字段已核对",
+    "units": "倍、年、击败数",
+    "scope": "他宗弟子向本宗发起挑战，同境界及更低境界可接。击败挑战者可得其支付的灵石，规定时间无人击败则挑战者获双倍返还。",
+    "image_review": "顶端规则及首行挑战状态",
+    "unresolved_regions": [
+      "未展示灵石金额及初始时限，不记录挑战者昵称。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmzQMg5pWCUs4O3I21M0XfrSbXvD.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "allowed": [
+          "同境界",
+          "低境界"
+        ],
+        "stake_currency": "灵石",
+        "win_receives_stake": true,
+        "undefeated_refund_multiplier": 2,
+        "example_realm": "洞虚3阶",
+        "example_defeated": 0,
+        "example_remaining_years": 98
+      }
+    ]
+  },
+  {
+    "file": "assets/40443d4ea52aa7993bd43813.png",
+    "sha256": "ad1bcd7db802c9f3b5ebb75567ea6cc2c583eecf1854dd20fb09143884f22bc7",
+    "guide_id": "406784100133766389",
+    "ordinal": 21,
+    "title": "符阁·三品制符消耗",
+    "review": "部分字段已核对",
+    "units": "灵墨、材料个数、秒、成功率百分数",
+    "scope": "三品符师进度1011/1152。顶部加成与三项工具分别保留，不叠加推算。",
+    "image_review": "右页三项工具、三行两列符方与下方坤地符详情。",
+    "unresolved_regions": [
+      "左页滚动日志未收录，其他五种符方未展开。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lsooKjy0zQVoI2xjhxpUo-Hq70om.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "name": "三品乾天符",
+        "ink": 30,
+        "apk_id": 25
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "name": "三品坤地符",
+        "ink": 30,
+        "apk_id": 26,
+        "success_pct": 42,
+        "seconds": 120,
+        "selected_count": 1,
+        "display_max": 100,
+        "owned": [
+          989,
+          3855,
+          3489
+        ],
+        "needed": [
+          450,
+          450,
+          450
+        ],
+        "apk_material_ids": [
+          767,
+          771,
+          769
+        ]
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "name": "三品子午符",
+        "ink": 30,
+        "apk_id": 27
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "name": "三品解退符",
+        "ink": 30,
+        "apk_id": 28
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "name": "三品急律符",
+        "ink": 30,
+        "apk_id": 29
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "name": "三品金光符",
+        "ink": 30,
+        "apk_id": 30
+      }
+    ],
+    "header_bonus_pct": 3,
+    "equipment_bonus_pct": {
+      "二品符纸": 2,
+      "一品符笔": 1,
+      "二品灵墨": 2
+    }
+  },
+  {
+    "file": "assets/c218b9b5bfa51341e5e39303.png",
+    "sha256": "68ddca075e80152f8fbf85ad1b4633af1f963aac85a0f76332a53aa5b033c5bb",
+    "guide_id": "406784100133766389",
+    "ordinal": 22,
+    "title": "七星阁·学习门槛",
+    "review": "部分字段已核对",
+    "units": "门派贡献点，熟练度点",
+    "scope": "界面四品阵法师260/2688，门派贡献3270。条件按图并列记录。",
+    "image_review": "右侧本门阵法自上而下，前六个可辨名称。",
+    "unresolved_regions": [
+      "首项熟练度被裁，第七项名称受下方日志遮挡，未采录滚动日志。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/ltu3gJJyduecG6x1Mwa87lEmYlgj.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "row": 1,
+        "name": "地火绝阵",
+        "profession": "六品阵法师",
+        "rank": "真传弟子",
+        "contribution": 1100,
+        "proficiency": null,
+        "target": null
+      },
+      {
+        "row": 2,
+        "name": "虚元迷阵",
+        "profession": "七品阵法师",
+        "rank": "宗门长老",
+        "contribution": 1200,
+        "proficiency": 0,
+        "target": 70
+      },
+      {
+        "row": 3,
+        "name": "小地煞阵",
+        "profession": "八品阵法师",
+        "rank": "宗门长老",
+        "contribution": 1300,
+        "proficiency": 0,
+        "target": 80
+      },
+      {
+        "row": 4,
+        "name": "小天罡阵",
+        "profession": "九品阵法师",
+        "rank": "宗门供奉",
+        "contribution": 1400,
+        "proficiency": 0,
+        "target": 90
+      },
+      {
+        "row": 5,
+        "name": "玄灵锁天阵",
+        "profession": "一品仙阵师",
+        "rank": "宗门供奉",
+        "contribution": 1500,
+        "proficiency": 0,
+        "target": 100
+      },
+      {
+        "row": 6,
+        "name": "玄灵禁法",
+        "profession": "阵法学徒",
+        "rank": "外门弟子",
+        "contribution": 300,
+        "proficiency": 0,
+        "target": 10
+      }
+    ]
+  },
+  {
+    "file": "assets/2f5862d64295d31482eccd89.png",
+    "sha256": "675f6290028b5b638d828a181548ae730a643f19b622ba0715192da30c6e00cd",
+    "guide_id": "406784100133766389",
+    "ordinal": 23,
+    "title": "洞府大阵·道童解锁及运转",
+    "review": "部分字段已核对",
+    "units": "玄铁/百年，灵气/次，等级及点数",
+    "scope": "石母阵用土灵根道童增产。聚元阵画面灵气足够单次消耗，百年内次数显示0，不能据此认定可运转。",
+    "image_review": "左右弹窗的等级、效果、槽位与运转区。",
+    "unresolved_regions": [
+      "无法仅由画面确定运转次数含义及升级费用。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnHR6Sr0YXZ-HVE_OWPdSlnDsgOV.png",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "name": "石母阵",
+        "stars": 3,
+        "level": 3,
+        "iron_per_100_years": 8480,
+        "stored": 0,
+        "capacity": 1000000,
+        "bonuses_pct": [
+          3,
+          3
+        ],
+        "locked_until_levels": [
+          5,
+          7
+        ]
+      },
+      {
+        "name": "一品聚元阵",
+        "stars": 1,
+        "level": 4,
+        "attribute": "攻击",
+        "effect": 51,
+        "maximum": 440,
+        "times_per_100_years": 0,
+        "energy": 58498880,
+        "cost": 10000000
+      }
+    ]
+  },
+  {
+    "file": "assets/d5a6220f1b9fc35c13c848d1.jpg",
+    "sha256": "60736d4381741b9dadd3b90c12f04fac8d8a451e932c64acf0e14e5a9e9eb6c7",
+    "guide_id": "406784100133766389",
+    "ordinal": 24,
+    "title": "虚天鼎·一星产出概率",
+    "review": "部分字段已核对",
+    "units": "概率为百分数",
+    "scope": "玄天灵液蕴养，图示一星分布。apk_tablexutianding 第1行权重按千分比可复现。",
+    "image_review": "下半部品级星标与五色概率栏，从左到右。",
+    "unresolved_regions": [
+      "下方可领取物仅见图标与数量1，名称待核。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrWOWz3lvMneziTbVS7kSLRB4xhz.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "stars": 1,
+        "grade": "天级",
+        "percent": 1.5,
+        "apk_key": 1
+      },
+      {
+        "stars": 1,
+        "grade": "地级",
+        "percent": 5,
+        "apk_key": 2
+      },
+      {
+        "stars": 1,
+        "grade": "玄级",
+        "percent": 10,
+        "apk_key": 3
+      },
+      {
+        "stars": 1,
+        "grade": "黄级",
+        "percent": 30,
+        "apk_key": 4
+      },
+      {
+        "stars": 1,
+        "grade": "凡级",
+        "percent": 53.5,
+        "apk_key": 5
+      }
+    ]
+  },
+  {
+    "file": "assets/979b37aac79995c66b240d83.jpg",
+    "sha256": "9147895b48c5c36c4d39765bad04eb981742b230668607a890994f72260a4ab4",
+    "guide_id": "406784100133766389",
+    "ordinal": 25,
+    "title": "探索区域·可获得类别",
+    "review": "完整结构化",
+    "units": "按区域列出类别",
+    "scope": "仅表示可获得，不推断概率或保底。",
+    "image_review": "上中下三行，逐项核对右侧可获得清单。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "post_edited_unix": 1752737999,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpMhR98qGAvnNEI2COg3ms_AdOlm.jpg",
+    "confidence": "历史原图目视核对，未标客户端版本。APK 字段仅指 Android 1.1.6 静态数据，线上版本及服务端限制未核。",
+    "records": [
+      {
+        "row": 1,
+        "region": "仙界",
+        "possible": [
+          "仙界功法",
+          "天材地宝",
+          "灵草"
+        ]
+      },
+      {
+        "row": 2,
+        "region": "冥界",
+        "possible": [
+          "冥界功法",
+          "天材地宝",
+          "灵矿"
+        ]
+      },
+      {
+        "row": 3,
+        "region": "魔界",
+        "possible": [
+          "魔界功法",
+          "天材地宝",
+          "法宝"
+        ]
+      }
+    ]
+  }
+]

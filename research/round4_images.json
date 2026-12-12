@@ -146,7 +146,7 @@
         "purpose": "1星仙宗遗址"
       },
       {
-        "target": "接引任务",
+        "target": "接引使任务",
         "attack": 99000,
         "hp": 3000000,
         "purpose": "接引他人"
@@ -338,7 +338,7 @@
         "purpose": "3星天界主"
       },
       {
-        "target": "沃天妖王",
+        "target": "沐天妖王",
         "attack": 400000,
         "hp": 13600000,
         "purpose": "1星妖国奖励"
@@ -399,7 +399,7 @@
         "purpose": "2星妖国奖励"
       },
       {
-        "target": "滩海龙宫强者",
+        "target": "漄海龙宫强者",
         "attack": 501000,
         "hp": null,
         "purpose": "1星龙族奖励",
@@ -460,7 +460,7 @@
         "purpose": "收益"
       },
       {
-        "target": "大梵天北域",
+        "target": "大焚天北域",
         "attack": 619000,
         "hp": null,
         "purpose": "7星仙宗遗址"
@@ -550,7 +550,7 @@
         "purpose": "4星妖国奖励"
       },
       {
-        "target": "湳海龙宫强者",
+        "target": "洵海龙宫强者",
         "attack": 805000,
         "hp": null,
         "purpose": "3星龙族奖励",
@@ -629,7 +629,7 @@
         "purpose": "5星妖国奖励"
       },
       {
-        "target": "汮海龙宫强者",
+        "target": "汋海龙宫强者",
         "attack": 946000,
         "hp": null,
         "purpose": "4星龙族奖励",
@@ -684,7 +684,7 @@
         "purpose": "7星妖国奖励"
       },
       {
-        "target": "满海龙宫强者",
+        "target": "漓海龙宫强者",
         "attack": 1239000,
         "hp": null,
         "purpose": "6星龙族奖励",
@@ -800,7 +800,7 @@
         "purpose": "6星神界出窍"
       },
       {
-        "target": "启道界贪狼",
+        "target": "启道界出窍",
         "attack": 2142000,
         "hp": null,
         "purpose": "7星神界出窍"
@@ -812,7 +812,7 @@
         "purpose": "4星大帝"
       },
       {
-        "target": "曜明天帝君",
+        "target": "晖明天帝君",
         "attack": 2200000,
         "hp": 96000000,
         "purpose": "3星帝君"
@@ -830,7 +830,7 @@
         "purpose": "5星大帝"
       },
       {
-        "target": "晧元天帝君",
+        "target": "皓元天帝君",
         "attack": 2500000,
         "hp": 112000000,
         "purpose": "4星帝君"
@@ -854,7 +854,7 @@
         "purpose": "神界毕业"
       },
       {
-        "target": "云昊天帝君",
+        "target": "元灵天帝君",
         "attack": 2800000,
         "hp": 128000000,
         "purpose": "5星帝君"
@@ -1425,7 +1425,7 @@
         "stars": 2,
         "map": "焚炎天",
         "role": "大帝",
-        "name": "天煌大帝",
+        "name": "天煊大帝",
         "attack_display": 179
       },
       {
@@ -1692,7 +1692,8 @@
         "map": "太玄天",
         "role": "大帝",
         "name": "天恒大帝",
-        "attack_display": 281
+        "attack_display": 281,
+        "apk_name": "天桓大帝"
       },
       {
         "stars": 6,
@@ -1775,7 +1776,7 @@
         "stars": 7,
         "map": "洞元天",
         "role": "大帝",
-        "name": "天霆大帝",
+        "name": "天寰大帝",
         "attack_display": 314
       },
       {
@@ -1832,7 +1833,8 @@
         "map": "合景天",
         "role": "大帝",
         "name": "玄魄大帝",
-        "attack_display": 335
+        "attack_display": 335,
+        "apk_name": "玄魂大帝"
       },
       {
         "stars": 8,
@@ -2761,7 +2763,7 @@
             "apk_talent_id": 2
           },
           {
-            "image_label": "巨力Ⅰ",
+            "image_label": "巨力",
             "tier": 1,
             "apk_talent_id": 18
           }
@@ -2797,7 +2799,7 @@
             "apk_talent_id": 11
           },
           {
-            "image_label": "巨力Ⅰ",
+            "image_label": "巨力",
             "tier": 1,
             "apk_talent_id": 18
           }
@@ -2869,7 +2871,7 @@
             "apk_talent_id": 12
           },
           {
-            "image_label": "御守Ⅰ",
+            "image_label": "御守",
             "tier": 1,
             "apk_talent_id": 17
           }
@@ -3013,7 +3015,7 @@
             "apk_talent_id": 13
           },
           {
-            "image_label": "护主Ⅰ",
+            "image_label": "护主",
             "tier": 1,
             "apk_talent_id": 16
           }
@@ -3250,7 +3252,7 @@
             "apk_talent_id": 22
           },
           {
-            "image_label": "御守Ⅰ",
+            "image_label": "御守",
             "tier": 1,
             "apk_talent_id": 17
           },
@@ -3497,12 +3499,12 @@
         "region": "北山妖国南域",
         "awakenable": [
           {
-            "image_label": "护主Ⅰ",
+            "image_label": "护主",
             "tier": 1,
             "apk_talent_id": 16
           },
           {
-            "image_label": "御守Ⅰ",
+            "image_label": "御守",
             "tier": 1,
             "apk_talent_id": 17
           },
@@ -3533,7 +3535,7 @@
         "region": "北山妖国南域",
         "awakenable": [
           {
-            "image_label": "护主Ⅰ",
+            "image_label": "护主",
             "tier": 1,
             "apk_talent_id": 16
           },
@@ -3574,7 +3576,7 @@
             "apk_talent_id": 22
           },
           {
-            "image_label": "巨力Ⅰ",
+            "image_label": "巨力",
             "tier": 1,
             "apk_talent_id": 18
           },
@@ -3646,7 +3648,7 @@
             "apk_talent_id": 28
           },
           {
-            "image_label": "御守Ⅰ",
+            "image_label": "御守",
             "tier": 1,
             "apk_talent_id": 17
           },
@@ -9923,23 +9925,25 @@
       },
       {
         "section": "穿戴法宝",
-        "item": "碧龙",
+        "item": "磬龙",
         "base_item": "天罡",
         "craftable_in_table": true,
         "ingredients": {
           "空冥石": 600,
           "玄星石": 600
-        }
+        },
+        "apk_item": "磐龙"
       },
       {
         "section": "穿戴法宝",
         "item": "七星",
-        "base_item": "碧龙",
+        "base_item": "磬龙",
         "craftable_in_table": true,
         "ingredients": {
           "万年铁精": 999,
           "七星石": 999
-        }
+        },
+        "apk_base_item": "磐龙"
       },
       {
         "section": "穿戴法宝",
@@ -9953,7 +9957,7 @@
       },
       {
         "section": "穿戴法宝",
-        "item": "紫魂",
+        "item": "肃魂",
         "base_item": "碧霞",
         "craftable_in_table": true,
         "ingredients": {
@@ -9964,7 +9968,7 @@
       {
         "section": "穿戴法宝",
         "item": "青玉",
-        "base_item": "紫魂",
+        "base_item": "肃魂",
         "craftable_in_table": true,
         "ingredients": {
           "万年铁精": 3999,
@@ -10058,7 +10062,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 12999,
-          "异阳璃": 12999
+          "昇阳璃": 12999
         }
       },
       {
@@ -10068,7 +10072,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 13999,
-          "异阳璃": 13999
+          "昇阳璃": 13999
         }
       },
       {
@@ -10078,7 +10082,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 14999,
-          "异阳璃": 14999
+          "昇阳璃": 14999
         }
       },
       {
@@ -10088,7 +10092,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 15999,
-          "异阳璃": 15999
+          "昇阳璃": 15999
         }
       },
       {
@@ -10098,7 +10102,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 16999,
-          "异阳璃": 16999
+          "昇阳璃": 16999
         }
       },
       {
@@ -10108,7 +10112,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 17999,
-          "异阳璃": 17999
+          "昇阳璃": 17999
         }
       },
       {
@@ -10118,7 +10122,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 18999,
-          "异阳璃": 18999
+          "昇阳璃": 18999
         }
       },
       {
@@ -10128,7 +10132,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 19999,
-          "异阳璃": 19999
+          "昇阳璃": 19999
         }
       },
       {
@@ -10138,7 +10142,7 @@
         "craftable_in_table": true,
         "ingredients": {
           "赤云石": 20999,
-          "异阳璃": 20999
+          "昇阳璃": 20999
         }
       },
       {
@@ -10346,7 +10350,13 @@
         "ingredients": {
           "七星石": 400,
           "轮回晶": 400
-        }
+        },
+        "apk_formula": 343,
+        "apk_ingredients": {
+          "墨魂铁": 400,
+          "冥河砂": 400
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10355,7 +10365,13 @@
         "ingredients": {
           "七星石": 500,
           "轮回晶": 500
-        }
+        },
+        "apk_formula": 344,
+        "apk_ingredients": {
+          "墨魂铁": 500,
+          "冥河砂": 500
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10364,7 +10380,13 @@
         "ingredients": {
           "七星石": 600,
           "轮回晶": 600
-        }
+        },
+        "apk_formula": 345,
+        "apk_ingredients": {
+          "墨魂铁": 600,
+          "冥河砂": 600
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10373,7 +10395,13 @@
         "ingredients": {
           "七星石": 700,
           "轮回晶": 700
-        }
+        },
+        "apk_formula": 346,
+        "apk_ingredients": {
+          "墨魂铁": 700,
+          "冥河砂": 700
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10382,7 +10410,13 @@
         "ingredients": {
           "七星石": 800,
           "轮回晶": 800
-        }
+        },
+        "apk_formula": 347,
+        "apk_ingredients": {
+          "墨魂铁": 800,
+          "冥河砂": 800
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10391,7 +10425,13 @@
         "ingredients": {
           "七星石": 900,
           "轮回晶": 900
-        }
+        },
+        "apk_formula": 348,
+        "apk_ingredients": {
+          "墨魂铁": 900,
+          "冥河砂": 900
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10400,7 +10440,13 @@
         "ingredients": {
           "七星石": 1000,
           "轮回晶": 1000
-        }
+        },
+        "apk_formula": 349,
+        "apk_ingredients": {
+          "墨魂铁": 1000,
+          "冥河砂": 1000
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10409,7 +10455,13 @@
         "ingredients": {
           "七星石": 1100,
           "轮回晶": 1100
-        }
+        },
+        "apk_formula": 350,
+        "apk_ingredients": {
+          "墨魂铁": 1100,
+          "冥河砂": 1100
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10418,7 +10470,13 @@
         "ingredients": {
           "七星石": 1200,
           "轮回晶": 1200
-        }
+        },
+        "apk_formula": 351,
+        "apk_ingredients": {
+          "墨魂铁": 1200,
+          "冥河砂": 1200
+        },
+        "conflict": "原图写七星石、轮回晶，旧包写墨魂铁、冥河砂。前一阶戒指另计1件。"
       },
       {
         "section": "戒指",
@@ -10505,11 +10563,13 @@
         "section": "戒指",
         "item": "轮回戒",
         "ingredients": {
-          "墨烛铁": 300,
+          "墨魂铁": 300,
           "冥河砂": 300,
-          "墨铁块": 500
+          "墨烛铁": 500
         },
-        "source": "冥界孟婆亭宝库兑换图纸"
+        "source": "冥界孟婆亭秘库兑换图纸",
+        "apk_formula": 352,
+        "image_third_column": "墨蚀铁"
       },
       {
         "section": "戒指",
@@ -10532,13 +10592,14 @@
       {
         "section": "戒指",
         "item": "虚天戒",
-        "first_craft": {
+        "source": "虚天鼎第10次给虚天戒，后续每炼10次给10虚天石",
+        "first_refine": {
           "虚天石": 5
         },
-        "later_upgrade": {
+        "increment_per_refine": {
           "虚天石": 5
         },
-        "source": "虚天鼎第10次给虚天戒，之后每炼10次给1虚天石"
+        "basis": "图48历史说明，非当前保底保证"
       },
       {
         "section": "道宝",
@@ -10608,10 +10669,9 @@
         ],
         "sect_contribution": 5000
       },
-      "金銮戒": "寻仙问道概率获得",
       "天元戒": "活动纪念，可精炼",
       "清风天罡七星戒": "凡、仙、神宗门派宝库",
-      "帝君之戒": "九天十地帝君宝库兑换，九天神器精炼",
+      "帝君之戒": "九天十地帝君宝库兑换，可消耗九天神露精炼",
       "装备戒指位": 6,
       "作者毕业戒指": [
         "天元戒",
@@ -10620,7 +10680,11 @@
         "虚天戒",
         "轮回戒",
         "星辰戒"
-      ]
+      ],
+      "金蚕戒": "寻仙问道概率获得",
+      "防具词条建议": "凡界至少金防词条",
+      "替代建议": "帝君之戒为火云戒上位替代",
+      "异名": "图示墨蚀铁按旧包物品773列作墨烛铁。磬龙与旧包磐龙异名。"
     }
   }
 ]

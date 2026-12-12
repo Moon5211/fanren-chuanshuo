@@ -1,0 +1,485 @@
+[
+  {
+    "file": "assets/79cabe12d77cf5e2144fe168.jpg",
+    "sha256": "36880fe6cd57bd71100bff0dec69154ac5c7c12534db046c43142e12087074c3",
+    "guide_id": "691232380681194979",
+    "ordinal": 7,
+    "title": "凡间主升法术的附加伤害、触发几率与攻击比例",
+    "review": "部分核对",
+    "units": "附加伤害为点，触发几率和攻击比例为%，行中心为距图顶像素。",
+    "scope": "正文第65、69段的推荐清单。只记录图示四列及可独立对应的旧包字段，行序不等于实战发动顺序。",
+    "image_review": "逐行核对图中横坐标30–410的四列共八行。第二行放大辨认为焚天斩，排除OCR的楚天斩。闪雷破一行有底色，未将底色解释为优先级。",
+    "unresolved_regions": [
+      "最右侧残留下一列表头“技”，没有足够信息恢复该列名称或数值。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "post_edited_unix": 1752977345,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlbaSQ6LEQLXrp4_fco6yzqbVUIZ.jpg",
+    "confidence": "原图已目视核对，游戏版本未标。作者建议、静态配置和条件估算分列，不作为实战样本。",
+    "image_size_px": [
+      444,
+      394
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablespells._Name、_Level1、_Word 与图中四列逐行比对。第一重是旧包匹配结果，图未明写重数。旧包另给出属性、品级、每场触发上限。",
+      "cap_check": "仅查旧包普通法术 ID 1–96。1至3星共48项各限1次，4至5星共48项各限2次，均为未计精研的文案值。"
+    },
+    "unverified_mechanics": [
+      "未验证低概率法术在给定队列中的实际收益",
+      "不能据这张数值表还原抵抗、暴击和实际命中次数"
+    ],
+    "records": [
+      {
+        "name": "天雷剑",
+        "flat": 4400,
+        "chance_pct": 5,
+        "attack_pct": 8,
+        "row_center_y_px": 128,
+        "apk": {
+          "spell_id": 22,
+          "matched_rank": 1,
+          "element": "雷",
+          "grade": 5,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "焚天斩",
+        "flat": 3674,
+        "chance_pct": 6,
+        "attack_pct": 8,
+        "row_center_y_px": 158,
+        "apk": {
+          "spell_id": 14,
+          "matched_rank": 1,
+          "element": "火",
+          "grade": 5,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "血狱诀",
+        "flat": 3674,
+        "chance_pct": 6,
+        "attack_pct": 8,
+        "row_center_y_px": 187,
+        "apk": {
+          "spell_id": 15,
+          "matched_rank": 1,
+          "element": "火",
+          "grade": 5,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "天外炎",
+        "flat": 3520,
+        "chance_pct": 5,
+        "attack_pct": 6,
+        "row_center_y_px": 217,
+        "apk": {
+          "spell_id": 39,
+          "matched_rank": 1,
+          "element": "火",
+          "grade": 4,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "闪雷破",
+        "flat": 3520,
+        "chance_pct": 5,
+        "attack_pct": 6,
+        "row_center_y_px": 247,
+        "apk": {
+          "spell_id": 47,
+          "matched_rank": 1,
+          "element": "雷",
+          "grade": 4,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "水龙剑",
+        "flat": 3520,
+        "chance_pct": 5,
+        "attack_pct": 6,
+        "row_center_y_px": 277,
+        "apk": {
+          "spell_id": 35,
+          "matched_rank": 1,
+          "element": "水",
+          "grade": 4,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "森罗诀",
+        "flat": 3146,
+        "chance_pct": 7,
+        "attack_pct": 8,
+        "row_center_y_px": 306,
+        "apk": {
+          "spell_id": 7,
+          "matched_rank": 1,
+          "element": "木",
+          "grade": 5,
+          "base_activations_per_battle": 2
+        }
+      },
+      {
+        "name": "穿云诀",
+        "flat": 3146,
+        "chance_pct": 7,
+        "attack_pct": 8,
+        "row_center_y_px": 335,
+        "apk": {
+          "spell_id": 11,
+          "matched_rank": 1,
+          "element": "水",
+          "grade": 5,
+          "base_activations_per_battle": 2
+        }
+      }
+    ],
+    "guide_hypotheses": [
+      {
+        "paragraph": 69,
+        "claim": "作者优先选择四星及以上、概率相对较低的法术。次数上限有旧包文案支持，配招优先级属于攻略建议。"
+      }
+    ]
+  },
+  {
+    "file": "assets/101fc968cd3f8e990571c7d9.jpg",
+    "sha256": "7c234d2d86ca93da1b6d1d2454d5cff5ffb63f73de79149619603ed7c630bc67",
+    "guide_id": "696782784374506749",
+    "ordinal": 9,
+    "title": "四个妖国的进入境界和妖界之门、三界战斗口径区分",
+    "review": "完整结构化",
+    "units": "境界按进入所需阶数，功德为资源，正文属性以点为单位换算。",
+    "scope": "妖界选择界面。作者同帖举例的始皇天北域、荣华天功德和妖界之门属于三种不同目标，另列为正文参考，不从妖国截图推断三界数值。",
+    "image_review": "图顶0–580像素核对妖界说明、妖界祖庭和返回。下方按四国地名、纵向境界文字及沐天底部已通关标记核对。其余三处没有通关标记，不据此推断失败。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Flg3_w96T404eWZqCnM62bPQqR9a.jpg",
+    "confidence": "原图已目视核对，游戏版本未标。作者建议、静态配置和条件估算分列，不作为实战样本。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tabledemonworld._Name1、_Level 对照 tablelevel._level。图仅显示前四国，未把旧包其余六国当作图上内容。"
+    },
+    "unverified_mechanics": [
+      "定期交付功德的具体数量和周期",
+      "三界各波出场顺序、实际血防和该帖是否有额外加成"
+    ],
+    "records": [
+      {
+        "name": "沐天妖国",
+        "requires": "大乘1阶",
+        "cleared_label": true,
+        "apk": {
+          "demonworld_id": 1,
+          "level_id": 81
+        }
+      },
+      {
+        "name": "流波妖国",
+        "requires": "洞真1阶",
+        "cleared_label": null,
+        "apk": {
+          "demonworld_id": 2,
+          "level_id": 91
+        }
+      },
+      {
+        "name": "北山妖国",
+        "requires": "散仙1阶",
+        "cleared_label": null,
+        "apk": {
+          "demonworld_id": 3,
+          "level_id": 101
+        }
+      },
+      {
+        "name": "羲和妖国",
+        "requires": "游仙1阶",
+        "cleared_label": null,
+        "apk": {
+          "demonworld_id": 4,
+          "level_id": 111
+        }
+      }
+    ],
+    "header": {
+      "name": "妖界",
+      "entry": "妖界祖庭",
+      "actions": [
+        "返回",
+        "狩猎妖兽",
+        "捕捉幼年妖兽"
+      ],
+      "payment": "定期上交功德，仍须凭实力进入妖域",
+      "cost": null,
+      "period": null
+    },
+    "guide_hypotheses": [
+      {
+        "paragraphs": [
+          56,
+          57,
+          59,
+          60
+        ],
+        "kind": "普通守关",
+        "target": "始皇天北域",
+        "source_type": "攻略作者估计",
+        "base_defense": 205000,
+        "buff": "六品防御符",
+        "comparison": {
+          "map_id": 1100,
+          "terminal_npc_id": 1220,
+          "terminal_npc": "始皇天北域妖王",
+          "buff_item_id": 5062,
+          "buff_defense": 28000,
+          "conditional_defense": 233000,
+          "reference_image": 15,
+          "reference_attack": 234934,
+          "remaining_difference": 1934,
+          "scope": "若六品坤地符在此生效且无其他防御增幅。1934只是图15末位攻击参考与估算防御的差，非实际承伤。作者称可过北域，不能据此认定无伤。图05将三星出窍列在枉死地狱东域。"
+        }
+      },
+      {
+        "paragraphs": [
+          64
+        ],
+        "kind": "功德任务",
+        "target": "荣华天7功德",
+        "source_type": "攻略作者估计",
+        "author_composite_raw": "15.7左右",
+        "components": [
+          "自身攻击",
+          "符",
+          "宠物"
+        ],
+        "comparison": {
+          "task_id": 2164,
+          "task_name": "抵御域外天魔",
+          "npc_id": 3578,
+          "npc_name": "荣华天域外天魔",
+          "reference_image": 5,
+          "reference_attack": 208000,
+          "reference_life": 8300000,
+          "assumed_actions": 50,
+          "conditional_mean_damage_required": 166000,
+          "scope": "原文未明写15.7的单位。不能把面板加总当实际伤害。若同一目标初始830万血、无回复、恰有50次有效输出机会，平均每次要打16.6万。模板重复不证明场数。"
+        }
+      },
+      {
+        "paragraphs": [
+          67
+        ],
+        "kind": "妖界入口",
+        "target": "妖界之门",
+        "source_type": "攻略作者估计",
+        "defense": 160000,
+        "attack": 92000,
+        "scope": "作者给出的推荐面板，未提供完整实战。另须通过任意区域方能按文中路线狩猎，推荐东域。"
+      }
+    ]
+  },
+  {
+    "file": "assets/bf70e96512ede8b04a961070.jpg",
+    "sha256": "758bd588428774290c94fffea0de48c93e2791a95191acdc968881cbaaa3d48f",
+    "guide_id": "696782784374506749",
+    "ordinal": 10,
+    "title": "赤面猴凝血4阶面板、妖力Ⅰ与升阶修为",
+    "review": "完整结构化",
+    "units": "属性和修为均为点，斜杠两侧分别记录显示值和显示上限。资质、潜力各为星。",
+    "scope": "攻略中的出战宠物静态面板，用于核对升级需求及天赋是否可能已计入。没有敌方血量变化，不能当作实际出手伤害。",
+    "image_review": "图顶至890像素核对仙兽坊、宠物状态和操作。890–1460核对等级、修为、星数、天赋及四组数值。1460–2050核对四项血脉、空槽、锁定图标及领悟兽诀。底栏复核战字标和等级。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsD0BrJ7KZ-cTMn_-An9Wf6lN5Ph.jpg",
+    "confidence": "原图已目视核对，游戏版本未标。作者建议、静态配置和条件估算分列，不作为实战样本。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablepetrace #2、tablepethome #1、tablepetlevel 第4及5级、tablepettalent #1、tablepetqualty 第2档。",
+      "race_id": 2,
+      "talent_id": 1,
+      "talent_attack": 5000,
+      "exp_thresholds": [
+        7386,
+        15098
+      ],
+      "level_cost": 7712,
+      "exp_remaining": 3098,
+      "cap_difference": 5000,
+      "attack_without_talent_if_included": 1263,
+      "scope": "经验需求取累计阈值差。二星资质的攻、防、暴击成长区间相同，图示攻击上限比防御和暴击上限恰多5000，与妖力Ⅰ吻合。使用该攻击面板时不再默认加5000。1263只是扣除后的假设值。"
+    },
+    "unverified_mechanics": [
+      "单个面板无法验证每次实战伤害、天赋叠加顺序或是否受到敌方防御影响",
+      "无法据图得出随机成长分布或突破后属性"
+    ],
+    "records": [
+      {
+        "name": "赤面猴",
+        "home_level": 1,
+        "pet_count": 1,
+        "capacity": 15,
+        "locked": false,
+        "deployed": true,
+        "realm": "凝血4阶",
+        "level": 4,
+        "exp": 4614,
+        "exp_required": 7712,
+        "qualification_stars": 2,
+        "potential_stars": 4,
+        "talent": "妖力Ⅰ",
+        "attack": [
+          6263,
+          6700
+        ],
+        "defense": [
+          1120,
+          1700
+        ],
+        "critical": [
+          1335,
+          1700
+        ],
+        "life": [
+          2453,
+          4100
+        ],
+        "bloodline": {
+          "天品": 0,
+          "地品": 0,
+          "玄品": 0,
+          "黄品": 0
+        },
+        "visible_skill_slots": [
+          "空",
+          "锁",
+          "锁",
+          "锁"
+        ],
+        "actions": [
+          "升级",
+          "吞噬",
+          "放生",
+          "喂养",
+          "出战中",
+          "休息中",
+          "觉醒",
+          "查看",
+          "领悟兽诀",
+          "返回"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/252f20417f6c8bdd1640c350.jpg",
+    "sha256": "ca5e7d43bc577d34021d6e5d3ff702a1e10e5980709fa6d09814d088be06ae13",
+    "guide_id": "696782784374506749",
+    "ordinal": 14,
+    "title": "元仙秘术与元仙诀的一、二重木伤和恢复生命",
+    "review": "完整结构化",
+    "units": "定值伤害、生命和属性按点计，攻击系数及几率为%，发动上限为次/场，修炼时间为游戏年。",
+    "scope": "上古仙术页显示修炼圆满后可领悟同名秘术。战斗发动名为元仙诀。下一重属于预览，不能与当前重数同时生效。背景属性为原页显示总值，不作为一次发动的额外伤害或治疗。",
+    "image_review": "0–465像素核对上古仙术页提示。弹窗上部核对七颗红星、木系、当前重数及效果，下一重区域核对触发、伤害与恢复，底部核对0.4年和洞虚1阶。弹窗外露出的下方属性栏12项全部核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fp53TJt0lAVLa6qyziu8WNIeMykg.jpg",
+    "confidence": "原图已目视核对，游戏版本未标。作者建议、静态配置和条件估算分列，不作为实战样本。",
+    "image_size_px": [
+      1600,
+      2560
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableancientspell #1 的 _Mi=224 接 tablespells._ID。_Word 与 _Word2、_Level1、_Level2、_cost2 及 tablelevel #71。背景按 tableancientspellupgrade._XianID=1 的120行独立累计。",
+      "ancient_spell_id": 1,
+      "next_cost_raw": "71;6",
+      "next_flat_gain": 3941,
+      "next_heal_gain": 0,
+      "upgrade_rows": 120,
+      "all_node_cost_if_each_once": {
+        "灵石": 600000,
+        "仙源气": 6000
+      },
+      "scope": "各节点若各付一次，材料总数与秘术升二重的时长分开。旧包 _Grade=4，图中显示七颗红星，不能把该字段直接当作可见星数。图中只有效果预览，没有实际回血日志。"
+    },
+    "unverified_mechanics": [
+      "恢复是否超出生命上限及回复先后顺序",
+      "暴击、抗性、伤害增幅如何参与实际结算",
+      "星色与静态字段的通用换算"
+    ],
+    "records": [
+      {
+        "spell_id": 224,
+        "name": "元仙秘术",
+        "effect_name": "元仙诀",
+        "rank": 1,
+        "red_stars": 7,
+        "displayed_affinity": "木系",
+        "element": "木",
+        "chance_pct": 10,
+        "attack_pct": 20,
+        "flat": 14906,
+        "heal_self": 100000,
+        "base_activations_per_battle": 1,
+        "next_rank_preview": {
+          "rank": 2,
+          "element": "木",
+          "chance_pct": 10,
+          "attack_pct": 20,
+          "flat": 18847,
+          "heal_self": 100000,
+          "base_activations_per_battle": 1,
+          "training_years": 0.4,
+          "requires": "洞虚1阶"
+        },
+        "background_totals": {
+          "攻击": 3900,
+          "防御": 3900,
+          "闪避": 3900,
+          "暴击": 3900,
+          "速度": 3900,
+          "生命": 39000,
+          "金抗": 1950,
+          "火抗": 1950,
+          "木抗": 1950,
+          "土抗": 1950,
+          "水抗": 1950,
+          "雷抗": 1950
+        },
+        "actions": [
+          "关闭",
+          "返回",
+          "点击空白处关闭"
+        ]
+      }
+    ]
+  }
+]

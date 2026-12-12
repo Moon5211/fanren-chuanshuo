@@ -1,0 +1,1673 @@
+[
+  {
+    "file": "assets/372442915cc82c0420a56cb9.jpg",
+    "sha256": "aab42b2df39942fc6fbced3efecf24635dfad5a89e3b516c2e9a3f91c107e089",
+    "guide_id": "661152058694436739",
+    "ordinal": 1,
+    "title": "天命坛准备·玄天灵童寻液",
+    "review": "部分字段已核对",
+    "units": "功德点，玄天灵液滴",
+    "scope": "本图只说明单次邀约。兑换门槛另核 apk_tablexuantiantreasure、apk_tablexuantantrial、apk_tablelevel 与旧攻略兑换面板。",
+    "image_review": "玄天灵戒下部确认框及左侧灵童名称",
+    "unresolved_regions": [
+      "弹窗未说明触发频率及境界限制，底图其他入口被遮挡。"
+    ],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvNLuddJUbkbOfvmYYdF3czNJ38Y.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "action": "玄天灵童发动秘法",
+        "merit_cost": 500,
+        "liquid": 25,
+        "choices": [
+          "拒绝",
+          "同意"
+        ],
+        "derived_merit_per_drop": 20
+      }
+    ],
+    "guide_claims": {
+      "offer_realms": [
+        "地仙",
+        "天仙"
+      ],
+      "altar_realm": "天仙",
+      "trial": 112,
+      "liquid": 60
+    },
+    "apk_unlock": {
+      "treasure_id": 13,
+      "item_id": 1967,
+      "trial": 112,
+      "trial_type": 3,
+      "realm_id": 131,
+      "realm": "天仙1阶",
+      "liquid_id": 24,
+      "liquid": 60,
+      "trial_111": "通关欲界北域",
+      "trial_112_liquid": 1
+    },
+    "cross_check": {
+      "guide_id": "676554726136876456",
+      "ordinal": 9,
+      "version": "另帖自述3.2，截图未标版",
+      "trial": 112,
+      "liquid": 60
+    },
+    "derived": {
+      "assumption": "从零开始，仅按相同整份邀约计算，未证实可连续兑换。",
+      "offers": 3,
+      "total_merit": 1500,
+      "surplus_liquid": 15,
+      "trial_reward_if_claiming_1_to_112_once": 112
+    }
+  },
+  {
+    "file": "assets/e9febf23edbbf3f6b9c3c4c1.jpg",
+    "sha256": "814c434ab1fd1e885bfd0e04f6a89e9a2ed88d95fd01c7e7ed193daedbbc9f42",
+    "guide_id": "661152058694436739",
+    "ordinal": 2,
+    "title": "太皇天奇珍会·天命石单价与使用限制",
+    "review": "部分字段已核对",
+    "units": "上品灵石、颗、气运点，进货按每日小时",
+    "scope": "界面3/3为本次可选量。使用上限由原图及apk_tableitem说明核实。作者称最多买三颗，库存与选量无法证明永久购买上限。商店配置为店级字段，激活要求只针对使用。",
+    "image_review": "店头、余额、中央天命石详情与选量，下方货架单价和库存。",
+    "unresolved_regions": [
+      "弹窗遮挡上方货架，未显示限购重置或永久限购规则。"
+    ],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fn0WVD1DgkiTWNFdYl8LMzWnjh5h.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "panel": "购买弹窗及底图中列",
+        "item": "天命石",
+        "item_id": 1992,
+        "stars": 9,
+        "star_color": "红",
+        "stock": 3,
+        "unit_price": 100,
+        "selected": 3,
+        "selector_max": 3,
+        "total_price": 300,
+        "plus_disabled": true,
+        "luck_per_use": 5000,
+        "requires_active_altar": true,
+        "max_uses": 3,
+        "derived_luck_for_three": 15000,
+        "permanent_purchase_limit": null
+      },
+      {
+        "panel": "底图倒数第二排左",
+        "item": "万年地元草",
+        "item_id": 1142,
+        "stock": 10,
+        "unit_price": 5
+      },
+      {
+        "panel": "底图倒数第二排右",
+        "item": "五品上古洗髓仙丹",
+        "item_id": 5237,
+        "stock": 100,
+        "unit_price": 42
+      },
+      {
+        "panel": "底图末排左",
+        "item": "五品上古浑天仙丹",
+        "item_id": 5238,
+        "stock": 100,
+        "unit_price": 42
+      },
+      {
+        "panel": "底图末排中",
+        "item": "五品上古灵动仙丹",
+        "item_id": 5239,
+        "stock": 100,
+        "unit_price": 42
+      },
+      {
+        "panel": "底图末排右",
+        "item": "五品上古血煞仙丹",
+        "item_id": 5240,
+        "stock": 100,
+        "unit_price": 42
+      }
+    ],
+    "shop": "太皇天奇珍会",
+    "restock_hours": [
+      0,
+      12
+    ],
+    "currency": "上品灵石",
+    "balance": 519,
+    "guide_claims": {
+      "max_buy": 3
+    },
+    "apk_shop": {
+      "table": "apk_tablethreeworldshop",
+      "index": 88,
+      "map_id": 1031,
+      "type": 2,
+      "need_level": 51,
+      "level_name": "分神1阶",
+      "need_reputation": 0,
+      "client_level": 0
+    }
+  },
+  {
+    "file": "assets/5613ac47d10721b1b52b2c12.jpg",
+    "sha256": "9f2a8168e592d046971f6cca5f542f4aaf9e99b6ce143d995099fb1e0f467475",
+    "guide_id": "661152058694436739",
+    "ordinal": 3,
+    "title": "六星天命坛·麒麟圣运",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点，气运与成长按点，火髓按个",
+    "scope": "两种凝聚为二选一。图中未给单次成长。按作者估计和各级成长连续结转复算有100点差额。未核初值、额外收入与融合成长。",
+    "image_review": "上部气运，法宝信息左右栏及百年值，中下当前天命依次两主五副，底部两个凝聚按钮与取消确认勾选框。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnWQ-HxKZTNnbEog9IGrc4-wjDKf.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 1,
+        "kind": "主",
+        "stat": "修炼速度",
+        "percent": 3,
+        "points": 3882,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 2,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 2,
+        "points": 6841,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 3,
+        "kind": "副",
+        "stat": "速度",
+        "points": 41685,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 4,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 44290,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 5,
+        "kind": "副",
+        "stat": "防御",
+        "points": 44915,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 6,
+        "kind": "副",
+        "stat": "雷抗",
+        "points": 33904,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 7,
+        "kind": "副",
+        "stat": "生命",
+        "points": 44110,
+        "color": "红"
+      }
+    ],
+    "altar_stars": 6,
+    "luck": 2800,
+    "growth": 164,
+    "growth_target": 10869,
+    "luck_per_100_years": 120,
+    "skip_confirmation_checked": true,
+    "alternative_costs": {
+      "气运之力": 100,
+      "火髓": 50
+    },
+    "derived": {
+      "growth_gap": 10705,
+      "luck_draws_without_income": 28
+    },
+    "guide_claims": {
+      "estimated_start_luck": 15500,
+      "growth_per_luck_draw": 100,
+      "growth_per_fire_draw": 0,
+      "fire_draw_can_strengthen": false
+    },
+    "apk_comparison": {
+      "table": "apk_tabletianmingtan",
+      "levels_1_to_5_exp": [
+        351,
+        585,
+        1170,
+        3510,
+        7020
+      ],
+      "sum_exp": 12636,
+      "client_method": "MiZangPage13TianMingTan.OnRefreshPanel",
+      "fields": [
+        "_Exp",
+        "_Qiyun"
+      ]
+    },
+    "scenario": {
+      "assumption": "初始成长为零，忽略额外气运与其他成长，每次100点，跨级结转。",
+      "draws_from_estimated_balance": 127,
+      "expected_growth": 64,
+      "observed_minus_expected": 100,
+      "draws_to_reproduce_growth": 128
+    }
+  },
+  {
+    "file": "assets/15ab7a695139a7616d2dda87.jpg",
+    "sha256": "5e4959a7c325dfd5f31af31acf6ff4c6063c9877702f966282defcd1552d70e0",
+    "guide_id": "661152058694436739",
+    "ordinal": 4,
+    "title": "六星可凝聚天命·地品与天品开头",
+    "review": "部分字段已核对",
+    "units": "品级总概率及功法提升部分加成均为百分数",
+    "scope": "50%为整类概率，不能分摊为单项概率。天品跨图重叠，与图5不重复计数。",
+    "image_review": "顶部六星，地品全六项，天品首项与第二项首行。",
+    "unresolved_regions": [
+      "凤元圣运第二行及其后内容被截，未用图5回填。"
+    ],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FshTDCWjGlHhaBrZmnSjyHgfcl8A.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "name": "先天道运",
+        "apk_qiyun_id": 25,
+        "grade": "地",
+        "row_in_grade": 1,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "修炼速度": 3,
+          "防御": 1
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "元阳道运",
+        "apk_qiyun_id": 26,
+        "grade": "地",
+        "row_in_grade": 2,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "攻击": 2,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "grade": "地",
+        "row_in_grade": 3,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "防御": 2,
+          "生命": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "金莲道运",
+        "apk_qiyun_id": 28,
+        "grade": "地",
+        "row_in_grade": 4,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "防御": 2,
+          "攻击": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "天元道运",
+        "apk_qiyun_id": 29,
+        "grade": "地",
+        "row_in_grade": 5,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "攻击": 2,
+          "生命": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "青云道运",
+        "apk_qiyun_id": 30,
+        "grade": "地",
+        "row_in_grade": 6,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "修炼速度": 2,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "真龙圣运",
+        "apk_qiyun_id": 31,
+        "grade": "天",
+        "row_in_grade": 1,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "攻击": 3,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "grade": "天",
+        "row_in_grade": 2,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "生命": 3
+        },
+        "clipped": true,
+        "red_box": false
+      }
+    ],
+    "altar_stars": 6,
+    "grade_totals_pct": {
+      "地": 50,
+      "天": 50
+    }
+  },
+  {
+    "file": "assets/da5e2e14b0e9e62d76d7ed44.jpg",
+    "sha256": "8f74397680671f540bc6280ebd426034aa28dc67ddad0b747c4b490a44dfc5a9",
+    "guide_id": "661152058694436739",
+    "ordinal": 5,
+    "title": "六星可凝聚天命·天品与神品开头",
+    "review": "部分字段已核对",
+    "units": "品级总概率及功法提升部分加成均为百分数",
+    "scope": "神品名单可见但六星总概率为0。静态配置首次神品非零为八星30%。",
+    "image_review": "顶部六星，天品全六项，神品首项与第二项首行。",
+    "unresolved_regions": [
+      "元始道胎第二行及后续裁切。"
+    ],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpUNcTyD87MsjgNfDgm-WfMPWIKY.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "name": "真龙圣运",
+        "apk_qiyun_id": 31,
+        "grade": "天",
+        "row_in_grade": 1,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "攻击": 3,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "grade": "天",
+        "row_in_grade": 2,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "生命": 3,
+          "攻击": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "玄武圣运",
+        "apk_qiyun_id": 33,
+        "grade": "天",
+        "row_in_grade": 3,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "防御": 3,
+          "攻击": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "白虎圣运",
+        "apk_qiyun_id": 34,
+        "grade": "天",
+        "row_in_grade": 4,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "攻击": 3,
+          "生命": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "grade": "天",
+        "row_in_grade": 5,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "修炼速度": 3,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "涅槃圣运",
+        "apk_qiyun_id": 36,
+        "grade": "天",
+        "row_in_grade": 6,
+        "grade_total_pct": 50,
+        "bonuses_pct": {
+          "防御": 3,
+          "攻击": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "grade": "神",
+        "row_in_grade": 1,
+        "grade_total_pct": 0,
+        "bonuses_pct": {
+          "修炼速度": 3,
+          "防御": 3
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "元始道胎",
+        "apk_qiyun_id": 38,
+        "grade": "神",
+        "row_in_grade": 2,
+        "grade_total_pct": 0,
+        "bonuses_pct": {
+          "防御": 3
+        },
+        "clipped": true,
+        "red_box": false
+      }
+    ],
+    "altar_stars": 6,
+    "grade_totals_pct": {
+      "天": 50,
+      "神": 0
+    },
+    "apk_first_positive_shen": {
+      "level": 8,
+      "percent": 30
+    },
+    "client_method": "TianMingItemRender.Update"
+  },
+  {
+    "file": "assets/3926698f5724a1f904940cbd.jpg",
+    "sha256": "44427f58b84a1bc2c61cc6d7a168d56db7873f4850fc980a005e7d3fffda5ad0",
+    "guide_id": "661152058694436739",
+    "ordinal": 6,
+    "title": "森罗道运·随机选择前",
+    "review": "部分字段已核对",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "界面允许点选或随机选择。光束颜色不用于推断选择概率。",
+    "image_review": "顶部排斥提示，中部可选气运光束，底部两行主属性和五个待触发槽。",
+    "unresolved_regions": [
+      "动态光束未标注具体属性与互斥组合。"
+    ],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FncEC71e1WSJuX-n1A7miLkgx4U8.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 1,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 2,
+        "points": 6849,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 2,
+        "points": 3436,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "kind": "副",
+        "row": 3,
+        "status": "等待气运触发"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "kind": "副",
+        "row": 4,
+        "status": "等待气运触发"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "kind": "副",
+        "row": 5,
+        "status": "等待气运触发"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "kind": "副",
+        "row": 6,
+        "status": "等待气运触发"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "kind": "副",
+        "row": 7,
+        "status": "等待气运触发"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "点选上方气运",
+      "随机选择"
+    ]
+  },
+  {
+    "file": "assets/6e67ae8c6732ba8e34a2a38f.jpg",
+    "sha256": "b42208a462637e926d735338d50e96bffb4bc38107c03ffd41b480a4414b0bce",
+    "guide_id": "661152058694436739",
+    "ordinal": 7,
+    "title": "森罗道运·选择后",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "与图6两条主属性相同，五个副属性已显示。为单个样例。",
+    "image_review": "顶部规则，底部属性七行与两个选择按钮。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmpkDEjqV-UGRJ0nMuZX7jxuGat8.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 1,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 2,
+        "points": 6849,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 2,
+        "points": 3436,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 3,
+        "kind": "副",
+        "stat": "生命",
+        "points": 25992,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 4,
+        "kind": "副",
+        "stat": "防御",
+        "points": 26159,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 5,
+        "kind": "副",
+        "stat": "暴击",
+        "points": 26908,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 6,
+        "kind": "副",
+        "stat": "火抗",
+        "points": 27152,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 7,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 23409,
+        "color": "紫"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "融入天命",
+      "承载天命"
+    ]
+  },
+  {
+    "file": "assets/df4742e80c743252f20b0d8c.jpg",
+    "sha256": "63fa0d04c9c7ba73e72c0860bec6675ec4e3ef466e82127fbbf664b4577f251c",
+    "guide_id": "661152058694436739",
+    "ordinal": 8,
+    "title": "森罗道运·融入天命坛确认",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "确认则当前候选消失并转为坛成长值。弹窗未给数量，不能把确认页面当成交付结果。",
+    "image_review": "中央确认弹窗及底部暗色七行。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjHF88LHEpmjmfRQceH1XSCGyWkF.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 1,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 2,
+        "points": 6849,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 2,
+        "points": 3436,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 3,
+        "kind": "副",
+        "stat": "生命",
+        "points": 25992,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 4,
+        "kind": "副",
+        "stat": "防御",
+        "points": 26159,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 5,
+        "kind": "副",
+        "stat": "暴击",
+        "points": 26908,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 6,
+        "kind": "副",
+        "stat": "火抗",
+        "points": 27152,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "森罗道运",
+        "apk_qiyun_id": 27,
+        "row": 7,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 23409,
+        "color": "紫"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "取消",
+      "确定"
+    ],
+    "confirmation": {
+      "action": "融入天命坛",
+      "consumes": "候选",
+      "result": "天命坛成长",
+      "amount": null
+    }
+  },
+  {
+    "file": "assets/29d546f6b452f0da37d25d1e.jpg",
+    "sha256": "13f1ecf0fabd96deb740236158d015ccd11030bc1f481db45c3fe0fd422e3197",
+    "guide_id": "661152058694436739",
+    "ordinal": 9,
+    "title": "凤元圣运·承载前",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "主属性按本图显示顺序记录，图5名单生命在先。副属性中攻击、防御、修炼速度为红色。",
+    "image_review": "顶部排斥提示与底部七行和操作区。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjMhXd_37TTIFI4NCmDj4k_Ba2Fg.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 1,
+        "kind": "主",
+        "stat": "攻击",
+        "percent": 2,
+        "points": 1960,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 3,
+        "points": 5108,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 3,
+        "kind": "副",
+        "stat": "防御",
+        "points": 44307,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 4,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 44682,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 5,
+        "kind": "副",
+        "stat": "生命",
+        "points": 28112,
+        "color": "紫"
+      },
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 6,
+        "kind": "副",
+        "stat": "土抗",
+        "points": 33466,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 7,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 39657,
+        "color": "红"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "融入天命",
+      "承载天命"
+    ]
+  },
+  {
+    "file": "assets/8592f8c0d74b5b897c46f17a.jpg",
+    "sha256": "7a3606f1565a546c298191fb364517bad1016aacf3271d393ee99161d461b58b",
+    "guide_id": "661152058694436739",
+    "ordinal": 10,
+    "title": "选择天命·麒麟与凤元对照",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "承载新天命会把原天命转为坛成长。同类型可选强化原天命，当前两项名称不同。",
+    "image_review": "选择弹窗顶部替换规则，上下各七行，中部同类型条件，下部按钮。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtYGxAX75ztZd8UBPPjMgoBwkeNb.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 1,
+        "kind": "主",
+        "stat": "修炼速度",
+        "percent": 3,
+        "points": 3882,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 2,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 2,
+        "points": 6841,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 3,
+        "kind": "副",
+        "stat": "速度",
+        "points": 41685,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 4,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 44290,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 5,
+        "kind": "副",
+        "stat": "防御",
+        "points": 44915,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 6,
+        "kind": "副",
+        "stat": "雷抗",
+        "points": 33904,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 7,
+        "kind": "副",
+        "stat": "生命",
+        "points": 44110,
+        "color": "红"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 1,
+        "kind": "主",
+        "stat": "攻击",
+        "percent": 2,
+        "points": 1960,
+        "color": "金"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 3,
+        "points": 5108,
+        "color": "金"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 3,
+        "kind": "副",
+        "stat": "防御",
+        "points": 44307,
+        "color": "红"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 4,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 44682,
+        "color": "红"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 5,
+        "kind": "副",
+        "stat": "生命",
+        "points": 28112,
+        "color": "紫"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 6,
+        "kind": "副",
+        "stat": "土抗",
+        "points": 33466,
+        "color": "金"
+      },
+      {
+        "role": "可选天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 7,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 39657,
+        "color": "红"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "融入天命坛",
+      "承载天命"
+    ],
+    "on_replace": {
+      "consumes": "当前天命",
+      "result": "天命坛成长",
+      "amount": null
+    },
+    "strengthen_condition": "新旧天命类型相同",
+    "guide_claims": {
+      "same_type": "主词条名称相同"
+    }
+  },
+  {
+    "file": "assets/d1ee7c8a0eb14c16f4f56672.jpg",
+    "sha256": "dc89abd05b465b766ba549d3aead8df7782efc85e5c6dbb8ec2e5e40f129fa14",
+    "guide_id": "661152058694436739",
+    "ordinal": 11,
+    "title": "麒麟圣运·强化确认",
+    "review": "部分字段已核对",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "确认将消耗新天命并增强原天命。不能将候选属性当作强化后的数值。",
+    "image_review": "中央提示与下方底图，强化按钮、两主五副。",
+    "unresolved_regions": [
+      "背景部分被确认窗覆盖，未显示原天命明细、强化幅度或次数上限。"
+    ],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fj3RTsCHi8YpFle5QyBn2vrCxY-d_20260304103623.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 1,
+        "kind": "主",
+        "stat": "修炼速度",
+        "percent": 3,
+        "points": 15367,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 2,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 2,
+        "points": 10544,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 3,
+        "kind": "副",
+        "stat": "防御",
+        "points": 44567,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 4,
+        "kind": "副",
+        "stat": "金抗",
+        "points": 43660,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 5,
+        "kind": "副",
+        "stat": "水抗",
+        "points": 41807,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 6,
+        "kind": "副",
+        "stat": "闪避",
+        "points": 41982,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "麒麟圣运",
+        "apk_qiyun_id": 35,
+        "row": 7,
+        "kind": "副",
+        "stat": "速度",
+        "points": 42962,
+        "color": "红"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "融入天命",
+      "承载天命",
+      "强化天命",
+      "取消",
+      "确定"
+    ],
+    "confirmation": {
+      "action": "强化天命",
+      "consumes": "新天命",
+      "result": "原天命效果增强"
+    }
+  },
+  {
+    "file": "assets/5d648be68991afbc64b0b4bf.jpg",
+    "sha256": "eb5f03563d95070e697e4d231b2be257aa5635dd0c42371d0655b58ab3123a0f",
+    "guide_id": "661152058694436739",
+    "ordinal": 12,
+    "title": "六星天命坛·凤元圣运",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点，气运与成长按点，火髓按个",
+    "scope": "与图9的五项副属性一致，攻击与生命括号值变化。图3到本图成长差2800，气运余额只减少2780。不能据此断言连续抽取或排除期间收入。",
+    "image_review": "上部气运，法宝信息左右栏及百年值，中下当前天命依次两主五副，底部两个凝聚按钮与取消确认勾选框。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvO_EiOMT1bQViKsz8KFXQyvOtyl.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 1,
+        "kind": "主",
+        "stat": "攻击",
+        "percent": 2,
+        "points": 1962,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 3,
+        "points": 5155,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 3,
+        "kind": "副",
+        "stat": "防御",
+        "points": 44307,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 4,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 44682,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 5,
+        "kind": "副",
+        "stat": "生命",
+        "points": 28112,
+        "color": "紫"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 6,
+        "kind": "副",
+        "stat": "土抗",
+        "points": 33466,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 7,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 39657,
+        "color": "红"
+      }
+    ],
+    "altar_stars": 6,
+    "luck": 20,
+    "growth": 2964,
+    "growth_target": 10869,
+    "luck_per_100_years": 120,
+    "skip_confirmation_checked": true,
+    "alternative_costs": {
+      "气运之力": 100,
+      "火髓": 50
+    },
+    "derived": {
+      "growth_gap": 7905,
+      "luck_draws_without_income": 0
+    },
+    "comparison": {
+      "ordinal": 3,
+      "growth_delta": 2800,
+      "luck_delta": -2780,
+      "draws_if_100_growth_each": 28,
+      "unexplained_luck_if_only_draws": 20
+    },
+    "candidate_comparison": {
+      "ordinal": 9,
+      "attack_points_delta": 2,
+      "hp_points_delta": 47
+    }
+  },
+  {
+    "file": "assets/29c11328ac291633c9fd758e.jpg",
+    "sha256": "8e7fbcbd8145ab2708a5a6ec11f5d658f6c9c1d126a43151cec377ef96841cbc",
+    "guide_id": "661152058694436739",
+    "ordinal": 13,
+    "title": "六星天命坛·九星凤元圣运",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点，气运与成长按点，火髓按个",
+    "scope": "法宝信息为六星，凤元圣运名称下另有九颗星。与图12副属性组合不同，不推导单次强化倍率或上限。",
+    "image_review": "上部气运，法宝信息左右栏及百年值，中下当前天命依次两主五副，底部两个凝聚按钮与取消确认勾选框。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fu6COIcpaE5wyFEiECCHlWQFj1TT.jpg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 1,
+        "kind": "主",
+        "stat": "攻击",
+        "percent": 2,
+        "points": 2859,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 2,
+        "kind": "主",
+        "stat": "生命",
+        "percent": 3,
+        "points": 9975,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 3,
+        "kind": "副",
+        "stat": "木抗",
+        "points": 64991,
+        "color": "金"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 4,
+        "kind": "副",
+        "stat": "防御",
+        "points": 76570,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 5,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 74494,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 6,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 84018,
+        "color": "红"
+      },
+      {
+        "role": "当前天命",
+        "name": "凤元圣运",
+        "apk_qiyun_id": 32,
+        "row": 7,
+        "kind": "副",
+        "stat": "暴击",
+        "points": 74670,
+        "color": "红"
+      }
+    ],
+    "altar_stars": 6,
+    "luck": 60,
+    "growth": 7764,
+    "growth_target": 10869,
+    "luck_per_100_years": 120,
+    "skip_confirmation_checked": true,
+    "alternative_costs": {
+      "气运之力": 100,
+      "火髓": 50
+    },
+    "derived": {
+      "growth_gap": 3105,
+      "luck_draws_without_income": 0
+    },
+    "destiny_stars": 9
+  },
+  {
+    "file": "assets/4b0b774f7c2f4fb386229cc4.png",
+    "sha256": "a9040912f7730803c4a74e99f32e365748f017f7abfe6665c16a52d10d3548d0",
+    "guide_id": "661152058694436739",
+    "ordinal": 14,
+    "title": "神品天命·六项效果与红框",
+    "review": "完整结构化",
+    "units": "品级总概率及功法提升部分加成均为百分数",
+    "scope": "红框为图片标注。截图未显示天命坛星级。1.1.6 中35%仅匹配九星，八星为30%。旧攻略七星面板神品为0%，仅复核词条，不继承其版本和星级。",
+    "image_review": "裁图上部神品总概率，以下六项各两行，第一、三项被红框标注。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqER7Cfr5xZFSDGVXINYrSPcgAOQ_20261024230137.png",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "grade": "神",
+        "row_in_grade": 1,
+        "grade_total_pct": 35,
+        "bonuses_pct": {
+          "修炼速度": 3,
+          "防御": 3
+        },
+        "clipped": false,
+        "red_box": true
+      },
+      {
+        "name": "元始道胎",
+        "apk_qiyun_id": 38,
+        "grade": "神",
+        "row_in_grade": 2,
+        "grade_total_pct": 35,
+        "bonuses_pct": {
+          "防御": 3,
+          "生命": 3
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "太上道胎",
+        "apk_qiyun_id": 39,
+        "grade": "神",
+        "row_in_grade": 3,
+        "grade_total_pct": 35,
+        "bonuses_pct": {
+          "防御": 3,
+          "攻击": 3
+        },
+        "clipped": false,
+        "red_box": true
+      },
+      {
+        "name": "混沌道胎",
+        "apk_qiyun_id": 40,
+        "grade": "神",
+        "row_in_grade": 4,
+        "grade_total_pct": 35,
+        "bonuses_pct": {
+          "攻击": 4,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "本源道胎",
+        "apk_qiyun_id": 41,
+        "grade": "神",
+        "row_in_grade": 5,
+        "grade_total_pct": 35,
+        "bonuses_pct": {
+          "生命": 4,
+          "防御": 2
+        },
+        "clipped": false,
+        "red_box": false
+      },
+      {
+        "name": "造化道胎",
+        "apk_qiyun_id": 42,
+        "grade": "神",
+        "row_in_grade": 6,
+        "grade_total_pct": 35,
+        "bonuses_pct": {
+          "修炼速度": 4,
+          "攻击": 2
+        },
+        "clipped": false,
+        "red_box": false
+      }
+    ],
+    "altar_stars": null,
+    "grade_totals_pct": {
+      "神": 35
+    },
+    "apk_matching_levels": [
+      9
+    ],
+    "apk_level_8_pct": 30,
+    "cross_check": {
+      "guide_id": "676554726136876456",
+      "ordinal": 10,
+      "display_stars": 7,
+      "display_shen_pct": 0
+    }
+  },
+  {
+    "file": "assets/bc1ea66f118c0c61f607bd08.jpg",
+    "sha256": "22fe66a547fb2e195ca7c2f108cd59779299355081546e2f42677969a85b85bb",
+    "guide_id": "661152058694436739",
+    "ordinal": 15,
+    "title": "鸿蒙道胎·候选属性样例",
+    "review": "完整结构化",
+    "units": "功法提升部分按百分数，括号为显示点数，副词条按点",
+    "scope": "未显示坛星级或抽取资源。与另一帖八星评分截图分开，单个样本不能证明副词条上限。",
+    "image_review": "顶部规则，底部两主五副和操作区。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "很有意思",
+    "source_post": "https://www.taptap.cn/moment/661152058694436739",
+    "post_edited_unix": 1792855166,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkZoNts-uIipq-v3AuaIbLi_e32g_20261024230506.jpeg",
+    "confidence": "历史攻略原图目视核对，游戏版本未标。作者栏取收录帖署名。apk 对照仅指 Android APK 1.1.6 静态表，正文说法、推算与截图分列。",
+    "records": [
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 1,
+        "kind": "主",
+        "stat": "修炼速度",
+        "percent": 3,
+        "points": 28509,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 2,
+        "kind": "主",
+        "stat": "防御",
+        "percent": 3,
+        "points": 17794,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 3,
+        "kind": "副",
+        "stat": "火抗",
+        "points": 40162,
+        "color": "金"
+      },
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 4,
+        "kind": "副",
+        "stat": "攻击",
+        "points": 51047,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 5,
+        "kind": "副",
+        "stat": "暴击",
+        "points": 52117,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 6,
+        "kind": "副",
+        "stat": "修炼速度",
+        "points": 52150,
+        "color": "红"
+      },
+      {
+        "role": "候选",
+        "name": "鸿蒙道胎",
+        "apk_qiyun_id": 37,
+        "row": 7,
+        "kind": "副",
+        "stat": "防御",
+        "points": 53600,
+        "color": "红"
+      }
+    ],
+    "same_destiny_can_differ": true,
+    "selection_may_exclude_others": true,
+    "actions": [
+      "融入天命",
+      "承载天命"
+    ],
+    "altar_stars": null,
+    "separate_guide_id": "711983908102605481"
+  }
+]

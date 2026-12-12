@@ -332,17 +332,17 @@
           1,
           2
         ],
-        "reforge_cost_multiplier": [
-          1,
-          2
-        ],
+        "reforge_cost_multiplier": null,
         "later_merit": 500,
         "later_liquid": 30,
-        "later_material_each": 1000,
+        "later_material_each": null,
         "materials": [
           "赤云石",
           "落青岩"
-        ]
+        ],
+        "reforge_text": "重铸消耗翻1~2倍",
+        "materials_text": "1000赤云石落青岩",
+        "related": "676554870316076230#15 普通升上品另列每料各1000。锁定加价范围不详。"
       },
       {
         "name": "天引罗盘",
@@ -351,9 +351,12 @@
         "loot": "功法"
       },
       {
-        "name": "醉仙葫",
-        "liquid_per_wine_rank": 0.1,
-        "wine_effect_multiplier": 3
+        "name": "醉仙酿",
+        "liquid_per_wine_rank": 10,
+        "wine_effect_multiplier": 3,
+        "apk_name": "醉仙葫",
+        "apk_item_id": 1965,
+        "scope": "图中标作灵液。配置每品10为葫内灵力。补能用玄天灵液，补能比例待证。18条配方修速3倍、机缘攻闪暴2倍、时长同为10年。"
       },
       {
         "name": "万妖图",

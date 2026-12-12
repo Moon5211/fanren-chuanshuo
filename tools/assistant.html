@@ -98,16 +98,18 @@ function renderWorld(){
   const sel=$("talis").selectedIndex, buff=sel?db.buffs[sel-1]:null;
   const hp=read("hp",1), base=read("def"), def=base+(buff?buff[1]:0), gap=attack-def;
   const title=kind==="guard"?r[3]:kind==="special"?[r[0],r[3]].filter(Boolean).join(" · "):areas[$("area").selectedIndex]+r[0];
-  const extra=kind==="office"&&r[3]!==null?"　图 15 另记攻击 "+fmt(r[3]):"";
+  const extra=kind==="guard"?"　模板 "+r[4]+" · "+r[5]+" 级<br>配置前置　"+r[6]:kind==="office"&&r[3]!==null?"　图 15 另记攻击 "+fmt(r[3]):"";
   const pressure=gap>5?"单次普通承伤情景 "+fmt(gap-5)+" – "+fmt(gap+5):"接近或超过参考攻击，保底伤害需实测";
+  const minimum=need=>need<=0?"无符":db.buffs.find(b=>b[1]>=need)?.[0]??"超过表内档位";
   const rows=[10,20,30,40,50].map(n=>{
     const cap=Math.floor((hp-1)/n);
-    return [n,fmt(cap),fmt(Math.max(0,attack+5-cap)),fmt(Math.max(0,attack+5-cap-def))];
+    const need=Math.max(0,attack+5-cap);
+    return [n,fmt(cap),fmt(need),fmt(Math.max(0,need-def)),minimum(need-base)];
   });
   const cost=buff?buff[0]+" · "+Object.entries(buff[3]).map(([name,n])=>name+" "+n).join("、")+"、灵墨 "+buff[2]+"。只对部分玩法有效。":"没有计入防符。";
-  const note="假设普通承伤为攻防差上下浮动 5 点，表格取较高伤害且须留 1 点生命。若未破防，保底伤害、法术与暴击须另算。不推定波数和有效回合。"+cost;
+  const note="按攻防差加 5、保底取 5 的情景，留至少 1 点生命。最低档从裸防单独算，不叠符。仅供普通受击压力对照，未核实符在该玩法是否生效，未计特殊伤害、暴击和波次。"+cost;
   return show("参考攻击",fmt(attack),"当前计算防御",fmt(def),title+"　生命 "+fmt(r[2])+extra+"<br>"+pressure,
-    "能承受多少次普通攻击",table(["有效受击","每次上限","防御参考","仍需补防"],rows.map(r=>hp<=r[0]*5?[r[0],r[1],"保底待核","待核"]:r)),
+    "能承受多少次普通攻击",table(["有效受击","每次上限","防御参考","仍需补防","情景最低档"],rows.map(r=>hp<=r[0]*5?[r[0],r[1],"保底待核","待核","待核"]:r)),
     note,link(kind==="special"?"5":kind==="guard"?"15":"16"));
 }
 function prepPill(){
@@ -137,12 +139,15 @@ function renderDrug(){
       while(hi-lo>1){const mid=Math.floor((lo+hi)/2);if(output(mid*turns)+1e-8>=need)hi=mid;else lo=mid}
       if(hi>days){days=hi;limiter=key+(src&&donor?"（含兑换）":"")}
     }
-    const blood=stats["血精草"];
-    return [name,blood?fmt(blood[0]*100)+" / "+blood[1]+"轮":"未记录",missing.length?missing.join("、"):zero.length?zero.join("、"):limiter,missing.length?"缺样本":zero.length?"供给不足":days+" 天"];
+    const blood=stats["血精草"],fee=db.costs[name],stones=stats["灵石"]?.[0];
+    const gross=db.bases[name]==="gross"&&Number.isFinite(stones)?stones*turns:null;
+    const spend=Number.isFinite(fee)?fee*turns:null;
+    const net=gross!==null&&spend!==null?gross-spend:null;
+    return [name,blood?fmt(blood[0]*100)+" / "+blood[1]+"轮":"未记录",missing.length?missing.join("、"):zero.length?zero.join("、"):limiter,missing.length?"缺样本":zero.length?"供给不足":days+" 天",fmt(gross),fmt(spend),fmt(net)];
   });
   return show("剩余可服",fmt(count)+" 颗",p[1]+"提升","+"+fmt(count*p[2]),deficits.map(([k,v])=>k+" 缺 "+fmt(v)).join("　"),
-    "按实测均值备料",table(["地图","血精草 / 百轮及样本","限制材料","预计"],rows),
-    "梵度天血精草采用 131 轮独立记录。另一组 100 轮数据的作者汇总与库存差冲突，未并入。洞府灵草不能代替药材。"+(exchanges?"只用当期出产整批兑换，共用一次限额。":"未计兑换。"),
+    "按实测均值备料",table(["地图","血精草 / 百轮及样本","限制材料","预计","日毛灵石","日出窍费","日净灵石"],rows),
+    "灵石按样本均值扣除旧包步费，未计出售。梵度天血精草用 131 轮记录，另 100 轮汇总与库存差冲突，未并入。洞府灵草不能代替药材。"+(exchanges?"只用当期出产整批兑换，共用一次限额。":"未计兑换。"),
     db.sources.map((url,i)=>'<a href="'+url+'">实测来源 '+(i+1)+' ↗</a>').join(""));
 }
 function renderLearn(){

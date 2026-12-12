@@ -9,6 +9,22 @@ def pairs(text):
     return [tuple(map(int, s.split(","))) for s in text.strip(";").split(";") if s]
 
 
+_WINE_EFFECT = re.compile(
+    r"使用后(?P<duration_game_years>\d+)年内修炼速度提高(?P<speed>\d+)点，"
+    r"修炼加速效果结束后，提高自身机缘属性攻击(?P<attack>\d+)点，"
+    r"闪避(?P<dodge>\d+)点，暴击(?P<crit>\d+)点。"
+)
+
+
+def _wine_effect(item_id, name, description):
+    """Read each product independently. Realm numbers in the suffix are not effects."""
+    match = _WINE_EFFECT.search(description)
+    if not match:
+        raise ValueError(f"Unrecognized wine effect for tableitem {item_id} ({name})")
+    return {"item_id": item_id, "name": name,
+            **{field: int(value) for field, value in match.groupdict().items()}}
+
+
 def assemble(db):
     groups = defaultdict(list)
     audit, conflicts = [], []
@@ -53,15 +69,46 @@ def assemble(db):
             "level_id": row["_Level"], "realm": levels[row["_Level"]], "fragments": row["_cost"],
             "need_raw": row["_Need"]})
     check("wudaobei", "六类书号列表逐一连接功法 ID，_Level 连接境界，_cost 为每次灵识碎片。_Need 保留原值。")
+    reverse = {}
+    for item_id,skill_id in db.execute("SELECT _ID,_MinAttack FROM apk_tableitem WHERE _Type=40"):
+        if skill_id not in books or skill_id in reverse:
+            raise ValueError(("功法反向书号不唯一或无目标",item_id,skill_id))
+        reverse[skill_id]=item_id
+    if reverse.keys()!=books.keys():
+        raise ValueError("缺少功法反向书号")
     for code, row in books.items():
         item, desc = byid("gongfa", row)
         base = re.search(r"(?:基础|初始)效果为[：:](\d+)", desc)
         gain = int(base[1]) if base and item.replace(".", "") == row["_Name"].replace(".", "") else None
+        # A manual may point to the right skill even when the skill points
+        # to another manual. Preserve the bad forward pointer for audit.
+        book_id = reverse[code]
+        reverse_name, text = items[book_id]
+        titles = list(dict.fromkeys(re.findall("《([^》]+)》",text)))
+        title_disagrees = any(t.replace(".","")!=row["_Name"].replace(".","") for t in titles)
+        matches = book_id==row["_ItemID"]
+        extra = {}
+        if gain is not None and (not matches or title_disagrees):
+            conflicts.append(dict(table="tablegongfa",id=code,name=row["_Name"],item_id=row["_ItemID"],
+                item_name=item,kind="学习说明或反向书号不一致",description_titles=titles))
+            gain = None
+        if gain is None:
+            value = re.search(r"(?:基础|初始)效果为[：:](\d+)(?:点|$)",text)
+            stat = row["_Effect"].removeprefix("增加").removesuffix("提高")
+            if value and titles and stat in text and (matches or reverse_name==row["_Name"]):
+                source = dict(item_id=book_id,item_name=reverse_name,description_titles=titles,
+                    base=int(value[1]),source=APK,reverse_field="tableitem._Type=40, _MinAttack=tablegongfa._ID")
+                if not title_disagrees:
+                    source["scope"]="书号或书名有分歧。反查唯一且学习名相符。仅已持有并指定 book_id 时试算，未核获取条件。"
+                    extra["book_candidate"]=source
+                else:
+                    source["scope"]="学习名与技能名有异，保留说明数值，不自动作为首重。"
+                    extra["unresolved_book"]=source
         groups["skill_upgrades"].append({"id": code, "name": row["_Name"], "item_id": row["_ItemID"],
             "item_name": item, "effect": row["_Effect"], "type": row["_Type"], "grade_raw": row["_Level"],
             "element_raw": row["_FiveElements"], "root_flag": row["_Linggen"], "base": gain,
-            "costs_2_to_10": [row[f"_Cost{n}"] for n in range(2, 11)], "stone_ids": stone.get(code, [])})
-    check("gongfa", "_ItemID 连接书籍说明，名称一致（忽略半角点）且明示初始/基础效果时读取首重。_Cost2…10 为逐重原值，不直接充当秒数。")
+            "costs_2_to_10": [row[f"_Cost{n}"] for n in range(2, 11)], "stone_ids": stone.get(code, []),**extra})
+    check("gongfa", "_ItemID 与书籍 _Type=40 的 _MinAttack 双向核对。冲突的书名、学习名及反向候选另列。_Cost2…10 为逐重原值，不等于秒数。")
     groups["root_effects"] = [{"id": r["_level"], "name": r["_name"], "bonus_percent": r["_effect"],
                               "next_raw": r["_next"]} for r in rows("linggen")]
     check("linggen", "_level 对应名称及 _effect 百分数，独立于人物境界等级；只在功法 _Linggen 开启的情景下计入。")
@@ -88,11 +135,35 @@ def assemble(db):
                 "time_raw": r.get("_Time"), "description": r["_Word"]})
         check(kind, "逐行用 _ItemID 核对名称，保留异名；" + ("炉等级和说明，不由等级推算成功率。" if "furnace" in kind else
                "单次熟练度 _Proficiency 与贯通效果 _Word 分列，不把贯通奖励反复计入。"))
+    wine_levels = dict(db.execute("SELECT _ID,_Level FROM apk_tableitem WHERE _Type=41"))
     for r in rows("wineformula"):
         name, desc = byid("wineformula", r, "_Reward1")
-        groups["wine_costs"].append({"id": r["_ID"], "name": name, "premium_variant": items[r["_Reward4"]][0],
-            "ingredients": mat(r["_Cost"]), "lin_cost_raw": r["_LinCost"], "effect": desc})
-    check("wineformula", "_Cost 的材料ID、数量解析至物品，_Reward1/4 为普通及仙品酒物品号。_LinCost 不与配方重复相加。")
+        base_id, premium_id = r["_Reward1"], r["_Reward4"]
+        premium_name, premium_desc = items[premium_id]
+        level = wine_levels[base_id]
+        if (name != r["_Name"] or premium_name != name + "（仙品）"
+                or wine_levels[premium_id] != level):
+            raise ValueError(f"Wine variant or realm mismatch in tablewineformula {r['_ID']}")
+        normal = _wine_effect(base_id, name, desc)
+        premium = _wine_effect(premium_id, premium_name, premium_desc)
+        groups["wine_costs"].append({
+            "id": r["_ID"], "name": name, "premium_variant": premium_name,
+            "ingredients": mat(r["_Cost"]), "lin_cost_raw": r["_LinCost"], "effect": desc,
+            "drink_level_id": level, "drink_realm": levels[level],
+            "normal": normal, "premium": premium,
+            "premium_gain": {k: premium[k] - normal[k] for k in _WINE_EFFECT.groupindex},
+            "effect_timing": "speed 为饮用期间修速点，attack、dodge、crit 为结束后增加的机缘属性点。",
+            "premium_energy": r["_LinCost"],
+            "energy_note": "仙品酿造耗醉仙葫灵力。普通灵液只按材料表扣除，玄天灵液补充葫芦灵力，补充比例待核。",
+            "source": APK + " tablewineformula._Reward1/_Reward4 → tableitem._ID、_Desc、_Level → tablelevel",
+            "energy_source": "tableitem 1965、tablewineformula._LinCost、攻略676554726136876456图4",
+            "image_comparison": {
+                "11": "图称醉仙酿消耗品级×10灵液、效果翻3倍。配置名醉仙葫，品级×10对应灵力。",
+                "49": "图称各效果翻3倍且时长略增。物品说明为修速×3，机缘攻闪暴×2，均持续10年。"
+            }
+        })
+    check("wineformula", "_Cost 按材料 ID 与数量解析。_Reward1/4 独立读取普通与仙品说明，核对名称和饮用境界。"
+          "_LinCost 对应醉仙葫灵力，与灵液及玄天灵液分开。轮回酒有孟婆亭兑换记录，未列入酒方。")
     for r in rows("lingcao"):
         name, _ = byid("lingcao", r, "_Item")
         groups["herb_seeds"].append({"id": r["_ID"], "name": name, "seed": items[r["_Seed"]][0],
@@ -100,6 +171,7 @@ def assemble(db):
             "need_raw": r["_Need"], "hidden_raw": r["_Hide"]})
     check("lingcao", "逐行解析 _Seed 种子及 _Item 产物，保留 _Min/Max 区间，不假定均匀分布或背包可用。")
     recipes = {}
+    books = {n:name for n,name in db.execute("SELECT _MinAttack,_Name FROM apk_tableitem WHERE _Type=18")}
     for kind, src in (("elixirs", "elixirsformula"), ("forging", "forgingformula"), ("talisman", "fuzhuan")):
         for r in rows(src):
             name, desc = items.get(r["_itemid"], (r["_name"], ""))
@@ -124,6 +196,14 @@ def assemble(db):
                 "item_confirmed": r["_itemid"] in items and r["_name"] == name,
                 "item_id": r["_itemid"], "ingredients": dict(needed), "craft_time_raw": r["_Time"],
                 "ink": r.get("_Mo"), "difficulty_raw": r["_Difficult"]})
+            if kind=="elixirs" and code not in books:
+                finding = "没有 _Type=18 的丹方物品引用该编号。配方表原值保留，不参与备料。"
+                if any("炼丹炉" in v or "灵石袋" in v for v in needed):
+                    finding += "原料指向炉子或灵石袋，疑似旧配置。"
+                groups["craft_recipes"][-1].update(planning_eligible=False,warning=finding)
+                conflicts.append({"table":"tableelixirsformula","id":code,"name":r["_name"],
+                                  "kind":"缺少丹方物品引用","scope":finding})
+    check("elixirsformula", "丹方物品 _Type=18 按 _MinAttack 接 _dan。前 24 项无物品引用，保留表值并排除自动备料，其中 23 项原料含炉子或灵石袋。")
     check("forgingformula", "图号 _dan 与宗门 _Tu 匹配，并核对名称、品阶及物品、三种材料的 ID，保留时间、难度原值。")
     for prefix, sect in (("gang","凡宗"), ("fairygang","仙宗"), ("godgang","神宗")):
         duties = {r["_Level"]:r for r in rows(prefix+"duty")}

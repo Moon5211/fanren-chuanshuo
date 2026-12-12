@@ -528,40 +528,97 @@ def minimum_stat(player, enemies, stat, upper, *, target=1, trials=1, seed=0, **
     return low
 
 
-def apply_talisman(player, talisman):
-    """Apply already-resolved effects exactly once. Never equate a rating with a rate."""
+_FLAT_STATS = {"攻击": "attack", "防御": "defense", "生命": "hp", "速度": "speed"}
+_RATINGS = {"暴击": "crit", "闪避": "dodge"}
+_TALISMAN_EFFECTS = set(_FLAT_STATS.values()) | {
+    "crit_rating", "dodge_rating", "crit_rate_delta", "dodge_rate_delta"}
+_TALISMAN_INFO = {"name", "source", "description", "cost", "active", "stacking_confirmed",
+                  "formula_id", "item_id", "quality", "craft_time_raw", "ink", "difficulty_raw",
+                  "duration_game_years", "applies_to_pvp", "stat", "points"}
+
+
+def _talisman_panel(player, talisman, pvp, *, compare=False):
+    """Resolve one catalog row OR an existing scenario without mutating either input."""
+    if not isinstance(talisman, dict) or talisman.keys() - _TALISMAN_INFO - _TALISMAN_EFFECTS:
+        raise ValueError("Unsupported talisman fields")
+    if type(pvp) is not bool or any(type(talisman[k]) is not bool for k in
+                                   ("active", "stacking_confirmed") if k in talisman):
+        raise ValueError("Invalid talisman activation or stacking flag")
+    if talisman.get("applies_to_pvp") is not None and type(talisman["applies_to_pvp"]) is not bool:
+        raise ValueError("Invalid talisman PvP flag")
+    if "duration_game_years" in talisman:
+        years = talisman["duration_game_years"]
+        if type(years) is not int or years <= 0:
+            raise ValueError("Invalid talisman duration")
+    active = not pvp and talisman.get("active", True)
+    effects = {k: talisman[k] for k in _TALISMAN_EFFECTS.intersection(talisman)}
     changes = {}
-    for attr in ("attack", "defense", "hp", "speed"):
-        amount = talisman.get(attr, 0)
-        if not _numeric(amount):
-            raise ValueError("Invalid talisman effect")
-        changes[attr] = getattr(player, attr) + amount
-    for attr in ("crit", "dodge"):
-        if talisman.get(attr + "_rating") and attr + "_rate_delta" not in talisman:
+    if "stat" in talisman or "points" in talisman:
+        stat, points = talisman.get("stat"), talisman.get("points")
+        if not isinstance(stat, str) or type(points) is not int or points <= 0:
+            raise ValueError("Catalog talismans require a stat and positive integer points")
+        rating = _RATINGS.get(stat)
+        if effects.keys() - ({rating + "_rate_delta"} if rating else set()):
+            raise ValueError("Do not combine a catalog row with an already-resolved talisman effect")
+        if stat in _FLAT_STATS:
+            effects[_FLAT_STATS[stat]] = points
+        elif rating:
+            effects[rating + "_rating"] = points
+        elif len(stat) == 2 and stat[0] in ELEMENTS and stat[1] == "抗":
+            element = stat[0]
+            changes["resist"] = {**player.resist, element: player.resist.get(element, 0) + points}
+        else:
+            raise ValueError(f"Unsupported talisman stat: {stat}")
+    elif not effects and ("item_id" in talisman or "formula_id" in talisman):
+        raise ValueError("Missing catalog talisman effect")
+
+    if not _numeric(*effects.values()):
+        raise ValueError("Invalid talisman effect")
+    count = len(changes)
+    for attr in _FLAT_STATS.values():
+        if amount := effects.get(attr, 0):
+            changes[attr] = getattr(player, attr) + amount
+            count += 1
+    for attr in _RATINGS.values():
+        rating = effects.get(attr + "_rating", 0)
+        if active and rating and attr + "_rate_delta" not in effects:
             raise ValueError("Rating talismans require an explicit scenario-specific rate delta")
-        delta = talisman.get(attr + "_rate_delta", 0)
-        if not _numeric(delta) or delta > 1:
+        delta = effects.get(attr + "_rate_delta", 0)
+        if delta > 1:
             raise ValueError("Invalid talisman rate delta")
-        changes[attr + "_rate"] = min(1, getattr(player, attr + "_rate") + delta)
-    return replace(player, **changes)
+        if rating or delta:
+            count += 1
+            changes[attr + "_rate"] = min(1, getattr(player, attr + "_rate") + delta)
+            base = getattr(player, attr + "_rating")
+            if rating and base is not None:
+                changes[attr + "_rating"] = base + rating
+    uncertain = count > 1 and talisman.get("stacking_confirmed") is not True
+    if uncertain and (talisman.get("stacking_confirmed") is False or (active and not compare)):
+        raise ValueError("Split unconfirmed combinations or compare them as conditional plans")
+    return (replace(player, **changes) if active else player), active, uncertain
+
+
+def apply_talisman(player, talisman, *, pvp=False):
+    """Assume an active PvE scenario unless disabled. A catalog row is one effect."""
+    return _talisman_panel(player, talisman, pvp)[0]
 
 
 def compare_plans(player, enemies, talismans, *, trials=1, seed=0, target=1,
                   threshold_upper=None, pvp=False, **rules):
+    """Compare alternatives. Catalog rows assume full-duration PvE activation unless disabled.
+
+    Set active=True only after checking the mode and expiry before ranking a catalog
+    item by an explicit common-unit cost. Ink alone never supplies that cost.
+    """
     if not 0 < target <= 1:
         raise ValueError("Invalid target")
     plans = []
     for talisman in talismans:
-        if not _numeric(talisman.get("cost", 0)):
+        if not isinstance(talisman, dict) or not _numeric(talisman.get("cost", 0)):
             raise ValueError("Invalid talisman cost")
-        count = sum(bool(talisman.get(key)) for key in ("attack", "defense", "hp", "speed", "crit_rate_delta",
-                                                          "dodge_rate_delta"))
-        inactive = pvp or talisman.get("active") is False
-        uncertain = count > 1 and talisman.get("stacking_confirmed") is not True
-        if count > 1 and talisman.get("stacking_confirmed") is False:
-            raise ValueError("Split a known incompatible combination into separate plans")
-        panel = player if inactive else apply_talisman(player, talisman)
-        result = {"talisman": talisman, "applied": not inactive,
+        panel, active, uncertain = _talisman_panel(player, talisman, pvp, compare=True)
+        result = {"talisman": talisman, "applied": active,
+                  "activation_unverified": active and "stat" in talisman and "active" not in talisman,
                   "stacking_unverified": uncertain, **evaluate(panel, enemies, trials=trials, seed=seed, **rules)}
         if threshold_upper:
             result["minimum_post_talisman_stats"] = {}
@@ -574,11 +631,15 @@ def compare_plans(player, enemies, talismans, *, trials=1, seed=0, target=1,
                     result["threshold_status"] = str(exc)
                     break
         plans.append(result)
-    passing = [row for row in plans if row["scenario_wins"] >= target * trials
-               and not row["stacking_unverified"] and (row["applied"] or row["talisman"].get("cost") == 0)]
-    passing.sort(key=lambda row: row["talisman"].get("cost", math.inf))
+    passing = []
+    for row in plans:
+        item = row["talisman"]
+        bare = item.get("cost") == 0 and item.keys().isdisjoint(_TALISMAN_EFFECTS | {"stat"})
+        if ("cost" in item and (row["applied"] or bare) and row["scenario_wins"] >= target * trials
+                and not row["stacking_unverified"] and not row["activation_unverified"]):
+            passing.append(row)
     return {"plans": plans, "lowest_cost_scenario_plan":
-            passing[0] if passing and "cost" in passing[0]["talisman"] else None}
+            min(passing, key=lambda row: row["talisman"]["cost"], default=None)}
 
 
 def scenario_actor(value):

@@ -71,7 +71,19 @@
     },
     {
       "table": "tablepetqualty",
-      "finding": "资质编号对应攻防暴血的上下界字段。插值和抽样时机未验证。"
+      "source": "https://www.taptap.cn/moment/417966507004266001",
+      "evidence": "pet_aptitude 第2、3、5行",
+      "client_observation": {
+        "version": "Android APK 1.1.6",
+        "assembly_sha256": "690b8ae0659dc6071ca644887c15611f23384976886600ad977026792107ba7e",
+        "method_counts": {"DemonUtils":2,"PetData":4,"PetFeedBloodItem":8,"PetHomeData":6,"UIPetDevourPanel":12,"UIPetFeedPanel":22,"UIPetPanel":27,"UIPetVariationPanel":8},
+        "read": "PetHomeData.RefreshPetData → PetData.Update 复制等级、资质、潜力和当前值、上限。UIPetPanel.OnRefreshAttributePanel 读取攻、防、暴击、生命各两项。",
+        "order": ["attack","defense","crit","hp"],
+        "update_cap_write_il": ["00C0","00CC","00D8","00E4"],
+        "display_read_il": [["0022","002E"],["003A","0046"],["0052","005F"],["006C","0079"]],
+        "scope": "本地只读静态检查。以上方法未发现直接调用随机抽点或读取此资质表。未排除间接调用、其他类或远端计算，不能确定随机来源。"
+      },
+      "finding": "第3档攻击两列与历史攻略的三星升级例值250~500吻合。第2、5档有面板上限旁证。九档同星映射仅作候选，端点、抽样和现服适用性未证实。"
     },
     {
       "table": "tablepetpotential",
@@ -103,7 +115,7 @@
     },
     {
       "table": "tablepettalentawake",
-      "finding": "觉醒材料 ID 和各阶段成本参数，表首 1948 对应道具键，不能由此推出物种的候选天赋。"
+      "finding": "觉醒道具 ID 关联说明，_Awake1 至 _Awake3 为几率百分数，5 件共 15 个数值与道具说明相符。不能由此推出物种候选天赋。"
     },
     {
       "table": "tablelingyeexchange",

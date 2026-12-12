@@ -1,0 +1,608 @@
+[
+  {
+    "file": "assets/f0b12569a8ffac218f2867a6.jpg",
+    "sha256": "4e6163b28e2381e0238c3fee5dd1489276e54222e3fd40b463249600c6df8c26",
+    "guide_id": "385812935169018213",
+    "ordinal": 23,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoIr2d43OYwSTnWTIzvThdrpa4IV.jpg",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "title": "土灵珠精炼前后器纹与区间",
+    "version": null,
+    "image_size_px": [
+      1080,
+      2340
+    ],
+    "review": "完整结构化",
+    "scope": "左侧为当前法宝，右侧为精炼目标预览。名称相同的词条在两侧均可见，右侧区间未实测。目标境界为佩用要求。",
+    "units": "固定属性按点，百分数按%，次数按次。颜色为数值字色。图框按原图左上角起算的左、上、右、下像素。",
+    "confidence": "历史攻略原图目视核对，未标版本。物品编号与战斗法宝器纹类型参照 Android APK 1.1.6，未验证当前服。",
+    "image_review": "核对精炼室、法宝精炼页前后两栏、右侧重铸入口、下方条件与三项材料及开始精炼按钮。材料按图标顺序与旧包配方对照，图中未写材料名。",
+    "unresolved_regions": [],
+    "post_locations": [
+      {
+        "guides_text_line_1based": 88,
+        "paragraphs_index": 121
+      }
+    ],
+    "related_section": "gear_condition_evidence",
+    "conditions": {
+      "image_box": [
+        18,
+        1347,
+        1057,
+        1998
+      ],
+      "mixer_name": "一品炼器师",
+      "mixer_color": "绿",
+      "furnace_name": "二品炼器炉",
+      "furnace_color": "红",
+      "materials": [
+        {
+          "item_id": 63,
+          "name": "金岭砂",
+          "observed": 965,
+          "needed": 100,
+          "deficit": 0
+        },
+        {
+          "item_id": 64,
+          "name": "陨母",
+          "observed": 27,
+          "needed": 100,
+          "deficit": 73
+        },
+        {
+          "item_id": 94,
+          "name": "蓝晶石",
+          "observed": 4,
+          "needed": 100,
+          "deficit": 96
+        }
+      ]
+    },
+    "apk_check": {
+      "table": "tablejinglian",
+      "_ID": 34,
+      "_ID1": 4199,
+      "_ID2": 4200,
+      "_Qi": 2,
+      "_Lu": 2,
+      "_Lu2": 2,
+      "_Level": 21,
+      "_Limmit": 6,
+      "_cost": "63,100;64,100;94,100;"
+    },
+    "preview_delta": {
+      "flat": 350,
+      "runes": [
+        {
+          "type_id": 26,
+          "range": [
+            23,
+            79
+          ]
+        },
+        {
+          "type_id": 17,
+          "range": [
+            -13,
+            43
+          ]
+        }
+      ]
+    },
+    "unverified_mechanics": [
+      "不能据单张预览断定精炼保留规则、区间分布或实际结果。",
+      "土属性法宝出现无视雷抗，不推断该词条能抵扣土抗。"
+    ],
+    "records": [
+      {
+        "item_id": 4199,
+        "name": "土灵珠【一品】",
+        "stage": "精炼前",
+        "image_box": [
+          53,
+          304,
+          535,
+          1338
+        ],
+        "grade": "一品玄级法宝",
+        "requires": "筑基1阶",
+        "wear_level_id": 11,
+        "refinement_progress": [
+          1,
+          6
+        ],
+        "element": "土",
+        "chance_pct": 8,
+        "attack_pct": 5,
+        "flat": 1925,
+        "base_activations_per_battle": 1,
+        "runes": [
+          {
+            "type_id": 26,
+            "name": "无视雷抗",
+            "unit": "点",
+            "color": "黑",
+            "image_box": [
+              90,
+              1136,
+              385,
+              1184
+            ],
+            "value": 147,
+            "raw_text": "无视雷抗：147"
+          },
+          {
+            "type_id": 17,
+            "name": "土属性伤害提高",
+            "unit": "点",
+            "color": "黑",
+            "image_box": [
+              88,
+              1190,
+              486,
+              1239
+            ],
+            "value": 183,
+            "raw_text": "土属性伤害提高：183"
+          }
+        ]
+      },
+      {
+        "item_id": 4200,
+        "name": "土灵珠【二品】",
+        "stage": "精炼后预览",
+        "image_box": [
+          543,
+          304,
+          1029,
+          1338
+        ],
+        "grade": "二品玄级法宝",
+        "requires": "金丹1阶",
+        "wear_level_id": 21,
+        "refinement_progress": [
+          2,
+          6
+        ],
+        "element": "土",
+        "chance_pct": 8,
+        "attack_pct": 5,
+        "flat": 2275,
+        "base_activations_per_battle": 1,
+        "runes": [
+          {
+            "type_id": 26,
+            "name": "无视雷抗",
+            "unit": "点",
+            "color": "黑",
+            "image_box": [
+              583,
+              1136,
+              944,
+              1184
+            ],
+            "value": null,
+            "value_range": [
+              170,
+              226
+            ],
+            "raw_text": "无视雷抗：170-226"
+          },
+          {
+            "type_id": 17,
+            "name": "土属性伤害提高",
+            "unit": "点",
+            "color": "黑",
+            "image_box": [
+              581,
+              1190,
+              999,
+              1239
+            ],
+            "value": null,
+            "value_range": [
+              170,
+              226
+            ],
+            "raw_text": "土属性伤害提高：170-226"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/af1002cf9ce468e161724ec5.jpg",
+    "sha256": "997959b6c63277a843708d9821694f878a7484351f21b5ef60ec8f9ca98567bb",
+    "guide_id": "691232380681194979",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjHCajvp41LUOCA1g1tkUFYS_hFh.jpg",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "title": "天罡腿甲器纹与基础属性分栏",
+    "version": null,
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "review": "补充核对",
+    "scope": "完整核对单件弹窗，补足基础值、器纹文字与位置。两条防御分属不同栏目，基础值区间只约束基础防御。",
+    "units": "固定属性按点，百分数按%，次数按次。颜色为数值字色。图框按原图左上角起算的左、上、右、下像素。",
+    "confidence": "历史攻略原图目视核对，未标版本。物品编号与战斗法宝器纹类型参照 Android APK 1.1.6，未验证当前服。",
+    "image_review": "核对标题、物品星数、品级、佩用境界、出售状态、两栏属性、红圈、底部描述和操作按钮。仅取物品弹窗。",
+    "unresolved_regions": [
+      "弹窗之外的暗色背景不纳入物品证据。"
+    ],
+    "post_locations": [
+      {
+        "guides_text_line_1based": 34,
+        "paragraphs_index": 41
+      }
+    ],
+    "evidence_ref": "research/evidence8_oldroute.json",
+    "record_index": 0,
+    "unverified_mechanics": [
+      "穿戴法宝器纹按画面名称登记，类型编号待核对。"
+    ],
+    "records": [
+      {
+        "item_id": 1052,
+        "name": "天罡腿甲",
+        "image_box": [
+          75,
+          656,
+          1208,
+          2141
+        ],
+        "stars": 5,
+        "star_color": "金",
+        "grade": "五品玄级法宝",
+        "requires": "练气1阶",
+        "wear_level_id": 1,
+        "sale_label": "无法出售",
+        "base": {
+          "防御": 1541,
+          "速度": 1265
+        },
+        "base_ranges": {
+          "防御": [
+            1200,
+            1800
+          ],
+          "速度": [
+            1200,
+            1800
+          ]
+        },
+        "runes": [
+          {
+            "type_id": null,
+            "name": "防御",
+            "unit": "点",
+            "color": "金",
+            "image_box": [
+              165,
+              1570,
+              486,
+              1634
+            ],
+            "value": 1024,
+            "raw_text": "防御：1024"
+          },
+          {
+            "type_id": null,
+            "name": "攻击",
+            "unit": "点",
+            "color": "黑",
+            "image_box": [
+              165,
+              1636,
+              469,
+              1700
+            ],
+            "value": 344,
+            "raw_text": "攻击：344"
+          }
+        ],
+        "actions": [
+          "脱下",
+          "更换"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/2061d970cba386d5f14421bf.jpg",
+    "sha256": "9c85032f28450159c04a4cc70ef0942cadad14c893ee957f9906c04d30433df2",
+    "guide_id": "698260898921316949",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrU7SMCrB-LYhQuNRKszk29XH1Y_.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "title": "磐龙靴器纹字色及位置",
+    "version": null,
+    "image_size_px": [
+      945,
+      1287
+    ],
+    "review": "补充核对",
+    "scope": "原图基础属性为闪避与速度，防御只在器纹区出现。基础属性与炼制材料沿用所引原记录。",
+    "units": "固定属性按点，百分数按%，次数按次。颜色为数值字色。图框按原图左上角起算的左、上、右、下像素。",
+    "confidence": "历史攻略原图目视核对，未标版本。物品编号与战斗法宝器纹类型参照 Android APK 1.1.6，未验证当前服。",
+    "image_review": "核对六品玄级法宝的器纹行及数值字色。",
+    "unresolved_regions": [],
+    "post_locations": [
+      {
+        "guides_text_line_1based": 3,
+        "paragraphs_index": 2
+      }
+    ],
+    "evidence_ref": "research/evidence8_artifacts.json",
+    "record_index": 0,
+    "unverified_mechanics": [
+      "穿戴法宝器纹类型编号待核对，不能依据颜色推算数值区间。"
+    ],
+    "records": [
+      {
+        "item_id": 1062,
+        "name": "磐龙靴",
+        "runes": [
+          {
+            "type_id": null,
+            "name": "防御",
+            "unit": "点",
+            "color": "金",
+            "image_box": [
+              53,
+              817,
+              330,
+              884
+            ],
+            "value": 1376,
+            "raw_text": "防御：1376"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/e65b4c9943f93eb3ae8023bc.jpg",
+    "sha256": "7d45f1537b6a5b2a714480206b4994713ad5a5b8ad2cae3386dd5971da99172b",
+    "guide_id": "698260898921316949",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhrvVHJltuC-3IxwrmQ5xwjDH0-Q.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "title": "太玄天罡剑【仙一】器纹单位与字色",
+    "version": null,
+    "image_size_px": [
+      972,
+      1501
+    ],
+    "review": "补充核对",
+    "scope": "图6为仙一，图5为神四，器纹不可混用。基础效果沿用所引原记录。",
+    "units": "固定属性按点，百分数按%，次数按次。颜色为数值字色。图框按原图左上角起算的左、上、右、下像素。",
+    "confidence": "历史攻略原图目视核对，未标版本。物品编号与战斗法宝器纹类型参照 Android APK 1.1.6，未验证当前服。",
+    "image_review": "核对金属性伤害提高的百分比与固定点数两行，以及无视金抗一行。",
+    "unresolved_regions": [],
+    "post_locations": [
+      {
+        "guides_text_line_1based": 9,
+        "paragraphs_index": 13
+      }
+    ],
+    "evidence_ref": "research/evidence8_encounters.json",
+    "record_index": 0,
+    "unverified_mechanics": [
+      "同名器纹的单位不同，百分比与固定点数的结算先后未证实。"
+    ],
+    "records": [
+      {
+        "item_id": 7516,
+        "name": "太玄天罡剑【仙一】",
+        "runes": [
+          {
+            "type_id": 27,
+            "name": "金属性伤害提高",
+            "unit": "%",
+            "color": "金",
+            "image_box": [
+              69,
+              909,
+              518,
+              968
+            ],
+            "value": 29,
+            "raw_text": "金属性伤害提高：29%"
+          },
+          {
+            "type_id": 13,
+            "name": "金属性伤害提高",
+            "unit": "点",
+            "color": "绿",
+            "image_box": [
+              69,
+              968,
+              531,
+              1019
+            ],
+            "value": 4099,
+            "raw_text": "金属性伤害提高：4099"
+          },
+          {
+            "type_id": 21,
+            "name": "无视金抗",
+            "unit": "点",
+            "color": "蓝",
+            "image_box": [
+              69,
+              1021,
+              423,
+              1074
+            ],
+            "value": 5955,
+            "raw_text": "无视金抗：5955"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/359afcca9bfbc21f059c335f.jpg",
+    "sha256": "74023ebc2e77c33368c5ece07874ee48399a1aade21fcdae79dda4473eb125e9",
+    "guide_id": "440221181275016869",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkLXHtE5z06laLpdL_-vQ9SFBR7Z.jpg",
+    "source_post": "https://www.taptap.cn/moment/440221181275016869",
+    "author": "清风无痕",
+    "post_edited_unix": 1694439036,
+    "title": "烈焰青锋剑【仙三】器纹类型与原值引用",
+    "version": null,
+    "image_size_px": [
+      882,
+      1920
+    ],
+    "review": "补充核对",
+    "scope": "数值按 file 选取 evidence_ref 中同图页面的 records[record_index].runes[value_ref]。",
+    "units": "固定属性按点，百分数按%，次数按次。颜色为数值字色。图框按原图左上角起算的左、上、右、下像素。",
+    "confidence": "历史攻略原图目视核对，未标版本。物品编号与战斗法宝器纹类型参照 Android APK 1.1.6，未验证当前服。",
+    "image_review": "补核器纹行顺序、文字、单位、数值字色和位置。原图数值沿用已核记录。",
+    "unresolved_regions": [],
+    "post_locations": [
+      {
+        "guides_text_line_1based": 41,
+        "paragraphs_index": 45
+      }
+    ],
+    "evidence_ref": "research/round5_extra_battle_pk.json",
+    "record_index": 0,
+    "unverified_mechanics": [
+      "单件面板未提供器纹等级编号、重铸概率或实战结算顺序。"
+    ],
+    "records": [
+      {
+        "item_id": 6150,
+        "name": "烈焰青锋剑【仙三】",
+        "runes": [
+          {
+            "type_id": 20,
+            "name": "发动次数",
+            "unit": "次",
+            "color": "金",
+            "image_box": [
+              113,
+              1121,
+              370,
+              1168
+            ],
+            "value_ref": "extra_triggers",
+            "raw_label": "发动次数"
+          },
+          {
+            "type_id": 30,
+            "name": "火属性伤害提高",
+            "unit": "%",
+            "color": "金",
+            "image_box": [
+              113,
+              1168,
+              473,
+              1212
+            ],
+            "value_ref": "element_bonus_pct",
+            "raw_label": "火属性伤害提高"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/a172f65239bbedc2d36eecaf.jpg",
+    "sha256": "2b778545446b58372e66e66b39e194ae38a3ddba0772fa8a2a3876873c28f8fa",
+    "guide_id": "440221181275016869",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuvyLLvDNI77sRYhm7XP2fS0Lxmq.jpg",
+    "source_post": "https://www.taptap.cn/moment/440221181275016869",
+    "author": "清风无痕",
+    "post_edited_unix": 1694439036,
+    "title": "九玄梦仙绫【仙二】器纹类型与原值引用",
+    "version": null,
+    "image_size_px": [
+      864,
+      1920
+    ],
+    "review": "补充核对",
+    "scope": "数值按 file 选取 evidence_ref 中同图页面的 records[record_index].runes[value_ref]。",
+    "units": "固定属性按点，百分数按%，次数按次。颜色为数值字色。图框按原图左上角起算的左、上、右、下像素。",
+    "confidence": "历史攻略原图目视核对，未标版本。物品编号与战斗法宝器纹类型参照 Android APK 1.1.6，未验证当前服。",
+    "image_review": "补核器纹行顺序、文字、单位、数值字色和位置。原图数值沿用已核记录。",
+    "unresolved_regions": [],
+    "post_locations": [
+      {
+        "guides_text_line_1based": 41,
+        "paragraphs_index": 45
+      }
+    ],
+    "evidence_ref": "research/round5_extra_battle_pk.json",
+    "record_index": 0,
+    "unverified_mechanics": [
+      "单件面板未提供器纹等级编号、重铸概率或实战结算顺序。"
+    ],
+    "records": [
+      {
+        "item_id": 7157,
+        "name": "九玄梦仙绫【仙二】",
+        "runes": [
+          {
+            "type_id": 29,
+            "name": "水属性伤害提高",
+            "unit": "%",
+            "color": "紫",
+            "image_box": [
+              110,
+              1090,
+              469,
+              1137
+            ],
+            "value_ref": "element_bonus_pct",
+            "raw_label": "水属性伤害提高"
+          },
+          {
+            "type_id": 20,
+            "name": "发动次数",
+            "unit": "次",
+            "color": "绿",
+            "image_box": [
+              110,
+              1137,
+              364,
+              1177
+            ],
+            "value_ref": "extra_triggers",
+            "raw_label": "发动次数"
+          },
+          {
+            "type_id": 15,
+            "name": "水属性伤害提高",
+            "unit": "点",
+            "color": "金",
+            "image_box": [
+              110,
+              1177,
+              492,
+              1220
+            ],
+            "value_ref": "extra_element_flat",
+            "raw_label": "水属性伤害提高"
+          }
+        ]
+      }
+    ]
+  }
+]

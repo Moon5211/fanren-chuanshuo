@@ -65,6 +65,9 @@ inputs.kind.value="guard";index('area',areas.indexOf('始皇天'));index('enemy'
 number('def',200000);number('hp',180000);index('talis',5);
 assert.match(renderWorld(),/232,223/);assert.match(renderWorld(),/223,000/);
 assert.match(renderWorld(),/始皇天南域魔王　生命 未知/);
+assert.match(renderWorld(),/1219 · 79 级/);assert.match(renderWorld(),/始皇天西域/);
+assert.match(renderWorld(),/情景最低档/);assert.match(renderWorld(),/七品坤地符/);
+number('def',232223);assert.match(renderWorld(),/无符/);number('def',200000);
 index('talis',0);assert.match(renderWorld(),/200,000/);
 number('hp',50);assert.match(renderWorld(),/保底待核/);
 number('hp',0);assert.throws(renderWorld,/hp/);number('hp',1);
@@ -82,6 +85,7 @@ db.inner.forEach((r,i)=>{index("track",i);number('to',r[3].length);
   assert.doesNotMatch(renderLearn(),/NaN|undefined|null|Infinity/);if(r[5])assert.match(renderLearn(),/待核/)});
 index('pill',db.meds.findIndex(r=>r[0]==='四品洗髓丹'));number('rounds',336);
 assert.match(renderDrug(),/6,000/);assert.match(renderDrug(),/9 天/);assert.match(renderDrug(),/缺样本/);
+assert.match(renderDrug(),/168,000/);assert.match(renderDrug(),/119,662.17/);assert.match(renderDrug(),/140,010.08/);
 number('used',50);assert.match(renderDrug(),/0 天/);assert.doesNotMatch(renderDrug(),/缺样本/);
 number('used',51);assert.throws(renderDrug,/used/);number('used',0);
 number('rounds',0);assert.throws(renderDrug,/rounds/);number('rounds',300);

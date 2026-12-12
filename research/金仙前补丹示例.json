@@ -1,0 +1,20 @@
+{
+  "goal": "攻击",
+  "horizons": [1, 3, 7],
+  "pills": {
+    "四品洗髓丹": {"used": 0},
+    "五品洗髓丹": {"used": 0},
+    "六品洗髓丹": {"used": 0}
+  },
+  "maps": ["梵度天"],
+  "daily_rounds": 336,
+  "same_batch": ["血精草", "朱雀果"],
+  "sect_exchange": "仙宗",
+  "contribution_budget": 900,
+  "daily_crafts": {
+    "养魂丹": {"attempts": 10},
+    "金琼酒": {"attempts": 1}
+  },
+  "daily_income": {"忘忧草": 10},
+  "daily_liquid": {"清灵草": 175}
+}

@@ -1,0 +1,349 @@
+[
+  {
+    "file": "assets/9c03913ad467ad3071204ddf.png",
+    "sha256": "ce57b6f59709c4413d4d5692d4f699ca9e0008db6bd3948179357c5b484c8ed5",
+    "guide_id": "450111415198417324",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvaZYC4RhGqV81IxtxuqAhmwDTmg.png",
+    "source_post": "https://www.taptap.cn/moment/450111415198417324",
+    "author": "福",
+    "post_edited_unix": 1785537872,
+    "version": null,
+    "image_size_px": [
+      468,
+      314
+    ],
+    "scope": "攻略提到红框内的酒。仅核两个橙底格及所属区域，旧包事件表只核奖励，酒的效果来自普通物品说明。",
+    "title": "盖竹山南北两域的修速物品路线",
+    "units": "方向按原表，酒按份，修速按点，时长按游戏年",
+    "confidence": "原图选区目视核对，攻略未标客户端版本。apk 字段仅指 Android 1.1.6 历史配置，推算另列，当前服待验证。",
+    "image_review": "左列核地图和南北域，右列放大核对右一上、上一左及紫乌酒乘数。衔月秘诀格未写数量。",
+    "unresolved_regions": [
+      "其余十条路线未录。图缺表头，3000、3500 的含义未定。"
+    ],
+    "unverified_mechanics": [
+      "路线没有旧包方向验证。单次事件配置不说明触发率、日均产量、自动出窍收益或两份酒效果叠加。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "map": "盖竹山",
+        "region": "南域",
+        "route_text": "右一上",
+        "name": "衔月秘诀",
+        "quantity_shown": null,
+        "apk": {
+          "map_id": 1007,
+          "table": "tablemapexploreevent3",
+          "item_id": 2986,
+          "quantity": 1,
+          "skill_id": 1180,
+          "effect": "修炼速度提高"
+        },
+        "image_box": [
+          245,
+          206,
+          468,
+          234
+        ]
+      },
+      {
+        "map": "盖竹山",
+        "region": "北域",
+        "route_text": "上一左",
+        "name": "紫乌酒",
+        "quantity_shown": 2,
+        "apk": {
+          "map_id": 1008,
+          "table": "tablemapexploreevent3",
+          "item_id": 288,
+          "quantity": 2,
+          "drink_realm": "筑基期",
+          "speed": 50,
+          "duration_game_years": 10
+        },
+        "image_box": [
+          245,
+          285,
+          468,
+          314
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/64ebf79bfb31e03e5b77edb8.png",
+    "sha256": "7ecc489165f79a8e80045d1fbfc133bc96a42e39947496c4474e51c462dbb9dc",
+    "guide_id": "450111415198417324",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsF79-w5zdmNirG0_tFlSOwW3TPg.png",
+    "source_post": "https://www.taptap.cn/moment/450111415198417324",
+    "author": "福",
+    "post_edited_unix": 1785537872,
+    "version": null,
+    "image_size_px": [
+      436,
+      175
+    ],
+    "scope": "正文“点满水元”与旧库水元之基十重估值相符。仅作候选关联。",
+    "title": "未署名内修十重圆满的修炼速度",
+    "units": "修速按点，候选累计消耗按修为点",
+    "confidence": "原图选区目视核对，攻略未标客户端版本。apk 字段仅指 Android 1.1.6 历史配置，推算另列，当前服待验证。",
+    "image_review": "逐行核对十重（圆满）、修炼速度提高30点和已达到最大等级。",
+    "unresolved_regions": [
+      "截图片段没有内修名称，不能确定条目归属。"
+    ],
+    "unverified_mechanics": [
+      "不得将候选解锁条件和累计成本写作图示事实。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "rank": 10,
+        "maxed": true,
+        "speed": 30,
+        "image_box": [
+          132,
+          26,
+          428,
+          151
+        ],
+        "apk_candidate": {
+          "id": 6,
+          "name": "水元之基",
+          "unlock": "筑基5阶",
+          "total_cost": 31956,
+          "linear_total": 30
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/0b585a281e3fdaedec2de60b.png",
+    "sha256": "fb1b02a57a695e9d5e371c7475678c306d02695b88b5d67f4f5091b2308ebc54",
+    "guide_id": "450111415198417324",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fvi_AJLjvWla3dX9jCTd6PreAFPC.png",
+    "source_post": "https://www.taptap.cn/moment/450111415198417324",
+    "author": "福",
+    "post_edited_unix": 1785537872,
+    "version": null,
+    "image_size_px": [
+      573,
+      535
+    ],
+    "scope": "图示当前效果与下一重费用分列。水气只写圆满，十重和从零累计费用取旧包。decision_linear_total 来自 data/decision/inner_ranks/001.json 的线性估值。",
+    "title": "元婴五气朝元的升重费用与水气圆满修速",
+    "units": "效果按点，费用按修为点，解锁按境界阶数",
+    "confidence": "原图选区目视核对，攻略未标客户端版本。apk 字段仅指 Android 1.1.6 历史配置，推算另列，当前服待验证。",
+    "image_review": "核对元婴页签，按金木水火土逐项读重数、效果或解锁文字及底部费用。水气圆满未显示费用。正文也记载水气已满。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "木气三重原图生命提高477点，旧库线性估值954点，原因未明。费用可独立核对，效果不可据此向其他重数外推。",
+      "零重的费用不表示已经解锁。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "name": "金气朝元",
+        "rank_shown": 3,
+        "maxed": false,
+        "stat": "攻击",
+        "effect_points": 471,
+        "cost_shown": 214984,
+        "unlock_shown": null,
+        "apk": {
+          "id": 13,
+          "unlock": "元婴1阶",
+          "max_rank": 10,
+          "target_rank": 4,
+          "next_cost": 214984
+        },
+        "image_box": [
+          206,
+          49,
+          372,
+          212
+        ],
+        "decision_linear_total": 471.0,
+        "effect_conflict": false
+      },
+      {
+        "name": "木气朝元",
+        "rank_shown": 3,
+        "maxed": false,
+        "stat": "生命",
+        "effect_points": 477,
+        "cost_shown": 429968,
+        "unlock_shown": null,
+        "apk": {
+          "id": 14,
+          "unlock": "元婴3阶",
+          "max_rank": 10,
+          "target_rank": 4,
+          "next_cost": 429968
+        },
+        "image_box": [
+          379,
+          134,
+          540,
+          332
+        ],
+        "decision_linear_total": 954.0,
+        "effect_conflict": true
+      },
+      {
+        "name": "水气朝元",
+        "rank_shown": null,
+        "maxed": true,
+        "stat": "修炼速度",
+        "effect_points": 160,
+        "cost_shown": null,
+        "unlock_shown": null,
+        "apk": {
+          "id": 15,
+          "unlock": "元婴5阶",
+          "max_rank": 10,
+          "total_cost": 8868090
+        },
+        "image_box": [
+          339,
+          333,
+          531,
+          490
+        ],
+        "decision_linear_total": 160.0,
+        "effect_conflict": false
+      },
+      {
+        "name": "火气朝元",
+        "rank_shown": 0,
+        "maxed": false,
+        "stat": null,
+        "effect_points": null,
+        "cost_shown": 214984,
+        "unlock_shown": "元婴7阶",
+        "apk": {
+          "id": 16,
+          "unlock": "元婴7阶",
+          "max_rank": 10,
+          "target_rank": 1,
+          "next_cost": 214984
+        },
+        "image_box": [
+          55,
+          337,
+          241,
+          501
+        ]
+      },
+      {
+        "name": "土气朝元",
+        "rank_shown": 0,
+        "maxed": false,
+        "stat": null,
+        "effect_points": null,
+        "cost_shown": 268730,
+        "unlock_shown": "元婴9阶",
+        "apk": {
+          "id": 17,
+          "unlock": "元婴9阶",
+          "max_rank": 10,
+          "target_rank": 1,
+          "next_cost": 268730
+        },
+        "image_box": [
+          30,
+          150,
+          205,
+          318
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/596d82b3ce946a7f635d8d8b.png",
+    "sha256": "50ca95e9382a94c9211e02d74bff76eba166086404f8dfa1869d5fbe455108b1",
+    "guide_id": "450111415198417324",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuDAc6ncpT5ohylFA1Dy4U7V5bO7.png",
+    "source_post": "https://www.taptap.cn/moment/450111415198417324",
+    "author": "福",
+    "post_edited_unix": 1785537872,
+    "version": null,
+    "image_size_px": [
+      515,
+      549
+    ],
+    "scope": "用于正文肉木互点时比对当前级的升级所需木材。仆役栏只取分母，食物增加记正、消耗记负。",
+    "title": "食物、木材、灵草与玄铁的升级木材和仆役食耗",
+    "units": "容量与木材按点，仆役按人，食物变化按每人每次，产量栏周期10秒",
+    "confidence": "原图选区目视核对，攻略未标客户端版本。apk 字段仅指 Android 1.1.6 历史配置，推算另列，当前服待验证。",
+    "image_review": "四行分别核左侧等级、储量分母、升级按钮下所需木材、仆役分母和底部食物说明。玄铁取斜线后的810。",
+    "unresolved_regions": [
+      "未采集实时库存、在岗人数、实际产量与倒计时。"
+    ],
+    "unverified_mechanics": [
+      "未取得这四种建筑的旧包同级成本对照。不能据此推导其他等级的公式或固定日产。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "食物",
+        "level": 20,
+        "capacity": 111600,
+        "helper_limit_shown": 62,
+        "upgrade_wood": 33480,
+        "food_delta_per_helper_per_tick": 1,
+        "image_box": [
+          2,
+          13,
+          512,
+          142
+        ]
+      },
+      {
+        "name": "木材",
+        "level": 14,
+        "capacity": 35280,
+        "helper_limit_shown": 28,
+        "upgrade_wood": 17640,
+        "food_delta_per_helper_per_tick": -2,
+        "image_box": [
+          2,
+          146,
+          512,
+          275
+        ]
+      },
+      {
+        "name": "灵草",
+        "level": 3,
+        "capacity": 810,
+        "helper_limit_shown": 3,
+        "upgrade_wood": 486,
+        "food_delta_per_helper_per_tick": -4,
+        "image_box": [
+          2,
+          279,
+          512,
+          407
+        ]
+      },
+      {
+        "name": "玄铁",
+        "level": 3,
+        "capacity": 810,
+        "helper_limit_shown": 3,
+        "upgrade_wood": 486,
+        "food_delta_per_helper_per_tick": -4,
+        "image_box": [
+          2,
+          410,
+          512,
+          540
+        ]
+      }
+    ]
+  }
+]

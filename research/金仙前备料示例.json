@@ -1,0 +1,15 @@
+{
+  "pre_jinxian": {
+    "start_level": 91,
+    "target_level": 141,
+    "orders": {
+      "一品仙丹": {"sect": "仙宗", "quantity": 1},
+      "二品仙丹": {"sect": "仙宗", "quantity": 1},
+      "三品仙丹": {"sect": "仙宗", "quantity": 1},
+      "四品仙丹": {"sect": "仙宗", "quantity": 1},
+      "五品仙丹": {"sect": "仙宗", "quantity": 1}
+    }
+  },
+  "inventory": {},
+  "keep": {}
+}

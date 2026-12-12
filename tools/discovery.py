@@ -14,21 +14,42 @@ TOPICS = {
     "三界机缘":[13,18], "仙宗秘诀":[25], "奇珍会":[7], "玄天试炼":[10], "炼体":[14],
     "妖宠":[39,40,41], "本命法宝":[42], "炼丹":[47], "炼器":[48], "酿酒":[49]}
 DOMAINS = {
+    "金仙前":["pre_jinxian","gear_gates","pill_decisions","treasure_steps","ascend_breakthroughs","ascend_pills","inner_ranks","merit_routes","sect_ranks","stage_unlocks","heart_routes","pet_aptitude"],
+    "妖宠资质":["pet_aptitude"],
+    "器纹":["gear_runes","gear_rune_ui","gear_rune_panels"],
+    "重铸":["gear_rune_ui","gear_rune_panels","gear_equipment","gear_refinement"],
+    "炉具":["furnace_upgrades","smith_titles","craft_recipes","sect_market"],
+    "功德任务":["merit_routes","merit_policy","merit_opponents","merit_npc_references","world_offices"],
+    "灵地异版":["spirit_field_variants","spirit_field_comparison"],
+    "出战队列":["combat_effects","combat_apk_rules","spell_study"],
+    "法术精研":["spell_study","combat_effects","combat_apk_rules"],
     "地图":["region_guards","world_offices","world_shops","stage_unlocks","spirit_field_comparison","spirit_field_rewards","attribute_sites","ruin_sites","ruin_nodes",
           "ruin_reward_groups","tianxuan_nodes","tianxuan_skills","mortal_encounters","map_walks"],
-    "功法":["skill_upgrades","insight_costs","root_effects"], "炼体":["body_manuals"],
+    "功法":["skill_upgrades","heart_routes","insight_costs","root_effects"], "炼体":["body_manuals"],
+    "心法来源":["heart_routes","insight_costs"],
     "修为":["inner_training","inner_ranks","inner_presets","core_image_review"],"炼制":["stat_pills","craft_recipes","craft_manuals","craft_ranks","craft_offers","herb_seeds","wine_costs"],
-    "门派":["sect_market","sect_ranks","sect_crafting"], "战斗":["combat_effects","combat_apk_rules","talisman_stat_buffs"],
+    "门派":["sect_market","sect_ranks","sect_crafting"], "战斗":["combat_effects","combat_apk_rules","talisman_stat_buffs","merit_opponents","client_numeric_evidence"],
+    "妖宠":["pet_blood_growth","pet_technique_comparison"],
     "洞府":["spirit_production","farm_capacity","attendant_costs","formation_costs"],
-    "秘藏":["cauldron","treasure_decisions"], "本命法宝":["artifact_effects","artifact_symbols"],
-    "出窍":["exploration_summary","exploration_samples","liquid_conversion"], "试炼":["unlock_rewards"],
-    "迷雾之海":["combat_apk_rules"],"版本":["version_evidence","decision_conflicts","apk_audit"]}
+    "秘藏":["cauldron","treasure_decisions","treasure_steps","xuantian_treasures","xuantian_growth"], "本命法宝":["artifact_effects","artifact_symbols"],
+    "出窍":["exploration_summary","exploration_samples","exploration_costs","map_event_rewards","herb_sources","liquid_conversion"], "试炼":["unlock_rewards"],
+    "迷雾之海":["combat_apk_rules"],"版本":["version_evidence","decision_conflicts","apk_audit","client_tables"]}
+
+DOMAIN_PREFIXES = {
+    "装备":"gear_", "妖宠":"pet_", "渡劫":"ascend_", "宗门":"sect_", "剑道":"sword_",
+    "冥界":"underworld_", "三界机缘":"tour_", "紫府":"residence_", "妖界祖庭":"hermit_",
+    "秘境":"ruin_deep_", "儒圣":"scholar_", "神墟":"divine_", "荒域":"frontier_",
+    "玄天试炼":"xuantian_trial_", "先天大道":"path_", "副职":"vocation_", "轮回":"fate_",
+    "三宗":"clan_", "历法":"destiny_", "活动":"legacy_", "遗迹":"relic_", "上古":"ancient_",
+    "养魂":"vocation_soul", "悟道茶":"vocation_tea", "储物扩容":"vocation_bags", "天玄宝库":"tianxuan_vault"}
 
 
 def material_use(sections, observed):
     mats = defaultdict(lambda: {"used_by": [], "exchange": [], "observed_per_100": {}})
     for k in ("craft_recipes","wine_costs","formation_costs","artifact_symbols"):
         for row in sections[k]:
+            if not row.get("planning_eligible",True):
+                continue
             for name, cost in row.get("ingredients", row.get("cost", {})).items():
                 mats[name]["used_by"].append([row["name"], cost, row.get("kind",k), row.get("item_confirmed")])
     for r in sections["sect_market"]:
@@ -46,9 +67,22 @@ def build_lookup(joins, sections, effects, images, core, placements, aliases, sh
         for r in rows:
             if "name" in r:
                 paths[r["name"]][key].add(placements[id(r)])
+            if key in ("merit_routes","furnace_upgrades"):
+                paths[r["display_name"]][key].add(placements[id(r)])
             if key in ("stage_unlocks","ruin_sites","region_guards"):
                 col = {"stage_unlocks":"stage","ruin_sites":"sect","region_guards":"boss"}[key]
                 paths[r[col]][key].add(placements[id(r)])
+            if key == "region_guards":
+                for name in r["area_templates"]:
+                    paths[name][key].add(placements[id(r)])
+            if key == "map_event_rewards":
+                for name in (r["map"],r["region"]):
+                    paths[name][key].add(placements[id(r)])
+            if key == "tour_mentors":
+                for name in (r["dialogue_name"],"大能传道"+r["stat"]+str(r["points"])):
+                    paths[name][key].add(placements[id(r)])
+            if key == "tianxuan_vault":
+                paths[r["display_name"]][key].add(placements[id(r)])
     for r in images:
         image = r["source_image"]
         if image in (5,15,25,27,28,35,46):
@@ -65,16 +99,25 @@ def build_lookup(joins, sections, effects, images, core, placements, aliases, sh
     for row in route:
         part = placements[id(row)]
         ranges.setdefault(part,[row["name"],None])[1] = row["name"]
+    domains = {k:{i:joins[i] for i in keys} for k,keys in DOMAINS.items()}
+    for label,prefix in DOMAIN_PREFIXES.items():
+        values = {k:v for k,v in joins.items() if k.startswith(prefix)}
+        if values:
+            domains.setdefault(label,{}).update(values)
+    extra = {k:domains.pop(k) for k in DOMAIN_PREFIXES if k in domains and k not in DOMAINS}
+    titles = [[r["title"], placements[id(r)],r["file"]] for r in additional]
     return write("lookup/index.json", {
+        "extra_domains":write("lookup/domains.json",extra),
         "use":"优先看下方专题和原图编号。精确名称按 Unicode 排序读取闭区间 name_ranges 对应的一份文件，refs 中的整数是从 0 起算的 files 下标。",
         "source":"Android APK 1.1.6 历史快照与原图。图号按 source_index.json 回溯，产出按 exploration_samples 查样本，缺列不表示零。",
         "fields":{"materials.used_by":"[名称,每次用量,类别,产物名称和ID是否相符或不适用]",
                   "materials.exchange":"[门派,条目ID,产物数,单笔成本]","materials.observed_per_100":"[每百轮数量,观测轮数]"},
         "aliases":{**aliases,**ALIASES}, "topics":TOPICS,
-        "additional":[[r["title"],placements[id(r)],r["file"]] for r in additional],
+        "additional":titles[:105],
+        "additional_parts":shards("lookup/additional", titles[105:]) if len(titles)>105 else [],
         "images":{x["source_image"]:{"name":x["topic"],"link":x["image_url"],"table":x["table_part"],
                   "grids":x["record_parts"]} for x in core},
-        "domains":{**{k:{i:joins[i] for i in keys} for k,keys in DOMAINS.items()},
+        "domains":{**domains,
                    "玄天秘藏":{i:p for i,p in joins.items() if i.startswith(("xuantian_","xutianding_","treasure_"))},
                    "昆仑墟":{i:p for i,p in joins.items() if i.startswith("kunlun_")}},
         "name_ranges":{p:ranges[p] for p in parts},"files":codes,"name_count":len(paths)})
@@ -91,6 +134,8 @@ def lookup(root, query, limit=5):
         return cache[p]
     joins = read("latest.json")["indexes"]
     idx = read(joins["quick_lookup"])
+    if "extra_domains" in idx:
+        idx["domains"].update(read(idx["extra_domains"]))
     query = query.strip()
     keyword = idx["aliases"].get(query,query)
     keyword = re.sub(r"(?<!\d)(1\d|[1-9])品",lambda m: GRADES[int(m[1])]+"品",keyword)
@@ -103,7 +148,8 @@ def lookup(root, query, limit=5):
     found = []
     for candidate in candidates:
         name = candidate["name"]
-        for kind, ids in candidate["refs"].items():
+        priority = {"ascend_pills":-1, "merit_opponents":1, "merit_routes":2}
+        for kind, ids in sorted(candidate["refs"].items(), key=lambda pair:priority.get(pair[0],0)):
             results = []
             for i in ids:
                 path = idx["files"][i]
@@ -111,8 +157,14 @@ def lookup(root, query, limit=5):
                 if kind.startswith("图"):
                     rows = [r for t in rows if t["source_image"]==int(kind[1:]) for r in t.get("records",[])]
                 for row in rows:
-                    if name in (row.get("name"),row.get("target"),row.get("map"),row.get("realm"),
-                                row.get("stage"),row.get("boss"),row.get("sect")):
+                    if kind=="tour_mentors" and name in (row["dialogue_name"],"大能传道"+row["stat"]+str(row["points"])):
+                        results.append({"source":"data/"+path,"value":row})
+                        continue
+                    if kind=="region_guards" and name in row["area_templates"] and name != row["boss"]:
+                        row = {"name":name,**row["area_templates"][name],"area":row["name"],
+                               "scope":"分域关联模板，出场顺序和攻防血未知。守关王的参考攻击不适用于此模板。"}
+                    if name in (row.get("name"),row.get("display_name"),row.get("target"),row.get("map"),row.get("realm"),
+                                row.get("stage"),row.get("boss"),row.get("sect"),row.get("region")):
                         if kind=="materials":
                             row = dict(row,uses_count=len(row["used_by"]), used_by=row["used_by"][:limit],
                                        exchange=row["exchange"][:limit])
@@ -128,13 +180,22 @@ def lookup(root, query, limit=5):
                       for row in read(path) if row["grade"]==GRADES.index(grade[1])
                       and (not element or row["element"]==element[0])]
             agree = [row for row in values if row["value"]["comparison"]=="两表一致"]
+            variants = [{"source":"data/"+path,"value":row} for path in joins.get("spirit_field_variants",[])
+                        for row in read(path) if row["grade"]==GRADES.index(grade[1])
+                        and (not element or row["element"]==element[0])]
             found.append({"kind":"灵地位置（仅展示图表与APK相同的坐标）","matches":len(agree),
                           "others":len(values)-len(agree),"rows":agree[:limit]})
+            if variants:
+                found.append({"kind":"灵地异版图与旧包一致，图43有异文","matches":len(variants),
+                              "rows":variants[:limit]})
     if keyword=="三界的图":
         numbered = [5]
     images = [idx["images"][str(n)] for n in numbered]
     if len(keyword)>=2:
-        for title,path,file in [(s,p,f) for s,p,f in idx.get("additional",[]) if keyword in s][:limit]:
+        titles = list(idx.get("additional",[]))
+        for part in idx.get("additional_parts",[]):
+            titles.extend(read(part))
+        for title,path,file in [(s,p,f) for s,p,f in titles if keyword in s][:limit]:
             row, = [r for r in read(path) if r["file"]==file]
             parts = row.get("record_parts",[])
             sample = read(parts[0]) if parts else row["records"]

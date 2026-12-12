@@ -1,0 +1,327 @@
+[
+  {
+    "file": "assets/9306452d3ca45ad546de064e.png",
+    "sha256": "21bb7e68d2e3ff2192ebf53e4896fd2617fc618ad88b06898ba4b148a21474af",
+    "guide_id": "385812935169018213",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fs1pWvj7g_plaxXzxNcYPplA8qrh.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "title": "功法升级性价比 · 七星五重移栏",
+    "units": "顺序为栏内名次，性价比为图示值",
+    "scope": "仅记录通用攻略相对核心图 04 的差异。两图先后不代表游戏改版。",
+    "confidence": "局部原图目视对读，Android 1.1.6 静态表仅作旁证，当前服未验证。",
+    "image_review": "左栏22至24、右栏16至18及两组尾行。前两栏连续编号，右栏另起。",
+    "unresolved_regions": [
+      "未逐项复算其他功法的性价比。"
+    ],
+    "unverified_mechanics": [
+      "排序属于攻略建议，不能据此推定收益公式。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      2629,
+      2623
+    ],
+    "apk_check": "apk_tablegongfa 七星196条 Cost2=6、Cost5=60，成本比10与表内157.5/15.75一致，仅核比例。",
+    "canonical": "images/04.jpg",
+    "canonical_sha256": "2c77c6399dae01c8d42d69c6fded0512dcd1cf1c2063399eee35bf5170c0ee0a",
+    "records": [
+      {
+        "name": "7星5重",
+        "value": 15.75,
+        "old_group": "第三栏",
+        "old_rank": 17,
+        "canonical_group": "前两栏",
+        "canonical_rank": 23,
+        "old_group_sizes": [
+          62,
+          37
+        ],
+        "canonical_group_sizes": [
+          63,
+          36
+        ],
+        "note": "旧表介于8星5重和11星6重之间。核心图介于4星5重和1星4重之间。"
+      }
+    ]
+  },
+  {
+    "file": "assets/3032ae6280ee548febe952e7.png",
+    "sha256": "60d57f5d070bc29480d6e7129ab9cf2b130c2df6114c6337c6748307dac046ce",
+    "guide_id": "385812935169018213",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmIYyLpljTCZ7MctXvE-rNOglz1M.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "title": "神界神功 · 永久属性示例变化",
+    "units": "属性点、百分比、元",
+    "scope": "仅记录通用攻略相对核心图 07 的差异。两图先后不代表游戏改版。",
+    "confidence": "局部原图目视对读，Android 1.1.6 静态表仅作旁证，当前服未验证。",
+    "image_review": "原图 y=519–587 神界神功行，对照核心07同名行及数据汇总第6图 assets/829dc2761027d3ab47584ee4.png 的T1行。",
+    "unresolved_regions": [
+      "其他道具与核心图的多列推荐信息未穷举。"
+    ],
+    "unverified_mechanics": [
+      "示例未说明功法组合，不能把旧示例总值分摊或作为购买收益。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      3521,
+      4274
+    ],
+    "apk_check": "仅用相邻天命石行定位单位。apk_tableitem 1992 单个5000点，3个上限与图示15000点相容，不能验证神界神功。",
+    "canonical": "images/07.jpg",
+    "canonical_sha256": "d4b0e92caf20ccc888e9cdbe19f88a3bb9edd0809b80a363768f5425aface703",
+    "records": [
+      {
+        "name": "神界神功",
+        "price_yuan": 4500,
+        "old_example": "共提供301630点 +9%功法百分比防御属性",
+        "canonical_example": "121350点攻/121630点防/1213055点血量等，另列功法百分比攻防血及法术暴击加成",
+        "note": "旧图未拆分三项，保留原文口径。"
+      }
+    ]
+  },
+  {
+    "file": "assets/2c8a761b5e54e5e572704514.png",
+    "sha256": "79a60dfbc398e1b6b739e003a94de582a6d946c4f1086cd5260b5503cff51ebb",
+    "guide_id": "385812935169018213",
+    "ordinal": 14,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlhVmJ1ULXaa0F5WyHRG3DHdbNek.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "title": "凡界天地机缘 · 草药境界标注与掌门建议",
+    "units": "路线按图，草药按个，掌门数值按万，法术按级",
+    "scope": "仅记录通用攻略相对核心图 02 的差异。两图先后不代表游戏改版。",
+    "confidence": "局部原图目视对读，Android 1.1.6 静态表仅作旁证，当前服未验证。",
+    "image_review": "右半丹霞洞至焦源山东西南北各域，另核门派npc掌门行。",
+    "unresolved_regions": [
+      "左表与其余攻略备注未逐格转录。"
+    ],
+    "unverified_mechanics": [
+      "不能由静态奖励推断路线触发率或掌门通关保证。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      2900,
+      5039
+    ],
+    "apk_check": "apk_tablemap._ID 联 apk_tablemapexploreevent1._mapid，奖励首项联 apk_tableitem。1025至1032为243分神期，1033至1040为244合体期。路线只据图。",
+    "canonical": "images/02.jpg",
+    "canonical_sha256": "a45f6ef30997bcc0a816e7ce70fe5598d225ed19d282441cb6453371cbbcb95f",
+    "records": [
+      {
+        "map_id": 1025,
+        "zone": "丹霞洞东域",
+        "path": "右一上",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1026,
+        "zone": "丹霞洞西域",
+        "path": "右二上",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1027,
+        "zone": "丹霞洞南域",
+        "path": "右",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1028,
+        "zone": "丹霞洞北域",
+        "path": "右",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1029,
+        "zone": "君山东域",
+        "path": "右",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1030,
+        "zone": "君山西域",
+        "path": "上一右",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1031,
+        "zone": "君山南域",
+        "path": "右三上",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1032,
+        "zone": "君山北域",
+        "path": "右",
+        "old_label": "万年草",
+        "canonical_label": "分神万年草",
+        "apk_item_id": 243,
+        "apk_name": "万年金玉草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1033,
+        "zone": "大若岩东域",
+        "path": "左",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1034,
+        "zone": "大若岩西域",
+        "path": "右",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1035,
+        "zone": "大若岩南域",
+        "path": "右",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1036,
+        "zone": "大若岩北域",
+        "path": "右一上",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1037,
+        "zone": "焦源山东域",
+        "path": "上一右",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1038,
+        "zone": "焦源山西域",
+        "path": "右二上",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1039,
+        "zone": "焦源山南域",
+        "path": "右二上",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "map_id": 1040,
+        "zone": "焦源山北域",
+        "path": "上二右",
+        "old_label": "万年草",
+        "canonical_label": "合体万年草",
+        "apk_item_id": 244,
+        "apk_name": "万年枯灵草",
+        "apk_count": 1
+      },
+      {
+        "name": "门派npc掌门",
+        "old_text": "4万防，高法伤；升7级法术，血量4万就可过",
+        "canonical_text": "4.5万，高法伤；升6级法术，血量4万以上就可过",
+        "note": "核心图未在该格明写防，不当作同一属性的数值增量。"
+      }
+    ]
+  },
+  {
+    "file": "assets/27a47144e875ae44e3797856.png",
+    "sha256": "67ff69c6ae5b718adaa2ba9500d0a1f42b91e2002a34498557d8ff87b721e428",
+    "guide_id": "385812935169018213",
+    "ordinal": 18,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqhNNeUdJVa0v8CbSSpXtWX2ZHW8.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "title": "门派试炼塔 · 特殊奖励缺行",
+    "units": "层、星、份",
+    "scope": "仅记录通用攻略相对核心图 06 的差异。两图先后不代表游戏改版。",
+    "confidence": "局部原图目视对读，Android 1.1.6 静态表仅作旁证，当前服未验证。",
+    "image_review": "原图底部90与100层相邻，核心06其间有99层。",
+    "unresolved_regions": [
+      "其余奖励未逐层联表。"
+    ],
+    "unverified_mechanics": [
+      "漏列不表示游戏中无奖励，不推定当前服发放方式。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      844,
+      1571
+    ],
+    "apk_check": "apk_tablegangshilian 99 奖励34,3000;94,150;3004,1;。apk_tableitem 3004分光剑，apk_tablespells 同名 Level、Grade 均为5。",
+    "canonical": "images/06.jpg",
+    "canonical_sha256": "48ab1a3d70cf175838a25f54a36116835e8dbabda44f4887804f874c10915659",
+    "records": [
+      {
+        "floor": 99,
+        "old_listed": false,
+        "canonical_reward": "五星法术分光剑",
+        "apk_item_id": 3004,
+        "apk_count": 1
+      }
+    ]
+  }
+]

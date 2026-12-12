@@ -1,0 +1,139 @@
+[
+  {
+    "file": "assets/e86838d8a0c93dec7c4fdfab.png",
+    "sha256": "8fc097dfa04a25a0441320f1d7e74b8d77cc55e86e961b2c8e637453a311bd59",
+    "guide_id": "385812935169018213",
+    "ordinal": 21,
+    "title": "运转功法、出战法术与战斗法宝槽位",
+    "review": "部分字段已核对",
+    "units": "功法和法术为星、重，运转条件为境界，法术槽条件为境界与阶数。法宝格按画面从上至下、每行从左至右。",
+    "scope": "历史攻略拼图，只代表当时可见槽位。功法运转、法术出战、装备战斗法宝分栏。位置没有给出战斗触发顺序或所有境界的总槽数。",
+    "image_review": "逐栏核对上半图的六类运转功法、六格出战法术及下半图的战斗法宝页。首个法术为九天雷第一重，后五格明确到1阶。法宝区有11个锁形图标和1个珠状图标。",
+    "unresolved_regions": ["下半图战斗法宝首行左二仅有珠状图标，名称、品级、效果及发动数值无法由本图确认。"],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "post_edited_unix": 1752736994,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjJpE12bZQ_JPRTlOPA6_IXf3QP1.png",
+    "confidence": "攻略原图已目视核对。帖子未标客户端版本，不能从图标推定法宝身份。",
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablegongfa #15、tablespells #21 及 tablelevel._name 核对名称、星级和境界。tablehelpcontent #13 说明出战与装备限制，未列出每格门槛。",
+      "spell_unlock_level_ids": [21, 31, 41, 51, 61]
+    },
+    "records": [
+      {
+        "panel": "运转功法",
+        "tabs": ["功法", "法术"],
+        "selected_tab": "功法",
+        "active": {"category": "心法", "gongfa_id": 15, "name": "衔月心法", "gold_stars": 2, "rank": 4},
+        "locked_until": {"攻诀": "金丹期", "遁术": "元婴期", "身法": "出窍期", "真诀": "分神期", "秘诀": "合体期"},
+        "action": "全部功法"
+      },
+      {
+        "panel": "出战法术",
+        "first_slot": {"spell_id": 21, "name": "九天雷", "gold_stars": 5, "rank": 1, "icon_element": "雷"},
+        "locked_slots_left_to_right": ["金丹1阶", "元婴1阶", "出窍1阶", "分神1阶", "合体1阶"],
+        "action": "战斗设置"
+      },
+      {
+        "panel": "战斗法宝",
+        "tabs": ["穿戴法宝", "战斗法宝"],
+        "selected_tab": "战斗法宝",
+        "slot_rows": [
+          ["锁", "珠状图标", "锁", "锁"],
+          ["锁", "锁"],
+          ["锁", "锁"],
+          ["锁", "锁", "锁", "锁"]
+        ],
+        "actions": ["玄天秘藏", "战斗设置"]
+      }
+    ]
+  },
+  {
+    "file": "assets/a7214326c6df88786a10264a.png",
+    "sha256": "bb653fbb0660ecceff33eb28bf416abe8e22c9d0b73dde1bcdeab9d73b05fba6",
+    "guide_id": "385812935169018213",
+    "ordinal": 22,
+    "title": "九天雷第一重与法术精研零重预览",
+    "review": "完整结构化",
+    "units": "法术与精研分别计重。发动几率、攻击系数、整体伤害提高及几率增益以%记，雷伤定值为点，发动次数为次/场。",
+    "scope": "上图为当前法术，下图为同名法术的精研页。下一重是精研预览，不能视为已生效，也不是法术第二重。",
+    "image_review": "核对名称、星级、特殊五行标记、雷属性、当前伤害与每场次数，以及精研说明、当前无效果、下一重三项数值和底部按钮。消耗框未显示数量，保留空值。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "post_edited_unix": 1752736994,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgxXG7ZclaxZ8qHLIK_vAwt_hz2g.png",
+    "confidence": "历史原图已目视核对。版本未知。精研零重及一重的静态字段可独立核对，图中没有发动前后战报。",
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablespells #21 的 _Word 和 _Level1，tablespellupgrade._Level=0、1 的 _Damage、_Times、_Chance，tableitem #116 名称。",
+      "cost_note": "原图未显示消耗数值，不用配置中的 _Cost 覆写。",
+      "study_material_id": 116
+    },
+    "unverified_mechanics": ["精研提高的发动概率采用百分点还是相对比例", "精研提高的概率是否计入前排100%门槛"],
+    "records": [
+      {
+        "spell_id": 21,
+        "name": "九天雷",
+        "rank": 1,
+        "gold_stars": 5,
+        "displayed_affinity": "特殊",
+        "element": "雷",
+        "chance_pct": 10,
+        "attack_pct": 8,
+        "flat": 2200,
+        "base_activations_per_battle": 2,
+        "study": {"rank": 0, "displayed_effect": "无"},
+        "next_study_preview": {"rank": 1, "damage_bonus_pct": 3, "extra_triggers": 0, "chance_bonus_pct": 0},
+        "study_material": "法术修炼心得",
+        "displayed_study_cost": null,
+        "detail_actions": ["更换", "精研"],
+        "study_actions": ["精研", "关闭"]
+      }
+    ]
+  },
+  {
+    "file": "assets/0670ec2a3c942309d29bf8bc.jpg",
+    "sha256": "84816b2e7db38210a2b8ad0f94732a3c5dcf1e7e4e9af0d4716ed295534e61cd",
+    "guide_id": "698260898921316949",
+    "ordinal": 3,
+    "title": "星落九天第十重满级效果",
+    "review": "完整结构化",
+    "units": "重数、星数、发动几率及攻击系数%、雷伤定值点、发动上限次/场。",
+    "scope": "红五星星落九天满级详情页。未显示精研重数。下一图是另一条神级法术记录，不能据此估算精研前后的伤害差。",
+    "image_review": "逐栏核对标题、星色、五行、精研按钮、当前效果、满级文字与下方修炼按钮。法术标签为特殊，伤害文案为雷。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "鸡蛋饼",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "post_edited_unix": 1755874749,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuQPtI1uQ_T6rlZi3aBTJL-7jkvH.jpg",
+    "confidence": "原图已目视核对。发帖时客户端版本未标明。图片和 APK 静态字段一致。",
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablespells #211 的 _Name、_Max、_Word、_Level10。tablegodgangspell #6 连接 _Xian=211、_Shen=340。",
+      "god_spell_id": 340,
+      "related_image_ordinal": 4
+    },
+    "records": [
+      {
+        "spell_id": 211,
+        "name": "星落九天",
+        "red_stars": 5,
+        "displayed_affinity": "特殊",
+        "element": "雷",
+        "rank": 10,
+        "at_max_rank": true,
+        "chance_pct": 4,
+        "attack_pct": 17,
+        "flat": 68223,
+        "base_activations_per_battle": 2,
+        "study": null,
+        "actions": ["精研", "开始修炼"]
+      }
+    ]
+  }
+]

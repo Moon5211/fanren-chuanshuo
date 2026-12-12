@@ -1,0 +1,624 @@
+[
+  {
+    "file": "assets/7b860240cefdaf76adbcb651.png",
+    "sha256": "63b7288e15717ab2d4e10bc386f5d0c75ca23d08bf60ca45dd145fd33e099f89",
+    "guide_id": "448647843897410594",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhI9ODqMe_SWLIN-DzftftU0m6o3.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "两行分属境界与肉身。图8的自动修炼提示与图9的内修门槛对读。",
+    "title": "练气1阶·升级与淬体标价",
+    "units": "修为、灵液按点",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      2400
+    ],
+    "image_review": "y=1450–1990，点击开始修炼下方两行。",
+    "unresolved_regions": [
+      "未录入个人状态及计时信息。"
+    ],
+    "unverified_mechanics": [
+      "旧包仅核阶名，标价未验证实际扣款。原帖的三分钟说法未计入自动修炼规则。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 4
+      },
+      {
+        "paragraphs_index": 5
+      }
+    ],
+    "records": [
+      {
+        "name": "练气1阶",
+        "action": "升级",
+        "cost": 11,
+        "unit": "修为"
+      },
+      {
+        "name": "凡人之躯1阶",
+        "action": "淬体",
+        "cost": 303,
+        "unit": "灵液"
+      }
+    ],
+    "apk_check": "apk_tablelevel._level=1、apk_tablebodylevel._ID=1 对照名称。"
+  },
+  {
+    "file": "assets/4ad6a4bad0892796ad061912.png",
+    "sha256": "d214164e652fec7e5827787780fb3e8486ac0b6248b916d048d39ee98d9b2762",
+    "guide_id": "448647843897410594",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fo_laPyb2CI7NRxW3-kSzZe1r7Vn.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "宗门成员每百年可入内领悟一次。额外领悟需缴灵石，原帖的功法优先级属于作者建议。",
+    "title": "玄功阁一层·领悟次数与额外标价",
+    "units": "游戏年、次、本、灵石",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      2400
+    ],
+    "image_review": "y=90–390 核说明，右上菜单自上而下核选项，y=1930–2310 核领悟按钮。",
+    "unresolved_regions": [
+      "未核上楼条件及其他楼层。"
+    ],
+    "unverified_mechanics": [
+      "优先领悟未说明必出概率，未推定连续购买价格。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 18
+      },
+      {
+        "paragraphs_index": 19
+      }
+    ],
+    "records": [
+      {
+        "name": "宗门领悟",
+        "period_years": 100,
+        "times": 1,
+        "unlearned_books_per_visit": 1
+      },
+      {
+        "name": "额外领悟",
+        "price_spirit_stones": 1000
+      },
+      {
+        "name": "领悟选项",
+        "options": [
+          "随机领悟",
+          "优先领悟：心法",
+          "优先领悟：攻诀",
+          "优先领悟：身法",
+          "优先领悟：遁术",
+          "优先领悟：真诀"
+        ]
+      }
+    ],
+    "apk_check": "apk_tablegangxg._ID=1 的 _cost=1000，周期来自图中文字。"
+  },
+  {
+    "file": "assets/b373c7b0518a7a0516df3b79.png",
+    "sha256": "30d77f009bb5cb1bc4d87bbdf9bddb18f3224c68f4c4481339cdd03c5e25a803",
+    "guide_id": "448647843897410594",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lr9yeXgaHUnUq2ZjQNllKGJLvFxK.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "前六行是第一重面板值。预约下一重指已预约终点之后的一重。后三组左右栏是运转条件，与学习条件分列。",
+    "title": "功法修炼·预约下一重与运转境界",
+    "units": "属性按点，预约按游戏年，旧包耗时字段保留原值",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      2400
+    ],
+    "image_review": "y=285–860 按左右、上下读取六个运转位。y=860–2135 核队列和六行，预约增量 3+3+3+2=11，与队列分子一致。",
+    "unresolved_regions": [
+      "未收录个人计时。reserved_to 为空表示图中未标预约终点。"
+    ],
+    "unverified_mechanics": [
+      "属性点仅据截图，不能从 _WorkValue 直接推出。未验证加速、其他重数或队列上限是否通用。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 20
+      },
+      {
+        "paragraphs_index": 27
+      },
+      {
+        "paragraphs_index": 28
+      },
+      {
+        "paragraphs_index": 29
+      }
+    ],
+    "records": [
+      {
+        "row": 1,
+        "name": "开元心法",
+        "element": "金",
+        "rank": 1,
+        "attribute": "防御",
+        "points": 8,
+        "reserved_to": 4,
+        "next_booking_years": 2,
+        "apk_id": 1084,
+        "apk_cost_raw": 30
+      },
+      {
+        "row": 2,
+        "name": "虚空心法",
+        "element": "金",
+        "rank": 1,
+        "attribute": "防御",
+        "points": 9,
+        "reserved_to": 4,
+        "next_booking_years": 2,
+        "apk_id": 2,
+        "apk_cost_raw": 30
+      },
+      {
+        "row": 3,
+        "name": "开元诀",
+        "element": "木",
+        "rank": 1,
+        "attribute": "攻击",
+        "points": 8,
+        "reserved_to": 4,
+        "next_booking_years": 2,
+        "apk_id": 1085,
+        "apk_cost_raw": 30
+      },
+      {
+        "row": 4,
+        "name": "开元身法",
+        "element": "水",
+        "rank": 1,
+        "attribute": "闪避",
+        "points": 8,
+        "reserved_to": null,
+        "next_booking_years": 0.2,
+        "apk_id": 1086,
+        "apk_cost_raw": 3
+      },
+      {
+        "row": 5,
+        "name": "开元遁术",
+        "element": "火",
+        "rank": 1,
+        "attribute": "速度",
+        "points": 8,
+        "reserved_to": null,
+        "next_booking_years": 0.2,
+        "apk_id": 1087,
+        "apk_cost_raw": 3
+      },
+      {
+        "row": 6,
+        "name": "开元真诀",
+        "element": "土",
+        "rank": 1,
+        "attribute": "生命",
+        "points": 35,
+        "reserved_to": 3,
+        "next_booking_years": 0.6,
+        "apk_id": 1088,
+        "apk_cost_raw": 9
+      },
+      {
+        "name": "心法",
+        "operate_from": "筑基期"
+      },
+      {
+        "name": "攻诀",
+        "operate_from": "金丹期"
+      },
+      {
+        "name": "遁术",
+        "operate_from": "元婴期"
+      },
+      {
+        "name": "身法",
+        "operate_from": "出窍期"
+      },
+      {
+        "name": "真诀",
+        "operate_from": "分神期"
+      },
+      {
+        "name": "秘诀",
+        "operate_from": "合体期"
+      }
+    ],
+    "apk_check": "apk_tablegongfa 按 _ID 核 _Name、_Effect、_FiveElements。按原文第28段每年15分钟，2、0.2、0.6年分别对应 _Cost5=30、_Cost2=3、_Cost4=9。apk_tablelevel 仅对照境界名。"
+  },
+  {
+    "file": "assets/b99a02e7b1b063935a587216.png",
+    "sha256": "cf11d2b2ff976ce480f6698e538cd532d6a335718089ccc6d9f34f2b0f6836f6",
+    "guide_id": "448647843897410594",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fnm5sTLXIureeLrPkXi_aqAVHCsE.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "仅限事务堂的宗门悬赏。",
+    "title": "宗门悬赏·更新周期",
+    "units": "游戏年",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      719,
+      190
+    ],
+    "image_review": "719×190 裁图内核对标签和下方红框说明。",
+    "unresolved_regions": [
+      "截图未展示悬赏列表及奖励。"
+    ],
+    "unverified_mechanics": [
+      "出现新悬赏不代表旧任务清空，未证实刷新时点。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 40
+      }
+    ],
+    "records": [
+      {
+        "name": "宗门悬赏",
+        "new_bounty_interval_years": 100
+      }
+    ],
+    "apk_check": "仅图文，未找到直接对应周期的旧包字段。"
+  },
+  {
+    "file": "assets/65d689759427936549ae00b7.png",
+    "sha256": "0840acc993e2a7b40560a35ae059ecfb289e557f001f76d78e33b9a7152c8cc9",
+    "guide_id": "448647843897410594",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhSnd1oJIhaaEySpqLQ21kaqZTWc.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "外门行未显示贡献要求，留空。内门行的贡献数值与境界条件分开记录。",
+    "title": "宗门职务·外门与内门晋升条件和百年俸禄",
+    "units": "门派贡献按点，俸禄按灵石/百游戏年",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      681
+    ],
+    "image_review": "y=150–405 外门，y=415–680 内门。核条件、俸禄图标下数字与申请晋升按钮下文字。",
+    "unresolved_regions": [
+      "顶部个人信息不采集，图外职务未核。"
+    ],
+    "unverified_mechanics": [
+      "贡献条件是否伴随扣减未验证。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 44
+      },
+      {
+        "paragraphs_index": 47
+      }
+    ],
+    "records": [
+      {
+        "name": "外门弟子",
+        "realm": "练气1阶",
+        "contribution_shown": null,
+        "salary_per_100_years": 500,
+        "apk_level": 1
+      },
+      {
+        "name": "内门弟子",
+        "realm": "筑基1阶",
+        "contribution_shown": 10,
+        "salary_per_100_years": 1000,
+        "apk_level": 2
+      }
+    ],
+    "apk_check": "apk_tablegangduty 按 _Level 查 _Need1 连 apk_tablelevel、_Need2 为 0/10、_Reward 的物品34连 apk_tableitem 得灵石。"
+  },
+  {
+    "file": "assets/b98ce58c5a14a1e50fdd3c3b.png",
+    "sha256": "4206e11bff317d6457c71de371603428abfd266f24e545e304848410d5656b68",
+    "guide_id": "448647843897410594",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fn0UTpDV2uhHAf864I1XIIPqUZvl.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "两行分属境界与肉身。图8的自动修炼提示与图9的内修门槛对读。",
+    "title": "练气4阶·升级与淬体标价",
+    "units": "修为、灵液按点",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      450
+    ],
+    "image_review": "y=125–450，内修提示与升级、淬体两行。",
+    "unresolved_regions": [
+      "未录入个人状态及计时信息。"
+    ],
+    "unverified_mechanics": [
+      "旧包仅核阶名，标价未验证实际扣款。原帖的三分钟说法未计入自动修炼规则。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 51
+      },
+      {
+        "paragraphs_index": 53
+      }
+    ],
+    "records": [
+      {
+        "name": "练气4阶",
+        "action": "升级",
+        "cost": 276,
+        "unit": "修为"
+      },
+      {
+        "name": "凡人之躯1阶",
+        "action": "淬体",
+        "cost": 303,
+        "unit": "灵液"
+      },
+      {
+        "name": "聚气术",
+        "effect": "开启永无休止的自动修炼"
+      }
+    ],
+    "apk_check": "apk_tablelevel._level=4、apk_tablebodylevel._ID=1 对照名称。"
+  },
+  {
+    "file": "assets/576da065c9e53c00ed53a222.png",
+    "sha256": "e07c2bb79271d8b458d9af6cff12e795667d1d6173f037a903ab4fa18a3433ba",
+    "guide_id": "448647843897410594",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fn6TeVH3HhJVF_kHU-4E4j41p2xk.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "练气页零重时的首重标价。聚气术作用见图8提示，另两术作用据原帖和旧包。",
+    "title": "练气内修·三术首重门槛与修为",
+    "units": "境界按阶，内修按重，修为按点",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      1000
+    ],
+    "image_review": "上方聚气术 y=390–540，左下化气术、右下凝气术 y=835–985。逐项核对术名、阶数和修为。",
+    "unresolved_regions": [
+      "筑基和金丹仅有页签，未核其他页。"
+    ],
+    "unverified_mechanics": [
+      "未核后续重数费用和修速增量。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 53
+      },
+      {
+        "paragraphs_index": 57
+      }
+    ],
+    "records": [
+      {
+        "name": "聚气术",
+        "position": "上",
+        "rank": 0,
+        "realm": "练气3阶",
+        "cost_xiuwei": 100,
+        "apk_id": 1,
+        "effect_from_post_and_apk": "自动修炼"
+      },
+      {
+        "name": "凝气术",
+        "position": "右下",
+        "rank": 0,
+        "realm": "练气5阶",
+        "cost_xiuwei": 10,
+        "apk_id": 2,
+        "effect_from_post_and_apk": "提高修炼速度"
+      },
+      {
+        "name": "化气术",
+        "position": "左下",
+        "rank": 0,
+        "realm": "练气7阶",
+        "cost_xiuwei": 20,
+        "apk_id": 3,
+        "effect_from_post_and_apk": "提高修炼速度"
+      }
+    ],
+    "apk_check": "apk_tableinnertraining._ID=1–3 对照 _Name、_Level1、_Level2、_Cost1、_word。_Cost1 为文本，按整数比较。"
+  },
+  {
+    "file": "assets/48052949b3b715775cfb92f8.png",
+    "sha256": "4e2bb77dbebc9a418c66fc72dcbab5b1efaedf8dcd2c12ec2d6b5018fbd475cd",
+    "guide_id": "448647843897410594",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FojHAyyuOI1HHmo5P-OQIhq2k8Mu.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "所需木材取一级界面升级按钮下读数。食物变化按每名仆役每次计，正为增加、负为消耗。",
+    "title": "灵田一级·四类设施的升级木材、储量与仆役食耗",
+    "units": "资源按点，仆役按名，产量栏周期按秒",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      1681
+    ],
+    "image_review": "y=110–470、480–840、850–1210、1220–1590 四行，分别核储量分母、升级价、仆役分母、说明和产量周期。",
+    "unresolved_regions": [
+      "未录入个人库存、闲置数和队列状态。"
+    ],
+    "unverified_mechanics": [
+      "产量栏为每10秒。旧包 _time 未作产量周期解释。食物行按界面净增1记录，未推定内部结算顺序。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 72
+      }
+    ],
+    "records": [
+      {
+        "row": 1,
+        "name": "食物",
+        "level": 1,
+        "upgrade_wood": 135,
+        "storage_limit": 450,
+        "servant_limit": 5,
+        "food_change_per_servant_per_tick": 1,
+        "display_period_seconds": 10,
+        "apk_id": 1
+      },
+      {
+        "row": 2,
+        "name": "木材",
+        "level": 1,
+        "upgrade_wood": 90,
+        "storage_limit": 180,
+        "servant_limit": 2,
+        "food_change_per_servant_per_tick": -2,
+        "display_period_seconds": 10,
+        "apk_id": 301
+      },
+      {
+        "row": 3,
+        "name": "灵草",
+        "level": 1,
+        "upgrade_wood": 54,
+        "storage_limit": 90,
+        "servant_limit": 1,
+        "food_change_per_servant_per_tick": -4,
+        "display_period_seconds": 10,
+        "apk_id": 601
+      },
+      {
+        "row": 4,
+        "name": "玄铁",
+        "level": 1,
+        "upgrade_wood": 54,
+        "storage_limit": 90,
+        "servant_limit": 1,
+        "food_change_per_servant_per_tick": -4,
+        "display_period_seconds": 10,
+        "apk_id": 901
+      }
+    ],
+    "apk_check": "apk_tablespiritfield 按 _ID 核 _level、_name、_yield、_updata、_capcity、_servantlimit。_cost 仅比绝对值，正负取图中文字。"
+  },
+  {
+    "file": "assets/848566dd8de24c2a76980630.png",
+    "sha256": "a8d870cd6b0c0c54b6b3fc512c3faf6a17bf865df01feeb4a5ffbb0b28bf6751",
+    "guide_id": "448647843897410594",
+    "ordinal": 11,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrjkWolrH159HdAMt1TvG2hrbPMq.png",
+    "source_post": "https://www.taptap.cn/moment/448647843897410594",
+    "author": "福",
+    "post_edited_unix": 1694465726,
+    "version": null,
+    "scope": "五系均标废弃灵根。升级栏仅按从左到右的显示数字记录。",
+    "title": "一级聚灵阵·灵气产出、灵根上限与升级栏",
+    "units": "灵气按点，效果按百分比，升级栏按图标顺序",
+    "confidence": "公开原图局部目视核对，未标版本。旧包仅指 Android APK 1.1.6 静态配置，未验证当前服。",
+    "image_size_px": [
+      1080,
+      2400
+    ],
+    "image_review": "y=330–1290 核五行名称与效果，木火水可清晰读345。y=1460–1900 核每5秒产出、上限、阵级及三个图标旁数字。",
+    "unresolved_regions": [
+      "金、土数字被红线遮挡，未补值。升级图标未附文字，未指定材料名。未录个人灵气。"
+    ],
+    "unverified_mechanics": [
+      "未验证材料实际扣量、灵根上限算法或其他阵级。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 74
+      },
+      {
+        "paragraphs_index": 77
+      },
+      {
+        "paragraphs_index": 78
+      }
+    ],
+    "records": [
+      {
+        "name": "一级聚灵阵",
+        "period_seconds": 5,
+        "base": 1,
+        "bonus": 0,
+        "total": 1,
+        "max_root": "下品九阶",
+        "upgrade_numbers_left_to_right": [
+          53,
+          42,
+          84
+        ]
+      },
+      {
+        "name": "金系",
+        "root": "废弃灵根",
+        "effect_percent": 0,
+        "display_number": null
+      },
+      {
+        "name": "木系",
+        "root": "废弃灵根",
+        "effect_percent": 0,
+        "display_number": 345
+      },
+      {
+        "name": "水系",
+        "root": "废弃灵根",
+        "effect_percent": 0,
+        "display_number": 345
+      },
+      {
+        "name": "火系",
+        "root": "废弃灵根",
+        "effect_percent": 0,
+        "display_number": 345
+      },
+      {
+        "name": "土系",
+        "root": "废弃灵根",
+        "effect_percent": 0,
+        "display_number": null
+      }
+    ],
+    "apk_check": "apk_tablejulingzhen 一级 _Yield=1。apk_tablelinggen 一级 _name、_next、_effect 与清晰区域一致，未用旧包回填遮挡数字。"
+  }
+]

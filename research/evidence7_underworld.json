@@ -1,0 +1,3671 @@
+[
+  {
+    "file": "assets/ce5eb8ba661f34b45751dc94.jpg",
+    "sha256": "631d03d8ddce2c49254c4f1967085a3b4b1e250038764baca67add51a17cc77d",
+    "guide_id": "670104113182146655",
+    "ordinal": 1,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fl8VNZXE7lsZVB2mvkBjibSLANZZ.jpeg",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "城隍路引·两种兑换入口",
+    "units": "每份路引的上品灵石或功德",
+    "scope": "两种支付方式择一，成功后自动使用进入地府。与冥界之门守卫挑战押金分开，未说明是否需要重复兑换。",
+    "image_review": "弹窗左右两列分别核数量、价格，上方绿色说明核自动使用。",
+    "records": [
+      {
+        "column": 1,
+        "name": "城隍路引",
+        "quantity": 1,
+        "currency": "上品灵石",
+        "cost": 100,
+        "auto_use": true,
+        "item_id_apk": 16001
+      },
+      {
+        "column": 2,
+        "name": "城隍路引",
+        "quantity": 1,
+        "currency": "功德",
+        "cost": 1000,
+        "auto_use": true,
+        "item_id_apk": 16001
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "source": "攻略第二节，非弹窗实证",
+      "required_realm": "金仙期",
+      "required_map_raw": "无间地狱北域",
+      "boss_attack_reference": 824000,
+      "apk_map_candidate": "无间炼狱北域",
+      "note": "旧包1248及图4写无间炼狱。图4的82.4万行对应14功德，不能直接替代北域守关王。"
+    }
+  },
+  {
+    "file": "assets/d9cb01fe9085c37094c262e5.png",
+    "sha256": "e4506149aa115d19ec7d459d229e41527a8ae0c34e8fdc00cca6fa1b88ed29e5",
+    "guide_id": "670104113182146655",
+    "ordinal": 3,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvjPXqdjiaKcAwyw6h874onpJko_.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "鬼门关·神华关镇守鬼王",
+    "units": "击败奖励各道具数量，剩余次数按界面分数",
+    "scope": "地府十关之一，过对应关后可入黄泉。与冥界之门守卫、三界地狱分域怪物分开。图中没有攻防血。",
+    "image_review": "左侧竖排名与神华关名互证。奖励区由左至右读数，图标名称由旧包第7关_Reward1及物品表配对。下方闯关剩余0/1。",
+    "records": [
+      {
+        "column": 1,
+        "item_id": 16008,
+        "name": "神华入关令牌",
+        "quantity": 1
+      },
+      {
+        "column": 2,
+        "item_id": 16013,
+        "name": "魂晶",
+        "quantity": 110
+      },
+      {
+        "column": 3,
+        "item_id": 16014,
+        "name": "冥玉",
+        "quantity": 545
+      },
+      {
+        "column": 4,
+        "item_id": 34,
+        "name": "灵石",
+        "quantity": 40000
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "gate": "神华关",
+    "guard": "神华冥域镇守鬼王",
+    "npc_id_apk": 14007,
+    "gate_count": 10,
+    "remaining": 0,
+    "limit_shown": 1,
+    "actions": [
+      "闯关",
+      "通缉榜"
+    ],
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/72a42c6113f144bc13242b32.png",
+    "sha256": "f27d718894a73d91feb034308ade217d361639d6fa37da104db59680206c2010",
+    "guide_id": "670104113182146655",
+    "ordinal": 4,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtVeC3dMFfNm7z84-V6mxAGxfYyR_20251123195006.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "三界及神界重要Boss属性·冥界相关行",
+    "units": "图中万攻、万血乘10000换算为点，空缺为null",
+    "scope": "攻略参考值。入口、分域、功德、界主与鬼门关独立，不能当作普通怪模板或保证通关线。作者提示荒域后不适用。地狱东域行是分域参考，未见普通怪的单体攻击或生命。",
+    "image_review": "按左中右三个主栏横向对齐属性和通关类型。第1和第3鬼门关都写玄冥关鬼王，旧包第3关为纣绝关。按图保留灵阴地狱、无间地狱异名。",
+    "records": [
+      {
+        "block": "左",
+        "name": "冥界之门",
+        "kind": "世界入口",
+        "attack": 190000,
+        "hp": 6000000,
+        "meaning": "进入冥界"
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 1,
+        "name": "玄冥关鬼王",
+        "attack": 809000,
+        "hp": null,
+        "apk_gate": "玄冥关",
+        "name_conflict": false
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 2,
+        "name": "普明关鬼王",
+        "attack": 829000,
+        "hp": null,
+        "apk_gate": "普明关",
+        "name_conflict": false
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 3,
+        "name": "玄冥关鬼王",
+        "attack": 849000,
+        "hp": null,
+        "apk_gate": "纣绝关",
+        "name_conflict": true
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 4,
+        "name": "太和关鬼王",
+        "attack": 884000,
+        "hp": null,
+        "apk_gate": "太和关",
+        "name_conflict": false
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 5,
+        "name": "纠伦关鬼王",
+        "attack": 940000,
+        "hp": null,
+        "apk_gate": "纠伦关",
+        "name_conflict": false
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 6,
+        "name": "明晨关鬼王",
+        "attack": 1021000,
+        "hp": null,
+        "apk_gate": "明晨关",
+        "name_conflict": false
+      },
+      {
+        "block": "中",
+        "kind": "鬼门关",
+        "number": 7,
+        "name": "神华关鬼王",
+        "attack": 1133000,
+        "hp": null,
+        "apk_gate": "神华关",
+        "name_conflict": false
+      },
+      {
+        "block": "右",
+        "kind": "鬼门关",
+        "number": 8,
+        "name": "碧真关鬼王",
+        "attack": 1281000,
+        "hp": null,
+        "apk_gate": "碧真关",
+        "name_conflict": false
+      },
+      {
+        "block": "右",
+        "kind": "鬼门关",
+        "number": 9,
+        "name": "七非关鬼王",
+        "attack": 1470000,
+        "hp": null,
+        "apk_gate": "七非关",
+        "name_conflict": false
+      },
+      {
+        "block": "右",
+        "kind": "鬼门关",
+        "number": 10,
+        "name": "肃英关鬼王",
+        "attack": 1680000,
+        "hp": null,
+        "apk_gate": "肃英关",
+        "name_conflict": false
+      },
+      {
+        "block": "左",
+        "kind": "三界地狱分域",
+        "name": "枉死地狱东域",
+        "attack": 217000,
+        "hp": null,
+        "meaning": "3星天出窍"
+      },
+      {
+        "block": "左",
+        "kind": "三界地狱分域",
+        "name": "黑绳地狱东域",
+        "attack": 300000,
+        "hp": null,
+        "meaning": "4星天出窍"
+      },
+      {
+        "block": "左",
+        "kind": "三界地狱分域",
+        "name": "血池地狱东域",
+        "attack": 371000,
+        "hp": null,
+        "meaning": "5星天出窍"
+      },
+      {
+        "block": "左",
+        "kind": "三界地狱分域",
+        "name": "阴灵地狱东域",
+        "attack": 475000,
+        "hp": null,
+        "meaning": "6星天出窍"
+      },
+      {
+        "block": "中",
+        "kind": "三界地狱分域",
+        "name": "永夜地狱东域",
+        "attack": 585000,
+        "hp": null,
+        "meaning": "7星天出窍"
+      },
+      {
+        "block": "中",
+        "kind": "三界地狱分域",
+        "name": "无间炼狱东域",
+        "attack": 814000,
+        "hp": null,
+        "meaning": "8星天出窍"
+      },
+      {
+        "block": "左",
+        "kind": "三界功德",
+        "name": "枉死地狱8功德",
+        "attack": 274000,
+        "hp": 10960000
+      },
+      {
+        "block": "左",
+        "kind": "三界功德",
+        "name": "黑绳地狱9功德",
+        "attack": 362000,
+        "hp": 14260000
+      },
+      {
+        "block": "左",
+        "kind": "三界功德",
+        "name": "血莲地狱10功德",
+        "attack": 428000,
+        "hp": 17120000
+      },
+      {
+        "block": "中",
+        "kind": "三界功德",
+        "name": "阴灵地狱11功德",
+        "attack": 527000,
+        "hp": 21000000
+      },
+      {
+        "block": "中",
+        "kind": "三界功德",
+        "name": "永夜地狱12功德",
+        "attack": 626000,
+        "hp": 25040000
+      },
+      {
+        "block": "中",
+        "kind": "三界功德",
+        "name": "无间炼狱13功德",
+        "attack": 824000,
+        "hp": 32900000
+      },
+      {
+        "block": "中",
+        "kind": "三界功德",
+        "name": "无间炼狱14功德",
+        "attack": 857000,
+        "hp": 34280000
+      },
+      {
+        "block": "左",
+        "kind": "三界界主",
+        "name": "枉死地狱npc界主",
+        "attack": 392000,
+        "hp": 10560000,
+        "meaning": "3星天界主"
+      },
+      {
+        "block": "中",
+        "kind": "三界界主",
+        "name": "黑绳地狱npc界主",
+        "attack": 558000,
+        "hp": 14480000,
+        "meaning": "4星天界主"
+      },
+      {
+        "block": "中",
+        "kind": "三界界主",
+        "name": "血莲地狱npc界主",
+        "attack": 681000,
+        "hp": 18120000,
+        "meaning": "5星天界主"
+      },
+      {
+        "block": "中",
+        "kind": "三界界主",
+        "name": "灵阴地狱npc界主",
+        "attack": 867000,
+        "hp": 22980000,
+        "meaning": "6星天界主"
+      },
+      {
+        "block": "中",
+        "kind": "三界界主",
+        "name": "永夜地狱界主",
+        "attack": 1053000,
+        "hp": 27840000,
+        "meaning": "7星天界主"
+      },
+      {
+        "block": "右",
+        "kind": "三界界主",
+        "name": "无间地狱界主",
+        "attack": 1425000,
+        "hp": 37560000,
+        "meaning": "8星天界主"
+      }
+    ],
+    "unresolved_regions": [
+      "仅提取冥界相关行，其余世界、侧栏物品、抗性及昆仑等未结构化。第3关名称冲突，不能据表直接断定纣绝关数值。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/71ad16ed7d2b1d3aa7fc0c11.png",
+    "sha256": "26d339597cffe01de6bc49d0cd5219372f34536df5d21f62a310ac8e5151b39a",
+    "guide_id": "670104113182146655",
+    "ordinal": 5,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fpm1QcGkHBHymvpEzyiCA-N4BVTL.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "黄泉路·明晨冥域探索日志",
+    "units": "游戏年、探索进度及单次掉落数量",
+    "scope": "进入冥域须通过相应鬼门关并获得令牌。仅统计六条完整日志，不将16/30解释为每次上限或剩余次数，不估算掉率。",
+    "image_review": "上栏读百年次数和聚魂珠。下方从残缺殿宇至骸骨巨山依次读取，魂力129+126=255。",
+    "records": [
+      {
+        "row": 1,
+        "year": 16572,
+        "place": "残缺的殿宇",
+        "defeated": "明晨冥域鬼灵",
+        "reward": "墨魂铁",
+        "quantity": 20,
+        "apk_npc_id": 14281
+      },
+      {
+        "row": 2,
+        "year": 16573,
+        "place": "参天枯木",
+        "defeated": null,
+        "reward": "魂力",
+        "quantity": 129
+      },
+      {
+        "row": 3,
+        "year": 16573,
+        "place": "枯木鬼林",
+        "defeated": "明晨冥域阴煞",
+        "reward": "魂晶",
+        "quantity": 31,
+        "apk_npc_id": 14282
+      },
+      {
+        "row": 4,
+        "year": 16573,
+        "place": "上古遗迹",
+        "defeated": null,
+        "reward": null,
+        "quantity": 0
+      },
+      {
+        "row": 5,
+        "year": 16574,
+        "place": null,
+        "defeated": null,
+        "reward": null,
+        "quantity": 0
+      },
+      {
+        "row": 6,
+        "year": 16574,
+        "place": "骸骨巨山",
+        "defeated": null,
+        "reward": "魂力",
+        "quantity": 126
+      }
+    ],
+    "unresolved_regions": [
+      "顶部截断的前一条日志未计，计时器用途未确认。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "region": "明晨冥域",
+    "century_counter": [
+      0,
+      3
+    ],
+    "pearl": [
+      1775,
+      3000
+    ],
+    "progress": [
+      16,
+      30
+    ],
+    "timer_raw": "00:01:09",
+    "actions": [
+      "黄泉奇遇",
+      "预约后续探索"
+    ],
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/f79b4ccec5652af75f8cfe82.png",
+    "sha256": "ad84a162c054d96452ad1cb79044386cd96dfced47eef1ae9c247d2bc195d9c3",
+    "guide_id": "670104113182146655",
+    "ordinal": 6,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnZXK4mlqqEAxgNgCtDifBSCsVvi.png",
+    "confidence": "攻略表格逐区目视核对。与Android APK 1.1.6分版本保存，不以旧包改写图中数值。",
+    "title": "6至11星心法·属性及来源",
+    "units": "初始属性、属性、运转均按图示点数",
+    "scope": "图注版本2.6.1。来源按合并单元格分组，1至5星另查书阁。列间倍数仅描述本表，不外推升级或叠加公式。",
+    "image_review": "左上6星、右上7星，中排8和9星，下排10和11星。119行按星级从上到下。属性为初始的10倍，运转为50倍。地府十本初始合计590。",
+    "records": [
+      {
+        "stars": 6,
+        "row": 1,
+        "name": "玄灵心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 2,
+        "name": "浩天心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 3,
+        "name": "紫门心法",
+        "initial": 53,
+        "attribute": 530,
+        "running": 2650,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 4,
+        "name": "碧凌心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 5,
+        "name": "碧宵心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 6,
+        "name": "玉女心法",
+        "initial": 53,
+        "attribute": 530,
+        "running": 2650,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 7,
+        "name": "天道心法",
+        "initial": 53,
+        "attribute": 530,
+        "running": 2650,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 8,
+        "name": "天衍心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 9,
+        "name": "百媚心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 10,
+        "name": "罗刹心法",
+        "initial": 51,
+        "attribute": 510,
+        "running": 2550,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 11,
+        "name": "七曜心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 12,
+        "name": "虹月心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 13,
+        "name": "无量心法",
+        "initial": 51,
+        "attribute": 510,
+        "running": 2550,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 14,
+        "name": "星月心法",
+        "initial": 51,
+        "attribute": 510,
+        "running": 2550,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 15,
+        "name": "朝天心法",
+        "initial": 51,
+        "attribute": 510,
+        "running": 2550,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 16,
+        "name": "问道心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 6,
+        "row": 17,
+        "name": "剑符心法",
+        "initial": 51,
+        "attribute": 510,
+        "running": 2550,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 6,
+        "row": 18,
+        "name": "御灵心法",
+        "initial": 53,
+        "attribute": 530,
+        "running": 2650,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 6,
+        "row": 19,
+        "name": "鬼灵心法",
+        "initial": 51,
+        "attribute": 510,
+        "running": 2550,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 6,
+        "row": 20,
+        "name": "迷月心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 6,
+        "row": 21,
+        "name": "玄天心法卷六",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "无字天书"
+      },
+      {
+        "stars": 6,
+        "row": 22,
+        "name": "九华心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "寻仙问道"
+      },
+      {
+        "stars": 6,
+        "row": 23,
+        "name": "昆阳心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "无名心法"
+      },
+      {
+        "stars": 6,
+        "row": 24,
+        "name": "漄海心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 6,
+        "row": 25,
+        "name": "汜海心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 6,
+        "row": 26,
+        "name": "玄冥心法",
+        "initial": 50,
+        "attribute": 500,
+        "running": 2500,
+        "source": "地府"
+      },
+      {
+        "stars": 6,
+        "row": 27,
+        "name": "普明心法",
+        "initial": 52,
+        "attribute": 520,
+        "running": 2600,
+        "source": "地府"
+      },
+      {
+        "stars": 6,
+        "row": 28,
+        "name": "纣绝心法",
+        "initial": 54,
+        "attribute": 540,
+        "running": 2700,
+        "source": "地府"
+      },
+      {
+        "stars": 6,
+        "row": 29,
+        "name": "太合心法",
+        "initial": 56,
+        "attribute": 560,
+        "running": 2800,
+        "source": "地府"
+      },
+      {
+        "stars": 6,
+        "row": 30,
+        "name": "纠伦心法",
+        "initial": 58,
+        "attribute": 580,
+        "running": 2900,
+        "source": "地府"
+      },
+      {
+        "stars": 7,
+        "row": 1,
+        "name": "圣水心法",
+        "initial": 59,
+        "attribute": 590,
+        "running": 2950,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 2,
+        "name": "万花心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 3,
+        "name": "天星心法",
+        "initial": 62,
+        "attribute": 620,
+        "running": 3100,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 4,
+        "name": "飞羽心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 5,
+        "name": "千面心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 6,
+        "name": "两仪心法",
+        "initial": 62,
+        "attribute": 620,
+        "running": 3100,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 7,
+        "name": "灵虚心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 8,
+        "name": "血河心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 9,
+        "name": "烈焰心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 10,
+        "name": "玲珑心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 11,
+        "name": "天鉴心法",
+        "initial": 59,
+        "attribute": 590,
+        "running": 2950,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 12,
+        "name": "青云心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 13,
+        "name": "缥缈心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 14,
+        "name": "宵水心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "奇珍会"
+      },
+      {
+        "stars": 7,
+        "row": 15,
+        "name": "赤血心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 7,
+        "row": 16,
+        "name": "鬼王心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 7,
+        "row": 17,
+        "name": "紫宵心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 7,
+        "row": 18,
+        "name": "天极心法",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 7,
+        "row": 19,
+        "name": "大衍心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 7,
+        "row": 20,
+        "name": "星帝心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 7,
+        "row": 21,
+        "name": "玄天心法卷七",
+        "initial": 63,
+        "attribute": 630,
+        "running": 3150,
+        "source": "无字天书"
+      },
+      {
+        "stars": 7,
+        "row": 22,
+        "name": "华阳心法",
+        "initial": 74,
+        "attribute": 740,
+        "running": 3700,
+        "source": "无名心法"
+      },
+      {
+        "stars": 7,
+        "row": 23,
+        "name": "清元心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "天引罗盘"
+      },
+      {
+        "stars": 7,
+        "row": 24,
+        "name": "冥极心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "天引罗盘"
+      },
+      {
+        "stars": 7,
+        "row": 25,
+        "name": "魔煞心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "天引罗盘"
+      },
+      {
+        "stars": 7,
+        "row": 26,
+        "name": "洵海心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 7,
+        "row": 27,
+        "name": "汋海心法",
+        "initial": 61,
+        "attribute": 610,
+        "running": 3050,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 7,
+        "row": 28,
+        "name": "明晨心法",
+        "initial": 60,
+        "attribute": 600,
+        "running": 3000,
+        "source": "地府"
+      },
+      {
+        "stars": 7,
+        "row": 29,
+        "name": "神华心法",
+        "initial": 62,
+        "attribute": 620,
+        "running": 3100,
+        "source": "地府"
+      },
+      {
+        "stars": 7,
+        "row": 30,
+        "name": "碧真心法",
+        "initial": 64,
+        "attribute": 640,
+        "running": 3200,
+        "source": "地府"
+      },
+      {
+        "stars": 7,
+        "row": 31,
+        "name": "七非心法",
+        "initial": 66,
+        "attribute": 660,
+        "running": 3300,
+        "source": "地府"
+      },
+      {
+        "stars": 7,
+        "row": 32,
+        "name": "肃英心法",
+        "initial": 68,
+        "attribute": 680,
+        "running": 3400,
+        "source": "地府"
+      },
+      {
+        "stars": 8,
+        "row": 1,
+        "name": "轮回心法",
+        "initial": 68,
+        "attribute": 680,
+        "running": 3400,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 2,
+        "name": "大禅心法",
+        "initial": 72,
+        "attribute": 720,
+        "running": 3600,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 3,
+        "name": "镜空心法",
+        "initial": 69,
+        "attribute": 690,
+        "running": 3450,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 4,
+        "name": "魔月心法",
+        "initial": 69,
+        "attribute": 690,
+        "running": 3450,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 5,
+        "name": "天玑心法",
+        "initial": 69,
+        "attribute": 690,
+        "running": 3450,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 6,
+        "name": "神禾心法",
+        "initial": 68,
+        "attribute": 680,
+        "running": 3400,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 7,
+        "name": "火神心法",
+        "initial": 69,
+        "attribute": 690,
+        "running": 3450,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 8,
+        "name": "绝情心法",
+        "initial": 71,
+        "attribute": 710,
+        "running": 3550,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 9,
+        "name": "衍月心法",
+        "initial": 70,
+        "attribute": 700,
+        "running": 3500,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 10,
+        "name": "巨剑心法",
+        "initial": 70,
+        "attribute": 700,
+        "running": 3500,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 11,
+        "name": "金阳心法",
+        "initial": 72,
+        "attribute": 720,
+        "running": 3600,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 12,
+        "name": "飞星心法",
+        "initial": 69,
+        "attribute": 690,
+        "running": 3450,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 8,
+        "row": 13,
+        "name": "玄天心法卷八",
+        "initial": 72,
+        "attribute": 720,
+        "running": 3600,
+        "source": "无字天书"
+      },
+      {
+        "stars": 8,
+        "row": 14,
+        "name": "冲和心法",
+        "initial": 83,
+        "attribute": 830,
+        "running": 4150,
+        "source": "无名功法"
+      },
+      {
+        "stars": 8,
+        "row": 15,
+        "name": "沅仙心法",
+        "initial": 83,
+        "attribute": 830,
+        "running": 4150,
+        "source": "望仙楼10层"
+      },
+      {
+        "stars": 8,
+        "row": 16,
+        "name": "涣海心法",
+        "initial": 70,
+        "attribute": 700,
+        "running": 3500,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 8,
+        "row": 17,
+        "name": "漓海心法",
+        "initial": 70,
+        "attribute": 700,
+        "running": 3500,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 9,
+        "row": 1,
+        "name": "玄雷心法",
+        "initial": 80,
+        "attribute": 800,
+        "running": 4000,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 2,
+        "name": "巨阳心法",
+        "initial": 81,
+        "attribute": 810,
+        "running": 4050,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 3,
+        "name": "莲华心法",
+        "initial": 81,
+        "attribute": 810,
+        "running": 4050,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 4,
+        "name": "雷行心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 5,
+        "name": "魔神心法",
+        "initial": 77,
+        "attribute": 770,
+        "running": 3850,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 6,
+        "name": "万佛心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 7,
+        "name": "五灵心法",
+        "initial": 78,
+        "attribute": 780,
+        "running": 3900,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 8,
+        "name": "玄虚心法",
+        "initial": 77,
+        "attribute": 770,
+        "running": 3850,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 9,
+        "name": "神兽心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 10,
+        "name": "天阳心法",
+        "initial": 77,
+        "attribute": 770,
+        "running": 3850,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 11,
+        "name": "玄武心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 9,
+        "row": 12,
+        "name": "玄天心法卷九",
+        "initial": 81,
+        "attribute": 810,
+        "running": 4050,
+        "source": "无字天书"
+      },
+      {
+        "stars": 9,
+        "row": 13,
+        "name": "悟元心法",
+        "initial": 92,
+        "attribute": 920,
+        "running": 4600,
+        "source": "无名功法"
+      },
+      {
+        "stars": 9,
+        "row": 14,
+        "name": "灵仙心法",
+        "initial": 92,
+        "attribute": 920,
+        "running": 4600,
+        "source": "望仙楼35层"
+      },
+      {
+        "stars": 9,
+        "row": 15,
+        "name": "神空心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "寻仙问道"
+      },
+      {
+        "stars": 9,
+        "row": 16,
+        "name": "混海心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 9,
+        "row": 17,
+        "name": "沦海心法",
+        "initial": 79,
+        "attribute": 790,
+        "running": 3950,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 10,
+        "row": 1,
+        "name": "太一心法",
+        "initial": 90,
+        "attribute": 900,
+        "running": 4500,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 2,
+        "name": "太初心法",
+        "initial": 87,
+        "attribute": 870,
+        "running": 4350,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 3,
+        "name": "太玄心法",
+        "initial": 87,
+        "attribute": 870,
+        "running": 4350,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 4,
+        "name": "太真心法",
+        "initial": 88,
+        "attribute": 880,
+        "running": 4400,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 5,
+        "name": "太平心法",
+        "initial": 88,
+        "attribute": 880,
+        "running": 4400,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 6,
+        "name": "太黄心法",
+        "initial": 88,
+        "attribute": 880,
+        "running": 4400,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 7,
+        "name": "太乙心法",
+        "initial": 86,
+        "attribute": 860,
+        "running": 4300,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 8,
+        "name": "太元心法",
+        "initial": 80,
+        "attribute": 800,
+        "running": 4000,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 9,
+        "name": "太和心法",
+        "initial": 89,
+        "attribute": 890,
+        "running": 4450,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 10,
+        "row": 10,
+        "name": "玄天心法卷十",
+        "initial": 90,
+        "attribute": 900,
+        "running": 4500,
+        "source": "无字天书"
+      },
+      {
+        "stars": 10,
+        "row": 11,
+        "name": "原阳心法",
+        "initial": 102,
+        "attribute": 1020,
+        "running": 5100,
+        "source": "无名功法"
+      },
+      {
+        "stars": 10,
+        "row": 12,
+        "name": "止仙心法",
+        "initial": 102,
+        "attribute": 1020,
+        "running": 5100,
+        "source": "望仙楼55层"
+      },
+      {
+        "stars": 10,
+        "row": 13,
+        "name": "瀚海心法",
+        "initial": 88,
+        "attribute": 880,
+        "running": 4400,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 10,
+        "row": 14,
+        "name": "渊海心法",
+        "initial": 88,
+        "attribute": 880,
+        "running": 4400,
+        "source": "迷雾海"
+      },
+      {
+        "stars": 11,
+        "row": 1,
+        "name": "南天心法",
+        "initial": 99,
+        "attribute": 990,
+        "running": 4950,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 2,
+        "name": "北天心法",
+        "initial": 98,
+        "attribute": 980,
+        "running": 4900,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 3,
+        "name": "东天心法",
+        "initial": 98,
+        "attribute": 980,
+        "running": 4900,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 4,
+        "name": "西天心法",
+        "initial": 95,
+        "attribute": 950,
+        "running": 4750,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 5,
+        "name": "玉虚心法",
+        "initial": 95,
+        "attribute": 950,
+        "running": 4750,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 6,
+        "name": "隐仙心法",
+        "initial": 99,
+        "attribute": 990,
+        "running": 4950,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 7,
+        "name": "净乐心法",
+        "initial": 97,
+        "attribute": 970,
+        "running": 4850,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 8,
+        "name": "上虚心法",
+        "initial": 98,
+        "attribute": 980,
+        "running": 4900,
+        "source": "悟道碑"
+      },
+      {
+        "stars": 11,
+        "row": 9,
+        "name": "洞阳心法",
+        "initial": 106,
+        "attribute": 1060,
+        "running": 5300,
+        "source": "无名功法"
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "apk_comparison": {
+      "exact_name_initial_conflicts": {
+        "七曜心法": 53,
+        "虹月心法": 53,
+        "无量心法": 50,
+        "星月心法": 50,
+        "朝天心法": 53,
+        "剑符心法": 50,
+        "太元心法": 90
+      },
+      "name_notes": [
+        "图中缥缈心法与旧包飘渺心法异名，不据谐音合并。",
+        "原图七星第17行写紫宵心法。旧转录作紫霄心法，与旧包491同名，现按图更正并保留异文。",
+        "旧包2512物品名万禅心法，说明写万佛心法。",
+        "图与旧包16075均写太合心法，鬼门关为太和关。"
+      ]
+    },
+    "image_version": "2.6.1",
+    "version_basis": "攻略正文与表格右下角均标注版本。"
+  },
+  {
+    "file": "assets/fa21645ba4af57a1af90e6e0.png",
+    "sha256": "0ee884a31e3f574457ae5364645f8dcc26b8b3c2ef9340689d1da9a3b9391441",
+    "guide_id": "670104113182146655",
+    "ordinal": 7,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvEyFTxtE5DXS6F9uMQI9RWDyWFP_20251123195033.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "黄泉奇遇·上古先灵恢复与传承",
+    "units": "恢复百分比、奖励数量及已领取标记",
+    "scope": "每行对应一个先灵，问号代表图中未揭示。奖励名称按图9至13相同图标交叉核对，紫色图标无名称。",
+    "image_review": "从上至下四条完整行，各按1%、25%、50%、75%、100%读取。左侧百分比为恢复进度，列顶为门槛。",
+    "records": [
+      {
+        "row": 1,
+        "name": "玄冥冥域上古先灵",
+        "recovery_pct": 100,
+        "rewards": [
+          {
+            "threshold_pct": 1,
+            "claimed": true,
+            "item": "魂晶",
+            "quantity": 100
+          },
+          {
+            "threshold_pct": 25,
+            "claimed": true,
+            "item": "冥玉",
+            "quantity": 500
+          },
+          {
+            "threshold_pct": 50,
+            "claimed": true,
+            "item": "破虚刀碎片",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 75,
+            "claimed": true,
+            "item": "紫色人形图标",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 100,
+            "claimed": true,
+            "item": "轮回印",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "name": "普明冥域上古先灵",
+        "recovery_pct": 89,
+        "rewards": [
+          {
+            "threshold_pct": 1,
+            "claimed": true,
+            "item": "魂晶",
+            "quantity": 150
+          },
+          {
+            "threshold_pct": 25,
+            "claimed": true,
+            "item": "冥玉",
+            "quantity": 600
+          },
+          {
+            "threshold_pct": 50,
+            "claimed": true,
+            "item": "噬魂幡碎片",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 75,
+            "claimed": true,
+            "item": "紫色人形图标",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 100,
+            "claimed": false,
+            "item": null,
+            "quantity": null
+          }
+        ]
+      },
+      {
+        "row": 3,
+        "name": "纣绝冥域上古先灵",
+        "recovery_pct": 67,
+        "rewards": [
+          {
+            "threshold_pct": 1,
+            "claimed": true,
+            "item": "魂晶",
+            "quantity": 200
+          },
+          {
+            "threshold_pct": 25,
+            "claimed": true,
+            "item": "冥玉",
+            "quantity": 700
+          },
+          {
+            "threshold_pct": 50,
+            "claimed": true,
+            "item": "神霄剑碎片",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 75,
+            "claimed": false,
+            "item": null,
+            "quantity": null
+          },
+          {
+            "threshold_pct": 100,
+            "claimed": false,
+            "item": null,
+            "quantity": null
+          }
+        ]
+      },
+      {
+        "row": 4,
+        "name": "太和冥域上古先灵",
+        "recovery_pct": 75,
+        "rewards": [
+          {
+            "threshold_pct": 1,
+            "claimed": true,
+            "item": "魂晶",
+            "quantity": 250
+          },
+          {
+            "threshold_pct": 25,
+            "claimed": true,
+            "item": "冥玉",
+            "quantity": 800
+          },
+          {
+            "threshold_pct": 50,
+            "claimed": true,
+            "item": "虚空镜碎片",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 75,
+            "claimed": true,
+            "item": "紫色人形图标",
+            "quantity": 1
+          },
+          {
+            "threshold_pct": 100,
+            "claimed": false,
+            "item": null,
+            "quantity": null
+          }
+        ]
+      }
+    ],
+    "unresolved_regions": [
+      "第5行被底栏遮住。第4列已领取图标名称未证，未揭示项留空。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "tabs": {
+      "冥土大药": 9,
+      "古法残篇": 29,
+      "上古先灵": 10
+    },
+    "hide_complete": false,
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/3661b34c5d8a221312c363a2.png",
+    "sha256": "a741f8053209d88a32c8b62b6db63a024c984bb32305229a7aca00a77dcc1581",
+    "guide_id": "670104113182146655",
+    "ordinal": 8,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnEO_nI4P8bXR_0vw5L6d4E32JnJ.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "鬼门关·通缉榜冥玉悬赏",
+    "units": "冥玉数量，斩灭状态",
+    "scope": "仅为通缉榜可见项。与鬼门关镇守奖励分开，已斩灭不等于已领取。",
+    "image_review": "自上而下读取四个完整悬赏，按姓名匹配tablenpc和鬼门关任务表。",
+    "records": [
+      {
+        "row": 1,
+        "npc_id_apk": 14033,
+        "name": "幽罗洞主",
+        "defeated": true,
+        "jade": 250
+      },
+      {
+        "row": 2,
+        "npc_id_apk": 14011,
+        "name": "暗渊尊者",
+        "defeated": false,
+        "jade": 200
+      },
+      {
+        "row": 3,
+        "npc_id_apk": 14012,
+        "name": "阴阳道人",
+        "defeated": false,
+        "jade": 200
+      },
+      {
+        "row": 4,
+        "npc_id_apk": 14016,
+        "name": "幽冥上人",
+        "defeated": false,
+        "jade": 200
+      },
+      {
+        "row": 5,
+        "npc_id_apk": 14019,
+        "name": "灭世道人",
+        "defeated": null,
+        "jade": null
+      }
+    ],
+    "unresolved_regions": [
+      "第5行灭世道人的斩灭状态与数量被遮挡。下方未显示项不计。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "jade_owned": 570,
+    "hide_claimed": true,
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/842c83524c6adb4c40dc9f5c.png",
+    "sha256": "4c7ccc85dc1dfbe7b23c73ce21cb7b33c3e5e90bae4919f8167e1e512dca08d2",
+    "guide_id": "670104113182146655",
+    "ordinal": 9,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgyRUaOnVkaWfy1Y1SCfMQDt2tAa.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "孟婆宝库·汤料与轮回符",
+    "units": "道具数量，次数按界面分子和分母",
+    "scope": "图示每百年重置。仅单项静态预算，各项共用库存，不可叠加。汤计数不是终身服用上限，兑换次数不等于使用上限。",
+    "image_review": "按左侧产物、中间持有/需求、右侧次数逐行核对，底部读重置规则。旧包按产物和成本双向匹配，秘库与私库分开。",
+    "records": [
+      {
+        "row": 1,
+        "apk_index": 1,
+        "name": "孟婆汤",
+        "quantity": 1,
+        "remaining": 10,
+        "limit": 10,
+        "cost": [
+          {
+            "name": "彼岸花",
+            "owned": 4,
+            "need": 5
+          },
+          {
+            "name": "忘川露",
+            "owned": 30,
+            "need": 15
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 2,
+        "apk_index": 32,
+        "name": "轮回符",
+        "quantity": 1,
+        "remaining": 10,
+        "limit": 10,
+        "cost": [
+          {
+            "name": "魂力",
+            "owned": 3286,
+            "need": 400
+          }
+        ],
+        "max_exchanges_with_shown_stock": 8
+      },
+      {
+        "row": 3,
+        "apk_index": 2,
+        "name": "魂晶",
+        "quantity": 10,
+        "remaining": 99,
+        "limit": 99,
+        "cost": [
+          {
+            "name": "彼岸花",
+            "owned": 4,
+            "need": 1
+          }
+        ],
+        "max_exchanges_with_shown_stock": 4
+      },
+      {
+        "row": 4,
+        "apk_index": 3,
+        "name": "魂晶",
+        "quantity": 3,
+        "remaining": 99,
+        "limit": 99,
+        "cost": [
+          {
+            "name": "忘川露",
+            "owned": 30,
+            "need": 1
+          }
+        ],
+        "max_exchanges_with_shown_stock": 30
+      },
+      {
+        "row": 5,
+        "apk_index": 4,
+        "name": "魂晶",
+        "quantity": 1,
+        "remaining": 99,
+        "limit": 99,
+        "cost": [
+          {
+            "name": "墨魂铁",
+            "owned": 540,
+            "need": 1
+          }
+        ],
+        "max_exchanges_with_shown_stock": 99
+      }
+    ],
+    "unresolved_regions": [
+      "底部另有截断行，未纳入。未展示的商店条目不补录。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "shop": "孟婆宝库",
+    "reset": "每百年重置",
+    "apk_table": "tablehellmengpotreasure",
+    "balances": {
+      "魂晶": 1482,
+      "魂力": 3286
+    },
+    "soup_counter": [
+      17,
+      40
+    ],
+    "soup_note": "境界越高抗毒性越强。",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/f55a58433a727ae22cd91dc9.png",
+    "sha256": "e062c12f8f12613caca992e90b69c574a5f32bb2b214699ff8dec3ca95548d82",
+    "guide_id": "670104113182146655",
+    "ordinal": 10,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FppS5n2V1gGdSxmGLuGglW_miAdm.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "孟婆秘库·阴德与戒指图纸",
+    "units": "道具数量，次数按界面分子和分母",
+    "scope": "图示永不重置。仅单项静态预算，各项共用库存，不可叠加。汤计数不是终身服用上限，兑换次数不等于使用上限。",
+    "image_review": "按左侧产物、中间持有/需求、右侧次数逐行核对，底部读重置规则。旧包按产物和成本双向匹配，秘库与私库分开。",
+    "records": [
+      {
+        "row": 1,
+        "apk_index": 33,
+        "name": "轮回丹",
+        "quantity": 1,
+        "remaining": 5,
+        "limit": 5,
+        "cost": [
+          {
+            "name": "阴德",
+            "owned": 0,
+            "need": 3000
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 2,
+        "apk_index": 34,
+        "name": "轮回印",
+        "quantity": 1,
+        "remaining": 5,
+        "limit": 5,
+        "cost": [
+          {
+            "name": "阴德",
+            "owned": 0,
+            "need": 3000
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 3,
+        "apk_index": 35,
+        "name": "地藏印",
+        "quantity": 1,
+        "remaining": 25,
+        "limit": 25,
+        "cost": [
+          {
+            "name": "阴德",
+            "owned": 0,
+            "need": 500
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 4,
+        "apk_index": 6,
+        "name": "轮回戒图纸",
+        "quantity": 1,
+        "remaining": 0,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 1000
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 5,
+        "apk_index": 7,
+        "name": "乾.轮回戒图纸",
+        "quantity": 1,
+        "remaining": 0,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 1200
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      }
+    ],
+    "unresolved_regions": [
+      "底部另有截断行，未纳入。未展示的商店条目不补录。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "shop": "孟婆秘库",
+    "reset": "永不重置",
+    "apk_table": "tablehellmengpotreasure",
+    "balances": {
+      "魂晶": 1482,
+      "魂力": 3286
+    },
+    "soup_counter": [
+      17,
+      40
+    ],
+    "soup_note": "境界越高抗毒性越强。",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "item": "轮回印",
+      "guide_limit": 4,
+      "conflict": "正文称最多兑换4枚。图中秘库显示5/5，旧包普通孟婆表第34项_Times也为5，私库另列。不确定后续版本。"
+    }
+  },
+  {
+    "file": "assets/e150a3930d0a4435fa0165aa.png",
+    "sha256": "28f4e447aba33e3d48e261fc82e25bbc3953ac58334a4049368c382d9c247fc8",
+    "guide_id": "670104113182146655",
+    "ordinal": 11,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuBiOodfLTTQ_qxBlbFCHVmD-OaV.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "孟婆秘库·碎片换轮回酒",
+    "units": "道具数量，次数按界面分子和分母",
+    "scope": "图示永不重置。仅单项静态预算，各项共用库存，不可叠加。汤计数不是终身服用上限，兑换次数不等于使用上限。",
+    "image_review": "按左侧产物、中间持有/需求、右侧次数逐行核对，底部读重置规则。旧包按产物和成本双向匹配，秘库与私库分开。",
+    "records": [
+      {
+        "row": 1,
+        "apk_index": 16,
+        "name": "轮回酒",
+        "quantity": 1,
+        "remaining": 0,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "破虚刀碎片",
+            "owned": 0,
+            "need": 1
+          },
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 500
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 2,
+        "apk_index": 17,
+        "name": "轮回酒",
+        "quantity": 1,
+        "remaining": 1,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "噬魂幡碎片",
+            "owned": 0,
+            "need": 1
+          },
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 500
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 3,
+        "apk_index": 18,
+        "name": "轮回酒",
+        "quantity": 1,
+        "remaining": 1,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "神霄剑碎片",
+            "owned": 0,
+            "need": 1
+          },
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 500
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 4,
+        "apk_index": 19,
+        "name": "轮回酒",
+        "quantity": 1,
+        "remaining": 1,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "虚空镜碎片",
+            "owned": 0,
+            "need": 1
+          },
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 500
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 5,
+        "apk_index": 20,
+        "name": "轮回酒",
+        "quantity": 1,
+        "remaining": 1,
+        "limit": 1,
+        "cost": [
+          {
+            "name": "净世莲碎片",
+            "owned": 0,
+            "need": 1
+          },
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 500
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      }
+    ],
+    "unresolved_regions": [
+      "底部另有截断行，未纳入。未展示的商店条目不补录。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "shop": "孟婆秘库",
+    "reset": "永不重置",
+    "apk_table": "tablehellmengpotreasure",
+    "balances": {
+      "魂晶": 1482,
+      "魂力": 3286
+    },
+    "soup_counter": [
+      17,
+      40
+    ],
+    "soup_note": "境界越高抗毒性越强。",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/e63bf86dd9f806264c988548.png",
+    "sha256": "d969bfc927213de12df89b858b1f257b235faeb1c02c736207a5734ee27df4b7",
+    "guide_id": "670104113182146655",
+    "ordinal": 12,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpWuUNu8_qHFx5Is93WUvHOmpPZg.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "孟婆秘库·魂晶换丹",
+    "units": "道具数量，次数按界面分子和分母",
+    "scope": "图示永不重置。仅单项静态预算，各项共用库存，不可叠加。汤计数不是终身服用上限，兑换次数不等于使用上限。",
+    "image_review": "按左侧产物、中间持有/需求、右侧次数逐行核对，底部读重置规则。旧包按产物和成本双向匹配，秘库与私库分开。",
+    "records": [
+      {
+        "row": 1,
+        "apk_index": 26,
+        "name": "幽煞丹",
+        "quantity": 1,
+        "remaining": 100,
+        "limit": 100,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 120
+          }
+        ],
+        "max_exchanges_with_shown_stock": 12
+      },
+      {
+        "row": 2,
+        "apk_index": 27,
+        "name": "凝魄丹",
+        "quantity": 1,
+        "remaining": 100,
+        "limit": 100,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 120
+          }
+        ],
+        "max_exchanges_with_shown_stock": 12
+      },
+      {
+        "row": 3,
+        "apk_index": 28,
+        "name": "冥元丹",
+        "quantity": 1,
+        "remaining": 100,
+        "limit": 100,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 120
+          }
+        ],
+        "max_exchanges_with_shown_stock": 12
+      },
+      {
+        "row": 4,
+        "apk_index": 29,
+        "name": "照幽丹",
+        "quantity": 1,
+        "remaining": 100,
+        "limit": 100,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 120
+          }
+        ],
+        "max_exchanges_with_shown_stock": 12
+      },
+      {
+        "row": 5,
+        "apk_index": 30,
+        "name": "噬血丹",
+        "quantity": 1,
+        "remaining": 100,
+        "limit": 100,
+        "cost": [
+          {
+            "name": "魂晶",
+            "owned": 1482,
+            "need": 120
+          }
+        ],
+        "max_exchanges_with_shown_stock": 12
+      }
+    ],
+    "unresolved_regions": [
+      "底部另有截断行，未纳入。未展示的商店条目不补录。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "shop": "孟婆秘库",
+    "reset": "永不重置",
+    "apk_table": "tablehellmengpotreasure",
+    "balances": {
+      "魂晶": 1482,
+      "魂力": 3286
+    },
+    "soup_counter": [
+      17,
+      40
+    ],
+    "soup_note": "境界越高抗毒性越强。",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/7f2692887b986f65faed8724.png",
+    "sha256": "8bee6a8ce2b3e0c1bcfa05d62698d8c1dc52caedc8acd78c1e2ef76d9661c733",
+    "guide_id": "670104113182146655",
+    "ordinal": 13,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlY2CatOj3w98ymiHdlEdGIHBE6b.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "孟婆私库·上品灵石与轮回丹",
+    "units": "道具数量，次数按界面分子和分母",
+    "scope": "图示永不重置。仅单项静态预算，各项共用库存，不可叠加。汤计数不是终身服用上限，兑换次数不等于使用上限。",
+    "image_review": "按左侧产物、中间持有/需求、右侧次数逐行核对，底部读重置规则。旧包按产物和成本双向匹配，秘库与私库分开。",
+    "records": [
+      {
+        "row": 1,
+        "apk_index": 1,
+        "name": "聚魂珠",
+        "quantity": 1,
+        "remaining": 0,
+        "limit": 2,
+        "cost": [
+          {
+            "name": "上品灵石",
+            "owned": 381,
+            "need": 20
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      },
+      {
+        "row": 2,
+        "apk_index": 2,
+        "name": "轮回印",
+        "quantity": 1,
+        "remaining": 15,
+        "limit": 15,
+        "cost": [
+          {
+            "name": "上品灵石",
+            "owned": 381,
+            "need": 20
+          }
+        ],
+        "max_exchanges_with_shown_stock": 15
+      },
+      {
+        "row": 3,
+        "apk_index": 3,
+        "name": "轮回丹",
+        "quantity": 1,
+        "remaining": 5,
+        "limit": 5,
+        "cost": [
+          {
+            "name": "上品灵石",
+            "owned": 381,
+            "need": 20
+          }
+        ],
+        "max_exchanges_with_shown_stock": 5
+      },
+      {
+        "row": 4,
+        "apk_index": 4,
+        "name": "地藏印",
+        "quantity": 6,
+        "remaining": 5,
+        "limit": 5,
+        "cost": [
+          {
+            "name": "轮回丹",
+            "owned": 0,
+            "need": 1
+          }
+        ],
+        "max_exchanges_with_shown_stock": 0
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "shop": "孟婆私库",
+    "reset": "永不重置",
+    "apk_table": "tablehellmengpoprivatetreasure",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "bridge_step": 70,
+      "first_unlock_gift": "聚魂珠",
+      "quantity": 1,
+      "note": "仅据正文，弹窗未写开启门槛。"
+    }
+  },
+  {
+    "file": "assets/0e5b1b229a8667031e0be285.png",
+    "sha256": "f8717185e0ea3f6d9ed5f6219cf9a028f447938848a1a3c87d53471a94ea7aee",
+    "guide_id": "670104113182146655",
+    "ordinal": 14,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fnt9J5XL3FzK_r0YeCliCc5uKkol.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "奈何桥·百步魂力费用",
+    "units": "步数，单步及累计魂力点",
+    "scope": "历史攻略表。已完成第a步到第b步所需魂力按两行累计差计算，起点0步累计为0。未计挑战失败、额外扣费或版本改动。",
+    "image_review": "从上到下分别抄录三列，逐行校验单步与总计差值。旧包奈何桥仅核步位和法则身，费用来自图表。正文奈何桥分段合计与表内第70、100步相符。",
+    "records": [
+      {
+        "step": 1,
+        "soul": 100,
+        "cumulative_soul": 100
+      },
+      {
+        "step": 2,
+        "soul": 110,
+        "cumulative_soul": 210
+      },
+      {
+        "step": 3,
+        "soul": 121,
+        "cumulative_soul": 331
+      },
+      {
+        "step": 4,
+        "soul": 132,
+        "cumulative_soul": 463
+      },
+      {
+        "step": 5,
+        "soul": 143,
+        "cumulative_soul": 606
+      },
+      {
+        "step": 6,
+        "soul": 154,
+        "cumulative_soul": 760
+      },
+      {
+        "step": 7,
+        "soul": 165,
+        "cumulative_soul": 925
+      },
+      {
+        "step": 8,
+        "soul": 176,
+        "cumulative_soul": 1101
+      },
+      {
+        "step": 9,
+        "soul": 187,
+        "cumulative_soul": 1288
+      },
+      {
+        "step": 10,
+        "soul": 198,
+        "cumulative_soul": 1486
+      },
+      {
+        "step": 11,
+        "soul": 211,
+        "cumulative_soul": 1697
+      },
+      {
+        "step": 12,
+        "soul": 224,
+        "cumulative_soul": 1921
+      },
+      {
+        "step": 13,
+        "soul": 237,
+        "cumulative_soul": 2158
+      },
+      {
+        "step": 14,
+        "soul": 250,
+        "cumulative_soul": 2408
+      },
+      {
+        "step": 15,
+        "soul": 263,
+        "cumulative_soul": 2671
+      },
+      {
+        "step": 16,
+        "soul": 276,
+        "cumulative_soul": 2947
+      },
+      {
+        "step": 17,
+        "soul": 289,
+        "cumulative_soul": 3236
+      },
+      {
+        "step": 18,
+        "soul": 302,
+        "cumulative_soul": 3538
+      },
+      {
+        "step": 19,
+        "soul": 315,
+        "cumulative_soul": 3853
+      },
+      {
+        "step": 20,
+        "soul": 328,
+        "cumulative_soul": 4181
+      },
+      {
+        "step": 21,
+        "soul": 344,
+        "cumulative_soul": 4525
+      },
+      {
+        "step": 22,
+        "soul": 360,
+        "cumulative_soul": 4885
+      },
+      {
+        "step": 23,
+        "soul": 376,
+        "cumulative_soul": 5261
+      },
+      {
+        "step": 24,
+        "soul": 392,
+        "cumulative_soul": 5653
+      },
+      {
+        "step": 25,
+        "soul": 408,
+        "cumulative_soul": 6061
+      },
+      {
+        "step": 26,
+        "soul": 424,
+        "cumulative_soul": 6485
+      },
+      {
+        "step": 27,
+        "soul": 440,
+        "cumulative_soul": 6925
+      },
+      {
+        "step": 28,
+        "soul": 456,
+        "cumulative_soul": 7381
+      },
+      {
+        "step": 29,
+        "soul": 472,
+        "cumulative_soul": 7853
+      },
+      {
+        "step": 30,
+        "soul": 488,
+        "cumulative_soul": 8341
+      },
+      {
+        "step": 31,
+        "soul": 508,
+        "cumulative_soul": 8849
+      },
+      {
+        "step": 32,
+        "soul": 528,
+        "cumulative_soul": 9377
+      },
+      {
+        "step": 33,
+        "soul": 548,
+        "cumulative_soul": 9925
+      },
+      {
+        "step": 34,
+        "soul": 568,
+        "cumulative_soul": 10493
+      },
+      {
+        "step": 35,
+        "soul": 588,
+        "cumulative_soul": 11081
+      },
+      {
+        "step": 36,
+        "soul": 608,
+        "cumulative_soul": 11689
+      },
+      {
+        "step": 37,
+        "soul": 628,
+        "cumulative_soul": 12317
+      },
+      {
+        "step": 38,
+        "soul": 648,
+        "cumulative_soul": 12965
+      },
+      {
+        "step": 39,
+        "soul": 668,
+        "cumulative_soul": 13633
+      },
+      {
+        "step": 40,
+        "soul": 688,
+        "cumulative_soul": 14321
+      },
+      {
+        "step": 41,
+        "soul": 713,
+        "cumulative_soul": 15034
+      },
+      {
+        "step": 42,
+        "soul": 738,
+        "cumulative_soul": 15772
+      },
+      {
+        "step": 43,
+        "soul": 763,
+        "cumulative_soul": 16535
+      },
+      {
+        "step": 44,
+        "soul": 788,
+        "cumulative_soul": 17323
+      },
+      {
+        "step": 45,
+        "soul": 813,
+        "cumulative_soul": 18136
+      },
+      {
+        "step": 46,
+        "soul": 838,
+        "cumulative_soul": 18974
+      },
+      {
+        "step": 47,
+        "soul": 863,
+        "cumulative_soul": 19837
+      },
+      {
+        "step": 48,
+        "soul": 888,
+        "cumulative_soul": 20725
+      },
+      {
+        "step": 49,
+        "soul": 913,
+        "cumulative_soul": 21638
+      },
+      {
+        "step": 50,
+        "soul": 938,
+        "cumulative_soul": 22576
+      },
+      {
+        "step": 51,
+        "soul": 969,
+        "cumulative_soul": 23545
+      },
+      {
+        "step": 52,
+        "soul": 1000,
+        "cumulative_soul": 24545
+      },
+      {
+        "step": 53,
+        "soul": 1031,
+        "cumulative_soul": 25576
+      },
+      {
+        "step": 54,
+        "soul": 1062,
+        "cumulative_soul": 26638
+      },
+      {
+        "step": 55,
+        "soul": 1093,
+        "cumulative_soul": 27731
+      },
+      {
+        "step": 56,
+        "soul": 1124,
+        "cumulative_soul": 28855
+      },
+      {
+        "step": 57,
+        "soul": 1155,
+        "cumulative_soul": 30010
+      },
+      {
+        "step": 58,
+        "soul": 1186,
+        "cumulative_soul": 31196
+      },
+      {
+        "step": 59,
+        "soul": 1217,
+        "cumulative_soul": 32413
+      },
+      {
+        "step": 60,
+        "soul": 1248,
+        "cumulative_soul": 33661
+      },
+      {
+        "step": 61,
+        "soul": 1289,
+        "cumulative_soul": 34950
+      },
+      {
+        "step": 62,
+        "soul": 1330,
+        "cumulative_soul": 36280
+      },
+      {
+        "step": 63,
+        "soul": 1371,
+        "cumulative_soul": 37651
+      },
+      {
+        "step": 64,
+        "soul": 1412,
+        "cumulative_soul": 39063
+      },
+      {
+        "step": 65,
+        "soul": 1453,
+        "cumulative_soul": 40516
+      },
+      {
+        "step": 66,
+        "soul": 1494,
+        "cumulative_soul": 42010
+      },
+      {
+        "step": 67,
+        "soul": 1535,
+        "cumulative_soul": 43545
+      },
+      {
+        "step": 68,
+        "soul": 1576,
+        "cumulative_soul": 45121
+      },
+      {
+        "step": 69,
+        "soul": 1617,
+        "cumulative_soul": 46738
+      },
+      {
+        "step": 70,
+        "soul": 1658,
+        "cumulative_soul": 48396
+      },
+      {
+        "step": 71,
+        "soul": 1719,
+        "cumulative_soul": 50115
+      },
+      {
+        "step": 72,
+        "soul": 1780,
+        "cumulative_soul": 51895
+      },
+      {
+        "step": 73,
+        "soul": 1841,
+        "cumulative_soul": 53736
+      },
+      {
+        "step": 74,
+        "soul": 1902,
+        "cumulative_soul": 55638
+      },
+      {
+        "step": 75,
+        "soul": 1963,
+        "cumulative_soul": 57601
+      },
+      {
+        "step": 76,
+        "soul": 2024,
+        "cumulative_soul": 59625
+      },
+      {
+        "step": 77,
+        "soul": 2085,
+        "cumulative_soul": 61710
+      },
+      {
+        "step": 78,
+        "soul": 2146,
+        "cumulative_soul": 63856
+      },
+      {
+        "step": 79,
+        "soul": 2207,
+        "cumulative_soul": 66063
+      },
+      {
+        "step": 80,
+        "soul": 2268,
+        "cumulative_soul": 68331
+      },
+      {
+        "step": 81,
+        "soul": 2359,
+        "cumulative_soul": 70690
+      },
+      {
+        "step": 82,
+        "soul": 2450,
+        "cumulative_soul": 73140
+      },
+      {
+        "step": 83,
+        "soul": 2541,
+        "cumulative_soul": 75681
+      },
+      {
+        "step": 84,
+        "soul": 2632,
+        "cumulative_soul": 78313
+      },
+      {
+        "step": 85,
+        "soul": 2723,
+        "cumulative_soul": 81036
+      },
+      {
+        "step": 86,
+        "soul": 2814,
+        "cumulative_soul": 83850
+      },
+      {
+        "step": 87,
+        "soul": 2905,
+        "cumulative_soul": 86755
+      },
+      {
+        "step": 88,
+        "soul": 2996,
+        "cumulative_soul": 89751
+      },
+      {
+        "step": 89,
+        "soul": 3087,
+        "cumulative_soul": 92838
+      },
+      {
+        "step": 90,
+        "soul": 3178,
+        "cumulative_soul": 96016
+      },
+      {
+        "step": 91,
+        "soul": 3309,
+        "cumulative_soul": 99325
+      },
+      {
+        "step": 92,
+        "soul": 3440,
+        "cumulative_soul": 102765
+      },
+      {
+        "step": 93,
+        "soul": 3571,
+        "cumulative_soul": 106336
+      },
+      {
+        "step": 94,
+        "soul": 3702,
+        "cumulative_soul": 110038
+      },
+      {
+        "step": 95,
+        "soul": 3833,
+        "cumulative_soul": 113871
+      },
+      {
+        "step": 96,
+        "soul": 3964,
+        "cumulative_soul": 117835
+      },
+      {
+        "step": 97,
+        "soul": 4095,
+        "cumulative_soul": 121930
+      },
+      {
+        "step": 98,
+        "soul": 4226,
+        "cumulative_soul": 126156
+      },
+      {
+        "step": 99,
+        "soul": 4357,
+        "cumulative_soul": 130513
+      },
+      {
+        "step": 100,
+        "soul": 4488,
+        "cumulative_soul": 135001
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "soul_segments": [
+      {
+        "first": 1,
+        "last": 70,
+        "sum": 48396
+      },
+      {
+        "first": 71,
+        "last": 100,
+        "sum": 86605
+      }
+    ]
+  },
+  {
+    "file": "assets/844c62b80f8a38e69fbce559.png",
+    "sha256": "08038dfc8a5fcc345695935830eca96b0761c82cea6bf9874defa32e622bfab3",
+    "guide_id": "670104113182146655",
+    "ordinal": 15,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsD5mMYUFuoIt64QZO2yKxtAkY3H.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "奈何桥·马面法则身阻路",
+    "units": "步、冥玉、百年剩余次数及面板显示值",
+    "scope": "前往轮回殿需过桥，行进消耗魂力，遇阻须击败法则身。底栏为界面属性，不能归作马面的敌方面板。",
+    "image_review": "上栏进度15/100，左侧竖排名与中央拦路提示相符。下栏按攻防、生命、修炼效率核读。",
+    "records": [
+      {
+        "name": "马面法则身",
+        "step": 15,
+        "steps_total": 100,
+        "jade": 245,
+        "remaining_challenges_per_century": 0,
+        "attack": 50,
+        "defense": 0,
+        "hp": 500,
+        "training_efficiency": 2400,
+        "apk_npc_id": 14213,
+        "apk_rule_id": 3
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/cfbc2a86134cce322f0dbe85.png",
+    "sha256": "e61803954a5ea094b9fe158fd17e6800f88a26db1e6854230a792b8f2155b8e5",
+    "guide_id": "670104113182146655",
+    "ordinal": 16,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fmi7qGLRB2mD4DssQzhjUPxfKP9-.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "奈何桥·冥界法则领悟",
+    "units": "品级按亮星数，冥玉与面板属性按点",
+    "scope": "击败法则身获得本源法则，领悟可提升属性。当前加成与下一次领悟消耗分列，不能把现有加成当作本次增量。",
+    "image_review": "弹窗七行左侧名称逐个对照旧包法则表，右侧均为领悟。冥玉余额820在每行重复，不能累加。",
+    "records": [
+      {
+        "row": 1,
+        "name": "魑",
+        "stat": "生命",
+        "bonus": 500,
+        "stars": 1,
+        "jade": 820,
+        "need": 50
+      },
+      {
+        "row": 2,
+        "name": "魅",
+        "stat": "攻击",
+        "bonus": 50,
+        "stars": 1,
+        "jade": 820,
+        "need": 50
+      },
+      {
+        "row": 3,
+        "name": "魍",
+        "stat": "防御",
+        "bonus": 1900,
+        "stars": 2,
+        "jade": 820,
+        "need": 350
+      },
+      {
+        "row": 4,
+        "name": "魉",
+        "stat": "生命",
+        "bonus": 600,
+        "stars": 1,
+        "jade": 820,
+        "need": 50
+      },
+      {
+        "row": 5,
+        "name": "幽",
+        "stat": "攻击",
+        "bonus": 60,
+        "stars": 1,
+        "jade": 820,
+        "need": 50
+      },
+      {
+        "row": 6,
+        "name": "阴",
+        "stat": "防御",
+        "bonus": 1910,
+        "stars": 2,
+        "jade": 820,
+        "need": 350
+      },
+      {
+        "row": 7,
+        "name": "地",
+        "stat": "生命",
+        "bonus": 700,
+        "stars": 1,
+        "jade": 820,
+        "need": 50
+      }
+    ],
+    "unresolved_regions": [
+      "仅见七项法则，其余未展示。弹窗后桥位被遮挡，不能由费用反推确定进度。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "background_soul_counter": [
+      3286,
+      2723
+    ],
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/eb900f939dec5e888230c715.png",
+    "sha256": "7842848a91860890fc308daa9afcfb5e15e87005ecff0b45532b33ccdb0a40e7",
+    "guide_id": "670104113182146655",
+    "ordinal": 17,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrklLd7MQJUzms2KEG1y1rXGHV3g.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "奈何桥·石云绮亡魂遗愿对话",
+    "units": "轮回次数、冥玉、阴德",
+    "scope": "仅此亡魂样本。两图均显示已过奈何桥和3/3，不能视作所有遗愿通用条件。",
+    "image_review": "左侧NPC名与旧包亡魂1049相符，蓝条核对生前归属与轮回计数。上方为持有值，下方为两种对话选择。",
+    "records": [
+      {
+        "name": "石云绮",
+        "apk_wish_id": 1049,
+        "realm": "人间道",
+        "count": 3,
+        "required": 3,
+        "jade": 290,
+        "virtue_displayed": 2950,
+        "bridge_passed": true,
+        "choices": [
+          "本座没空",
+          "你且说说"
+        ]
+      }
+    ],
+    "unresolved_regions": [
+      "仅核对当前遗愿弹窗及关联状态。背景属性栏有遮挡，不作完整面板。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/a6d9faadadf082a8af9f982a.png",
+    "sha256": "4ee0cb56319fcb663d67e632305695e7b55c36f5cc13acf7b33ea0aeba551cf2",
+    "guide_id": "670104113182146655",
+    "ordinal": 18,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuY1T5_ja_FuP2D4EuLZvWd7P6XE.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "奈何桥·石云绮亡魂遗愿结算",
+    "units": "轮回次数、冥玉、阴德",
+    "scope": "仅此亡魂样本。两图均显示已过奈何桥和3/3，不能视作所有遗愿通用条件。",
+    "image_review": "左侧NPC名与旧包亡魂1049相符，蓝条核对生前归属与轮回计数。紫色奖励图标与图10阴德一致，余额未见变化。",
+    "records": [
+      {
+        "name": "石云绮",
+        "apk_wish_id": 1049,
+        "realm": "人间道",
+        "count": 3,
+        "required": 3,
+        "jade": 290,
+        "virtue_displayed": 2950,
+        "bridge_passed": true,
+        "action": "去吧",
+        "reward_icon_inferred": "阴德",
+        "reward": 50
+      }
+    ],
+    "unresolved_regions": [
+      "仅核对当前遗愿弹窗及关联状态。背景属性栏有遮挡，不作完整面板。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/622c2765e1485ae71c428cb4.png",
+    "sha256": "2ee2c96420c8fbaf817e6880e3a325940057f6dc5e468e15326a2b511e4f0ccb",
+    "guide_id": "670104113182146655",
+    "ordinal": 19,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsOLXsGh1EYNkuenxPQr-XKM22nK.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "轮回殿·选道与连续轮回",
+    "units": "世、本我大界年、轮回符张数、轮回印增幅百分比",
+    "scope": "仅开启道可选，再点取消。此图每世说明为本我大界十六载。旧包轮回符说明为燃烬4小时，时间口径分列，不建立换算。",
+    "image_review": "六个位置两道有计数、四处锁图标。人间124世与饿鬼137世合计261，和下方日志序号一致。",
+    "records": [
+      {
+        "name": "人间道",
+        "lives": 124,
+        "selected": true
+      },
+      {
+        "name": "饿鬼道",
+        "lives": 137,
+        "selected": false
+      }
+    ],
+    "unresolved_regions": [
+      "下方第261世叙事被截断，未确定锁定位置各自对应的道及解锁条件。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "locked_count": 4,
+    "talismans": 16,
+    "seal_bonus_pct": 0,
+    "world_years_per_life": 16,
+    "consecutive": [
+      1,
+      2
+    ],
+    "auto_use_dizang": true,
+    "log": {
+      "life": 261,
+      "realm": "人间道",
+      "age": 43,
+      "talismans_lit": 1
+    },
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/3eed1d4c80d8acef5629d48a.png",
+    "sha256": "a9dc0acf5390f36b71b53d106285e0458ed7e5f3676544be718f9dd9b41a48b4",
+    "guide_id": "670104113182146655",
+    "ordinal": 20,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpYx35GMI6UY6V1799QZ-bq93YSB.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "轮回道果·六道总览",
+    "units": "界力及六项面板属性点",
+    "scope": "各界之力用于对应道果。界面说明道果之纹随机且产出几率一致。未显示数值的四道留空。",
+    "image_review": "按树枝位置读六道名称，两处界力读数与底部两行三列属性分开。",
+    "records": [
+      {
+        "position": "上",
+        "name": "人间道",
+        "power": "人界之力",
+        "value": 3446
+      },
+      {
+        "position": "中",
+        "name": "饿鬼道",
+        "power": "鬼界之力",
+        "value": 569
+      },
+      {
+        "position": "左上",
+        "name": "天人道",
+        "power": null,
+        "value": null
+      },
+      {
+        "position": "右上",
+        "name": "畜生道",
+        "power": null,
+        "value": null
+      },
+      {
+        "position": "左下",
+        "name": "修罗道",
+        "power": null,
+        "value": null
+      },
+      {
+        "position": "右下",
+        "name": "地狱道",
+        "power": null,
+        "value": null
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "panel": {
+      "attack": 12235,
+      "defense": 12765,
+      "hp": 39885,
+      "dodge": 6250,
+      "critical": 6382,
+      "speed": 6515
+    },
+    "equal_chance_text": true,
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/f4d648636587c433b813ae70.png",
+    "sha256": "793872cccfbf3bbf3130bf21797f4d7b7081fdfa2d03815ceae1e8b23368fdb4",
+    "guide_id": "670104113182146655",
+    "ordinal": 21,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FreGiM4HFetOgPrvW2wU0yaOgl7c.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "轮回道果·凝聚人间道法则身",
+    "units": "枚、星、百分比、人界之力及属性点",
+    "scope": "本图仅对应人间道。符纹随机等概率为界面说明，不能由九个满格推算期望抽取次数。",
+    "image_review": "从顶部顺时针逐一核读九格，中心两星、4%，下方读3446/2000与六项面板。仅按余额计算可余1446。",
+    "records": [
+      {
+        "clockwise_from_top": 1,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 2,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 3,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 4,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 5,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 6,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 7,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 8,
+        "current": 5,
+        "limit": 5
+      },
+      {
+        "clockwise_from_top": 9,
+        "current": 5,
+        "limit": 5
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "name": "人间道",
+    "stars": 2,
+    "bonus_pct": 4,
+    "power": "人界之力",
+    "owned": 3446,
+    "required": 2000,
+    "surplus": 1446,
+    "equal_chance_text": true,
+    "panel": {
+      "attack": 5928,
+      "defense": 5928,
+      "hp": 17784,
+      "dodge": 2964,
+      "critical": 2964,
+      "speed": 2964
+    },
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "note": "正文另列功德与全部符纹完成条件。画面只显示人界之力需求，不能单凭余量断定能凝聚。",
+      "merit_cost": null
+    }
+  },
+  {
+    "file": "assets/aaa9d3184e257e93075b23fa.png",
+    "sha256": "b31c5f302e2d2bbda0d6a6257de2668d81878024c4452e608dcdcad0e6457823",
+    "guide_id": "670104113182146655",
+    "ordinal": 22,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuKrVErui7drNQGKNi-uSwQtr4O7.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "六道轮回大阵·四品运转",
+    "units": "修炼速度倍数、游戏年、星级及剩余次数",
+    "scope": "凝聚道身后可布阵。界面写总计增加4.5倍，不自行加基础倍率或推定现实时间。未显示贡献的空位留空。",
+    "image_review": "从左到右核对六列亮星及各自显示值，底部总计按原文保留，与图23暗底对照。",
+    "records": [
+      {
+        "column": 1,
+        "name": "修罗道",
+        "stars": 0,
+        "star_slots": 9,
+        "bonus": null
+      },
+      {
+        "column": 2,
+        "name": "人间道",
+        "stars": 2,
+        "star_slots": 9,
+        "bonus": 0.2
+      },
+      {
+        "column": 3,
+        "name": "天人道",
+        "stars": 0,
+        "star_slots": 9,
+        "bonus": null
+      },
+      {
+        "column": 4,
+        "name": "地狱道",
+        "stars": 0,
+        "star_slots": 9,
+        "bonus": null
+      },
+      {
+        "column": 5,
+        "name": "畜生道",
+        "stars": 0,
+        "star_slots": 9,
+        "bonus": null
+      },
+      {
+        "column": 6,
+        "name": "饿鬼道",
+        "stars": 3,
+        "star_slots": 9,
+        "bonus": 0.3
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "grade": 4,
+    "duration_years": 10,
+    "displayed_total_bonus": 4.5,
+    "true_meaning": [
+      1150,
+      3950
+    ],
+    "remaining": [
+      1,
+      1
+    ],
+    "actions": [
+      "提升大阵",
+      "启动大阵"
+    ],
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "minimum_lives": 100,
+      "minimum_law_bodies": 1,
+      "note": "正文所述开启条件，图中没有显示世数门槛。"
+    }
+  },
+  {
+    "file": "assets/f5814a40ecc82e995a19cfcc.png",
+    "sha256": "80d2625e76355561b6078be00220e80cac400fb69d9f79056bd56b75bd076147",
+    "guide_id": "670104113182146655",
+    "ordinal": 23,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnEL_CrFO1gCAJxwXjNWZFH6bfKr.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "四品六道轮回大阵·提升资源核算",
+    "units": "功德和轮回真意点数，修炼速度倍数，游戏年，剩余次数及上限",
+    "scope": "凝聚诸界道身后可布阵。弹窗只列提升消耗，不能套到启动大阵。弹窗的运转获得与暗底的总计增加分列，未核实差值来源或下一品效果。",
+    "image_review": "中央提升弹窗显示四颗亮星、运转获得4倍及两项消耗。下方暗底显示四品六道轮回大阵、每次十年、总计增加4.5倍、轮回真意与剩余次数。缺口取需求减持有与零的较大值。",
+    "records": [
+      {
+        "name": "功德",
+        "owned": 46209,
+        "required": 2000,
+        "shortfall": 0
+      },
+      {
+        "name": "轮回真意",
+        "owned": 1150,
+        "required": 3950,
+        "shortfall": 2800
+      }
+    ],
+    "unresolved_regions": [
+      "弹窗遮挡六道道身面板，未核对各道星级及各自加成。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "stars": 4,
+    "action": "提升",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "background": {
+      "name": "四品六道轮回大阵",
+      "grade": 4,
+      "duration_years": 10,
+      "displayed_total_bonus": 4.5,
+      "true_meaning": [
+        1150,
+        3950
+      ],
+      "remaining": [
+        1,
+        1
+      ],
+      "actions": [
+        "提升大阵",
+        "启动大阵"
+      ]
+    },
+    "popup_effect": "运转获得4倍修炼速度",
+    "popup_displayed_multiplier": 4
+  },
+  {
+    "file": "assets/9ebb7b0e80d25703ac1957e0.png",
+    "sha256": "ba5c3ae089ae8d381bd2e8cab22d064f8d4c9cb959d93b73e98b07459d70ed02",
+    "guide_id": "670104113182146655",
+    "ordinal": 24,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvHOBq-1CZ0fix9MuLtUOdP-NY6a.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "三生石·内照境淬炼道心",
+    "units": "情缘点，修为点/5秒，世，游戏年",
+    "scope": "三生石界面淬炼道心所需资源写情缘。旧包物品16184、16185的用途说明与画面交叉，不能直接用文字推定扣除物品ID。",
+    "image_review": "左上读内照境六星，中央三个位，底栏两项情缘各1/1。日志仅取完整一条。",
+    "records": [
+      {
+        "name": "淬炼道心",
+        "realm": "内照境",
+        "stars": 6,
+        "exp": 6100,
+        "seconds": 5,
+        "resource": "情缘",
+        "owned": 3480,
+        "need": 1750,
+        "surplus": 1730
+      },
+      {
+        "name": "斩却情缘",
+        "available": 2,
+        "counters": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "positions": [
+          "今生位",
+          "来生位",
+          "前生位"
+        ]
+      },
+      {
+        "name": "情缘日志",
+        "year": 66267,
+        "life": 258,
+        "realm": "人间道",
+        "country": "大梁国",
+        "bond_life": 1,
+        "reward": 420
+      }
+    ],
+    "unresolved_regions": [
+      "日志上方一条未完整显示，不按两条计算。未录入游戏角色姓名。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "sever_per_day": 1,
+      "max_people_per_action": 3,
+      "note": "仅据正文，不以图中可斩人数推定上限。"
+    }
+  },
+  {
+    "file": "assets/d02fadf431bfde4f53a09b5a.png",
+    "sha256": "41365d79bfb5c13bfcfbbe323e021326c4d8cff9ea3d01489645580243f67f0c",
+    "guide_id": "670104113182146655",
+    "ordinal": 25,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgLJ0d4xSBgsEO3pZn-bAjv8K4hj.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "望乡台·因果与洗涤道身",
+    "units": "游戏年、世、因果点和生命点",
+    "scope": "面板明确洗涤道身消耗因果，与图24的情缘分开。旧包物品说明存在交叉。四条日志各得200，不据此估计平均收入。",
+    "image_review": "上方已种因59、已结果25。下方四行按年份读取，金色记结因果，蓝色记结因。灵台境六星生命21560。",
+    "records": [
+      {
+        "row": 1,
+        "year": 62609,
+        "life": 250,
+        "realm": "饿鬼道",
+        "event": "结因果",
+        "karma": 200
+      },
+      {
+        "row": 2,
+        "year": 62940,
+        "life": 253,
+        "realm": "人间道",
+        "event": "结因",
+        "karma": 200
+      },
+      {
+        "row": 3,
+        "year": 65291,
+        "life": 256,
+        "realm": "饿鬼道",
+        "event": "结因",
+        "karma": 200
+      },
+      {
+        "row": 4,
+        "year": 66283,
+        "life": 259,
+        "realm": "人间道",
+        "event": "结因",
+        "karma": 200
+      }
+    ],
+    "unresolved_regions": [
+      "中间名牌区域不录入姓名，未将可见格数外推为总数。"
+    ],
+    "review": "部分字段已核对",
+    "version": "2.6.1",
+    "planted": 59,
+    "completed": 25,
+    "body": {
+      "realm": "灵台境",
+      "stars": 6,
+      "hp": 21560,
+      "resource": "因果",
+      "owned": 300,
+      "need": 925,
+      "shortfall": 625
+    },
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。"
+  },
+  {
+    "file": "assets/cdc7d350614153f431d091ba.png",
+    "sha256": "597790ab20b4208fe6bfc66a1ea0b57d539ecbb45f40f5f35a0956d720f4040f",
+    "guide_id": "670104113182146655",
+    "ordinal": 26,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/670104113182146655",
+    "post_edited_unix": 1763898725,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgB1qze65mOsHywVDtrU0MG3dAuU.png",
+    "confidence": "历史原图目视核对，截图客户端版本未单独标明。Android APK 1.1.6仅作静态交叉验证，样本不代表当前线上状态。",
+    "title": "生死簿·录入众生名",
+    "units": "录入人数、攻击防御生命点",
+    "scope": "画面说明称望乡台因果已了的众生可录入生死簿。界面为已有加成，不能以总值除以人数推定下一次收益。",
+    "image_review": "按下方信息区核对已录入、可录入及三项属性。与旧包物品1993用途一致，不将图25计数之和当作录入公式。",
+    "records": [
+      {
+        "name": "生死簿",
+        "recorded": 84,
+        "available": 1,
+        "attack": 1800,
+        "defense": 1450,
+        "hp": 9500,
+        "apk_item_id": 1993,
+        "actions": [
+          "进入望乡台",
+          "录入众生名"
+        ]
+      }
+    ],
+    "unresolved_regions": [],
+    "review": "完整结构化",
+    "version": "2.6.1",
+    "image_version": null,
+    "version_basis": "攻略正文自述，附图未单独标版。",
+    "guide_hypotheses": {
+      "note": "正文称过桥后在玄天秘藏第三层兑换，同时称种因与结果均可录入。图中说明限定因果已了，具体可录入条件未决。"
+    }
+  }
+]

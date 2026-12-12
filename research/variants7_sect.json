@@ -1,0 +1,100 @@
+[
+  {
+    "file": "assets/55712a8a476fa689d9feab42.png",
+    "canonical": "images/04.jpg",
+    "canonical_asset": "assets/2d43b03e4a904d644eb63db4.jpg",
+    "source_image": 4,
+    "sha256": "034556e98106034fa55bb38c106208a72a46c2c67d2b07d7b4c427d7785702bd",
+    "canonical_sha256": "2c77c6399dae01c8d42d69c6fded0512dcd1cf1c2063399eee35bf5170c0ee0a",
+    "evidence": "research/core_verified.json 的99条与三栏对齐。左栏1至37、中栏38至63适用凡界和仙界早期，下方说明仅洞真后合看右栏36项。中栏序58七星十重0.4375，序63一星十重0.125，右栏序1十一星二重247.5、序35九星十重0.5625。以2至10重分母1、2、3、10、20、30、90、180、360及星数乘45（六星起乘22.5）回算99项全合，仅为图内验算。 两版同图，仅作重复引用。按核心图坐标定位，转灰度后双三次对齐全图最大绝对差45/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/c12f05566bb23e8550d2df54.png",
+    "canonical": "images/06.jpg",
+    "canonical_asset": "assets/da082b9d6037550fa4f34b1b.jpg",
+    "source_image": 6,
+    "sha256": "c6cf213efe81bd7bb4ba1473c5e7f04d214d1cede4641f23be6c3147f0853664",
+    "canonical_sha256": "48ab1a3d70cf175838a25f54a36116835e8dbabda44f4887804f874c10915659",
+    "evidence": "research/core_verified.json 上半11行材料循环与十进制尾数抗性分开。11层抗金给蓝晶石，4、5、9、0尾无抗；黄色说明灵石和材料分别从300和15起每10层各增300和15，尾5给1玄术令。下表10层一品体魄丹丹方、99层五星分光剑、100层地元秘诀初始50均同图。Android APK 1.1.6 tablegangshilian 第10层为34×300、93×15、115×1（玄术令），未列丹方311；第100层仅2424×1。保留历史表，不将阶梯外推覆盖配置。 两版同图，仅作重复引用。按核心图坐标定位，转灰度后双三次对齐全图最大绝对差48/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/b8782042942baed24a470abc.png",
+    "canonical": "images/08.jpg",
+    "canonical_asset": "assets/ddebcf3ee52ffc5a5c687f6a.jpg",
+    "source_image": 8,
+    "sha256": "d847e2b4387fb8be327f2de6d877299cd4e6400bd6693076b716cf76498e9239",
+    "canonical_sha256": "7327cac9cdc33bf1956bc4ae183d0548e1eb1ee08c150b1763922cfdcc8635be",
+    "evidence": "research/core_verified.json 的8项与合并格一致。100、青云诀、500同属界主5至7，3000属8至10，5万与10万共用14至15；2万每日天地机缘上限2，10万本命法宝战斗触发上限3。底部一级天元秘术为生命低于50%，攻击30%加10097雷伤，回复满血20%，每场一次。Android APK 1.1.6 tablespells 97的_Level1为23871，_Icon才是10097。已存在的来源分歧，原因不明，不改图值。 两版同图，仅作重复引用。按核心图坐标定位，转灰度后双三次对齐全图最大绝对差40/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/83540e8761774cbba92c5f13.jpg",
+    "canonical": "images/09.jpg",
+    "canonical_asset": "assets/eca173c8a4db9ecd639ada9d.jpg",
+    "source_image": 9,
+    "sha256": "f188947c32bf35d582c7e3f500c2cd3977aaa5edd693982e0a0218f2584b54a6",
+    "canonical_sha256": "28433c44c6995e2e7f236cc8eca6a22f1597fabb43cc1592982ae65e6f47e74a",
+    "evidence": "research/core_verified.json 八格与两版圆盘吻合。按图上方起顺时针乾、巽、坎、艮、坤、震、离、兑。上乾约(542,224)，右上巽约(768,312)，下坤约(544,845)，左离右坎，排除镜像及旋转。玄天灵戒为汇总帖名称，图上没有属性、成本或解锁说明。 两版同图，仅作重复引用。按核心图坐标定位，转灰度后双三次对齐全图最大绝对差31/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/010d0276c3cbbaea4a7d97d3.png",
+    "canonical": "images/11.jpg",
+    "canonical_asset": "assets/d3306d20574e5d51aab51173.jpg",
+    "source_image": 11,
+    "sha256": "429d2b5bcddcf9835ce99b7b63f25c9b2dad0a0ab5f240cf68cdc2e91a2a1231",
+    "canonical_sha256": "05684b05d67e96ad3fe1537afd5703c4e39de9441707627f0e4b78b37c2c3401",
+    "evidence": "research/treasure_tables.json 左中仙7净心莲台34年、净魂玉40轮，均耗100；仙9为38年、44轮，消耗与限制格划斜线，不补零。右上玄天卷六洞虚21×5，虚天鼎前三星1.5%、1.7%、1.9%与Android APK 1.1.6 tablexutianding 权重15、17、19相符。底注表序不代表兑换优先级。右下绿行在两版均为醉仙酿与品级×10，旧结构化值需区分图文和配置。 两版同图，仅作重复引用。按核心图坐标定位，转灰度后双三次对齐全图最大绝对差53/255。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "field": "other[2].name",
+        "position": "右下绿色行左格，高清图 x2439至2726、y1859至1928",
+        "original": "醉仙葫",
+        "corrected": "醉仙酿",
+        "evidence": "末字可见酉旁和良。仅改原图转录名，Android APK 1.1.6 tablexuantiantreasure 第10项与物品1965仍名醉仙葫，应另存配置名。"
+      },
+      {
+        "field": "other[2].liquid_per_wine_rank",
+        "position": "右下绿色行右格，高清图 x2728至3590、y1859至1928",
+        "original": 0.1,
+        "corrected": 10,
+        "evidence": "图示品级×10灵液，效果写翻3倍，按图五品为50。Android APK 1.1.6 tablewineformula 的18行 _LinCost 均为 _Level×10，但物品1965区分酿造灵力与补充用玄天灵液，不能从该列推出补充比率。只纠正历史图值。"
+      },
+      {
+        "field": "other[0].later_material_each",
+        "position": "元天炉第二行，高清图 x2728至3590、y1719至1788",
+        "original": 1000,
+        "corrected": null,
+        "evidence": "图列500功德、30灵液，1000只在赤云石落青岩前出现一次，无各字。保留合写数量1000和两名，不据图认定每种各1000或合计1000。"
+      },
+      {
+        "field": "other[0].reforge_cost_multiplier",
+        "position": "元天炉第一行，高清图 x2728至3590、y1649至1718",
+        "original": [
+          1,
+          2
+        ],
+        "corrected": null,
+        "evidence": "图称固定1至2条器纹、消耗翻1至2倍。此处未界定是增量还是总量，tablexuantiantreasure 第6项仅说需更多材料。保留原词，暂不按总倍率1至2计算。"
+      }
+    ]
+  },
+  {
+    "file": "assets/a6abe7b5435758ddb18e98db.png",
+    "canonical": "images/12.jpg",
+    "canonical_asset": "assets/fbc8b30282d37652569f3640.jpg",
+    "source_image": 12,
+    "sha256": "70747ffa566081a1f9234be9e80021fdcd501b7ec0f275b44610e611a0ad841a",
+    "canonical_sha256": "f67693fc1f4cce6c8397a00061754bc5e5bc2ed7cedbb00d4b80b1bb416e10fd",
+    "evidence": "research/round5_maps.json 按底起1、5、4、5、4、5、4、1格核对三层87格。第一层底起第2行最右蓝色身法，第三层底起第4行最左黄色攻诀。二层斜写遁术框(390,101,481,198)跨49、54格，横写真诀框(515,102,603,155)跨55、56格。各层15个标注格合计45格与Android APK 1.1.6 tabletianxuanmystery 的_Bei非零格完全重合，跨格归属仍为版式推断，空格不表示不可通行。 两版同图，仅作重复引用。按核心图坐标定位，转灰度后双三次对齐全图最大绝对差26/255。",
+    "equivalent": true,
+    "corrections": []
+  }
+]

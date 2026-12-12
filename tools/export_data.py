@@ -8,6 +8,38 @@ from inner_training import catalog as inner_catalog
 from apk_relations import audit as relation_audit, building_matches
 from exploration_yield import batches as exploration_batches, summarize as exploration_summary
 from decision_data import assemble, world_records
+from guard_linkage import add_guard_links, merit_routes
+from furnace_links import furnace_links
+from loot_linkage import build_loot
+from client_values import client_values
+from check_client_tables import verify as verify_client_tables, EVIDENCE as CLIENT_TABLE_CHECKS
+from gear_links import build_gear_links
+from reforge import attach_runes
+from ascend_links import build_ascend_links
+from pet_links import build_pet_links
+from sect_links import build_sect_links
+from sword_links import build_sword_links, sword_fitness_rows
+from pre_jinxian import build_pre_jinxian
+from gear_gate import build_gear_gates
+from treasure_budget import build_treasure_steps
+from heart_routes import build_heart_routes, attach_heart_sources
+from underworld_links import build_underworld_links
+from tour_links import build_tour_links
+from hermit_links import build_hermit_links
+from residence_links import build_residence_links
+from ruin_links import build_ruin_links
+from scholar_links import build_scholar_links
+from divine_links import build_divine_links
+from frontier_links import build_frontier_links
+from xuantian_links import build_xuantian_links
+from path_links import build_path_links
+from vocation_links import build_vocation_links
+from fate_links import build_fate_links
+from clan_links import build_clan_links
+from destiny_links import build_destiny_links
+from legacy_links import build_legacy_links
+from relic_links import build_relic_links
+from ancient_links import build_ancient_links
 from discovery import build_lookup, material_use
 from progression import craft_catalog, rank_costs, presets
 from combat_validation import apk_damage_catalog
@@ -19,6 +51,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 LIMIT = 60000
+# Raw sequences, even when consistent, have no demonstrated gameplay effect.
+STRUCTURE_ONLY = {
+    "table"+name:"单列连续编号。当前无直接读取证据，无法从此表确认效果或定价。"
+    for name in ("mizangdaoxuanfu","mizangjinghunyu","mizangjingxinliantai",
+                 "mizangwuzitianshu","mizangzijingping","shenshipoint")
+}
+STRUCTURE_ONLY.update({
+    "tabledemonbasematrix":"名称相符的阵灵说明不能证明阵表数值与生效幅度的对应关系。",
+    "tableyuanchunlundao":"编号与次数递增，尚不能证实绑定条件和周期。",
+    "tableyaochiflowerupgrade":"瑶池玄衍图中一品及1/50对应品级与收集数，无法验证品阶与升级等级组合。",
+    "tablexuanhuangmudian":"一级母殿图显示升级需70玄黄母气，未绑定旧包编号或产出。"
+})
 APK = "Android APK 1.1.6"
 LEGACY_UNITS = {
     11:"液耗按滴，丹药按颗，卷册按本，等级与境界分开，倍率按原列。",
@@ -174,9 +218,22 @@ def export(check):
         duplicates = json.loads((ROOT/"research/round5_duplicate_proof.json").read_text(encoding="utf-8"))
         fragments = []
         hashes = dict(db.execute("SELECT file,sha256 FROM assets"))
-        for file in sorted((ROOT/"research").glob("round5_extra_*.json")):
-            for t in json.loads(file.read_text(encoding="utf-8")):
+        previous_files = sorted((ROOT/"research").glob("round5_extra_*.json"))
+        current_files = [ROOT/"research/queue_evidence.json", *sorted((ROOT/"research").glob("evidence7_*.json"))]
+        next_files = sorted((ROOT/"research").glob("evidence8_*.json"))
+        rune_path = ROOT/"research/qiwen_panels.json"
+        rune_panels = json.loads(rune_path.read_text(encoding="utf-8"))
+        previous_extra, current_extra, new_extra = [], [], []
+        cross_checks = []
+        field_source, field_rows = None, []
+        for file in [*previous_files, *current_files, *next_files, rune_path]:
+            pages = (rune_panels if file==rune_path else json.loads(file.read_text(encoding="utf-8")))
+            for t in pages:
                 target = t["file"]
+                if file==rune_path and t.get("evidence_ref"):
+                    if target not in reviewed_tables or t["review"]!="补充核对":
+                        raise ValueError(("器纹补充记录须引用已审图",target))
+                    continue
                 if target in reviewed_tables or t["sha256"] != hashes[target] or not links.get(target):
                     raise ValueError(("Duplicate or unknown image", target))
                 if t.get("guide_id") and str(t["guide_id"]) not in {str(r["guide_id"]) for r in links[target]}:
@@ -188,6 +245,21 @@ def export(check):
                 t.setdefault("ordinal",relation["ordinal"])
                 if t.get("review")=="完整结构化" and (not t["records"] or not t["image_review"] or t["unresolved_regions"]):
                     raise ValueError(("Incomplete secondary review",target))
+                # The second transcript is evidence of agreement or conflict, not a second sample.
+                if str(t["guide_id"])=="406784100133766389" and t["ordinal"]==2:
+                    field_source, field_rows = t, t["records"]
+                if "canonical_review" in t:
+                    ref = t["canonical_review"]
+                    original = indexed_images[ref["source_image"]]
+                    duplicates.append(dict(file=target,canonical=original["file"],canonical_asset=original["asset"],
+                                           source_image=ref["source_image"],sha256=t["sha256"],
+                                           canonical_sha256=original["sha256"], evidence=ref["evidence"],
+                                           source_post=t["source_post"], reference_scope="image_cross_checks"))
+                    if len(dump(t).encode())>LIMIT-16:
+                        t["record_count"]=len(t["records"])
+                        t["record_parts"]=shards(f"verified/cross_{Path(target).stem}",t.pop("records"))
+                    cross_checks.append(t)
+                    continue
                 # A cropped panel proves only the cited fields, not a second set of observations.
                 if len(t["records"])==1 and ("sha256_of_selection" in t["records"][0] or
                                              "reference_ordinal" in t["records"][0]):
@@ -201,7 +273,13 @@ def export(check):
                 reviewed_tables[target]=t
                 reviewed_assets.add(target)
                 extra.append(t)
+                if file==rune_path:
+                    continue
+                group = new_extra if file in next_files else current_extra if file in current_files else previous_extra
+                group.append(t)
         full_assets = {file for file, table in reviewed_tables.items() if table.get("review") == "完整结构化"}
+        if not field_source or len(field_rows)!=345:
+            raise ValueError("仙界攻略第2图缺少灵地位置")
         for t in fragments:
             selection = t["records"][0]
             n = selection.get("source_image")
@@ -216,6 +294,38 @@ def export(check):
             duplicates.append(dict(file=t["file"],canonical=original["file"],canonical_asset=original["asset"],
                                    source_image=n,sha256=t["sha256"],canonical_sha256=original["sha256"],
                                    evidence=t["image_review"],reference_scope=selection,source_post=t["source_post"]))
+        def variants_for(batch):
+            return [row for proof in sorted((ROOT/"research").glob(f"variants{batch}_*.json"))
+                    for row in json.loads(proof.read_text(encoding="utf8"))]
+        previous_variants, new_variants = variants_for(7), variants_for(8)
+        high_res = previous_variants + new_variants
+        if len({v["file"] for v in high_res})!=len(high_res):
+            raise ValueError("Duplicate high resolution review")
+        for review in high_res:
+            if (type(review["equivalent"]) is not bool or not review.get("evidence")
+                    or not isinstance(review["corrections"],list) or
+                    hashes.get(review["file"])!=review["sha256"] or
+                    indexed_images[review["source_image"]]["sha256"]!=review["canonical_sha256"]):
+                raise ValueError(("Missing evidence",review["file"]))
+            selection = review.get("selection_equivalent",False)
+            if type(selection) is not bool or (selection and review["equivalent"]):
+                raise ValueError(("Ambiguous selection",review["file"]))
+            if review["equivalent"] or selection:
+                link = {k:review[k] for k in ("file","canonical","canonical_asset","source_image",
+                                               "sha256","canonical_sha256","evidence")}
+                if selection:
+                    ref = review["reference_scope"]
+                    if (ref["source_image"]!=review["source_image"] or not ref["fields"] or
+                            ref["record_path"]!="research/core_verified.json" or review["corrections"]):
+                        raise ValueError(("Ambiguous chart selection",review["file"]))
+                    chart, = [r for r in core_tables if r["source_image"]==ref["source_image"]]
+                    subset = [{k:r[k] for k in ref["fields"]} for r in chart[ref["group"]]]
+                    raw = json.dumps(subset,sort_keys=True,ensure_ascii=False,separators=(",",":"))
+                    if (not subset or len(subset)!=ref["row_count"] or
+                            hashlib.sha256(raw.encode()).hexdigest()!=ref["sha256_of_selection"]):
+                        raise ValueError(("Changed chart selection",review["file"]))
+                    link["reference_scope"] = ref
+                duplicates.append(link)
         linked = {p["file"]: p for p in duplicates}
         if len(linked)!=len(duplicates):
             raise ValueError("Multiple references to the same asset")
@@ -226,6 +336,24 @@ def export(check):
                     p["canonical_asset"]==original["asset"] and original["sha256"]==p["canonical_sha256"]
                     and original["asset"] in full_assets and p["canonical"]==original["file"] and p["evidence"]):
                 raise ValueError(("Invalid image equivalence",p["file"]))
+        effects = list(apk_damage_catalog(db))
+        gear_sections,gear_audit=build_gear_links(db,effects)
+        attach_runes(gear_sections,rune_panels,reviewed_tables)
+        for r in gear_sections["gear_condition_evidence"]:
+            if r["file"] in full_assets:
+                table=reviewed_tables[r["file"]]
+                if (table.get("related_section") and table.get("apk_check",{}).get("_ID")==r["id"]
+                        and [v["item_id"] for v in table["records"]]==[r["previous_item_id"],r["item_id"]]
+                        and all(table["conditions"][k]==r[k] for k in ("mixer_name","furnace_name"))):
+                    r["full_review"]="additional_images"
+                    continue
+            if r["file"] in reviewed_tables or r["file"] in linked:
+                raise ValueError(("Merge overlapping refinement image evidence",r["file"]))
+            fields=("previous_name","target_name","previous_realm","wear_realm","mixer_name","furnace_name")
+            reviewed_assets.add(r["file"])
+            reviewed_tables[r["file"]]=dict(verified_field_count=sum(bool(r[k]) for k in fields),
+                image_validation="已核前后物品名、佩用境界、炼器师、炉名。像素范围见 gear_condition_evidence。",
+                unresolved_regions=["其余属性、材料、精炼结果及其他界面区域"])
         images = []
         for item in records(db, "SELECT * FROM assets ORDER BY file"):
             item["guide_references"] = links.get(item["file"], [])
@@ -290,22 +418,6 @@ def export(check):
                            source=APK)
             talismans.append(row)
         joins["talisman_stat_buffs"] = shards("talismans/stat_buffs", talismans)
-        pills = []
-        for row in records(db, """SELECT f.*,i._ID AS item_id,i._Name AS name,i._Desc AS description,
-                    a._Name AS mat1,b._Name AS mat2,c._Name AS mat3
-                FROM apk_tableelixirsformula f JOIN apk_tableitem i ON i._ID=f._itemid
-                JOIN apk_tableitem a ON a._ID=f._needitemid1 JOIN apk_tableitem b ON b._ID=f._needitemid2
-                JOIN apk_tableitem c ON c._ID=f._needitemid3
-                WHERE i._Name IN ('一品洗髓丹','二品洗髓丹','三品洗髓丹','四品洗髓丹','五品洗髓丹','六品洗髓丹',
-                                  '一品浑天丹','二品浑天丹','三品浑天丹','四品浑天丹','五品浑天丹','六品浑天丹')
-                ORDER BY i._ID"""):
-            gain = re.search(r"永久增加(\d+)点(攻击|防御).*?超过(\d+)颗",row["description"])
-            if gain:
-                pills.append({"item_id": row["item_id"], "name": row["name"], "points": int(gain[1]),
-                              "stat": gain[2], "safe_use_count": int(gain[3]), "source": APK,
-                              "craft_time_raw": row["_Time"], "ingredients": {
-                                  row[f"mat{i}"]: row[f"_needitemnum{i}"] for i in (1,2,3)}})
-        joins["pill_decisions"] = shards("alchemy/decisions", pills)
         treasure_table = next(row for row in image_tables if row["source_image"] == 11)
         pill_xp = {}
         for row in records(db, "SELECT _ID,_Desc FROM apk_tableitem WHERE _ID BETWEEN 25 AND 33 ORDER BY _ID"):
@@ -314,7 +426,8 @@ def export(check):
             "pill_xp": pill_xp, "level_costs_source_image": 11, "pill_xp_source": APK,
             "compass_cost_apk_raw": db.execute("SELECT _Get FROM apk_tablexuantiantreasure WHERE _Item=1963").fetchone()[0],
             "compass_need_apk_raw": db.execute("SELECT _Need FROM apk_tablexuantiantreasure WHERE _Item=1963").fetchone()[0],
-            "compass_unlock_note": "3.2攻略为散仙1；早期APK _Need 原值保留，不能直接套为当前入口解锁",
+            "cost_direction": "图11的产出按当前档，升级消耗和境界限制按当前档升下一档。首购和逐档差值见 treasure_steps。",
+            "compass_unlock_note": "旧包试炼91要求通关剧毒魔界北域。按顺序还需过88层散仙1阶，并非人物91级。未核现版。",
             "compass_source": "https://www.taptap.cn/moment/676554726136876456"})
         joins["officers_map_id"] = shards("relations/officers_map_id", records(db, """
             SELECT o.*,p._name AS territory_name FROM apk_tablethreeworldofficer o
@@ -355,11 +468,14 @@ def export(check):
                 t["record_parts"] = shards(f"verified/grid_{t['source_image']:02}", t.pop("records"))
         joins["image_tables"] = shards("verified/image_tables", primary)
         joins["additional_images"] = shards("verified/additional_images",extra)
+        joins["image_cross_checks"] = shards("verified/image_cross_checks",cross_checks)
         variants = json.loads((ROOT/"research/round5_variants.json").read_text(encoding="utf-8"))
         for pair in variants["candidates"]:
             if indexed_images[pair["core_id"]]["sha256"]!=pair["core_sha256"] or hashes[pair["file"]]!=pair["sha256"]:
                 raise ValueError("Image variants need another pass")
         joins["image_variants"] = write("quality/image_variants.json",variants)
+        if high_res:
+            joins["variant_reviews"] = shards("quality/variant_reviews",high_res)
         joins["verified_duplicates"] = write("quality/verified_duplicates.json", duplicates)
         inner = list(inner_catalog(db))
         joins["inner_training"] = shards("skills/inner_training", inner)
@@ -409,26 +525,159 @@ def export(check):
             ({"map": name, **summary} for name, summary in observed.items()))
         semantic_audit = json.loads((ROOT / "research/apk_audit.json").read_text(encoding="utf-8"))
         sections, decision_audit = assemble(db)
+        # Legacy readers consume a narrow, ordinary attack/defence view. Keep
+        # one recipe parser and verify the actual manual and product links.
+        pills = [dict(r) for r in sections["stat_pills"]
+                 if re.fullmatch("[一二三四五六七八九]品(?:洗髓丹|浑天丹)", r["name"])]
+        if len(pills) != 18 or len({r["name"] for r in pills}) != len(pills):
+            raise ValueError("普通攻防丹品级不完整或名称重复")
+        for pill in pills:
+            manual, = db.execute("""SELECT b._ID,b._Name,i._UseLimit FROM apk_tableitem b
+                JOIN apk_tableelixirsformula f ON f._dan=b._MinAttack
+                JOIN apk_tableitem i ON i._ID=f._itemid
+                WHERE b._Type=18 AND i._Type=22 AND i._Use=1 AND f._dan=? AND i._ID=?""",
+                (pill["formula_id"],pill["item_id"]))
+            if manual[1] != pill["name"]+"丹方" or manual[2] != pill["safe_use_count"]:
+                raise ValueError(("丹方名称或服用警戒数量不符",pill["name"],tuple(manual)))
+            pill.update(manual_id=manual[0],manual_name=manual[1])
+        joins["pill_decisions"] = shards("alchemy/decisions", pills)
         world_records(db, primary, sections, decision_audit)
+        # Keep both historical observations. The guide's number also occurs in an
+        # unrelated field. This equality alone cannot establish a transcription error.
+        note = next(t["secret"] for t in primary if t["source_image"] == 8)
+        spell = next(r for r in effects if r["category"]=="secret" and r["name"]==note["name"])
+        fixed = spell["flat_by_rank"][note["level"]-1]
+        icon, = db.execute("SELECT _Icon FROM apk_tablespells WHERE _ID=?", (spell["id"],)).fetchone()
+        if fixed != note["lightning_damage"]:
+            sections["decision_conflicts"].append({
+                "name":note["name"],"id":spell["id"],"table":"tablespells",
+                "kind":"攻略与旧包雷伤不一致","source_image":8,"source":"images/08.jpg 下方天元秘术注释",
+                "rank":note["level"],"guide_flat":note["lightning_damage"],"apk_flat":fixed,
+                "icon_id":icon, "scope":"图中数值与图标ID相同，原因不明。模拟器选旧包等级列，当前版本须看同重详情。"})
         book = next(t for t in primary if t["source_image"]==33)
         joins["craft_ranks"] = write("decision/craft_ranks.json",book["upgrades"])
         sections["craft_offers"] = list(craft_catalog(book,sections["craft_manuals"]))
         sections["inner_ranks"] = list(rank_costs(inner))
+        panel = next(t for t in current_extra if t["guide_id"]=="696782784374506749" and t["ordinal"]==1)
+        ranks = {(s["id"],s["rank"]):s for s in sections["inner_ranks"]}
+        for sample in panel["records"]:
+            if sample["panel"]!="内修" or "next_cost" not in sample:
+                continue
+            following = ranks[sample["id"],sample["layer"]+1]
+            if following["name"]!=sample["name"] or following["cost"]!=sample["next_cost"]:
+                raise ValueError(("内修下重费用分歧",sample))
+            following.update(cost_evidence=panel["file"])
+            if sample["layer"]>0:
+                current = ranks[sample["id"],sample["layer"]]
+                current["displayed_total"]=sample["value"]
+                current["gain_evidence"]=panel["file"]
+                current["gain_check"]="同重累计吻合" if (current["effect"].startswith(sample["stat"])
+                    and current["linear_total"]==sample["value"]) else "原图显示值与线性情景有分歧"
         sections["materials"] = material_use(sections, observed)
+        previous_sections = set(sections)
+        evidence_client = json.loads((ROOT/"research/client_numeric.json").read_text(encoding="utf8"))
+        if evidence_client["apk_sha256"] != apk_metadata["apk_sha256"]:
+            raise ValueError("Client evidence belongs to another APK")
+        joins["client_numeric_evidence"] = write("sources/client_numeric.json",evidence_client)
+        client_audit = add_guard_links(db,sections)
+        sections["merit_routes"] = merit_routes(db,sections,primary)
+        hall = {r["ordinal"]:r for r in current_extra if str(r["guide_id"])=="693485218966798504"}
+        rule,repeat = hall[2],hall[25]
+        evidence = []
+        tasks = {r["task_id"]:r for r in sections["merit_routes"]}
+        for picture in (rule,repeat):
+            for panel in picture["records"]:
+                if "task_id" not in panel:
+                    continue
+                task = tasks[panel["task_id"]]
+                if (task["task"]!=panel["name"] or task["merit"]!=panel["merit"]
+                        or (task["need_level_raw"] or None)!=panel["level_id"]
+                        or bool(task["npc_ids"])!=(panel["requirement"]=="战胜所有敌人")):
+                    raise ValueError(("功曹殿截图条件不符",task["task_id"]))
+                evidence.append(dict(ordinal=picture["ordinal"],image_url=picture["image_url"],**panel))
+        if len(evidence)!=5 or {r["ordinal"] for r in evidence if r["task_id"]==2156}!={2,25}:
+            raise ValueError("梵度天功德案例缺少双图对照")
+        joins["merit_policy"] = write("merit/policy.json",dict(name="功曹殿单任务规则",
+            scope=rule["scope"],source_post=rule["source_post"],ordinal=rule["ordinal"],
+            version=rule["version"],proof=evidence,example_task_id=2156,
+            limitation="图2和图25同一攻略。两处计时条不证明完整周期。接引试炼不计为功德来源。"))
+        sections["smith_titles"] = [dict(id=i,name=name,source=APK+" / tablemixer")
+                                    for i,name in db.execute("SELECT _quality,_name FROM apk_tablemixer ORDER BY _quality")]
+        sections["furnace_upgrades"] = furnace_links(db,sections)
+        loot, checks = build_loot(db)
+        sections.update(loot)
+        client_audit.extend(checks)
+        client_audit.extend(client_values(db,sections))
         combat_report = json.loads((ROOT / "research/round5_combat.json").read_text(encoding="utf-8"))
         joins["combat_apk_rules"] = write("combat/apk_rules.json", combat_report)
-        effects = list(apk_damage_catalog(db))
+        joins["spell_study"] = write("combat/spell_study.json", [
+            dict(level=level, damage=damage, times=times, chance=chance, cost_total=cost,
+                 source="tablespellupgrade._Level/_Damage/_Times/_Chance/_Costalll")
+            for level, damage, times, chance, cost in db.execute(
+                "SELECT _Level,_Damage,_Times,_Chance,_Costalll FROM apk_tablespellupgrade ORDER BY _Level")])
         joins["combat_effects"] = shards("combat/effects", effects)
+        client_tables = verify_client_tables(db,json.loads(CLIENT_TABLE_CHECKS.read_text(encoding="utf8")),evidence_client)
+        before_expansion = set(sections)
+        prior_client_tables = {r["table"] for r in client_audit}
+        chart, = [t for t in new_extra if str(t["guide_id"]) == "730529854058924822" and t["ordinal"] == 13]
+        sections["sword_fitness"] = sword_fitness_rows(db, chart)
+        client_audit.append(dict(table="tableswordfitness", source=chart["source_post"],
+            finding="间接对照同帖图13的0至50%共101档及图8双剑座41.5%和41%。_Grade与契合度显示百分数的十倍相符。表中无消耗，不证实客户端读取、ID绑定或上限。"))
+        for build_links in (build_ascend_links,build_pet_links,build_gear_links,
+                            build_sect_links,build_sword_links,build_underworld_links,
+                            build_tour_links,build_hermit_links,build_residence_links,
+                            build_ruin_links,build_scholar_links,build_divine_links,build_frontier_links,
+                            build_xuantian_links,build_path_links,build_vocation_links,build_fate_links,
+                            build_clan_links,build_destiny_links,build_legacy_links,build_relic_links,
+                            build_ancient_links):
+            new, audit_rows = (gear_sections,gear_audit) if build_links is build_gear_links else build_links(db)
+            if (sections.keys() | joins.keys()) & new.keys() or any(not isinstance(r.get("name"),str) or not r["name"]
+                                                   for group in new.values() for r in group):
+                raise ValueError(("Invalid or duplicate section",build_links.__name__))
+            sections.update(new)
+            client_audit.extend(audit_rows)
+        sections["pre_jinxian"] = build_pre_jinxian(db, sections)
+        hearts, = (r for r in current_extra if str(r["guide_id"])=="670104113182146655" and r["ordinal"]==6)
+        sections["heart_routes"] = build_heart_routes(sections,hearts)
+        sections["gear_gates"] = build_gear_gates(sections)
         map_data = map_indexes(db)
+        attach_heart_sources(db,sections,map_data)
+        sections["treasure_steps"] = build_treasure_steps(map_data,sections,treasure_table,pill_xp)
+        # Match the second print by element, grade, coordinates AND APK key,
+        # retaining every conflict in the original comparison against figure 43.
+        field_index = {(r["element"],r["grade"],r["location"]): r for r in map_data["spirit_field_comparison"]}
+        field_variants = []
+        for r in field_rows:
+            value = field_index[r["element"],r["grade"],r["location"]]
+            if (value.get("apk_id"),value.get("place_raw")) != (r["apk_id"],r["apk_place"]):
+                raise ValueError(("灵地异版图与旧包不符",r))
+            if value["comparison"]=="两表一致":
+                continue
+            old, = [s for s in map_data["spirit_field_comparison"] if s.get("source_image")==43
+                    and s["element"]==r["element"] and s["row"]==r["row"]]
+            field_variants.append(dict(name=r["location"],element=r["element"],grade=r["grade"],
+                location=r["location"],row=r["row"],original_location=old["location"],
+                original_note=old.get("annotation"),original_image=43,source=field_source["file"],
+                source_post=field_source["source_post"],apk_table=value["apk_table"],apk_id=r["apk_id"],
+                place_raw=r["apk_place"],scope="仙界攻略图2与旧包位置一致，保留图43异文。未实测当前版本。"))
+        map_data["spirit_field_variants"] = field_variants
         for key, rows in map_data.items():
             area = "treasures" if key.startswith(("xuantian_","xutianding_")) else "maps"
             joins[key] = shards(f"{area}/{key}", rows)
         for key, rows in sections.items():
             joins[key] = shards(f"decision/{key}", rows)
+        baseline_tables = {r["table"] for r in semantic_audit["reviewed_tables"]}
+        semantic_audit["reviewed_tables"] = [r for r in semantic_audit["reviewed_tables"]
+                                             if r["table"] not in STRUCTURE_ONLY]
         known = {r["table"] for r in semantic_audit["reviewed_tables"]}
-        prior_checked = len(known)
         by_name = {r["table"]: r for r in semantic_audit["reviewed_tables"]}
-        for r in [*decision_audit, *combat_report["reviewed_tables"], *MAP_AUDIT, *TABLE_AUDIT]:
+        prior_audit = [*decision_audit, *combat_report["reviewed_tables"], *MAP_AUDIT, *TABLE_AUDIT]
+        previous_tables = baseline_tables | {r["table"] for r in prior_audit}
+        pending_notes = STRUCTURE_ONLY.copy()
+        for r in [*prior_audit, *client_audit]:
+            if r["table"] in pending_notes:
+                pending_notes[r["table"]] += " "+r["finding"]
+                continue
             if r["table"] not in known:
                 if not db.execute("SELECT 1 FROM apk_catalog WHERE source_table=?", (r["table"],)).fetchone():
                     raise ValueError(("Unknown table", r))
@@ -438,6 +687,28 @@ def export(check):
             elif r["finding"] != by_name[r["table"]]["finding"]:
                 by_name[r["table"]].setdefault("crosschecks",[]).append(r["finding"])
         semantic_audit["related_conflicts"] = joins["decision_conflicts"]
+        path_by_table = {t["table_name"]: t["parts"] for rows in catalog.values() for t in rows}
+        for r in client_tables:
+            r["source_parts"] = path_by_table["apk_"+r["name"]]
+            r["review"] = by_name.get(r["name"])
+            if not r["review"]:
+                r["pending"] = pending_notes.get(r["name"],"尚未核实关键字段含义。")
+            r["audit_basis"] = ("仅结构或语义待核" if not r["review"] else
+                "有字段读取证据" if r["readers"] else "仅跨表或原图对照")
+        if not pending_notes.keys() <= {r["name"] for r in client_tables if not r["review"]}:
+            raise ValueError("Reconcile structural and semantic audits")
+        joins["client_tables"] = shards("decision/client_tables", client_tables)
+        sections["client_tables"] = client_tables
+        # Preserve complete findings and crosschecks in each table's evidence row.
+        # The original summary entry stays readable as more areas are verified.
+        if len(dump(semantic_audit).encode())>LIMIT:
+            semantic_audit["details"] = "按表名查 client_tables 的 review，含完整说明、交叉核验与字段读取位置。"
+            condensed = [{"table":v["table"],"finding":v["finding"]} for v in by_name.values()]
+            semantic_audit["reviewed_tables"] = condensed
+            if len(dump(semantic_audit).encode())>LIMIT:
+                for v in condensed:
+                    if len(v["finding"])>21:
+                        v["finding"]=v["finding"][:20]+"…"
         joins["apk_audit"] = write("sources/apk_audit.json", semantic_audit)
         indexed = {**sections,"talisman_stat_buffs":talismans,"inner_training":inner,
                    "liquid_conversion":liquid,"ruin_sites":map_data["ruin_sites"]}
@@ -445,7 +716,6 @@ def export(check):
             json.loads((ROOT / "检索别名.json").read_text(encoding="utf-8")),shards,write,extra)
         relation_report = relation_audit(db)
         joins["apk_relation_checks"] = write("sources/apk_relation_checks.json", relation_report)
-        path_by_table = {table["table_name"]: table["parts"] for tables in catalog.values() for table in tables}
         curated_domains = {
             "exploration": ("tabletravelmap", "tablemapexploreevent1", "tablemapexploreevent2",
                             "tablemapexploreevent3", "tablethreeworldtourmonster"),
@@ -486,19 +756,51 @@ def export(check):
             "round_5_core_images_fully_structured": sum(row["status"] == "完整结构化" for row in core),
             "round_5_reviewed_ids": sorted(new_ids),
             "round_5_image_rows_including_rechecks": fifth_count,
-            "round_5_other_image_rows":sum(t.get("record_count",len(t.get("records",[]))) for t in extra),
-            "round_5_other_images_completed":sum(t["review"]=="完整结构化" for t in extra),
+            "round_5_other_image_rows":sum(t.get("record_count",len(t.get("records",[]))) for t in previous_extra),
+            "round_5_other_images_completed":sum(t["review"]=="完整结构化" for t in previous_extra),
+            "round_7_rows":sum(t.get("record_count",len(t.get("records",[]))) for t in current_extra),
+            "round_7_images_completed":sum(t["review"]=="完整结构化" for t in current_extra),
+            "round_7_images_partial":sum(t["review"]!="完整结构化" for t in current_extra),
+            "round_7_refs_excluded":len(cross_checks)+sum(r["equivalent"] for r in previous_variants),
+            "round_7_variant_reviews":len(previous_variants),
+            "round_8_same_chart":sum(r["equivalent"] for r in new_variants),
+            "round_8_same_selection":sum(r.get("selection_equivalent",False) for r in new_variants),
+            "round_8_merit_routes":len(sections["merit_routes"]),
+            "round_8_merit_guide_candidates":sum(r["guide_candidate"] is not None for r in sections["merit_routes"]),
+            "round_7_rechecked_field_rows":len(field_rows)-len(field_variants),
+            "round_8_rows":sum(t.get("record_count",len(t.get("records",[]))) for t in new_extra),
+            "round_8_images_completed":sum(t["review"]=="完整结构化" for t in new_extra),
+            "round_8_images_partial":sum(t["review"]!="完整结构化" for t in new_extra),
             "near_image_candidates_not_counted":len(variants["candidates"]),
+            "near_image_candidates_unresolved":sum(r["file"] not in linked and r["file"] not in full_assets
+                                                   for r in variants["candidates"]),
             "verified_duplicate_references_excluded":len(duplicates),
             "round_5_reused_rows_declared": sum(t.get("reused_existing_records",0) for t in fifth),
-            "round_5_decision_views": {k:len(rows) for k,rows in sections.items()},
+            "round_5_decision_views": {k:len(rows) for k,rows in sections.items() if k in previous_sections},
+            "client_decision_views": {k:len(rows) for k,rows in sections.items() if k in before_expansion-previous_sections},
+            "expanded_decision_views": {k:len(rows) for k,rows in sections.items()
+                                        if k not in before_expansion and k!="client_tables"},
+            "client_area_npc_templates":sum(len(r["area_templates"]) for r in sections["region_guards"]),
+            "client_newly_reviewed_tables": len(known-previous_tables),
+            "expanded_newly_reviewed_tables": len(known-previous_tables-prior_client_tables),
+            "expanded_reclassified_pending": sorted((previous_tables|prior_client_tables)-known),
+            "audit_basis": dict(Counter(r["audit_basis"] for r in client_tables)),
+            "tables_without_semantic_review": [r["name"] for r in client_tables if not r["review"]],
+            "client_sql_verification": {
+                "decoded_tables":len(client_tables),"matched_columns":sum(len(r["columns"]) for r in client_tables),
+                "matched_cells":sum(len(r["columns"])*r["rows"] for r in client_tables),
+                "columns_with_direct_read":sum(len(r["readers"]) for r in client_tables),
+                "tables_with_direct_read":sum(bool(r["readers"]) for r in client_tables),
+                "scope":"本地已解出的静态表可用 SQL 逐值重新编码复原，库内列对应客户端字段。引用计数不计作语义审核或线上验证。"},
             "round_5_skill_base_values": sum(r["base"] is not None for r in sections["skill_upgrades"]),
+            "skill_book_candidates": sum("book_candidate" in r for r in sections["skill_upgrades"]),
+            "skill_book_learning_title_conflicts": sum("unresolved_book" in r for r in sections["skill_upgrades"]),
             "round_5_combat_catalog_rows": len(effects),
             "round_5_lord_comparison":{"checked":sum("agreement" in r for r in sections["world_offices"]),
                 "differ":sum(r.get("agreement") is False for r in sections["world_offices"]),
                 "hp_differ":sum(r["alternate_15"]["hp_reference"]!=r["hp_reference"]
                                 for r in sections["world_offices"] if "agreement" in r)},
-            "round_5_checked_tables_added": len(known)-prior_checked,
+            "round_5_checked_tables_added": len(previous_tables)-len(baseline_tables),
             "round_4_newly_structured_images": sum(row["review"] == "完整结构化" for row in round_four_tables),
             "round_4_new_image_records": sum(len(row["records"]) for row in round_four_tables),
             "round_4_pill_decision_rows": len(pills),
@@ -522,6 +824,15 @@ def export(check):
         raise SystemExit(f"Stale or changed generated files: {(stale + failures)[:20]}")
     from offline import build
     build(check)
+    from chat_reference import render
+    from planner import Catalog
+    portable = ROOT / "金仙前速查.md"
+    content = render(Catalog(DATA))
+    if check:
+        if not portable.exists() or portable.read_text(encoding="utf8") != content:
+            raise SystemExit("金仙前速查与数据分片不同，请重新导出")
+    else:
+        portable.write_text(content,encoding="utf8",newline="\n")
     print(f"{len(expected)} JSON files {'verified' if check else 'exported'}")
 
 

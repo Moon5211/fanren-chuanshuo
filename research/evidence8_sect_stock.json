@@ -1,0 +1,783 @@
+[
+  {
+    "file": "assets/423b42ec64996074cd85b6c2.jpg",
+    "sha256": "d760852292646e41f2e7c6ec4f2245e6d594c3eed4b7a38dc1a95fbd8d09bf5b",
+    "guide_id": "573482425519178360",
+    "ordinal": 5,
+    "title": "仙宗与神宗 · 三至九品炼丹仙炉图纸报价",
+    "review": "部分核对",
+    "units": "物品为每笔所得件数与所需份数，贡献为每笔点数，次数为画面剩余/上限，名称中心纵坐标为原图像素。",
+    "scope": "图纸页，兑换的是图纸，成品须另行炼制。正文第8段（paragraphs.paragraph_index）提及两倍购买力，下列七对同名图纸符合该比例。未外推至令牌、丹药等商品。",
+    "image_review": "核对 x=17–955 和 x=990–1931 两列从三品至九品各7行，均为1张、1/1次。读取宗门贡献分母；左列50、右列10是当时持有量。最上方二品只保留图中文字和旧包参照。",
+    "unresolved_regions": [
+      "两列二品炼丹仙炉图纸一行均被截去图标、所得数量、贡献分母和可兑换次数。底部下一行只见边框。"
+    ],
+    "version": null,
+    "author": "执笔",
+    "source_post": "https://www.taptap.cn/moment/573482425519178360",
+    "post_edited_unix": 1724862100,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvhJbLK0RHzCd6HLVFsF9o-CVLJv.jpg",
+    "confidence": "公开截图逐行目视核对。版本未标。宗门归属由正文及相邻商品的旧包清单识别，界面标题未标注宗门。",
+    "image_size_px": [
+      1944,
+      2160
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablegodgangtreasure 和 tablefairygangtreasure 的 _ItemID 关联 tableitem；_Need 物品219为宗门贡献。按图纸 _Desc 核对可学称号，取对应成品全名匹配 tableforgingformula._name，再按产物ID关联 tabledanfurnace._ItemID。",
+      "resulting_furnaces": [
+        {
+          "blueprint_item_id": 967,
+          "learning_title": "九品炼器师",
+          "name": "三品炼丹仙炉",
+          "forging_formula_id": 209,
+          "ingredients": {
+            "万年铁精": 5999,
+            "墨烛铁": 5999,
+            "不周石": 5999
+          },
+          "furnace_item_id": 940,
+          "furnace_id": 23,
+          "alchemy_speed_bonus_pct": 60
+        },
+        {
+          "blueprint_item_id": 968,
+          "learning_title": "一品仙器师",
+          "name": "四品炼丹仙炉",
+          "forging_formula_id": 210,
+          "ingredients": {
+            "万年铁精": 6999,
+            "墨烛铁": 6999,
+            "不周石": 6999
+          },
+          "furnace_item_id": 941,
+          "furnace_id": 24,
+          "alchemy_speed_bonus_pct": 65
+        },
+        {
+          "blueprint_item_id": 969,
+          "learning_title": "二品仙器师",
+          "name": "五品炼丹仙炉",
+          "forging_formula_id": 211,
+          "ingredients": {
+            "万年铁精": 7999,
+            "墨烛铁": 7999,
+            "不周石": 7999
+          },
+          "furnace_item_id": 942,
+          "furnace_id": 25,
+          "alchemy_speed_bonus_pct": 70
+        },
+        {
+          "blueprint_item_id": 970,
+          "learning_title": "三品仙器师",
+          "name": "六品炼丹仙炉",
+          "forging_formula_id": 212,
+          "ingredients": {
+            "万年铁精": 8999,
+            "墨烛铁": 8999,
+            "不周石": 8999
+          },
+          "furnace_item_id": 943,
+          "furnace_id": 26,
+          "alchemy_speed_bonus_pct": 75
+        },
+        {
+          "blueprint_item_id": 971,
+          "learning_title": "四品仙器师",
+          "name": "七品炼丹仙炉",
+          "forging_formula_id": 213,
+          "ingredients": {
+            "万年铁精": 9999,
+            "墨烛铁": 9999,
+            "不周石": 9999
+          },
+          "furnace_item_id": 944,
+          "furnace_id": 27,
+          "alchemy_speed_bonus_pct": 80
+        },
+        {
+          "blueprint_item_id": 972,
+          "learning_title": "五品仙器师",
+          "name": "八品炼丹仙炉",
+          "forging_formula_id": 214,
+          "ingredients": {
+            "万年铁精": 10999,
+            "墨烛铁": 10999,
+            "不周石": 10999
+          },
+          "furnace_item_id": 945,
+          "furnace_id": 28,
+          "alchemy_speed_bonus_pct": 85
+        },
+        {
+          "blueprint_item_id": 973,
+          "learning_title": "六品仙器师",
+          "name": "九品炼丹仙炉",
+          "forging_formula_id": 215,
+          "ingredients": {
+            "万年铁精": 11999,
+            "墨烛铁": 11999,
+            "不周石": 11999
+          },
+          "furnace_item_id": 946,
+          "furnace_id": 29,
+          "alchemy_speed_bonus_pct": 90
+        }
+      ]
+    },
+    "unverified_mechanics": [
+      "上限刷新周期未知。学习资格、炼制成功概率与实际用时不同，旧包成品增速不能当成等比例时间缩短。",
+      "并非必须逐级购买。仙炉图纸不同于凡阶炼丹炉、炼器仙炉、紫金炼丹仙炉。"
+    ],
+    "records": [
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "三品炼丹仙炉图纸",
+        "grade": 3,
+        "quantity": 1,
+        "contribution": 600,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 746,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 85,
+          "item_id": 967,
+          "type_raw": 4,
+          "show_raw": 86,
+          "need_raw": "219,600;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "四品炼丹仙炉图纸",
+        "grade": 4,
+        "quantity": 1,
+        "contribution": 650,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 954,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 86,
+          "item_id": 968,
+          "type_raw": 4,
+          "show_raw": 87,
+          "need_raw": "219,650;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "五品炼丹仙炉图纸",
+        "grade": 5,
+        "quantity": 1,
+        "contribution": 700,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1163,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 87,
+          "item_id": 969,
+          "type_raw": 4,
+          "show_raw": 88,
+          "need_raw": "219,700;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "六品炼丹仙炉图纸",
+        "grade": 6,
+        "quantity": 1,
+        "contribution": 750,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1373,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 88,
+          "item_id": 970,
+          "type_raw": 4,
+          "show_raw": 89,
+          "need_raw": "219,750;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "七品炼丹仙炉图纸",
+        "grade": 7,
+        "quantity": 1,
+        "contribution": 800,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1582,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 89,
+          "item_id": 971,
+          "type_raw": 4,
+          "show_raw": 90,
+          "need_raw": "219,800;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "八品炼丹仙炉图纸",
+        "grade": 8,
+        "quantity": 1,
+        "contribution": 850,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1789,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 90,
+          "item_id": 972,
+          "type_raw": 4,
+          "show_raw": 91,
+          "need_raw": "219,850;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "九品炼丹仙炉图纸",
+        "grade": 9,
+        "quantity": 1,
+        "contribution": 900,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1998,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 91,
+          "item_id": 973,
+          "type_raw": 4,
+          "show_raw": 92,
+          "need_raw": "219,900;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "三品炼丹仙炉图纸",
+        "grade": 3,
+        "quantity": 1,
+        "contribution": 1200,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 745,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 74,
+          "item_id": 967,
+          "type_raw": 4,
+          "show_raw": 81,
+          "need_raw": "219,1200;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "四品炼丹仙炉图纸",
+        "grade": 4,
+        "quantity": 1,
+        "contribution": 1300,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 952,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 75,
+          "item_id": 968,
+          "type_raw": 4,
+          "show_raw": 82,
+          "need_raw": "219,1300;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "五品炼丹仙炉图纸",
+        "grade": 5,
+        "quantity": 1,
+        "contribution": 1400,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1163,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 76,
+          "item_id": 969,
+          "type_raw": 4,
+          "show_raw": 83,
+          "need_raw": "219,1400;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "六品炼丹仙炉图纸",
+        "grade": 6,
+        "quantity": 1,
+        "contribution": 1500,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1370,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 77,
+          "item_id": 970,
+          "type_raw": 4,
+          "show_raw": 84,
+          "need_raw": "219,1500;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "七品炼丹仙炉图纸",
+        "grade": 7,
+        "quantity": 1,
+        "contribution": 1600,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1580,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 78,
+          "item_id": 971,
+          "type_raw": 4,
+          "show_raw": 85,
+          "need_raw": "219,1600;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "八品炼丹仙炉图纸",
+        "grade": 8,
+        "quantity": 1,
+        "contribution": 1700,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1788,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 79,
+          "item_id": 972,
+          "type_raw": 4,
+          "show_raw": 86,
+          "need_raw": "219,1700;",
+          "max_times": 1
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "九品炼丹仙炉图纸",
+        "grade": 9,
+        "quantity": 1,
+        "contribution": 1800,
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 1997,
+        "apk": {
+          "table": "tablefairygangtreasure",
+          "index": 80,
+          "item_id": 973,
+          "type_raw": 4,
+          "show_raw": 87,
+          "need_raw": "219,1800;",
+          "max_times": 1
+        }
+      }
+    ],
+    "cropped_offers": [
+      {
+        "side": "左",
+        "sect": "神宗",
+        "name": "二品炼丹仙炉图纸",
+        "row_y_px": 539,
+        "visible_cost_labels": [
+          "宗门贡献"
+        ],
+        "quantity": null,
+        "cost": null,
+        "remaining": null,
+        "limit": null,
+        "apk_only": {
+          "table": "tablegodgangtreasure",
+          "index": 84,
+          "item_id": 966,
+          "type_raw": 4,
+          "show_raw": 85,
+          "need_raw": "219,550;",
+          "max_times": 1,
+          "quantity": 1,
+          "cost": [
+            {
+              "name": "宗门贡献",
+              "quantity": 550
+            }
+          ]
+        }
+      },
+      {
+        "side": "右",
+        "sect": "仙宗",
+        "name": "二品炼丹仙炉图纸",
+        "row_y_px": 538,
+        "visible_cost_labels": [
+          "宗门贡献"
+        ],
+        "quantity": null,
+        "cost": null,
+        "remaining": null,
+        "limit": null,
+        "apk_only": {
+          "table": "tablefairygangtreasure",
+          "index": 73,
+          "item_id": 966,
+          "type_raw": 4,
+          "show_raw": 80,
+          "need_raw": "219,1100;",
+          "max_times": 1,
+          "quantity": 1,
+          "cost": [
+            {
+              "name": "宗门贡献",
+              "quantity": 1100
+            }
+          ]
+        }
+      }
+    ],
+    "tab": "图纸",
+    "common_offers": {
+      "basis": "仅图中三至九品各一张。假设均未购且当期有一次额度，用于比较标价。",
+      "神宗": 5250,
+      "仙宗": 10500
+    }
+  },
+  {
+    "file": "assets/a3e528da4585868912bb9a82.jpg",
+    "sha256": "5070e6101b19329f8697f8b5f2dda30195e8b8623716583b7ae5a4a02ccdc65f",
+    "guide_id": "573482425519178360",
+    "ordinal": 11,
+    "title": "神宗主库 · 完美妖材、神术修炼心得和种子兑换",
+    "review": "部分核对",
+    "units": "物品为每笔所得件数与所需份数，贡献为每笔点数，次数为画面剩余/上限，名称中心纵坐标为原图像素。",
+    "scope": "底部高亮主库。正文第27段（paragraphs.paragraph_index）与神宗独有的两笔神术修炼心得对应。本图未展示洗髓丹、成品丹药报价或丹方。完美的大妖妖丹在此作为兑换材料。",
+    "image_review": "核对 x=24–1423。由右向左兑换，妖筋一行两种花费同时扣；中间两行神术修炼心得是两种可选方案。仙术心得1985/2的分母2为消耗。最上方妖骨行截断，不按完整报价统计。",
+    "unresolved_regions": [
+      "顶部完美的大妖妖骨一行可见妖筋和宗门贡献名称，图标数量、材料数量及贡献价格被遮挡，次数上缘也有截断。"
+    ],
+    "version": null,
+    "author": "执笔",
+    "source_post": "https://www.taptap.cn/moment/573482425519178360",
+    "post_edited_unix": 1724862100,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvitPaGVULOrzEVJZZ9U6sY4aCKb.jpg",
+    "confidence": "公开截图逐行目视核对。版本未标。宗门归属由正文及相邻商品的旧包清单识别，界面标题未标注宗门。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablegodgangtreasure 主库 _Index 22–28，按目标物品、_Need 全部材料及数量比对，联查 tableitem 名称；再查 tablefairygangtreasure 的同配方记录。仅有神宗截图，其他宗门匹配均为旧包参照。",
+      "demon_core_note": "tableitem #924 说明列出炼制七转金丹用途。旧包 tableelixirsformula #22 的三个材料槽均不是924，不能由该说明推断本图可兑换成品七转金丹或确定真实丹方。"
+    },
+    "unverified_mechanics": [
+      "未验证次数刷新周期。相同商品存在多种配方，不能按目标名称合并次数。",
+      "两种心得报价不表示仙术心得可反向兑换贡献。妖材并非成品七转金丹。"
+    ],
+    "records": [
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "完美的大妖妖筋",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "完美的大妖妖丹",
+            "quantity": 1
+          },
+          {
+            "name": "宗门贡献",
+            "quantity": 10
+          }
+        ],
+        "remaining": 10,
+        "limit": 10,
+        "row_y_px": 1140,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 22,
+          "item_id": 926,
+          "type_raw": 1,
+          "show_raw": 23,
+          "need_raw": "924,1;219,10;",
+          "max_times": 10
+        },
+        "apk_fairy_equivalent": [
+          {
+            "table": "tablefairygangtreasure",
+            "index": 138,
+            "item_id": 926,
+            "type_raw": 1,
+            "show_raw": 23,
+            "need_raw": "924,1;219,10;",
+            "max_times": 10
+          }
+        ]
+      },
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "神术修炼心得",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "仙术修炼心得",
+            "quantity": 2
+          }
+        ],
+        "remaining": 9999,
+        "limit": 9999,
+        "row_y_px": 1449,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 23,
+          "item_id": 13996,
+          "type_raw": 1,
+          "show_raw": 24,
+          "need_raw": "1424,2;",
+          "max_times": 9999
+        },
+        "apk_fairy_equivalent": []
+      },
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "神术修炼心得",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "宗门贡献",
+            "quantity": 200
+          }
+        ],
+        "remaining": 9999,
+        "limit": 9999,
+        "row_y_px": 1759,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 24,
+          "item_id": 13996,
+          "type_raw": 1,
+          "show_raw": 25,
+          "need_raw": "219,200;",
+          "max_times": 9999
+        },
+        "apk_fairy_equivalent": []
+      },
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "梦元果种子",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "梦灵草种子",
+            "quantity": 2
+          }
+        ],
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 2068,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 25,
+          "item_id": 1586,
+          "type_raw": 1,
+          "show_raw": 26,
+          "need_raw": "1587,2;",
+          "max_times": 1
+        },
+        "apk_fairy_equivalent": [
+          {
+            "table": "tablefairygangtreasure",
+            "index": 161,
+            "item_id": 1586,
+            "type_raw": 1,
+            "show_raw": 165,
+            "need_raw": "1587,2;",
+            "max_times": 1
+          }
+        ]
+      },
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "梦灵草种子",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "梦元果种子",
+            "quantity": 2
+          }
+        ],
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 2377,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 26,
+          "item_id": 1587,
+          "type_raw": 1,
+          "show_raw": 27,
+          "need_raw": "1586,2;",
+          "max_times": 1
+        },
+        "apk_fairy_equivalent": [
+          {
+            "table": "tablefairygangtreasure",
+            "index": 162,
+            "item_id": 1587,
+            "type_raw": 1,
+            "show_raw": 166,
+            "need_raw": "1586,2;",
+            "max_times": 1
+          }
+        ]
+      },
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "霜魄果种子",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "墨玄果种子",
+            "quantity": 2
+          }
+        ],
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 2688,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 27,
+          "item_id": 1588,
+          "type_raw": 1,
+          "show_raw": 28,
+          "need_raw": "1589,2;",
+          "max_times": 1
+        },
+        "apk_fairy_equivalent": [
+          {
+            "table": "tablefairygangtreasure",
+            "index": 163,
+            "item_id": 1588,
+            "type_raw": 1,
+            "show_raw": 167,
+            "need_raw": "1589,2;",
+            "max_times": 1
+          }
+        ]
+      },
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "墨玄果种子",
+        "quantity": 1,
+        "cost": [
+          {
+            "name": "霜魄果种子",
+            "quantity": 2
+          }
+        ],
+        "remaining": 1,
+        "limit": 1,
+        "row_y_px": 2995,
+        "apk": {
+          "table": "tablegodgangtreasure",
+          "index": 28,
+          "item_id": 1589,
+          "type_raw": 1,
+          "show_raw": 29,
+          "need_raw": "1588,2;",
+          "max_times": 1
+        },
+        "apk_fairy_equivalent": [
+          {
+            "table": "tablefairygangtreasure",
+            "index": 164,
+            "item_id": 1589,
+            "type_raw": 1,
+            "show_raw": 168,
+            "need_raw": "1588,2;",
+            "max_times": 1
+          }
+        ]
+      }
+    ],
+    "tab": "主库",
+    "cropped_offers": [
+      {
+        "side": "中",
+        "sect": "神宗",
+        "name": "完美的大妖妖骨",
+        "row_y_px": 831,
+        "visible_cost_labels": [
+          "完美的大妖妖筋",
+          "宗门贡献"
+        ],
+        "quantity": null,
+        "cost": null,
+        "remaining": null,
+        "limit": null,
+        "apk_only": {
+          "table": "tablegodgangtreasure",
+          "index": 21,
+          "item_id": 925,
+          "type_raw": 1,
+          "show_raw": 22,
+          "need_raw": "926,1;219,10;",
+          "max_times": 10,
+          "quantity": 1,
+          "cost": [
+            {
+              "name": "完美的大妖妖筋",
+              "quantity": 1
+            },
+            {
+              "name": "宗门贡献",
+              "quantity": 10
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

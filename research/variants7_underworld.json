@@ -1,0 +1,119 @@
+[
+  {
+    "file": "assets/a1568d1addabf2ea91477e0c.png",
+    "canonical": "images/02.jpg",
+    "canonical_asset": "assets/981c7a5142420b9691df2831.jpg",
+    "source_image": 2,
+    "sha256": "b78d64dcdc8532a4d25409f0f3d768af303ca5534ce37f57aedf4aa03af3ec3a",
+    "canonical_sha256": "a45f6ef30997bcc0a816e7ce70fe5598d225ed19d282441cb6453371cbbcb95f",
+    "evidence": "round5_maps 的十图四域各三路共120项。左栏南田山西域5500、左二上为地品法宝紫云钺，右栏丹霞洞西域3.45万、左二上为青元灵酒*2（旧包物品290作清元灵酒），大若岩南域6.2万、左为1w灵石即10000。右下说明限定手动探索且首次经过该位置，图1至3、4至6、7至9、10的血攻倍数依次10、15、20、25。两图橙色奖励行及条件相同。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/d1c78230e1f9d43baa159bdd.png",
+    "canonical": "images/13.jpg",
+    "canonical_asset": "assets/db126f43cdd912370b377784.jpg",
+    "source_image": 13,
+    "sha256": "c66db025c28579763bdcf9c1073ead52a4ff2c5a3d3253206aff6700da5dd308",
+    "canonical_sha256": "0f67d3acdf8e9327d56aa61590db1fa9db2f6c1bd6d41e42411b4cd1cf75d442",
+    "evidence": "core_verified 三界三组各30名，合并格每6人一项，凡界防御和攻击各5名。两图同位置均读作茶団真君、韵磬道人、苌狸仙君，三处偏差在转录。按下列三项对照后，100人逐名与 Android APK 1.1.6 的 tablethreeworldtourgenius._Name 对齐，_Reward 和 _Word3 均与所属属性及点数相符。位置框采用候选图左上原点像素，右下界不含。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "field": "core_verified.json source_image=13 records[9].teacher",
+        "old": "茶团真君",
+        "new": "茶団真君",
+        "position": "三界左列第10人",
+        "box": [
+          44,
+          615,
+          214,
+          675
+        ],
+        "basis": "第二字囗内是寸，有点，攻击500。 Android APK 1.1.6 tablethreeworldtourgenius._ID=16。"
+      },
+      {
+        "field": "core_verified.json source_image=13 records[47].teacher",
+        "old": "韵馨道人",
+        "new": "韵磬道人",
+        "position": "三界中列第18人",
+        "box": [
+          505,
+          1095,
+          680,
+          1155
+        ],
+        "basis": "第二字下部是石，生命400。_Name 为韵磬道人，_Word1 另称韵磬仙子。 Android APK 1.1.6 tablethreeworldtourgenius._ID=48。"
+      },
+      {
+        "field": "core_verified.json source_image=13 records[63].teacher",
+        "old": "长狸仙君",
+        "new": "苌狸仙君",
+        "position": "三界右列第4人",
+        "box": [
+          950,
+          255,
+          1148,
+          314
+        ],
+        "basis": "首字上部有艹，防御300。 Android APK 1.1.6 tablethreeworldtourgenius._ID=22。"
+      }
+    ]
+  },
+  {
+    "file": "assets/cf68dded73c19da5e5bb678b.jpg",
+    "canonical": "images/14.jpg",
+    "canonical_asset": "assets/b92402efc279e9a203ce0cb5.jpg",
+    "source_image": 14,
+    "sha256": "3ae1b42b4974f377a1a5f8be567ddeaf95c5452b2a8d6cd79774e4dd81390ab0",
+    "canonical_sha256": "6f9884d748aa2a5b044a0aad1a1c4d775ac877f71d68dc1b83b3a919f7b2be1f",
+    "evidence": "core_verified 限一转金身开启炼体气血前。顶栏开元炼体诀与破脉丹丹方分别标3000、600贡献。左表凡5到凡6所需灵液347降至341，差值确为−6。右表千10为9004灵液、197生命、103防御。按图序检查80阶差值及8组小计，底栏生命15961、防御7992、灵液243267与逐阶求和一致。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/3b5dcf400b65695470771ed0.jpg",
+    "canonical": "images/15.jpg",
+    "canonical_asset": "assets/795ca3fd5dd0021ba756d4ce.jpg",
+    "source_image": 15,
+    "sha256": "89cb77371fd4a0001e295f6509eb68fd45a99bdb10802f23276965da1505b276",
+    "canonical_sha256": "2f80234218c42aea60d3e8cae32fb7f74be9f4ec322f7125caed41a65505b9e2",
+    "evidence": "core_verified 的华为3区推测表，图脚注明车轮战末怪攻击。三星首行枉死地狱左栏界主血10560000、攻391850，右栏过图按东西南北216020、218714、221409、224108。赤明天界主攻225671，末行玉皇天1472462。与图16同名67行界主血相同，攻击仅前6行相同，第7至10行高66，其余57行低3，保留各表原数。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/d59b48cd4d8c063b6905c9cd.png",
+    "canonical": "images/16.jpg",
+    "canonical_asset": "assets/780c99dda9661818d03c9d1c.jpg",
+    "source_image": 16,
+    "sha256": "f0e836c17d6e333378058e1b7d5181027adecde53d50ca632ab186eb49ddac66",
+    "canonical_sha256": "c1196b8b75db6a3e5bec878769764c58f29df40b6f0350c165caebbc6b1c126c",
+    "evidence": "core_verified 的43区推测表，14列从廉贞至界主，每行上攻下红字血。首行梵度天破军93806和3752240，界主100919和3000000。第7行赤明天界主225605。九星首行无间炼狱界主1430903和37560000，末行玉皇天1472465和38640000。67行按列复算，界主攻每行增20781、血增540000，只用于校对，不能改写图15。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/dadbe0e470ea4439c178d3f9.png",
+    "canonical": "images/17.jpg",
+    "canonical_asset": "assets/9eddd8ec8df22c93291e90ff.jpg",
+    "source_image": 17,
+    "sha256": "d8cae7b937edda463a6ce0af964bd7a9ccc1653bf8bcd3780a1c33ba9f31ca1c",
+    "canonical_sha256": "260da09700cc1f3357fac87f7cc83d2fbb6972714034c87ff0a2435418d2cc08",
+    "evidence": "image_tables 第8层抗金木、墨蚀铁，旧包物品773另作墨烛铁。中段黄底尾数5给10个仙术令，灵石初始5000每50层加5000，材料初始50每11层加25。末行抗水火限定对应属性法术和法宝不造成伤害。Android APK 1.1.6 的 tablegangxiandaota 第11至12层材料50到75，第50至51层灵石5000到10000。第200层仅列2989通天秘诀1本，图底200为初始效果，勿推算该层另有循环奖励。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/bf83aa97e443cf232943791e.png",
+    "canonical": "images/18.jpg",
+    "canonical_asset": "assets/473748607a9b2a3e17c13cc7.jpg",
+    "source_image": 18,
+    "sha256": "78175b3083c433d7a5ed4f789a5e00f9ffcc5ec2a3ba25ce6438792304793523",
+    "canonical_sha256": "069ae91054b463315467d9d48cd21ad9ea7a02e4408a29e5fec392a933dcafec",
+    "evidence": "round5_maps 九组双栏72项。三星左栏火山地域南域乙巳域500防御，七星左栏烈阳殿写大焚天、2700生命写大梵天，原图异文保留。六星右栏第三行白虎天南域己申域确写300暴击，不能凭旧包物品1110六品碧虚精粹800点反改。右侧说明悟道圣地为同势力四域累计21次，位置随机，生命类取3倍，魔神界属生命类、玉皇天属攻击类，勿套用固定机缘位置。两版同图，仅重复引用。",
+    "equivalent": true,
+    "corrections": []
+  }
+]

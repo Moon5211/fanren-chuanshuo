@@ -1,0 +1,14 @@
+{
+  "goal": "攻击",
+  "maps": ["梵度天", "玄胎天", "始皇天", "枉死地狱"],
+  "daily_rounds": 336,
+  "horizons": [1],
+  "sect_exchange": "仙宗",
+  "contribution_budget": 500,
+  "sample_deadline_days": 32,
+  "pills": {
+    "四品洗髓丹": {"used": 0},
+    "五品洗髓丹": {"used": 0},
+    "六品洗髓丹": {"used": 0}
+  }
+}

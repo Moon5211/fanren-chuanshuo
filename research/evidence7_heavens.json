@@ -1,0 +1,6678 @@
+[
+  {
+    "file": "assets/b689b1890efcef3f51864e41.png",
+    "sha256": "4bf4e4dc27d865136c696f66b68591225edb1bd2ff122d77f8dc3d6e914e3151",
+    "guide_id": "742423143037012314",
+    "ordinal": 1,
+    "title": "丹阳天渊探索图·特殊格子与布阵",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。133蓝底同时写乙木旗和地级古藏，正文35按标记计，去重为34格。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuzluEQGAhDoAHmf_Fg2ce8tc_sQ_20260617204239.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 1,
+    "map_name": "丹阳天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "阵旗": "#91ace0",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        11,
+        90,
+        127
+      ],
+      "sjian_2": [
+        40,
+        65,
+        123
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 5,
+        "column": 8,
+        "top_half": 26,
+        "adjacent": [
+          2,
+          4,
+          6,
+          9,
+          10,
+          11
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 8,
+        "column": 11,
+        "top_half": 27,
+        "adjacent": [
+          3,
+          7,
+          13
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 11,
+        "column": 9,
+        "top_half": 25,
+        "adjacent": [
+          5,
+          6,
+          7,
+          10,
+          12,
+          14
+        ],
+        "apk_sjian": 1,
+        "realm": "地字道境",
+        "attribute": "攻击",
+        "formation_row": 2,
+        "formation": [
+          "庚金旗",
+          "癸水旗",
+          "戊土旗",
+          "乙木旗",
+          "丁火旗"
+        ]
+      },
+      {
+        "route": 14,
+        "column": 9,
+        "top_half": 23,
+        "adjacent": [
+          10,
+          11,
+          12,
+          22,
+          30,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 18,
+        "column": 4,
+        "top_half": 22,
+        "adjacent": [
+          16,
+          19,
+          23
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 22,
+        "column": 8,
+        "top_half": 22,
+        "adjacent": [
+          10,
+          14,
+          17,
+          21,
+          27,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 26,
+        "column": 7,
+        "top_half": 19,
+        "adjacent": [
+          21,
+          25,
+          27,
+          28,
+          43,
+          44
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 30,
+        "column": 10,
+        "top_half": 22,
+        "adjacent": [
+          12,
+          14,
+          29,
+          32,
+          33,
+          34
+        ],
+        "apk_sjian": 0,
+        "flag": "丁火旗"
+      },
+      {
+        "route": 34,
+        "column": 11,
+        "top_half": 21,
+        "adjacent": [
+          29,
+          30,
+          31,
+          33,
+          35,
+          39
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 40,
+        "column": 12,
+        "top_half": 18,
+        "adjacent": [
+          35,
+          39,
+          41,
+          42,
+          71,
+          72
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 44,
+        "column": 7,
+        "top_half": 17,
+        "adjacent": [
+          26,
+          28,
+          43,
+          46,
+          47,
+          48
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 47,
+        "column": 7,
+        "top_half": 15,
+        "adjacent": [
+          44,
+          46,
+          48,
+          51,
+          52,
+          53
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 51,
+        "column": 6,
+        "top_half": 14,
+        "adjacent": [
+          46,
+          47,
+          52,
+          69,
+          85,
+          87
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 55,
+        "column": 10,
+        "top_half": 14,
+        "adjacent": [
+          49,
+          50,
+          54,
+          74,
+          79,
+          99
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 60,
+        "column": 1,
+        "top_half": 17,
+        "adjacent": [
+          58,
+          61,
+          65
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 64,
+        "column": 5,
+        "top_half": 17,
+        "adjacent": [
+          24,
+          28,
+          46,
+          59,
+          63,
+          69
+        ],
+        "apk_sjian": 0,
+        "flag": "癸水旗"
+      },
+      {
+        "route": 65,
+        "column": 1,
+        "top_half": 15,
+        "adjacent": [
+          60,
+          61,
+          66
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 69,
+        "column": 5,
+        "top_half": 15,
+        "adjacent": [
+          46,
+          51,
+          63,
+          64,
+          68,
+          85
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 78,
+        "column": 15,
+        "top_half": 15,
+        "adjacent": [
+          73,
+          77,
+          83
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 80,
+        "column": 12,
+        "top_half": 12,
+        "adjacent": [
+          75,
+          79,
+          81,
+          84,
+          101,
+          106
+        ],
+        "apk_sjian": 0,
+        "flag": "戊土旗"
+      },
+      {
+        "route": 87,
+        "column": 6,
+        "top_half": 12,
+        "adjacent": [
+          51,
+          52,
+          85,
+          90,
+          91,
+          92
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 90,
+        "column": 5,
+        "top_half": 11,
+        "adjacent": [
+          85,
+          86,
+          87,
+          89,
+          91,
+          95
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": [
+          "乙木旗",
+          "癸水旗",
+          "庚金旗",
+          "丁火旗",
+          "戊土旗"
+        ]
+      },
+      {
+        "route": 94,
+        "column": 4,
+        "top_half": 8,
+        "adjacent": [
+          89,
+          93,
+          95,
+          98
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 101,
+        "column": 11,
+        "top_half": 11,
+        "adjacent": [
+          79,
+          80,
+          99,
+          104,
+          105,
+          106
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 106,
+        "column": 12,
+        "top_half": 10,
+        "adjacent": [
+          80,
+          84,
+          101,
+          105,
+          111
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 111,
+        "column": 12,
+        "top_half": 8,
+        "adjacent": [
+          105,
+          106,
+          110,
+          127
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 115,
+        "column": 8,
+        "top_half": 6,
+        "adjacent": [
+          107,
+          108,
+          113,
+          118,
+          119,
+          120
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 116,
+        "column": 5,
+        "top_half": 5,
+        "adjacent": [
+          98,
+          114,
+          117,
+          121
+        ],
+        "apk_sjian": 0,
+        "flag": "庚金旗"
+      },
+      {
+        "route": 118,
+        "column": 7,
+        "top_half": 5,
+        "adjacent": [
+          113,
+          114,
+          115,
+          117,
+          119,
+          123
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 123,
+        "column": 7,
+        "top_half": 3,
+        "adjacent": [
+          117,
+          118,
+          119,
+          122,
+          124,
+          126
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 127,
+        "column": 12,
+        "top_half": 6,
+        "adjacent": [
+          110,
+          111,
+          128,
+          129,
+          132
+        ],
+        "apk_sjian": 1,
+        "realm": "天字道境",
+        "attribute": "防御",
+        "formation_row": 1,
+        "formation": [
+          "庚金旗",
+          "戊土旗",
+          "癸水旗",
+          "乙木旗",
+          "丁火旗"
+        ]
+      },
+      {
+        "route": 129,
+        "column": 13,
+        "top_half": 5,
+        "adjacent": [
+          127,
+          132,
+          133,
+          134
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 133,
+        "column": 13,
+        "top_half": 3,
+        "adjacent": [
+          129,
+          132,
+          134,
+          137,
+          138,
+          139
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏",
+        "flag": "乙木旗"
+      },
+      {
+        "route": 138,
+        "column": 13,
+        "top_half": 1,
+        "adjacent": [
+          133,
+          137,
+          139,
+          140
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      }
+    ],
+    "marked_cells": 34,
+    "marker_count": 35
+  },
+  {
+    "file": "assets/c2289d3aeb9ba980ca8bb858.png",
+    "sha256": "034d14eab2f08c696f5a46a2b0a730be053a16602b6d6baf2d7631a79b455f78",
+    "guide_id": "742423143037012314",
+    "ordinal": 2,
+    "title": "焚炎天渊探索图·特殊格子与布阵",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqRkdrsjVG1Xg6fTMb8AGGXg2l5n_20260617204314.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 2,
+    "map_name": "焚炎天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        25,
+        81,
+        119
+      ],
+      "sjian_2": [
+        35,
+        65,
+        133
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 5,
+        "column": 8,
+        "top_half": 26,
+        "adjacent": [
+          2,
+          4,
+          6,
+          9,
+          10,
+          11
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 9,
+        "column": 7,
+        "top_half": 25,
+        "adjacent": [
+          4,
+          5,
+          10,
+          15,
+          17
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 14,
+        "column": 9,
+        "top_half": 23,
+        "adjacent": [
+          10,
+          11,
+          12,
+          22,
+          30,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 18,
+        "column": 4,
+        "top_half": 22,
+        "adjacent": [
+          16,
+          19,
+          23
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 22,
+        "column": 8,
+        "top_half": 22,
+        "adjacent": [
+          10,
+          14,
+          17,
+          21,
+          27,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 25,
+        "column": 6,
+        "top_half": 20,
+        "adjacent": [
+          19,
+          20,
+          21,
+          24,
+          26,
+          28
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": [
+          "癸水旗",
+          "戊土旗",
+          "丁火旗",
+          "乙木旗",
+          "庚金旗"
+        ]
+      },
+      {
+        "route": 27,
+        "column": 8,
+        "top_half": 20,
+        "adjacent": [
+          21,
+          22,
+          26,
+          32,
+          37,
+          43
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 35,
+        "column": 12,
+        "top_half": 20,
+        "adjacent": [
+          31,
+          34,
+          36,
+          39,
+          40,
+          41
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 39,
+        "column": 11,
+        "top_half": 19,
+        "adjacent": [
+          33,
+          34,
+          35,
+          38,
+          40,
+          42
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 44,
+        "column": 7,
+        "top_half": 17,
+        "adjacent": [
+          26,
+          28,
+          43,
+          46,
+          47,
+          48
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 50,
+        "column": 10,
+        "top_half": 16,
+        "adjacent": [
+          38,
+          42,
+          45,
+          49,
+          55,
+          74
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 56,
+        "column": 8,
+        "top_half": 12,
+        "adjacent": [
+          52,
+          53,
+          54,
+          92,
+          100,
+          102
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 60,
+        "column": 1,
+        "top_half": 17,
+        "adjacent": [
+          58,
+          61,
+          65
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 65,
+        "column": 1,
+        "top_half": 15,
+        "adjacent": [
+          60,
+          61,
+          66
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 69,
+        "column": 5,
+        "top_half": 15,
+        "adjacent": [
+          46,
+          51,
+          63,
+          64,
+          68,
+          85
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 74,
+        "column": 11,
+        "top_half": 15,
+        "adjacent": [
+          42,
+          50,
+          55,
+          72,
+          75,
+          79
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 79,
+        "column": 11,
+        "top_half": 13,
+        "adjacent": [
+          55,
+          74,
+          75,
+          80,
+          99,
+          101
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 81,
+        "column": 13,
+        "top_half": 13,
+        "adjacent": [
+          75,
+          76,
+          77,
+          80,
+          82,
+          84
+        ],
+        "apk_sjian": 1,
+        "realm": "天字道境",
+        "attribute": "防御",
+        "formation_row": 1,
+        "formation": [
+          "癸水旗",
+          "庚金旗",
+          "丁火旗",
+          "乙木旗",
+          "戊土旗"
+        ]
+      },
+      {
+        "route": 85,
+        "column": 5,
+        "top_half": 13,
+        "adjacent": [
+          51,
+          68,
+          69,
+          86,
+          87,
+          90
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 89,
+        "column": 4,
+        "top_half": 10,
+        "adjacent": [
+          86,
+          88,
+          90,
+          93,
+          94,
+          95
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 93,
+        "column": 3,
+        "top_half": 9,
+        "adjacent": [
+          88,
+          89,
+          94
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 97,
+        "column": 7,
+        "top_half": 9,
+        "adjacent": [
+          91,
+          92,
+          96,
+          102,
+          107,
+          113
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 104,
+        "column": 10,
+        "top_half": 10,
+        "adjacent": [
+          99,
+          100,
+          101,
+          103,
+          105,
+          109
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 108,
+        "column": 9,
+        "top_half": 7,
+        "adjacent": [
+          103,
+          107,
+          109,
+          112,
+          115,
+          120
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 112,
+        "column": 10,
+        "top_half": 6,
+        "adjacent": [
+          108,
+          109,
+          110,
+          120,
+          128,
+          130
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 119,
+        "column": 8,
+        "top_half": 4,
+        "adjacent": [
+          115,
+          118,
+          120,
+          123,
+          124,
+          125
+        ],
+        "apk_sjian": 1,
+        "realm": "地字道境",
+        "attribute": "攻击",
+        "formation_row": 2,
+        "formation": [
+          "乙木旗",
+          "丁火旗",
+          "戊土旗",
+          "庚金旗",
+          "癸水旗"
+        ]
+      },
+      {
+        "route": 122,
+        "column": 6,
+        "top_half": 2,
+        "adjacent": [
+          117,
+          121,
+          123,
+          126
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 128,
+        "column": 11,
+        "top_half": 5,
+        "adjacent": [
+          110,
+          112,
+          127,
+          130,
+          131,
+          132
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 133,
+        "column": 13,
+        "top_half": 3,
+        "adjacent": [
+          129,
+          132,
+          134,
+          137,
+          138,
+          139
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 136,
+        "column": 11,
+        "top_half": 1,
+        "adjacent": [
+          131,
+          135,
+          137,
+          140
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      }
+    ],
+    "marked_cells": 30,
+    "marker_count": 30
+  },
+  {
+    "file": "assets/7353a21cc6c27ed737e98533.png",
+    "sha256": "b4b8add1b2c85f00bf3e003c956e26f1bd2f1bccab2351ebd7cc0e4fd50f9486",
+    "guide_id": "742423143037012314",
+    "ordinal": 3,
+    "title": "晖明天渊探索图·特殊格子与布阵",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。17底色较深（#ffe270），文字为天级古藏。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fu_e6VsDy1Gt2qu-08J_61oYKL8E_20260617204347.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 3,
+    "map_name": "晖明天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        37,
+        95,
+        133
+      ],
+      "sjian_2": [
+        13,
+        62,
+        110
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 1,
+        "column": 9,
+        "top_half": 29,
+        "adjacent": [
+          2,
+          3,
+          6
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 8,
+        "column": 11,
+        "top_half": 27,
+        "adjacent": [
+          3,
+          7,
+          13
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 13,
+        "column": 11,
+        "top_half": 25,
+        "adjacent": [
+          7,
+          8,
+          12,
+          29
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 17,
+        "column": 7,
+        "top_half": 23,
+        "adjacent": [
+          9,
+          10,
+          15,
+          20,
+          21,
+          22
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 22,
+        "column": 8,
+        "top_half": 22,
+        "adjacent": [
+          10,
+          14,
+          17,
+          21,
+          27,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 28,
+        "column": 6,
+        "top_half": 18,
+        "adjacent": [
+          24,
+          25,
+          26,
+          44,
+          46,
+          64
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 31,
+        "column": 12,
+        "top_half": 22,
+        "adjacent": [
+          29,
+          34,
+          35,
+          36
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 34,
+        "column": 11,
+        "top_half": 21,
+        "adjacent": [
+          29,
+          30,
+          31,
+          33,
+          35,
+          39
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 37,
+        "column": 9,
+        "top_half": 19,
+        "adjacent": [
+          27,
+          32,
+          33,
+          38,
+          43,
+          45
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": [
+          "戊土旗",
+          "庚金旗",
+          "丁火旗",
+          "乙木旗",
+          "癸水旗"
+        ]
+      },
+      {
+        "route": 41,
+        "column": 13,
+        "top_half": 19,
+        "adjacent": [
+          35,
+          36,
+          40,
+          71
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 47,
+        "column": 7,
+        "top_half": 15,
+        "adjacent": [
+          44,
+          46,
+          48,
+          51,
+          52,
+          53
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 51,
+        "column": 6,
+        "top_half": 14,
+        "adjacent": [
+          46,
+          47,
+          52,
+          69,
+          85,
+          87
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 56,
+        "column": 8,
+        "top_half": 12,
+        "adjacent": [
+          52,
+          53,
+          54,
+          92,
+          100,
+          102
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 62,
+        "column": 3,
+        "top_half": 17,
+        "adjacent": [
+          57,
+          58,
+          59,
+          61,
+          63,
+          67
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 69,
+        "column": 5,
+        "top_half": 15,
+        "adjacent": [
+          46,
+          51,
+          63,
+          64,
+          68,
+          85
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 73,
+        "column": 14,
+        "top_half": 16,
+        "adjacent": [
+          71,
+          76,
+          77,
+          78
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 78,
+        "column": 15,
+        "top_half": 15,
+        "adjacent": [
+          73,
+          77,
+          83
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 80,
+        "column": 12,
+        "top_half": 12,
+        "adjacent": [
+          75,
+          79,
+          81,
+          84,
+          101,
+          106
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 86,
+        "column": 4,
+        "top_half": 12,
+        "adjacent": [
+          68,
+          70,
+          85,
+          88,
+          89,
+          90
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 92,
+        "column": 7,
+        "top_half": 11,
+        "adjacent": [
+          52,
+          56,
+          87,
+          91,
+          97,
+          102
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 95,
+        "column": 5,
+        "top_half": 9,
+        "adjacent": [
+          89,
+          90,
+          91,
+          94,
+          96,
+          98
+        ],
+        "apk_sjian": 1,
+        "realm": "地字道境",
+        "attribute": "攻击",
+        "formation_row": 2,
+        "formation": [
+          "丁火旗",
+          "乙木旗",
+          "癸水旗",
+          "庚金旗",
+          "戊土旗"
+        ]
+      },
+      {
+        "route": 100,
+        "column": 9,
+        "top_half": 11,
+        "adjacent": [
+          54,
+          56,
+          99,
+          102,
+          103,
+          104
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 105,
+        "column": 11,
+        "top_half": 9,
+        "adjacent": [
+          101,
+          104,
+          106,
+          109,
+          110,
+          111
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 110,
+        "column": 11,
+        "top_half": 7,
+        "adjacent": [
+          105,
+          109,
+          111,
+          112,
+          127,
+          128
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 116,
+        "column": 5,
+        "top_half": 5,
+        "adjacent": [
+          98,
+          114,
+          117,
+          121
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 121,
+        "column": 5,
+        "top_half": 3,
+        "adjacent": [
+          116,
+          117,
+          122
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 128,
+        "column": 11,
+        "top_half": 5,
+        "adjacent": [
+          110,
+          112,
+          127,
+          130,
+          131,
+          132
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 133,
+        "column": 13,
+        "top_half": 3,
+        "adjacent": [
+          129,
+          132,
+          134,
+          137,
+          138,
+          139
+        ],
+        "apk_sjian": 1,
+        "realm": "天字道境",
+        "attribute": "防御",
+        "formation_row": 1,
+        "formation": [
+          "丁火旗",
+          "戊土旗",
+          "庚金旗",
+          "乙木旗",
+          "癸水旗"
+        ]
+      },
+      {
+        "route": 134,
+        "column": 14,
+        "top_half": 4,
+        "adjacent": [
+          129,
+          133,
+          139
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 139,
+        "column": 14,
+        "top_half": 2,
+        "adjacent": [
+          133,
+          134,
+          138
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      }
+    ],
+    "marked_cells": 30,
+    "marker_count": 30
+  },
+  {
+    "file": "assets/d135852e7f92265ab89da8e6.png",
+    "sha256": "e63ba43bbd6b58c5a829294a943a300d8cf0c3523cfad8f468075a925b7ea872",
+    "guide_id": "742423143037012314",
+    "ordinal": 4,
+    "title": "皓元天渊探索图·特殊格子与布阵",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FgIkKGtsFCwLlPvFlz3xwKRRKPzd_20260617204418.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 4,
+    "map_name": "皓元天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        19,
+        83,
+        124
+      ],
+      "sjian_2": [
+        37,
+        90,
+        129
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 4,
+        "column": 7,
+        "top_half": 27,
+        "adjacent": [
+          2,
+          5,
+          9
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 9,
+        "column": 7,
+        "top_half": 25,
+        "adjacent": [
+          4,
+          5,
+          10,
+          15,
+          17
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 14,
+        "column": 9,
+        "top_half": 23,
+        "adjacent": [
+          10,
+          11,
+          12,
+          22,
+          30,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 18,
+        "column": 4,
+        "top_half": 22,
+        "adjacent": [
+          16,
+          19,
+          23
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 19,
+        "column": 5,
+        "top_half": 21,
+        "adjacent": [
+          16,
+          18,
+          20,
+          23,
+          24,
+          25
+        ],
+        "apk_sjian": 1,
+        "realm": "地字道境",
+        "attribute": "攻击",
+        "formation_row": 2,
+        "formation": [
+          "戊土旗",
+          "癸水旗",
+          "乙木旗",
+          "庚金旗",
+          "丁火旗"
+        ]
+      },
+      {
+        "route": 23,
+        "column": 4,
+        "top_half": 20,
+        "adjacent": [
+          18,
+          19,
+          24,
+          57,
+          59
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 28,
+        "column": 6,
+        "top_half": 18,
+        "adjacent": [
+          24,
+          25,
+          26,
+          44,
+          46,
+          64
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 31,
+        "column": 12,
+        "top_half": 22,
+        "adjacent": [
+          29,
+          34,
+          35,
+          36
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 37,
+        "column": 9,
+        "top_half": 19,
+        "adjacent": [
+          27,
+          32,
+          33,
+          38,
+          43,
+          45
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 41,
+        "column": 13,
+        "top_half": 19,
+        "adjacent": [
+          35,
+          36,
+          40,
+          71
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 45,
+        "column": 9,
+        "top_half": 17,
+        "adjacent": [
+          37,
+          38,
+          43,
+          48,
+          49,
+          50
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 50,
+        "column": 10,
+        "top_half": 16,
+        "adjacent": [
+          38,
+          42,
+          45,
+          49,
+          55,
+          74
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 55,
+        "column": 10,
+        "top_half": 14,
+        "adjacent": [
+          49,
+          50,
+          54,
+          74,
+          79,
+          99
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 59,
+        "column": 4,
+        "top_half": 18,
+        "adjacent": [
+          23,
+          24,
+          57,
+          62,
+          63,
+          64
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 64,
+        "column": 5,
+        "top_half": 17,
+        "adjacent": [
+          24,
+          28,
+          46,
+          59,
+          63,
+          69
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 69,
+        "column": 5,
+        "top_half": 15,
+        "adjacent": [
+          46,
+          51,
+          63,
+          64,
+          68,
+          85
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 73,
+        "column": 14,
+        "top_half": 16,
+        "adjacent": [
+          71,
+          76,
+          77,
+          78
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 76,
+        "column": 13,
+        "top_half": 15,
+        "adjacent": [
+          71,
+          72,
+          73,
+          75,
+          77,
+          81
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 81,
+        "column": 13,
+        "top_half": 13,
+        "adjacent": [
+          75,
+          76,
+          77,
+          80,
+          82,
+          84
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 83,
+        "column": 15,
+        "top_half": 13,
+        "adjacent": [
+          77,
+          78,
+          82
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": [
+          "庚金旗",
+          "戊土旗",
+          "癸水旗",
+          "丁火旗",
+          "乙木旗"
+        ]
+      },
+      {
+        "route": 87,
+        "column": 6,
+        "top_half": 12,
+        "adjacent": [
+          51,
+          52,
+          85,
+          90,
+          91,
+          92
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 90,
+        "column": 5,
+        "top_half": 11,
+        "adjacent": [
+          85,
+          86,
+          87,
+          89,
+          91,
+          95
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 97,
+        "column": 7,
+        "top_half": 9,
+        "adjacent": [
+          91,
+          92,
+          96,
+          102,
+          107,
+          113
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 105,
+        "column": 11,
+        "top_half": 9,
+        "adjacent": [
+          101,
+          104,
+          106,
+          109,
+          110,
+          111
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 110,
+        "column": 11,
+        "top_half": 7,
+        "adjacent": [
+          105,
+          109,
+          111,
+          112,
+          127,
+          128
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 115,
+        "column": 8,
+        "top_half": 6,
+        "adjacent": [
+          107,
+          108,
+          113,
+          118,
+          119,
+          120
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 119,
+        "column": 8,
+        "top_half": 4,
+        "adjacent": [
+          115,
+          118,
+          120,
+          123,
+          124,
+          125
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 124,
+        "column": 8,
+        "top_half": 2,
+        "adjacent": [
+          119,
+          123,
+          125,
+          126
+        ],
+        "apk_sjian": 1,
+        "realm": "天字道境",
+        "attribute": "防御",
+        "formation_row": 1,
+        "formation": [
+          "庚金旗",
+          "癸水旗",
+          "戊土旗",
+          "丁火旗",
+          "乙木旗"
+        ]
+      },
+      {
+        "route": 129,
+        "column": 13,
+        "top_half": 5,
+        "adjacent": [
+          127,
+          132,
+          133,
+          134
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 134,
+        "column": 14,
+        "top_half": 4,
+        "adjacent": [
+          129,
+          133,
+          139
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      }
+    ],
+    "marked_cells": 30,
+    "marker_count": 30
+  },
+  {
+    "file": "assets/9bd8e7d182d7972d17d09bfc.png",
+    "sha256": "13504cfb2c9664c7ecaa8f98eacd14a99e825842851c1fc51237d84036a3d642",
+    "guide_id": "742423143037012314",
+    "ordinal": 5,
+    "title": "元灵天渊探索图·特殊格子与布阵",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhetlmzOV6Q_HIHGHBC1AICyvmE4_20260721131352.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 5,
+    "map_name": "元灵天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        18,
+        78,
+        116
+      ],
+      "sjian_2": [
+        39,
+        87,
+        128
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 3,
+        "column": 10,
+        "top_half": 28,
+        "adjacent": [
+          1,
+          6,
+          7,
+          8
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 7,
+        "column": 10,
+        "top_half": 26,
+        "adjacent": [
+          3,
+          6,
+          8,
+          11,
+          12,
+          13
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 11,
+        "column": 9,
+        "top_half": 25,
+        "adjacent": [
+          5,
+          6,
+          7,
+          10,
+          12,
+          14
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 15,
+        "column": 6,
+        "top_half": 24,
+        "adjacent": [
+          9,
+          16,
+          17,
+          20
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 18,
+        "column": 4,
+        "top_half": 22,
+        "adjacent": [
+          16,
+          19,
+          23
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": [
+          "癸水旗",
+          "庚金旗",
+          "丁火旗",
+          "戊土旗",
+          "乙木旗"
+        ]
+      },
+      {
+        "route": 19,
+        "column": 5,
+        "top_half": 21,
+        "adjacent": [
+          16,
+          18,
+          20,
+          23,
+          24,
+          25
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 25,
+        "column": 6,
+        "top_half": 20,
+        "adjacent": [
+          19,
+          20,
+          21,
+          24,
+          26,
+          28
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 32,
+        "column": 9,
+        "top_half": 21,
+        "adjacent": [
+          14,
+          22,
+          27,
+          30,
+          33,
+          37
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 39,
+        "column": 11,
+        "top_half": 19,
+        "adjacent": [
+          33,
+          34,
+          35,
+          38,
+          40,
+          42
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 45,
+        "column": 9,
+        "top_half": 17,
+        "adjacent": [
+          37,
+          38,
+          43,
+          48,
+          49,
+          50
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 50,
+        "column": 10,
+        "top_half": 16,
+        "adjacent": [
+          38,
+          42,
+          45,
+          49,
+          55,
+          74
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 55,
+        "column": 10,
+        "top_half": 14,
+        "adjacent": [
+          49,
+          50,
+          54,
+          74,
+          79,
+          99
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 62,
+        "column": 3,
+        "top_half": 17,
+        "adjacent": [
+          57,
+          58,
+          59,
+          61,
+          63,
+          67
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 66,
+        "column": 2,
+        "top_half": 14,
+        "adjacent": [
+          61,
+          65,
+          67,
+          70
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 71,
+        "column": 13,
+        "top_half": 17,
+        "adjacent": [
+          40,
+          41,
+          72,
+          73,
+          76
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 76,
+        "column": 13,
+        "top_half": 15,
+        "adjacent": [
+          71,
+          72,
+          73,
+          75,
+          77,
+          81
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 78,
+        "column": 15,
+        "top_half": 15,
+        "adjacent": [
+          73,
+          77,
+          83
+        ],
+        "apk_sjian": 1,
+        "realm": "地字道境",
+        "attribute": "攻击",
+        "formation_row": 2,
+        "formation": [
+          "乙木旗",
+          "癸水旗",
+          "庚金旗",
+          "戊土旗",
+          "丁火旗"
+        ]
+      },
+      {
+        "route": 81,
+        "column": 13,
+        "top_half": 13,
+        "adjacent": [
+          75,
+          76,
+          77,
+          80,
+          82,
+          84
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 87,
+        "column": 6,
+        "top_half": 12,
+        "adjacent": [
+          51,
+          52,
+          85,
+          90,
+          91,
+          92
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 90,
+        "column": 5,
+        "top_half": 11,
+        "adjacent": [
+          85,
+          86,
+          87,
+          89,
+          91,
+          95
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 96,
+        "column": 6,
+        "top_half": 8,
+        "adjacent": [
+          91,
+          95,
+          97,
+          98,
+          113,
+          114
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 101,
+        "column": 11,
+        "top_half": 11,
+        "adjacent": [
+          79,
+          80,
+          99,
+          104,
+          105,
+          106
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 104,
+        "column": 10,
+        "top_half": 10,
+        "adjacent": [
+          99,
+          100,
+          101,
+          103,
+          105,
+          109
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 112,
+        "column": 10,
+        "top_half": 6,
+        "adjacent": [
+          108,
+          109,
+          110,
+          120,
+          128,
+          130
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 116,
+        "column": 5,
+        "top_half": 5,
+        "adjacent": [
+          98,
+          114,
+          117,
+          121
+        ],
+        "apk_sjian": 1,
+        "realm": "天字道境",
+        "attribute": "防御",
+        "formation_row": 1,
+        "formation": [
+          "乙木旗",
+          "丁火旗",
+          "戊土旗",
+          "癸水旗",
+          "庚金旗"
+        ]
+      },
+      {
+        "route": 120,
+        "column": 9,
+        "top_half": 5,
+        "adjacent": [
+          108,
+          112,
+          115,
+          119,
+          125,
+          130
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 125,
+        "column": 9,
+        "top_half": 3,
+        "adjacent": [
+          119,
+          120,
+          124,
+          130,
+          135
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 128,
+        "column": 11,
+        "top_half": 5,
+        "adjacent": [
+          110,
+          112,
+          127,
+          130,
+          131,
+          132
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 134,
+        "column": 14,
+        "top_half": 4,
+        "adjacent": [
+          129,
+          133,
+          139
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 138,
+        "column": 13,
+        "top_half": 1,
+        "adjacent": [
+          133,
+          137,
+          139,
+          140
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      }
+    ],
+    "marked_cells": 30,
+    "marker_count": 30
+  },
+  {
+    "file": "assets/1fd3d1a27d5d1725fc147fc4.png",
+    "sha256": "dd6be8c3050d5d359026f867dcc71bacee8642e9b2927b2e174e4cf811a73e24",
+    "guide_id": "742423143037012314",
+    "ordinal": 6,
+    "title": "太玄天渊探索图·特殊格子与布阵",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fi7Cw1Rv95eSSbo8LGOw0o_uv2J0_20261004182721.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 6,
+    "map_name": "太玄天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        37,
+        103,
+        126
+      ],
+      "sjian_2": [
+        59,
+        81,
+        137
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 4,
+        "column": 7,
+        "top_half": 27,
+        "adjacent": [
+          2,
+          5,
+          9
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 9,
+        "column": 7,
+        "top_half": 25,
+        "adjacent": [
+          4,
+          5,
+          10,
+          15,
+          17
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 14,
+        "column": 9,
+        "top_half": 23,
+        "adjacent": [
+          10,
+          11,
+          12,
+          22,
+          30,
+          32
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 19,
+        "column": 5,
+        "top_half": 21,
+        "adjacent": [
+          16,
+          18,
+          20,
+          23,
+          24,
+          25
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 27,
+        "column": 8,
+        "top_half": 20,
+        "adjacent": [
+          21,
+          22,
+          26,
+          32,
+          37,
+          43
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 31,
+        "column": 12,
+        "top_half": 22,
+        "adjacent": [
+          29,
+          34,
+          35,
+          36
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 34,
+        "column": 11,
+        "top_half": 21,
+        "adjacent": [
+          29,
+          30,
+          31,
+          33,
+          35,
+          39
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 37,
+        "column": 9,
+        "top_half": 19,
+        "adjacent": [
+          27,
+          32,
+          33,
+          38,
+          43,
+          45
+        ],
+        "apk_sjian": 1,
+        "realm": "地字道境",
+        "attribute": "攻击",
+        "formation_row": 2,
+        "formation": [
+          "癸水旗",
+          "丁火旗",
+          "庚金旗",
+          "戊土旗",
+          "乙木旗"
+        ]
+      },
+      {
+        "route": 39,
+        "column": 11,
+        "top_half": 19,
+        "adjacent": [
+          33,
+          34,
+          35,
+          38,
+          40,
+          42
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 44,
+        "column": 7,
+        "top_half": 17,
+        "adjacent": [
+          26,
+          28,
+          43,
+          46,
+          47,
+          48
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 50,
+        "column": 10,
+        "top_half": 16,
+        "adjacent": [
+          38,
+          42,
+          45,
+          49,
+          55,
+          74
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 55,
+        "column": 10,
+        "top_half": 14,
+        "adjacent": [
+          49,
+          50,
+          54,
+          74,
+          79,
+          99
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 59,
+        "column": 4,
+        "top_half": 18,
+        "adjacent": [
+          23,
+          24,
+          57,
+          62,
+          63,
+          64
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 63,
+        "column": 4,
+        "top_half": 16,
+        "adjacent": [
+          59,
+          62,
+          64,
+          67,
+          68,
+          69
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 68,
+        "column": 4,
+        "top_half": 14,
+        "adjacent": [
+          63,
+          67,
+          69,
+          70,
+          85,
+          86
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 73,
+        "column": 14,
+        "top_half": 16,
+        "adjacent": [
+          71,
+          76,
+          77,
+          78
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 78,
+        "column": 15,
+        "top_half": 15,
+        "adjacent": [
+          73,
+          77,
+          83
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 81,
+        "column": 13,
+        "top_half": 13,
+        "adjacent": [
+          75,
+          76,
+          77,
+          80,
+          82,
+          84
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 86,
+        "column": 4,
+        "top_half": 12,
+        "adjacent": [
+          68,
+          70,
+          85,
+          88,
+          89,
+          90
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 92,
+        "column": 7,
+        "top_half": 11,
+        "adjacent": [
+          52,
+          56,
+          87,
+          91,
+          97,
+          102
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 98,
+        "column": 5,
+        "top_half": 7,
+        "adjacent": [
+          94,
+          95,
+          96,
+          114,
+          116
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 102,
+        "column": 8,
+        "top_half": 10,
+        "adjacent": [
+          56,
+          92,
+          97,
+          100,
+          103,
+          107
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 103,
+        "column": 9,
+        "top_half": 9,
+        "adjacent": [
+          100,
+          102,
+          104,
+          107,
+          108,
+          109
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": [
+          "丁火旗",
+          "乙木旗",
+          "癸水旗",
+          "戊土旗",
+          "庚金旗"
+        ]
+      },
+      {
+        "route": 108,
+        "column": 9,
+        "top_half": 7,
+        "adjacent": [
+          103,
+          107,
+          109,
+          112,
+          115,
+          120
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 113,
+        "column": 7,
+        "top_half": 7,
+        "adjacent": [
+          96,
+          97,
+          107,
+          114,
+          115,
+          118
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 119,
+        "column": 8,
+        "top_half": 4,
+        "adjacent": [
+          115,
+          118,
+          120,
+          123,
+          124,
+          125
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 124,
+        "column": 8,
+        "top_half": 2,
+        "adjacent": [
+          119,
+          123,
+          125,
+          126
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 126,
+        "column": 7,
+        "top_half": 1,
+        "adjacent": [
+          122,
+          123,
+          124
+        ],
+        "apk_sjian": 1,
+        "realm": "天字道境",
+        "attribute": "防御",
+        "formation_row": 1,
+        "formation": [
+          "癸水旗",
+          "戊土旗",
+          "丁火旗",
+          "乙木旗",
+          "庚金旗"
+        ]
+      },
+      {
+        "route": 132,
+        "column": 12,
+        "top_half": 4,
+        "adjacent": [
+          127,
+          128,
+          129,
+          131,
+          133,
+          137
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 137,
+        "column": 12,
+        "top_half": 2,
+        "adjacent": [
+          131,
+          132,
+          133,
+          136,
+          138,
+          140
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      }
+    ],
+    "marked_cells": 30,
+    "marker_count": 30
+  },
+  {
+    "file": "assets/d66ef4d0e6ee174abacb54a9.png",
+    "sha256": "0399def0d60f57b88fdaeac4ddd91a7ca5593cedeeb6ec51bdb84d29fb3b76ab",
+    "guide_id": "742423143037012314",
+    "ordinal": 7,
+    "title": "洞元天渊探索图·特殊格子与布阵",
+    "review": "部分字段已核对",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "原图无路径箭头。按共边复算370对相邻格，与 apk_tabletianyuannearpos._Activate 一致，未推定起点、最优路线或通行条件。旗序按表头空间位置读取。",
+    "image_review": "左上序号与左下图名、主图15列140格、右侧图例及右下天/地/人三行布阵表均核对。118标人字道境，布阵表15个位置全空。",
+    "unresolved_regions": [
+      "正文称30格，仅标15格。未标的15格位置或类型尚未获图证，含配置值1的74、140。",
+      "右下三行五列未填，无法确认阵旗排列。"
+    ],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhYeZv2qzwGBlcmenWHzQTTRz4WF_20261018141931.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "map_id": 7,
+    "map_name": "洞元天渊",
+    "legend": {
+      "上古道境": "#ffdcc4",
+      "天级古藏": "#fee695",
+      "地级古藏": "#c8e5b3",
+      "人级古藏": "#a9e9e4"
+    },
+    "coordinate_rule": "从左往右列号自1起。各列自上向下，每格高2个半格，首格顶边相对140顶边的半格数见top_half。null为缺口。格中心像素约为(160×列号+79, 131+66×格顶半格数)。白格仅表示图中未标。",
+    "columns": [
+      {
+        "column": 1,
+        "top_half": 15,
+        "routes": [
+          65,
+          60
+        ]
+      },
+      {
+        "column": 2,
+        "top_half": 14,
+        "routes": [
+          66,
+          61,
+          58
+        ]
+      },
+      {
+        "column": 3,
+        "top_half": 9,
+        "routes": [
+          93,
+          88,
+          70,
+          67,
+          62,
+          57
+        ]
+      },
+      {
+        "column": 4,
+        "top_half": 8,
+        "routes": [
+          94,
+          89,
+          86,
+          68,
+          63,
+          59,
+          23,
+          18
+        ]
+      },
+      {
+        "column": 5,
+        "top_half": 3,
+        "routes": [
+          121,
+          116,
+          98,
+          95,
+          90,
+          85,
+          69,
+          64,
+          24,
+          19,
+          16
+        ]
+      },
+      {
+        "column": 6,
+        "top_half": 2,
+        "routes": [
+          122,
+          117,
+          114,
+          96,
+          91,
+          87,
+          51,
+          46,
+          28,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "column": 7,
+        "top_half": 1,
+        "routes": [
+          126,
+          123,
+          118,
+          113,
+          97,
+          92,
+          52,
+          47,
+          44,
+          26,
+          21,
+          17,
+          9,
+          4
+        ]
+      },
+      {
+        "column": 8,
+        "top_half": 2,
+        "routes": [
+          124,
+          119,
+          115,
+          107,
+          102,
+          56,
+          53,
+          48,
+          43,
+          27,
+          22,
+          10,
+          5,
+          2
+        ]
+      },
+      {
+        "column": 9,
+        "top_half": 3,
+        "routes": [
+          125,
+          120,
+          108,
+          103,
+          100,
+          54,
+          49,
+          45,
+          37,
+          32,
+          14,
+          11,
+          6,
+          1
+        ]
+      },
+      {
+        "column": 10,
+        "top_half": 2,
+        "routes": [
+          135,
+          130,
+          112,
+          109,
+          104,
+          99,
+          55,
+          50,
+          38,
+          33,
+          30,
+          12,
+          7,
+          3
+        ]
+      },
+      {
+        "column": 11,
+        "top_half": 1,
+        "routes": [
+          136,
+          131,
+          128,
+          110,
+          105,
+          101,
+          79,
+          74,
+          42,
+          39,
+          34,
+          29,
+          13,
+          8
+        ]
+      },
+      {
+        "column": 12,
+        "top_half": 0,
+        "routes": [
+          140,
+          137,
+          132,
+          127,
+          111,
+          106,
+          80,
+          75,
+          72,
+          40,
+          35,
+          31
+        ]
+      },
+      {
+        "column": 13,
+        "top_half": 1,
+        "routes": [
+          138,
+          133,
+          129,
+          null,
+          null,
+          84,
+          81,
+          76,
+          71,
+          41,
+          36
+        ]
+      },
+      {
+        "column": 14,
+        "top_half": 2,
+        "routes": [
+          139,
+          134,
+          null,
+          null,
+          null,
+          82,
+          77,
+          73
+        ]
+      },
+      {
+        "column": 15,
+        "top_half": 13,
+        "routes": [
+          83,
+          78
+        ]
+      }
+    ],
+    "formation_columns": [
+      "北方位",
+      "西方位",
+      "中央位",
+      "东方位",
+      "南方位"
+    ],
+    "apk_check": {
+      "source": "apk_tabletianyuanmaproad 按 _Map、_Route 关联。UITianYuanMapItem.OnClickedItem 与 OnRefreshData 读取 _Sjian。值1与已标道境相符，值2每图命中三档古藏各一格。其余古藏不能由此字段定位。",
+      "sjian_1": [
+        74,
+        118,
+        140
+      ],
+      "sjian_2": [
+        21,
+        41,
+        86
+      ],
+      "limits": "apk_tabletianyuanxiantianmijingqi 可核旗名，未验证最优布阵。"
+    },
+    "records": [
+      {
+        "route": 1,
+        "column": 9,
+        "top_half": 29,
+        "adjacent": [
+          2,
+          3,
+          6
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 6,
+        "column": 9,
+        "top_half": 27,
+        "adjacent": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 21,
+        "column": 7,
+        "top_half": 21,
+        "adjacent": [
+          17,
+          20,
+          22,
+          25,
+          26,
+          27
+        ],
+        "apk_sjian": 2,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 31,
+        "column": 12,
+        "top_half": 22,
+        "adjacent": [
+          29,
+          34,
+          35,
+          36
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 41,
+        "column": 13,
+        "top_half": 19,
+        "adjacent": [
+          35,
+          36,
+          40,
+          71
+        ],
+        "apk_sjian": 2,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 45,
+        "column": 9,
+        "top_half": 17,
+        "adjacent": [
+          37,
+          38,
+          43,
+          48,
+          49,
+          50
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 55,
+        "column": 10,
+        "top_half": 14,
+        "adjacent": [
+          49,
+          50,
+          54,
+          74,
+          79,
+          99
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 59,
+        "column": 4,
+        "top_half": 18,
+        "adjacent": [
+          23,
+          24,
+          57,
+          62,
+          63,
+          64
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 64,
+        "column": 5,
+        "top_half": 17,
+        "adjacent": [
+          24,
+          28,
+          46,
+          59,
+          63,
+          69
+        ],
+        "apk_sjian": 0,
+        "treasure": "地级古藏"
+      },
+      {
+        "route": 80,
+        "column": 12,
+        "top_half": 12,
+        "adjacent": [
+          75,
+          79,
+          81,
+          84,
+          101,
+          106
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 86,
+        "column": 4,
+        "top_half": 12,
+        "adjacent": [
+          68,
+          70,
+          85,
+          88,
+          89,
+          90
+        ],
+        "apk_sjian": 2,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 106,
+        "column": 12,
+        "top_half": 10,
+        "adjacent": [
+          80,
+          84,
+          101,
+          105,
+          111
+        ],
+        "apk_sjian": 0,
+        "treasure": "人级古藏"
+      },
+      {
+        "route": 117,
+        "column": 6,
+        "top_half": 4,
+        "adjacent": [
+          114,
+          116,
+          118,
+          121,
+          122,
+          123
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      },
+      {
+        "route": 118,
+        "column": 7,
+        "top_half": 5,
+        "adjacent": [
+          113,
+          114,
+          115,
+          117,
+          119,
+          123
+        ],
+        "apk_sjian": 1,
+        "realm": "人字道境",
+        "attribute": "生命",
+        "formation_row": 3,
+        "formation": null
+      },
+      {
+        "route": 132,
+        "column": 12,
+        "top_half": 4,
+        "adjacent": [
+          127,
+          128,
+          129,
+          131,
+          133,
+          137
+        ],
+        "apk_sjian": 0,
+        "treasure": "天级古藏"
+      }
+    ],
+    "marked_cells": 15,
+    "marker_count": 15
+  },
+  {
+    "file": "assets/b1335a7ff0346ec0a1a38cb8.png",
+    "sha256": "98a86ed84ac2f05db86f5e31147fe742bb87524ce7675fc62a8c4fbd79c49880",
+    "guide_id": "742423143037012314",
+    "ordinal": 8,
+    "title": "天渊古藏残图·六图格子编号",
+    "review": "完整结构化",
+    "units": "编号为图内格号（1–140），非全局 ID。",
+    "scope": "仅覆盖丹阳至太玄。六区均为原图格号索引，未给出掉率或行走顺序。",
+    "image_review": "左、右两列各三块，每块按人、地、天从左至右，各列从上到下九行。162 项逐一与图1至6相符，含丹阳133与晖明17。",
+    "unresolved_regions": [],
+    "version": "攻略正文称玩法于3.2上线，附图未标客户端版本。",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/742423143037012314",
+    "post_edited_unix": 1792304427,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrUeIdIHG_swLW_6LLyYYoobdfKw_20260919002012.png",
+    "confidence": "原图目视核对。Android APK 1.1.6 静态配置仅供对照，未核线上版本。",
+    "records": [
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 1,
+        "route": 8
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 2,
+        "route": 40
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 3,
+        "route": 47
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 4,
+        "route": 51
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 5,
+        "route": 60
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 6,
+        "route": 69
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 7,
+        "route": 78
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 8,
+        "route": 94
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 9,
+        "route": 115
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 1,
+        "route": 22
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 2,
+        "route": 34
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 3,
+        "route": 55
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 4,
+        "route": 65
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 5,
+        "route": 106
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 6,
+        "route": 111
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 7,
+        "route": 118
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 8,
+        "route": 129
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 9,
+        "route": 133
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 1,
+        "route": 5
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 2,
+        "route": 14
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 3,
+        "route": 18
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 4,
+        "route": 26
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 5,
+        "route": 44
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 6,
+        "route": 87
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 7,
+        "route": 101
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 8,
+        "route": 123
+      },
+      {
+        "map_id": 1,
+        "map_name": "丹阳天渊",
+        "panel_column": 1,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 9,
+        "route": 138
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 1,
+        "route": 5
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 2,
+        "route": 14
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 3,
+        "route": 35
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 4,
+        "route": 39
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 5,
+        "route": 60
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 6,
+        "route": 74
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 7,
+        "route": 85
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 8,
+        "route": 104
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 9,
+        "route": 136
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 1,
+        "route": 9
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 2,
+        "route": 18
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 3,
+        "route": 50
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 4,
+        "route": 56
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 5,
+        "route": 65
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 6,
+        "route": 89
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 7,
+        "route": 97
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 8,
+        "route": 108
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 9,
+        "route": 122
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 1,
+        "route": 22
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 2,
+        "route": 27
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 3,
+        "route": 44
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 4,
+        "route": 69
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 5,
+        "route": 79
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 6,
+        "route": 93
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 7,
+        "route": 112
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 8,
+        "route": 128
+      },
+      {
+        "map_id": 2,
+        "map_name": "焚炎天渊",
+        "panel_column": 1,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 9,
+        "route": 133
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 1,
+        "route": 1
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 2,
+        "route": 13
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 3,
+        "route": 31
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 4,
+        "route": 34
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 5,
+        "route": 56
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 6,
+        "route": 73
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 7,
+        "route": 92
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 8,
+        "route": 105
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 9,
+        "route": 121
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 1,
+        "route": 8
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 2,
+        "route": 22
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 3,
+        "route": 41
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 4,
+        "route": 51
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 5,
+        "route": 62
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 6,
+        "route": 78
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 7,
+        "route": 80
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 8,
+        "route": 116
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 9,
+        "route": 128
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 1,
+        "route": 17
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 2,
+        "route": 28
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 3,
+        "route": 47
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 4,
+        "route": 69
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 5,
+        "route": 86
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 6,
+        "route": 100
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 7,
+        "route": 110
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 8,
+        "route": 134
+      },
+      {
+        "map_id": 3,
+        "map_name": "晖明天渊",
+        "panel_column": 1,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 9,
+        "route": 139
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 1,
+        "route": 4
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 2,
+        "route": 18
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 3,
+        "route": 31
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 4,
+        "route": 37
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 5,
+        "route": 59
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 6,
+        "route": 73
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 7,
+        "route": 87
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 8,
+        "route": 105
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 9,
+        "route": 119
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 1,
+        "route": 9
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 2,
+        "route": 23
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 3,
+        "route": 41
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 4,
+        "route": 55
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 5,
+        "route": 64
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 6,
+        "route": 76
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 7,
+        "route": 90
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 8,
+        "route": 110
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 9,
+        "route": 134
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 1,
+        "route": 14
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 2,
+        "route": 28
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 3,
+        "route": 45
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 4,
+        "route": 50
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 5,
+        "route": 69
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 6,
+        "route": 81
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 7,
+        "route": 97
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 8,
+        "route": 115
+      },
+      {
+        "map_id": 4,
+        "map_name": "皓元天渊",
+        "panel_column": 2,
+        "panel_row": 1,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 9,
+        "route": 129
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 1,
+        "route": 3
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 2,
+        "route": 7
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 3,
+        "route": 25
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 4,
+        "route": 32
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 5,
+        "route": 39
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 6,
+        "route": 62
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 7,
+        "route": 90
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 8,
+        "route": 104
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 9,
+        "route": 125
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 1,
+        "route": 11
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 2,
+        "route": 15
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 3,
+        "route": 45
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 4,
+        "route": 55
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 5,
+        "route": 66
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 6,
+        "route": 71
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 7,
+        "route": 87
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 8,
+        "route": 112
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 9,
+        "route": 134
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 1,
+        "route": 19
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 2,
+        "route": 50
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 3,
+        "route": 76
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 4,
+        "route": 81
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 5,
+        "route": 96
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 6,
+        "route": 101
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 7,
+        "route": 120
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 8,
+        "route": 128
+      },
+      {
+        "map_id": 5,
+        "map_name": "元灵天渊",
+        "panel_column": 2,
+        "panel_row": 2,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 9,
+        "route": 138
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 1,
+        "route": 4
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 2,
+        "route": 14
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 3,
+        "route": 31
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 4,
+        "route": 34
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 5,
+        "route": 59
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 6,
+        "route": 73
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 7,
+        "route": 98
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 8,
+        "route": 113
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 1,
+        "treasure": "人级古藏",
+        "index_in_column": 9,
+        "route": 119
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 1,
+        "route": 19
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 2,
+        "route": 27
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 3,
+        "route": 39
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 4,
+        "route": 55
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 5,
+        "route": 63
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 6,
+        "route": 81
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 7,
+        "route": 86
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 8,
+        "route": 108
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 2,
+        "treasure": "地级古藏",
+        "index_in_column": 9,
+        "route": 124
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 1,
+        "route": 9
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 2,
+        "route": 44
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 3,
+        "route": 50
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 4,
+        "route": 68
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 5,
+        "route": 78
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 6,
+        "route": 92
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 7,
+        "route": 102
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 8,
+        "route": 132
+      },
+      {
+        "map_id": 6,
+        "map_name": "太玄天渊",
+        "panel_column": 2,
+        "panel_row": 3,
+        "grade_column": 3,
+        "treasure": "天级古藏",
+        "index_in_column": 9,
+        "route": 137
+      }
+    ]
+  }
+]

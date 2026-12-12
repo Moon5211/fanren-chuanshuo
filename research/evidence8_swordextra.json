@@ -1,0 +1,423 @@
+[
+  {
+    "file": "assets/bcd2a1051f680d4150d8c4c9.png",
+    "sha256": "0c2933453e061bd5b1a1ded4bade92153220b30622011f512c259b8ea9a6006c",
+    "guide_id": "730529854058924822",
+    "ordinal": 4,
+    "title": "问剑山·五座具名剑台及铺路成本",
+    "review": "部分核对",
+    "units": "台阶数、旧包 _Cost 原值。原文称铺路消耗剑符。",
+    "scope": "图示需击败拦路剑灵，提高剑道境界可削弱剑灵，登台后问剑。五座按图中从下往上排序。路线成本按各阶计一次求和，不含问剑。",
+    "image_review": "顶部说明及五个竖牌，坐标为牌中文字中心附近。",
+    "unresolved_regions": [
+      "上方无可读名称的平台未补名。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fl0rWFzBRKxXjMNcFz6PjfcZPEeV_20251023191823.png",
+    "confidence": "公开原图局部目视核对。攻略版本未明，Android 1.1.6 旧包仅核对所列字段，未验证现服。",
+    "image_size_px": [
+      905,
+      1528
+    ],
+    "apk_check": "apk_tableswordstage._ID 与 apk_tableswordmountain._Grade1 同序关联。每组 18 阶与原文相符。图片本身未列价格。",
+    "post_locations": [
+      "guides.text 第34行「问剑山」",
+      "guides.text 第35行「18个台阶」",
+      "guides.text 第36行「剑符」"
+    ],
+    "unverified_mechanics": [
+      "尚未验证失败重试的扣费、削弱幅度或伤害算法。"
+    ],
+    "records": [
+      {
+        "name": "人道剑台",
+        "label_center": [
+          745,
+          1160
+        ],
+        "apk": {
+          "stage_id": 1,
+          "step_range": [
+            1,
+            18
+          ],
+          "steps": 18,
+          "cost_per_step_raw": 1,
+          "route_cost_raw": 18
+        }
+      },
+      {
+        "name": "王道剑台",
+        "label_center": [
+          80,
+          1030
+        ],
+        "apk": {
+          "stage_id": 2,
+          "step_range": [
+            19,
+            36
+          ],
+          "steps": 18,
+          "cost_per_step_raw": 2,
+          "route_cost_raw": 36
+        }
+      },
+      {
+        "name": "皇道剑台",
+        "label_center": [
+          740,
+          885
+        ],
+        "apk": {
+          "stage_id": 3,
+          "step_range": [
+            37,
+            54
+          ],
+          "steps": 18,
+          "cost_per_step_raw": 3,
+          "route_cost_raw": 54
+        }
+      },
+      {
+        "name": "仙道剑台",
+        "label_center": [
+          120,
+          740
+        ],
+        "apk": {
+          "stage_id": 4,
+          "step_range": [
+            55,
+            72
+          ],
+          "steps": 18,
+          "cost_per_step_raw": 4,
+          "route_cost_raw": 72
+        }
+      },
+      {
+        "name": "神道剑台",
+        "label_center": [
+          700,
+          700
+        ],
+        "apk": {
+          "stage_id": 5,
+          "step_range": [
+            73,
+            90
+          ],
+          "steps": 18,
+          "cost_per_step_raw": 5,
+          "route_cost_raw": 90
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/8c7a892cbb2a394f9dd3adcf.png",
+    "sha256": "d469a4bdf7ea6b6034a3e87df7d6032a577705f3253e2d5fa824f0e0ac59298e",
+    "guide_id": "730529854058924822",
+    "ordinal": 5,
+    "title": "人道剑台·登山挑战奖励样本",
+    "review": "部分核对",
+    "units": "登山进度按阶，奖励按图标旁数量",
+    "scope": "同屏为挑战成功与进度 5/18。奖励已发至储物空间。进度只用于定位画面。",
+    "image_review": "核对右上进度、剑台竖牌与成功弹窗，奖励从左至右。",
+    "unresolved_regions": [
+      "图标没有名称，未确认各自物品 ID。非核心栏位省略。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FiKafN8vG-ApvXThgk5lR8yOVY3j_20251023191600.png",
+    "confidence": "公开原图局部目视核对。攻略版本未明，Android 1.1.6 旧包仅核对所列字段，未验证现服。",
+    "image_size_px": [
+      889,
+      1534
+    ],
+    "apk_check": "旧包人道组 18 阶。apk_tableswordmountain 未列奖励明细，原文提到剑气、剑意但未标左右顺序。",
+    "post_locations": [
+      "guides.text 第35行「剑气和剑意」"
+    ],
+    "unverified_mechanics": [
+      "无法据此认定 5 为结算前或结算后的阶数，也不能推广为每阶固定掉落。"
+    ],
+    "records": [
+      {
+        "name": "人道剑台",
+        "progress": 5,
+        "steps": 18,
+        "rewards": [
+          {
+            "icon": "红色火焰状",
+            "quantity": 100,
+            "image_box": [
+              273,
+              847,
+              396,
+              970
+            ]
+          },
+          {
+            "icon": "蓝色剑形",
+            "quantity": 200,
+            "image_box": [
+              435,
+              847,
+              559,
+              970
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/488a07915aeb37609d0884ff.png",
+    "sha256": "4bdd56489af210606c9ffb79a11c29c86ed2bd1693c540ac7f64a88fb551b462",
+    "guide_id": "730529854058924822",
+    "ordinal": 6,
+    "title": "王道剑台·两项自动祭剑收获及一项替换预览",
+    "review": "部分核对",
+    "units": "剑纹个、剑气道、防御剑意缕、基础防御点。持续产出按百年。",
+    "scope": "左、中为一次性收获。右侧展示道剑属性和查看替换收获入口，未显示实际替换所得。",
+    "image_review": "标题及 y=890–1375 三栏，逐列核对剑名、数量和底部提示。",
+    "unresolved_regions": [
+      "省略余额及非核心区域。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrsfZNFutCDEwDuODWUUCH874MtT_20251023191640.png",
+    "confidence": "公开原图局部目视核对。攻略版本未明，Android 1.1.6 旧包仅核对所列字段，未验证现服。",
+    "image_size_px": [
+      837,
+      1525
+    ],
+    "apk_check": "apk_tableswordway 与 apk_tableswordlines 核对王道防御类剑名和纹类。数量只取图示。",
+    "post_locations": [
+      "guides.text 第36行「剑台」",
+      "guides.text 第37行「防御道剑」"
+    ],
+    "unverified_mechanics": [
+      "不能据样本确定其他道剑祭掉的返还量、概率或自动处理条件。"
+    ],
+    "records": [
+      {
+        "column": 1,
+        "name": "紫渊道剑",
+        "apk": {
+          "sword_id": 36,
+          "lines_id": 10
+        },
+        "result": "自动祭掉",
+        "pattern": "泽纹",
+        "pattern_count": 8,
+        "qi": 100,
+        "defense_intent": 50
+      },
+      {
+        "column": 2,
+        "name": "雷霆道剑",
+        "apk": {
+          "sword_id": 31,
+          "lines_id": 5
+        },
+        "result": "自动祭掉",
+        "pattern": "雷纹",
+        "pattern_count": 8,
+        "qi": 100,
+        "defense_intent": 50
+      },
+      {
+        "column": 3,
+        "name": "风阙道剑",
+        "apk": {
+          "sword_id": 32,
+          "lines_id": 6
+        },
+        "result": "显示查看替换收获",
+        "symbol": "风",
+        "qi_per_100_years": 22,
+        "base_defense": 383
+      }
+    ]
+  },
+  {
+    "file": "assets/605b7aabc1043e96c929b576.png",
+    "sha256": "be7d37204c13da72689948444062d08047a2409dc2257dde720c8ba253837b9c",
+    "guide_id": "730529854058924822",
+    "ordinal": 8,
+    "title": "剑阁·境界加成及祭剑效率",
+    "review": "部分核对",
+    "units": "祭出道剑属性增幅及效率均为百分数，攻防按点，剑气按道",
+    "scope": "双侧契合度沿用 evidence8_swordguide 图13的 display_check，不重复计入。同屏境界加成与祭剑效率各有独立标签，未作乘算。剑气取分母。",
+    "image_review": "核对 y=254–464 境界栏与 y=1050–1130 两侧契合及中央效率。紫色星共八颗。",
+    "unresolved_regions": [
+      "略去资源余额、日志及未关联的面板信息。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FouHOSbVhBSiJYR2gx-sFolfVcnE_20251023193828.png",
+    "confidence": "公开原图局部目视核对。攻略版本未明，Android 1.1.6 旧包仅核对所列字段，未验证现服。",
+    "image_size_px": [
+      905,
+      1528
+    ],
+    "apk_check": "apk_tableswordfitness 的 410、415 对应图13两档。旧包 apk_tableswordlevel 第108条为仙道之境第26级。同帖图9局部 y=3615–3681 的107级攻防与108级所需剑气分别吻合。原文第75行列出35%情景，不据此反推人物境界。",
+    "post_locations": [
+      "guides.text 第62行「攻击和防御」",
+      "guides.text 第71行「契合度」",
+      "guides.text 第75行「35%」"
+    ],
+    "unverified_mechanics": [
+      "契合度显示可独立印证档位，无法验证图13费用、攻击转伤害、剑座加成或祭剑舍入公式。"
+    ],
+    "records": [
+      {
+        "name": "仙道之境",
+        "star": "紫8星",
+        "next_qi_required": 16145,
+        "attack_bonus": 13550,
+        "defense_bonus": 13550,
+        "deployed_bonus_pct": 4
+      },
+      {
+        "name": "祭剑效率",
+        "efficiency_pct": 35
+      }
+    ],
+    "fitness_display_ref": {
+      "file": "research/evidence8_swordguide.json",
+      "ordinal": 13,
+      "field": "display_check"
+    }
+  },
+  {
+    "file": "assets/4d28890f8aec82f2a6afc68f.png",
+    "sha256": "00e7b708a09afd93b54ab610765a2852fac2fa2515c055e0a7d58e46ec857e90",
+    "guide_id": "730529854058924822",
+    "ordinal": 10,
+    "title": "剑匣·六把仙道攻击类道剑的面板与产出",
+    "review": "部分核对",
+    "units": "攻击按点，剑气与剑意按每百年显示值",
+    "scope": "仅六张完整卡片。攻击为卡片属性，不能直接当作伤害。剑意栏保留原图通称。",
+    "image_review": "剑匣说明及 y=370–1277 两行三列，核对徽记、星数、攻击及产出。",
+    "unresolved_regions": [
+      "第三行仅有标题，未录入。略去汇总、持有状态与分类数量。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrsH3eDTNq6k5YJ8dvmazSyE5PYn_20251023194554.png",
+    "confidence": "公开原图局部目视核对。攻略版本未明，Android 1.1.6 旧包仅核对所列字段，未验证现服。",
+    "image_size_px": [
+      905,
+      1528
+    ],
+    "apk_check": "apk_tableswordway、apk_tableswordlines 核对名称、仙道攻击类别及纹类。原文称每天，图中明确为每百年，不换算现实时间。",
+    "post_locations": [
+      "guides.text 第64行「剑匣」"
+    ],
+    "unverified_mechanics": [
+      "六张卡的剑气为剑意的两倍，未证明普遍比例、升星边际收益或剑诀是否已计入。"
+    ],
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "name": "金阳道剑",
+        "symbol": "阳",
+        "stars": 3,
+        "attack": 744,
+        "qi_per_100_years": 30,
+        "intent_per_100_years": 15,
+        "apk": {
+          "sword_id": 55,
+          "lines_id": 2
+        }
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "name": "破云道剑",
+        "symbol": "山",
+        "stars": 1,
+        "attack": 714,
+        "qi_per_100_years": 26,
+        "intent_per_100_years": 13,
+        "apk": {
+          "sword_id": 62,
+          "lines_id": 9
+        }
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "name": "惊雷道剑",
+        "symbol": "雷",
+        "stars": 1,
+        "attack": 712,
+        "qi_per_100_years": 26,
+        "intent_per_100_years": 13,
+        "apk": {
+          "sword_id": 58,
+          "lines_id": 5
+        }
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "name": "紫霞道剑",
+        "symbol": "天",
+        "stars": 1,
+        "attack": 707,
+        "qi_per_100_years": 26,
+        "intent_per_100_years": 13,
+        "apk": {
+          "sword_id": 56,
+          "lines_id": 3
+        }
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "name": "玄霜道剑",
+        "symbol": "泽",
+        "stars": 1,
+        "attack": 704,
+        "qi_per_100_years": 26,
+        "intent_per_100_years": 13,
+        "apk": {
+          "sword_id": 63,
+          "lines_id": 10
+        }
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "name": "黄泉道剑",
+        "symbol": "地",
+        "stars": 1,
+        "attack": 696,
+        "qi_per_100_years": 26,
+        "intent_per_100_years": 13,
+        "apk": {
+          "sword_id": 57,
+          "lines_id": 4
+        }
+      }
+    ]
+  }
+]

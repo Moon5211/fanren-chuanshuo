@@ -1,0 +1,193 @@
+[
+  {
+    "file": "assets/dedf1fa0d31b53119bc97914.png",
+    "canonical": "images/39.jpg",
+    "canonical_asset": "assets/ed50fa9d0722c4939c4b7861.jpg",
+    "source_image": 39,
+    "sha256": "725701b3a0367987f466ebaa67259b85e74232cd66ea2c45b919bc6b153661b2",
+    "canonical_sha256": "7277c1937188af06fad314cf183fe12202e3b5db620bb052389027f9d3beeb20",
+    "evidence": "round4_images.json 第39图的120行与高清表同序。第67行黑火蚁末格空，第78行玄水蛇和80行紫角犀五格均空，第84行啸海巨龟第二格确为妖魄Ⅳ。第32行飞天猿前两格无等级字符，第42行银光隼末格则有Ⅰ。十国仅标境界，记录中的1阶可由 Android APK 1.1.6 的 demonworld._Level 对 level._level 独立核实。 高清图双三次缩至核心尺寸，灰度低于148的前景按数据行比对，最低交并比约0.812。同版引用，不新增样本。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "field": "awakenable.image_label",
+        "row": 11,
+        "column": 5,
+        "position": "第11行天赋第5格",
+        "old": "巨力Ⅰ",
+        "new": "巨力",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 12,
+        "column": 5,
+        "position": "第12行天赋第5格",
+        "old": "巨力Ⅰ",
+        "new": "巨力",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 14,
+        "column": 5,
+        "position": "第14行天赋第5格",
+        "old": "御守Ⅰ",
+        "new": "御守",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 18,
+        "column": 5,
+        "position": "第18行天赋第5格",
+        "old": "护主Ⅰ",
+        "new": "护主",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 25,
+        "column": 2,
+        "position": "第25行天赋第2格",
+        "old": "御守Ⅰ",
+        "new": "御守",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 32,
+        "column": 1,
+        "position": "第32行天赋第1格",
+        "old": "护主Ⅰ",
+        "new": "护主",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 32,
+        "column": 2,
+        "position": "第32行天赋第2格",
+        "old": "御守Ⅰ",
+        "new": "御守",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 33,
+        "column": 1,
+        "position": "第33行天赋第1格",
+        "old": "护主Ⅰ",
+        "new": "护主",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 34,
+        "column": 2,
+        "position": "第34行天赋第2格",
+        "old": "巨力Ⅰ",
+        "new": "巨力",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      },
+      {
+        "field": "awakenable.image_label",
+        "row": 36,
+        "column": 2,
+        "position": "第36行天赋第2格",
+        "old": "御守Ⅰ",
+        "new": "御守",
+        "basis": "高清格内只有两字，无后缀。图40末注支持保留 tier=1，仅修原图标签。"
+      }
+    ]
+  },
+  {
+    "file": "assets/f208513502ebb58e3040e381.png",
+    "canonical": "images/40.jpg",
+    "canonical_asset": "assets/fe52935e8d2634943c9a8742.jpg",
+    "source_image": 40,
+    "sha256": "a401481732de2d006f80c750f6b477490409992bb132067eac8f9810ea357e1d",
+    "canonical_sha256": "40353aa549010cd28963dbd3ec477f71342297208f992173a8e07b8df9fb6f87",
+    "evidence": "pet_tables.json 21种天赋逐项比对。第4、5行狂击与狂暴均为每回合10%，伤害分别按等级×100和攻击5%。第6行狂化加10000攻击，概率10%，持续10回合，每战限1次。第18行回灵按妖宠攻击30%恢复主人生命，概率10%，每战限3次。末注护主、御守、巨力仅Ⅰ，其他每两国升一级共五级，每种固定五项，普通妖宠最多领悟三项。 高清图双三次缩至核心尺寸，灰度低于148的前景按数据行及表尾说明比对，最低交并比约0.779。同版引用，不新增样本。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "field": "trigger_period",
+        "position": "第4、5行狂击和狂暴",
+        "old": null,
+        "new": "每回合",
+        "basis": "图中10%前明示每回合，现有 chance_pct 未单列触发周期。"
+      }
+    ]
+  },
+  {
+    "file": "assets/80563b22741e00f458fda71b.png",
+    "canonical": "images/41.jpg",
+    "canonical_asset": "assets/452a744e8acae93154a8d7d6.jpg",
+    "source_image": 41,
+    "sha256": "d0cb4aef56c6ff7410b735e4d9d06528d2a6966bb945d0053ddcdd544357e2b7",
+    "canonical_sha256": "ad536185f94ff57e6c29fab04262d2c54bbcd78d77aa2f0251f3095b171663c2",
+    "evidence": "pet_tables.json 36项与凡品1星1级表对应。第8行飞龙闪高清区 x1050–1700、y640–718 确为攻击1.6%，每回合10%触发。妖刃术、妖咒术分别按等级×22、×20。前十行蓝底止于霸天诀，末注对应赤明天奇珍会200上灵的妖国商人信物兑换或功德抽取，兽诀通用，每升10级多掌握1个，最多10个，部分不能进阶升星。 高清图双三次缩至核心尺寸，灰度低于148的前景按数据行及表尾说明比对，最低交并比约0.730。同版引用，不新增样本。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "field": "blue_books.rows",
+        "position": "第1至10行，兽元诀至霸天诀",
+        "old": null,
+        "new": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "basis": "蓝色底纹至第10行，妖玄诀起为橙色。现有蓝色兑换条件未明确绑定行号。"
+      },
+      {
+        "field": "trigger_period",
+        "position": "第2、8、13至24行",
+        "old": null,
+        "new": "每回合",
+        "basis": "图中这些伤害行明确为每回合10%，原记录仅列概率和伤害量。"
+      }
+    ]
+  },
+  {
+    "file": "assets/786b7fc297e48e40ffc5fca3.png",
+    "canonical": "images/43.jpg",
+    "canonical_asset": "assets/d81a12d9cf1ae214be23d2c1.jpg",
+    "source_image": 43,
+    "sha256": "74335390ba198c104633778acb3b2a50d80fe3e342219aaf69c99bde27c5ede9",
+    "canonical_sha256": "74bac12a83dd91f11abbc546b4e407b40fb842c92888f7bbb3361d99ca3b3ad9",
+    "evidence": "round5_maps.json 164行五列820项。第1行金1梵度天南域己午域。第24行火列3品，高清 x1800–2220、y1463–1522 的原字是元载西域癸巳域（水），省天且括注水，已有 source_text 与 annotation 正确保留，不能据列头确认火属性。第164行土18玉皇天西域乙子域。 高清图双三次缩至核心尺寸，灰度低于148的前景按各非空品级和坐标组合框比对，最低交并比约0.727。同版引用，不新增样本。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/106bcf3a8d10bc326c4da91f.png",
+    "canonical": "images/44.jpg",
+    "canonical_asset": "assets/59f944bf83febb1ddfb4b522.jpg",
+    "source_image": 44,
+    "sha256": "c300a7963b83a5d623891622430b85c6f230bedccb51f1749af66e7bc172579e",
+    "canonical_sha256": "288ca46b598710bda1cc0f75dab3f7cee04b8fc569f28bcc0f664ad6699fbabd",
+    "evidence": "round5_maps.json 95行472项。第1行金5枉死地狱西域癸辰域。高清 y2387–2523 第34行木空、水10血莲地狱南域壬申域，第35行木水均空，金土11而火仍为10血莲地狱西域己戌域。末行土18无间炼狱北域己卯域，三处空格均与 blank_cells 一致。 高清图双三次缩至核心尺寸，灰度低于148的前景按各非空品级和坐标组合框比对，最低交并比约0.755。同版引用，不新增样本。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/703e71e0a5531bd9272e114d.png",
+    "canonical": "images/45.jpg",
+    "canonical_asset": "assets/5dd3ed4bcea76f8d9b36f4be.jpg",
+    "source_image": 45,
+    "sha256": "2c57a7bc8c3d270df41652514ea4044b662486ffcae688739a1ea7a3d2a0c57b",
+    "canonical_sha256": "322f4fc1ea9d7b7aed10900588b023b636f81e77d5da9b2fc02fe51fccb79403",
+    "evidence": "round5_maps.json 75行375项。首行金7剧毒魔界东域丁辰域。高清 y1707–1775 第24行火10深渊魔界南域甲巳域，土10深渊魔界西域己寅域，巳和己分别占地支、天干位置。末行金木均为18品魔神界西域，分别壬戌域、丙戌域，土18魔神界北域丁丑域。 高清图双三次缩至核心尺寸，灰度低于148的前景按各非空品级和坐标组合框比对，最低交并比约0.700。同版引用，不新增样本。",
+    "equivalent": true,
+    "corrections": []
+  }
+]

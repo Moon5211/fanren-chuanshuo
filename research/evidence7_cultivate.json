@@ -1,0 +1,1378 @@
+[
+  {
+    "file": "assets/e1db71e925279ce1ee91c113.png",
+    "sha256": "4ebccaf7bd7ac9327db96ed8a73f347962f6120b819a14ce6ad0a595a6ae4494",
+    "guide_id": "696782784374506749",
+    "ordinal": 1,
+    "title": "洞虚五项内修与四转金身7阶",
+    "review": "部分字段已核对",
+    "units": "修为按点，气血效率按每5秒，属性按面板点数",
+    "scope": "顺时针按 tableinnertraining 29至33当前重数加一核对费用。合计只算五项各点下一重，阳实仍有洞虚9阶门槛。总修为不作可花余额。炼体阶位按 tablebodylevel，功法按 tabletrainbodybook。",
+    "image_review": "左屏五项自正上方顺时针及下方属性，右屏上部功法、中部效率与红字提示、下部属性。",
+    "unresolved_regions": [
+      "左底更多特殊属性被裁，右屏总气血被提示遮住，不据此计算补满时间。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/ll05Ppz4djKS4JjNd7LsUWKhoFFf.png",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "panel": "内修",
+        "clockwise": 1,
+        "id": 29,
+        "name": "炼虚",
+        "layer": 1,
+        "stat": "防御",
+        "value": 528,
+        "next_cost": 22883130,
+        "apk_level_id": 71,
+        "visible_requirement": null
+      },
+      {
+        "panel": "内修",
+        "clockwise": 2,
+        "id": 30,
+        "name": "灵虚",
+        "layer": 1,
+        "stat": "攻击",
+        "value": 419,
+        "next_cost": 45766260,
+        "apk_level_id": 73,
+        "visible_requirement": null
+      },
+      {
+        "panel": "内修",
+        "clockwise": 3,
+        "id": 31,
+        "name": "冲虚",
+        "layer": 1,
+        "stat": "生命",
+        "value": 852,
+        "next_cost": 68649390,
+        "apk_level_id": 75,
+        "visible_requirement": null
+      },
+      {
+        "panel": "内修",
+        "clockwise": 4,
+        "id": 32,
+        "name": "阴虚",
+        "layer": 1,
+        "stat": "修炼速度",
+        "value": 198,
+        "next_cost": 91532520,
+        "apk_level_id": 77,
+        "visible_requirement": null
+      },
+      {
+        "panel": "内修",
+        "clockwise": 5,
+        "id": 33,
+        "name": "阳实",
+        "layer": 0,
+        "stat": null,
+        "value": null,
+        "next_cost": 57207825,
+        "apk_level_id": 79,
+        "visible_requirement": "洞虚9阶"
+      },
+      {
+        "panel": "内修",
+        "stat": "攻击",
+        "value": 4786
+      },
+      {
+        "panel": "内修",
+        "stat": "防御",
+        "value": 7045
+      },
+      {
+        "panel": "内修",
+        "stat": "闪避",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "暴击",
+        "value": 2340
+      },
+      {
+        "panel": "内修",
+        "stat": "速度",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "生命",
+        "value": 7812
+      },
+      {
+        "panel": "内修",
+        "stat": "金抗",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "火抗",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "木抗",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "土抗",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "水抗",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "雷抗",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "境界值",
+        "value": 0
+      },
+      {
+        "panel": "内修",
+        "stat": "修炼速度",
+        "value": 2585
+      },
+      {
+        "panel": "炼体",
+        "stat": "攻击",
+        "value": 3698
+      },
+      {
+        "panel": "炼体",
+        "stat": "防御",
+        "value": 12001
+      },
+      {
+        "panel": "炼体",
+        "stat": "闪避",
+        "value": 3700
+      },
+      {
+        "panel": "炼体",
+        "stat": "暴击",
+        "value": 3703
+      },
+      {
+        "panel": "炼体",
+        "stat": "速度",
+        "value": 3699
+      },
+      {
+        "panel": "炼体",
+        "stat": "生命",
+        "value": 23422
+      },
+      {
+        "panel": "炼体",
+        "stat": "金抗",
+        "value": 1850
+      },
+      {
+        "panel": "炼体",
+        "stat": "木抗",
+        "value": 1851
+      },
+      {
+        "panel": "炼体",
+        "stat": "水抗",
+        "value": 1848
+      },
+      {
+        "panel": "炼体",
+        "stat": "火抗",
+        "value": 1845
+      },
+      {
+        "panel": "炼体",
+        "stat": "土抗",
+        "value": 1855
+      },
+      {
+        "panel": "炼体",
+        "stat": "雷抗",
+        "value": 1851
+      },
+      {
+        "panel": "炼体",
+        "stat": "修炼",
+        "value": 0
+      }
+    ],
+    "state": {
+      "total_training": 1450214957,
+      "next_cost_sum": 286039125,
+      "body_level_id": 117,
+      "body_level": "四转金身7阶",
+      "book": "开元炼体诀",
+      "book_id": 1,
+      "layer": 7,
+      "stars": 1,
+      "min_gain": 315,
+      "max_gain": 1035,
+      "interval_seconds": 5,
+      "display_time": "00:00:04",
+      "unlock": "八转金身1阶",
+      "unlock_id": 151,
+      "feature": "肉身神通"
+    }
+  },
+  {
+    "file": "assets/5e0db17c87a8f1facec90ce2.png",
+    "sha256": "950bcb21d75e7474fe7feb09d0a94bb27953b68a4b202283aef5a15bc3016d9b",
+    "guide_id": "696782784374506749",
+    "ordinal": 2,
+    "title": "仙宗宝库·主库与炼器炉图纸",
+    "review": "部分字段已核对",
+    "units": "贡献按点，材料、图纸按件，次数按画面分式",
+    "scope": "同一笔2950贡献分项比较。按 tablefairygangtreasure 对照，主库末行名称仅按同组图标与配置顺序推定。另按 tablefairygangduty 第2级预留内门贡献，不推定已具备大乘境界。",
+    "image_review": "左主库八行、右图纸七个完整行，逐行物品、单价和右侧次数。",
+    "unresolved_regions": [
+      "右栏上下各有残行，主库第八行名称被底栏截断。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lqpejLMQZMRtoo3uCMhtxktqKp_U.png",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "panel": "主库",
+        "row": 1,
+        "apk_index": 10,
+        "item_id": 1337,
+        "name": "活气果种子",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 1500,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "主库",
+        "row": 2,
+        "apk_index": 11,
+        "item_id": 1340,
+        "name": "醉龙草种子",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 1500,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "主库",
+        "row": 3,
+        "apk_index": 12,
+        "item_id": 2937,
+        "name": "开元炼体诀",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 3000,
+        "shortfall": 50,
+        "counter": "1/1"
+      },
+      {
+        "panel": "主库",
+        "row": 4,
+        "apk_index": 135,
+        "item_id": 1945,
+        "name": "御兽法诀",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 3000,
+        "shortfall": 50,
+        "counter": "1/1"
+      },
+      {
+        "panel": "主库",
+        "row": 5,
+        "apk_index": 195,
+        "item_id": 13669,
+        "name": "太乙金华宗旨",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 20000,
+        "shortfall": 17050,
+        "counter": "1/1"
+      },
+      {
+        "panel": "主库",
+        "row": 6,
+        "apk_index": 13,
+        "item_id": 924,
+        "name": "完美的大妖妖丹",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 927,
+        "currency": "完整的大妖妖丹",
+        "owned": 0,
+        "cost": 3,
+        "shortfall": 3,
+        "counter": "10/10"
+      },
+      {
+        "panel": "主库",
+        "row": 7,
+        "apk_index": 14,
+        "item_id": 925,
+        "name": "完美的大妖妖骨",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 928,
+        "currency": "完整的大妖妖骨",
+        "owned": 0,
+        "cost": 3,
+        "shortfall": 3,
+        "counter": "10/10"
+      },
+      {
+        "panel": "主库",
+        "row": 8,
+        "apk_index": 15,
+        "item_id": 926,
+        "name": "完美的大妖妖筋",
+        "name_visible": false,
+        "count": 1,
+        "currency_id": 929,
+        "currency": "完整的大妖妖筋",
+        "owned": 0,
+        "cost": 3,
+        "shortfall": 3,
+        "counter": "10/10"
+      },
+      {
+        "panel": "图纸",
+        "row": 1,
+        "apk_index": 80,
+        "item_id": 973,
+        "name": "九品炼丹仙炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 1800,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "图纸",
+        "row": 2,
+        "apk_index": 81,
+        "item_id": 235,
+        "name": "七品炼器炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 700,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "图纸",
+        "row": 3,
+        "apk_index": 82,
+        "item_id": 236,
+        "name": "八品炼器炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 800,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "图纸",
+        "row": 4,
+        "apk_index": 83,
+        "item_id": 237,
+        "name": "九品炼器炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 900,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "图纸",
+        "row": 5,
+        "apk_index": 84,
+        "item_id": 983,
+        "name": "一品炼器仙炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 1000,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "图纸",
+        "row": 6,
+        "apk_index": 85,
+        "item_id": 984,
+        "name": "二品炼器仙炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 1100,
+        "shortfall": 0,
+        "counter": "1/1"
+      },
+      {
+        "panel": "图纸",
+        "row": 7,
+        "apk_index": 86,
+        "item_id": 985,
+        "name": "三品炼器仙炉图纸",
+        "name_visible": true,
+        "count": 1,
+        "currency_id": 219,
+        "currency": "宗门贡献",
+        "owned": 2950,
+        "cost": 1200,
+        "shortfall": 0,
+        "counter": "1/1"
+      }
+    ],
+    "budget": {
+      "owned": 2950,
+      "reserve": 1000,
+      "realm_id": 81,
+      "available_after_reserve": 1950,
+      "nine_furnace_index": 83,
+      "nine_furnace_left_after_reserve": 1050,
+      "beast_manual_index": 135,
+      "beast_manual_gap_after_reserve": 1050
+    }
+  },
+  {
+    "file": "assets/c92a1415e2a46efe278dbf1e.png",
+    "sha256": "7a68b441fb8ae2394e012a9bb844b347513e8d0beaefb5f2a0dd1badc71412e0",
+    "guide_id": "696782784374506749",
+    "ordinal": 3,
+    "title": "洞府四阵、桃林秘诀和炼器室推衍",
+    "review": "部分字段已核对",
+    "units": "阵法按面板分式，修为按点，道种按枚，建造按材料份数",
+    "scope": "表名分别为 tablesetformation、tabletuiyanroom。阵法只计算显示差额。桃林秘诀535减灵根434，差101。道种仅有1枚，不能支付一次推衍。右屏未在推衍图纸残卷。",
+    "image_review": "左两行阵法，中屏自创功法和底部消耗，右屏推衍房自上而下。",
+    "unresolved_regions": [
+      "离位仅见标题，未录入造价和状态。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lsUsBNPDfY4GCyz4pKEPvCX4k-c2.png",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "panel": "洞府大阵",
+        "row": 1,
+        "col": 1,
+        "id": 1,
+        "name": "石母阵",
+        "stars": 3,
+        "stat": "玄铁",
+        "current": 11549,
+        "cap": 1000000,
+        "gap": 988451
+      },
+      {
+        "panel": "洞府大阵",
+        "row": 1,
+        "col": 2,
+        "id": 2,
+        "name": "一品聚元阵",
+        "stars": 1,
+        "stat": "攻击",
+        "current": 126,
+        "cap": 220,
+        "gap": 94
+      },
+      {
+        "panel": "洞府大阵",
+        "row": 1,
+        "col": 3,
+        "id": 3,
+        "name": "二品聚元阵",
+        "stars": 2,
+        "stat": "攻击",
+        "current": 120,
+        "cap": 120,
+        "gap": 0
+      },
+      {
+        "panel": "洞府大阵",
+        "row": 2,
+        "col": 1,
+        "id": 20,
+        "name": "一品淬元阵",
+        "stars": 1,
+        "stat": "防御",
+        "current": 109,
+        "cap": 220,
+        "gap": 111
+      },
+      {
+        "panel": "悟道室",
+        "name": "桃林秘诀",
+        "stars": 4,
+        "element": "水",
+        "xp": 25,
+        "xp_cap": 50,
+        "training_per_action": 535,
+        "root_pct": 430,
+        "root_bonus": 434,
+        "before_bonus": 101,
+        "seeds": 1,
+        "per_attempt": 2,
+        "shortfall": 1
+      },
+      {
+        "panel": "炼器室",
+        "room_id": 1,
+        "name": "乾位推衍室",
+        "element": "金",
+        "grade": "中品二阶",
+        "ability": 11,
+        "talent": "无"
+      },
+      {
+        "panel": "炼器室",
+        "room_id": 2,
+        "name": "坤位推衍室",
+        "element": "金",
+        "grade": "良品九阶",
+        "ability": 20,
+        "talent": "无"
+      },
+      {
+        "panel": "炼器室",
+        "room_id": 3,
+        "name": "震位推衍室",
+        "element": "金",
+        "grade": "下品六阶",
+        "ability": 8,
+        "talent": "无"
+      },
+      {
+        "panel": "炼器室",
+        "room_id": 4,
+        "name": "巽位推衍室",
+        "element": "金",
+        "grade": "下品六阶",
+        "ability": 8,
+        "talent": "无"
+      },
+      {
+        "panel": "炼器室",
+        "room_id": 5,
+        "name": "坎位推衍室",
+        "cost": [
+          {
+            "item_id": 54,
+            "name": "木材",
+            "amount": 31000
+          },
+          {
+            "item_id": 55,
+            "name": "灵草",
+            "amount": 23000
+          },
+          {
+            "item_id": 56,
+            "name": "玄铁",
+            "amount": 19000
+          }
+        ]
+      }
+    ],
+    "other_options": [
+      "自创身法",
+      "自创心法",
+      "自创攻诀",
+      "自创遁术"
+    ]
+  },
+  {
+    "file": "assets/7779815af5682d136633238b.jpg",
+    "sha256": "edb622676b48c207c44cf70cf15cca230793c4f69453b380ac2085e610e06338",
+    "guide_id": "696782784374506749",
+    "ordinal": 4,
+    "title": "天玄灵戒成品和两张图纸",
+    "review": "完整结构化",
+    "units": "仙石按枚，每行换取一件，次数为画面分式",
+    "scope": "按 tabletianxuanbaoku 前三项及 tableitem 核对。每行均显示0/1，未据此判断能否再换。单项差额均从4仙石计算。两图纸合计350，若均可换且未购买，差346。",
+    "image_review": "从上到下三行，左成品或图纸，中部仙石，右侧按钮与次数。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjXfeP-tKmX6hn5emYsdBfm8pQkI.jpg",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "row": 1,
+        "apk_index": 1,
+        "item_id": 1001,
+        "name": "凡.天玄灵戒",
+        "count": 1,
+        "currency": "仙石",
+        "currency_id": 637,
+        "owned": 4,
+        "cost": 100,
+        "shortfall": 96,
+        "counter": "0/1"
+      },
+      {
+        "row": 2,
+        "apk_index": 2,
+        "item_id": 1006,
+        "name": "黄.天玄灵戒图纸",
+        "count": 1,
+        "currency": "仙石",
+        "currency_id": 637,
+        "owned": 4,
+        "cost": 150,
+        "shortfall": 146,
+        "counter": "0/1"
+      },
+      {
+        "row": 3,
+        "apk_index": 3,
+        "item_id": 1007,
+        "name": "玄.天玄灵戒图纸",
+        "count": 1,
+        "currency": "仙石",
+        "currency_id": 637,
+        "owned": 4,
+        "cost": 200,
+        "shortfall": 196,
+        "counter": "0/1"
+      }
+    ],
+    "blueprints": {
+      "cost": 350,
+      "gap": 346
+    }
+  },
+  {
+    "file": "assets/17eb875ab5355f608dd7577b.jpg",
+    "sha256": "cb5209957a88198c7842419f9d936cfbdd492ef7e8b43ed4124f4037a1152253",
+    "guide_id": "696782784374506749",
+    "ordinal": 5,
+    "title": "一星虚天鼎·品质概率与炼制材料",
+    "review": "完整结构化",
+    "units": "品质按百分比，配置按千分权重，材料按份，次数按百年",
+    "scope": "图中五档与 tablexutianding 第1行 _Chance 顺序逐项相符。材料名按 _Cost 顺序配对。玄天灵液用于蕴养。仅材料可供16次，百年内可炼制次数已为0，当前无法炼制。概率只到品质，不代表具体法宝掉率。",
+    "image_review": "顶部玄天灵液及次数，中部星级和五档概率，底部三种材料从左至右。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fi9JHJWm8CdThiCozYAFWJyHCr9j.jpg",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "slot": 1,
+        "grade": "天",
+        "pct": 1.5,
+        "apk_weight": 15
+      },
+      {
+        "slot": 2,
+        "grade": "地",
+        "pct": 5,
+        "apk_weight": 50
+      },
+      {
+        "slot": 3,
+        "grade": "玄",
+        "pct": 10,
+        "apk_weight": 100
+      },
+      {
+        "slot": 4,
+        "grade": "黄",
+        "pct": 30,
+        "apk_weight": 300
+      },
+      {
+        "slot": 5,
+        "grade": "凡",
+        "pct": 53.5,
+        "apk_weight": 535
+      }
+    ],
+    "state": {
+      "id": 1,
+      "stars": 1,
+      "liquid_id": 24,
+      "liquid": 14,
+      "remaining_per_century": 0,
+      "material_limit": 16,
+      "available_now": 0,
+      "at_least_earth_pct": 6.5
+    },
+    "materials": [
+      {
+        "slot": 1,
+        "item_id": 772,
+        "name": "万年铁精",
+        "owned": 3498,
+        "need": 100,
+        "crafts": 34
+      },
+      {
+        "slot": 2,
+        "item_id": 775,
+        "name": "七星石",
+        "owned": 1650,
+        "need": 100,
+        "crafts": 16
+      },
+      {
+        "slot": 3,
+        "item_id": 776,
+        "name": "星蓝石",
+        "owned": 3716,
+        "need": 100,
+        "crafts": 37
+      }
+    ]
+  },
+  {
+    "file": "assets/ef95250f9bdd5afdb884d61d.jpg",
+    "sha256": "264ce7a2459b9740b044ab7f1935267b3f97e994713d8d1eae406297f9950e5f",
+    "guide_id": "696782784374506749",
+    "ordinal": 6,
+    "title": "万兽秘境·仙宗令牌与探索进度",
+    "review": "部分字段已核对",
+    "units": "入场间隔按游戏年，令牌按枚，奖励按图标件数，时间为画面读数",
+    "scope": "门内弟子每五百年可进一次，每次一枚仙宗令牌。tableitem 738 与 tablefairygangtreasure 第2项可核对令牌及价格。截图写万兽，正文另称百兽，不推定两者同名。探索时显示修炼速度提升2倍，不另推算倍率或全程耗时。",
+    "image_review": "顶部规则与名称，中部地图及进度条，下部两行各五格从左至右。",
+    "unresolved_regions": [
+      "前四格未显示物品名，入口底色不同，不合并成同一种物品。后六格未展示奖励。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhbkL3mVg75iK3ITheGs6LHyappl.jpg",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "row": 1,
+        "col": 1,
+        "location": "秘境入口",
+        "status": "探索获得",
+        "reward_icon": "紫色水滴",
+        "frame": "紫",
+        "quantity": 2
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "location": "秘境中部",
+        "status": "探索获得",
+        "reward_icon": "紫色水滴",
+        "frame": "青",
+        "quantity": 2
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "location": "秘境南部",
+        "status": "探索获得",
+        "reward_icon": "紫色水滴",
+        "frame": "青",
+        "quantity": 1
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "location": "秘境西南",
+        "status": "探索获得",
+        "reward_icon": "紫色水滴",
+        "frame": "青",
+        "quantity": 1
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "location": "秘境西部",
+        "status": "探索中",
+        "reward_icon": null,
+        "frame": null,
+        "quantity": null
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "location": "秘境西北",
+        "status": "等待探索",
+        "reward_icon": null,
+        "frame": null,
+        "quantity": null
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "location": "秘境北部",
+        "status": "等待探索",
+        "reward_icon": null,
+        "frame": null,
+        "quantity": null
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "location": "秘境东北",
+        "status": "等待探索",
+        "reward_icon": null,
+        "frame": null,
+        "quantity": null
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "location": "秘境东部",
+        "status": "等待探索",
+        "reward_icon": null,
+        "frame": null,
+        "quantity": null
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "location": "秘境东南",
+        "status": "等待探索",
+        "reward_icon": null,
+        "frame": null,
+        "quantity": null
+      }
+    ],
+    "state": {
+      "member_only": true,
+      "interval_years": 500,
+      "token_id": 738,
+      "tokens_per_entry": 1,
+      "token_contribution": 500,
+      "apk_max_times": 3,
+      "display_time": "00:12:26",
+      "seconds": 746,
+      "speed_text": "修炼速度提升2倍",
+      "completed": 4,
+      "exploring": 1,
+      "waiting": 5
+    }
+  },
+  {
+    "file": "assets/d96c439d3322b3653405674f.png",
+    "sha256": "200b612a414ec46ecca3ed627a851c7aabec418574f397141db75462a23941da",
+    "guide_id": "696782784374506749",
+    "ordinal": 7,
+    "title": "洞虚九本秘诀兑换性价比",
+    "review": "完整结构化",
+    "units": "图值为每点贡献对应的修速，另算每千贡献的说明基础效果",
+    "scope": "tablefairygangxt._Need 与 tableitem 基础效果只用来对比。图中碧霄与配置碧宵不同，保留为候选。图中天师最高，但按说明基础值每千贡献紫霞为10，天师为9.6。未给出功法重数、灵根或换算公式，两种排序不可互代。",
+    "image_review": "首行表头，以下九行；性价比第4至5行、第7至8行分别合并，右侧洞虚贯穿九行。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqAg3ps2EY2XAdOMsuoKV5DnXzJz.png",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "row": 1,
+        "name": "天师秘诀",
+        "speed_per_contribution": 0.257,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "天师秘诀",
+        "xt_id": 3,
+        "item_id": 2315,
+        "cost": 2500,
+        "base": 24,
+        "base_per_1000": 9.6
+      },
+      {
+        "row": 2,
+        "name": "碧云秘诀",
+        "speed_per_contribution": 0.246,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "碧云秘诀",
+        "xt_id": 2,
+        "item_id": 2314,
+        "cost": 2500,
+        "base": 23,
+        "base_per_1000": 9.2
+      },
+      {
+        "row": 3,
+        "name": "合欢秘诀",
+        "speed_per_contribution": 0.224,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "合欢秘诀",
+        "xt_id": 1,
+        "item_id": 2313,
+        "cost": 2500,
+        "base": 21,
+        "base_per_1000": 8.4
+      },
+      {
+        "row": 4,
+        "name": "碧霄秘诀",
+        "speed_per_contribution": 0.222,
+        "realm": "洞虚",
+        "apk_match": "候选",
+        "apk_name": "碧宵秘诀",
+        "xt_id": 7,
+        "item_id": 2883,
+        "cost": 3600,
+        "base": 25,
+        "base_per_1000": 6.9444
+      },
+      {
+        "row": 5,
+        "name": "玉女秘诀",
+        "speed_per_contribution": 0.222,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "玉女秘诀",
+        "xt_id": 8,
+        "item_id": 2884,
+        "cost": 3600,
+        "base": 25,
+        "base_per_1000": 6.9444
+      },
+      {
+        "row": 6,
+        "name": "紫霞神功",
+        "speed_per_contribution": 0.214,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "紫霞神功",
+        "xt_id": 87,
+        "item_id": 2312,
+        "cost": 1800,
+        "base": 18,
+        "base_per_1000": 10.0
+      },
+      {
+        "row": 7,
+        "name": "玄灵秘诀",
+        "speed_per_contribution": 0.213,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "玄灵秘诀",
+        "xt_id": 5,
+        "item_id": 2881,
+        "cost": 3600,
+        "base": 24,
+        "base_per_1000": 6.6667
+      },
+      {
+        "row": 8,
+        "name": "紫门秘诀",
+        "speed_per_contribution": 0.213,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "紫门秘诀",
+        "xt_id": 6,
+        "item_id": 2882,
+        "cost": 3600,
+        "base": 24,
+        "base_per_1000": 6.6667
+      },
+      {
+        "row": 9,
+        "name": "月音秘诀",
+        "speed_per_contribution": 0.2,
+        "realm": "洞虚",
+        "apk_match": "同名",
+        "apk_name": "月音秘诀",
+        "xt_id": 86,
+        "item_id": 2311,
+        "cost": 1800,
+        "base": 17,
+        "base_per_1000": 9.4444
+      }
+    ],
+    "header_rate": 0.257,
+    "canonical_review": {
+      "source_image": 25,
+      "evidence": "与核心图25前九行名称、顺序、修速/贡献、境界均相同。图25假设灵根+435%，1–7星满重，8星以上八重。截图本身未展示这些假设。"
+    }
+  },
+  {
+    "file": "assets/53b4727c2978f1a2c7b08d63.jpg",
+    "sha256": "ce6d190ec99eee736fffd78ca604d32ccf2a7424cebf9d9bc9ef30ea9b52d853",
+    "guide_id": "696782784374506749",
+    "ordinal": 8,
+    "title": "七级灵药园·九块梦元果与四名药童",
+    "review": "完整结构化",
+    "units": "计时为时分秒，灵气为点，生长缩短按游戏年，产量加成按百分比",
+    "scope": "tableherbalgarden 第7行与九田四药童一致。tablelingcao 第14行梦元果单田 _cost 为100，九田合计与面板900一致。四药童显示合计15%，与园面板20%相差5个百分点，来源未知。tableitem 1568 每份防御30，最多100份，未推定当前收获量。",
+    "image_review": "上方五列药田从左到右，仅前两行有作物。中部园属性，底部四个药童按左到右。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FinDR7-fw_U1JpAVVncmcQgoAtoK.jpg",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "row": 1,
+        "col": 1,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:10",
+        "seconds": 73870
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:10",
+        "seconds": 73870
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:10",
+        "seconds": 73870
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:10",
+        "seconds": 73870
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:15",
+        "seconds": 73875
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:15",
+        "seconds": 73875
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "20:31:15",
+        "seconds": 73875
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "14:52:15",
+        "seconds": 53535
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "name": "梦元果",
+        "item_id": 1568,
+        "time": "14:52:20",
+        "seconds": 53540
+      }
+    ],
+    "state": {
+      "level": 7,
+      "fields": 9,
+      "attendant_cap": 4,
+      "spirit": 900,
+      "years_reduced": 7,
+      "yield_pct": 20,
+      "attendant_pct": [
+        7,
+        3,
+        3,
+        2
+      ],
+      "difference_pp": 5,
+      "crop_id": 14,
+      "seed_id": 1586,
+      "spirit_each": 100,
+      "defence_each": 30,
+      "max_uses": 100,
+      "defence_cap_from_zero": 3000
+    }
+  },
+  {
+    "file": "assets/e8d8a718cb398f829c69f7ea.jpg",
+    "sha256": "225beb736bbe37883f45214e213e3dd3181ed36f96410f17291cadc386bd9556",
+    "guide_id": "696782784374506749",
+    "ordinal": 11,
+    "title": "昆仑墟·准入、互斥与三处入口",
+    "review": "完整结构化",
+    "units": "时间均为截图时点起算的游戏年，灵力按点",
+    "scope": "准入至少大乘。排斥条件为境界超过玄仙且修炼年数大于十万，两条件同时成立。与天玄秘境二选一，进入任一后至下次开启前不能进入另一个。 三处均有进入按钮，按钮不证明当前可进。争夺与试炼时点分别比秘境开启晚143、192年。正文另称每天20灵力，每次探索耗2，仅按该说法估算。",
+    "image_review": "顶端准入文字，倒计时、灵力、昆仑仙榜与昆仑宝库，下方三张入口卡从上到下。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuGjKN2ljwiI5q_SvWFdcdj_hzKg.jpg",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "row": 1,
+        "name": "灵缈园",
+        "button": "进入",
+        "secondary": "上古仙术",
+        "event": null,
+        "years": null,
+        "after_open": null
+      },
+      {
+        "row": 2,
+        "name": "太虚宫",
+        "button": "进入",
+        "event": "开始争夺",
+        "years": 176,
+        "after_open": 143
+      },
+      {
+        "row": 3,
+        "name": "仙路",
+        "button": "进入",
+        "event": "开始试炼",
+        "years": 225,
+        "after_open": 192
+      }
+    ],
+    "rules": {
+      "min_realm": "大乘",
+      "min_level_id": 81,
+      "exclude_if_both": {
+        "realm_above": "玄仙",
+        "training_years_gt": 100000
+      },
+      "exclusive_with": "天玄秘境",
+      "exclusive_until": "下次开启前"
+    },
+    "state": {
+      "years_to_open": 33,
+      "spirit": 20,
+      "buttons": [
+        "昆仑仙榜",
+        "昆仑宝库"
+      ]
+    },
+    "guide_hypotheses": {
+      "open_weekdays": [
+        "周五",
+        "周六",
+        "周日"
+      ],
+      "daily_spirit": 20,
+      "exploration_cost": 2,
+      "attempts_from_displayed_spirit": 10
+    }
+  },
+  {
+    "file": "assets/bbea7255fac5ecef20879746.jpg",
+    "sha256": "0be2edf5893b9fb09f4cd00e2c39fe9058006db21ee0d5517cf6bf4cbdc264dd",
+    "guide_id": "696782784374506749",
+    "ordinal": 13,
+    "title": "昆仑墟·灵缈园第一层可见区域",
+    "review": "部分字段已核对",
+    "units": "坐标为1280×2800原图自左上角起的近似像素位置，灵力按点",
+    "scope": "准入至少大乘。排斥条件为境界超过玄仙且修炼年数大于十万，两条件同时成立。与天玄秘境二选一，进入任一后至下次开启前不能进入另一个。 tablelingmiaoyuanfloor 第一层 _Level=0 不能覆盖昆仑墟准入条件。tablelingmiaoyuanevent 7至9为灵碑1至3，画面可辨两处碑形，未绑定具体事件、奖励或路线。",
+    "image_review": "顶部标题、限制和灵力，地图自上而下按可辨图形记录，右缘白球和下方云中碑只露部分。",
+    "unresolved_regions": [
+      "云雾、边缘和人物覆盖区不可辨，地形未完整绘制。无法从静态图标确定事件编号、守关属性或所得数量。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/696782784374506749",
+    "post_edited_unix": 1755571930,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fg67wgAWv6HhIHYL3BBRzSmP8DDT.jpg",
+    "confidence": "历史攻略附图目视逐项核对。附图未标客户端版本。对照 Android APK 1.1.6 静态配置，分歧保留两值，个例不作通用门槛。",
+    "records": [
+      {
+        "index": 1,
+        "x": 195,
+        "y": 907,
+        "shape": "白碑",
+        "partial": false
+      },
+      {
+        "index": 2,
+        "x": 416,
+        "y": 1005,
+        "shape": "白球",
+        "partial": false
+      },
+      {
+        "index": 3,
+        "x": 416,
+        "y": 1184,
+        "shape": "双旋纹",
+        "partial": false
+      },
+      {
+        "index": 4,
+        "x": 622,
+        "y": 1268,
+        "shape": "双旋纹",
+        "partial": false
+      },
+      {
+        "index": 5,
+        "x": 624,
+        "y": 1430,
+        "shape": "白球",
+        "partial": false
+      },
+      {
+        "index": 6,
+        "x": 413,
+        "y": 1518,
+        "shape": "暗圆纹",
+        "partial": false
+      },
+      {
+        "index": 7,
+        "x": 625,
+        "y": 1590,
+        "shape": "白球",
+        "partial": false
+      },
+      {
+        "index": 8,
+        "x": 1040,
+        "y": 1603,
+        "shape": "人物",
+        "partial": false
+      },
+      {
+        "index": 9,
+        "x": 830,
+        "y": 1690,
+        "shape": "橙色矿簇",
+        "partial": false
+      },
+      {
+        "index": 10,
+        "x": 1253,
+        "y": 1690,
+        "shape": "白球",
+        "partial": true
+      },
+      {
+        "index": 11,
+        "x": 835,
+        "y": 1865,
+        "shape": "紫色晶簇",
+        "partial": false
+      },
+      {
+        "index": 12,
+        "x": 620,
+        "y": 2435,
+        "shape": "白碑",
+        "partial": true
+      }
+    ],
+    "rules": {
+      "min_realm": "大乘",
+      "min_level_id": 81,
+      "exclude_if_both": {
+        "realm_above": "玄仙",
+        "training_years_gt": 100000
+      },
+      "exclusive_with": "天玄秘境",
+      "exclusive_until": "下次开启前"
+    },
+    "state": {
+      "floor": 1,
+      "spirit": 0,
+      "apk_floor_level": 0,
+      "visible_steles": 2,
+      "apk_stele_events": [
+        7,
+        8,
+        9
+      ]
+    },
+    "guide_hypotheses": {
+      "priority": "悟道碑",
+      "count": 3,
+      "exploration_cost": 2,
+      "attempts_from_displayed_spirit": 0
+    }
+  }
+]

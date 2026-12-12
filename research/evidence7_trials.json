@@ -1,0 +1,1494 @@
+[
+  {
+    "file": "assets/938827326843bfa76967d2e0.jpg",
+    "sha256": "515155c10323322d28e786dcab4bd5dfb202f26f899bf440758ab45f5d3e7e5b",
+    "guide_id": "723157408389532054",
+    "ordinal": 1,
+    "title": "九天十地·三处入口与总门挑战",
+    "review": "完整结构化",
+    "units": "竖牌中心约值，原图左上角为原点，像素向右、向下为正。境界编号按 tablelevel 对照，未写阶数以首阶标记。 押金为灵石，冷却为游戏年。",
+    "scope": "境界取正文，天渊无守卫为作者说法。总门挑战取 tablebigworldentry 6 的 _Level、_Need、_Cost、_NPC 及 _Word2/3，未见各子入口收费依据。",
+    "image_review": "自上而下核对三块入口牌。上方说明另提荒域在九重天与十绝地之外，诸天圣人知晓边界的描述不作为硬性门槛。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/723157408389532054",
+    "post_edited_unix": 1772341721,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Frwkyq-M4jlRQYEtD-9-6nDdMCF__20251124201338.jpg",
+    "confidence": "原图目视核对，原帖未标明截图版本。正文解释与 Android APK 1.1.6 静态配置分列，未验证当前服务器。",
+    "records": [
+      {
+        "name": "九重天",
+        "label_center_px": [
+          262,
+          659
+        ],
+        "guide_unlock": "大罗金仙",
+        "apk_level_reference": 151,
+        "apk_level_name": "大罗金仙1阶"
+      },
+      {
+        "name": "上古十绝地",
+        "label_center_px": [
+          877,
+          1223
+        ],
+        "guide_unlock": "玄仙",
+        "apk_level_reference": 161,
+        "apk_level_name": "玄仙1阶"
+      },
+      {
+        "name": "天渊",
+        "label_center_px": [
+          178,
+          2006
+        ],
+        "guide_unlock": "准帝仙",
+        "apk_level_reference": 191,
+        "apk_level_name": "准帝仙1阶",
+        "guide_direct_entry": true
+      }
+    ],
+    "apk_gate": {
+      "id": 6,
+      "name": "九天十地之门",
+      "level": 151,
+      "need_map_id": 1172,
+      "map_name": "玉皇天北域",
+      "guard_id": 3642,
+      "deposit": 1000000,
+      "refund_if_win": 1000000,
+      "refund_if_lose": 0,
+      "retry_block_years_if_lose": 100,
+      "condition": "挑战成功可通过，失败押金不退。通关玉皇天是实力提示。"
+    }
+  },
+  {
+    "file": "assets/ef86236052fd3352a2c8c9b0.jpg",
+    "sha256": "abf0f6ff5284861f787e28db4856b7f162b4ceb07a4cefd4a28f0549c0a1c94a",
+    "guide_id": "723157408389532054",
+    "ordinal": 2,
+    "title": "上古十绝地·六处可见地名",
+    "review": "部分字段已核对",
+    "units": "竖牌中心约值，原图左上角为原点，像素向右、向下为正。境界编号按 tablelevel 对照，未写阶数以首阶标记。",
+    "scope": "作者列七处，图中只定位六处。拼接图坐标仅用于回查，无路线顺序或费用推断。",
+    "image_review": "按左、中、右三幅拼图核对竖排名称，凤凰巢及麒麟洞贴近第一道接缝。",
+    "unresolved_regions": [
+      "中下绿色、右上蓝色、右中紫色与右下黄色图形未见可确认的名称。正文儒圣墟位置未定。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/723157408389532054",
+    "post_edited_unix": 1772341721,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjudEpKSiUL7jA0IzvJ8LHTcCNtk_20251003123704.jpg",
+    "confidence": "原图目视核对，原帖未标明截图版本。正文解释与 Android APK 1.1.6 静态配置分列，未验证当前服务器。",
+    "records": [
+      {
+        "name": "剑域",
+        "label_center_px": [
+          296,
+          760
+        ],
+        "guide_unlock": "玄仙",
+        "apk_level_reference": 161,
+        "apk_level_name": "玄仙1阶"
+      },
+      {
+        "name": "祖龙山",
+        "label_center_px": [
+          368,
+          1306
+        ],
+        "guide_unlock": "仙君",
+        "apk_level_reference": 171,
+        "apk_level_name": "仙君1阶"
+      },
+      {
+        "name": "凤凰巢",
+        "label_center_px": [
+          788,
+          449
+        ],
+        "guide_unlock": "仙君",
+        "apk_level_reference": 171,
+        "apk_level_name": "仙君1阶"
+      },
+      {
+        "name": "麒麟洞",
+        "label_center_px": [
+          751,
+          1383
+        ],
+        "guide_unlock": "仙君",
+        "apk_level_reference": 171,
+        "apk_level_name": "仙君1阶"
+      },
+      {
+        "name": "天墓",
+        "label_center_px": [
+          1172,
+          696
+        ],
+        "guide_unlock": "玄仙",
+        "apk_level_reference": 161,
+        "apk_level_name": "玄仙1阶"
+      },
+      {
+        "name": "上古劫地",
+        "label_center_px": [
+          1576,
+          807
+        ],
+        "guide_unlock": "仙尊",
+        "apk_level_reference": 181,
+        "apk_level_name": "仙尊1阶"
+      }
+    ],
+    "guide_only": [
+      {
+        "name": "儒圣墟",
+        "label_center_px": null,
+        "guide_unlock": "仙尊5阶",
+        "apk_level_reference": 185,
+        "apk_level_name": "仙尊5阶"
+      }
+    ]
+  },
+  {
+    "file": "assets/caf3b33177eae1ba92a442f1.jpg",
+    "sha256": "68e07dc1cff58f9411a2efffeeedc1f2cd50c505d92884ddcf3908a1cc9eaaff",
+    "guide_id": "723157408389532054",
+    "ordinal": 3,
+    "title": "九重天·九天探索计数与当前神职",
+    "review": "完整结构化",
+    "units": "牌中心约值为原图左上起向右向下像素，探索数按格。",
+    "scope": "只反映截图时进度。tablenineheaven._ID 对应 tablenineheaveninetyworld._Tian 和 tablenineheavearea._Level，每天十界，每界十四格。神职按 tablenineheaveofficial 同名对照，不能据此定位人物。",
+    "image_review": "顶栏说明九位帝君统九天、大帝统小界、尊者统小域并凝聚愿力。核对神职及九块竖牌旁的已探索分子、分母。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/723157408389532054",
+    "post_edited_unix": 1772341721,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmXNbPWS5OuFDJywvmscau3eU0fW_20251003121916.jpg",
+    "confidence": "原图目视核对，原帖未标明截图版本。正文解释与 Android APK 1.1.6 静态配置分列，未验证当前服务器。",
+    "records": [
+      {
+        "name": "丹阳天",
+        "label_center_px": [
+          404,
+          1915
+        ],
+        "explored": 55,
+        "capacity": 140,
+        "remaining": 85,
+        "apk_sky_id": 1,
+        "apk_world_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "name": "焚炎天",
+        "label_center_px": [
+          928,
+          1730
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 2,
+        "apk_world_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "name": "晖明天",
+        "label_center_px": [
+          144,
+          1566
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 3,
+        "apk_world_ids": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "name": "皓元天",
+        "label_center_px": [
+          997,
+          1428
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 4,
+        "apk_world_ids": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      },
+      {
+        "name": "元灵天",
+        "label_center_px": [
+          390,
+          1377
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 5,
+        "apk_world_ids": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "name": "太玄天",
+        "label_center_px": [
+          687,
+          1112
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 6,
+        "apk_world_ids": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ]
+      },
+      {
+        "name": "洞元天",
+        "label_center_px": [
+          205,
+          1015
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 7,
+        "apk_world_ids": [
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70
+        ]
+      },
+      {
+        "name": "合景天",
+        "label_center_px": [
+          848,
+          885
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 8,
+        "apk_world_ids": [
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ]
+      },
+      {
+        "name": "中极天",
+        "label_center_px": [
+          472,
+          656
+        ],
+        "explored": 0,
+        "capacity": 140,
+        "remaining": 140,
+        "apk_sky_id": 9,
+        "apk_world_ids": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ]
+      }
+    ],
+    "current_office": {
+      "name": "焕明界天同域尊者",
+      "apk_office_id": 936
+    },
+    "total": {
+      "explored": 55,
+      "capacity": 1260,
+      "remaining": 1205
+    }
+  },
+  {
+    "file": "assets/cecdfceacbaad487e01d4ed9.jpg",
+    "sha256": "b037071cc2cc479189c13eeb4b0ec25d4983ba7f9782edf74ef18c7dcc51bab0",
+    "guide_id": "723157408389532054",
+    "ordinal": 4,
+    "title": "丹云界·十四格方位、推图属性与尊者工资次序",
+    "review": "部分字段已核对",
+    "units": "格心像素从原图左上向右向下。格坐标以①为原点，纵向相邻差2，斜邻横纵各差1。排名从高到低，奖励按物品数量。",
+    "scope": "红圈与格位来自图。推图属性排序、工资相对顺序、设施来自正文，均非行走次序。按地名及邻接核对 tablenineheavearea、tablenineheavenearpos。只作静态邻接计算，未定实际起点、解锁、消耗或工资金额。",
+    "image_review": "目视逐格定位十四个编号与中央丹云界。③为旧包地格11天机域，正文按功能称天地道场，④为地格12太阴域，不能直接倒序换算，⑩正文紫薇与旧包紫微异字。",
+    "unresolved_regions": [
+      "顶部两角有遮挡，无法还原原界面。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/723157408389532054",
+    "post_edited_unix": 1772341721,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgebejuwk339ObERPQct5vN9mjhF_20251003120629.jpg",
+    "confidence": "原图目视核对，原帖未标明截图版本。正文解释与 Android APK 1.1.6 静态配置分列，未验证当前服务器。",
+    "records": [
+      {
+        "marker": 1,
+        "center_px": [
+          537,
+          139
+        ],
+        "grid": [
+          0,
+          0
+        ],
+        "name": "天同域",
+        "guide_attribute_rank": 1,
+        "guide_salary_rank": 1,
+        "adjacent_markers": [
+          3,
+          4,
+          5
+        ],
+        "apk_external_neighbors": [
+          {
+            "area_id": 22,
+            "name": "玉宸界天相域"
+          },
+          {
+            "area_id": 30,
+            "name": "焕明界破军域"
+          },
+          {
+            "area_id": 32,
+            "name": "焕明界贪狼域"
+          }
+        ],
+        "apk_area_id": 14,
+        "apk_area_name": "丹云界天同域",
+        "apk_area_type": 1,
+        "apk_office_id": 912,
+        "apk_office_level": 22,
+        "apk_challenge_ids": [
+          10034,
+          10034,
+          10034
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 2,
+        "center_px": [
+          947,
+          371
+        ],
+        "grid": [
+          2,
+          2
+        ],
+        "name": "天梁域",
+        "guide_attribute_rank": 2,
+        "guide_salary_rank": 2,
+        "adjacent_markers": [
+          4,
+          7,
+          8
+        ],
+        "apk_external_neighbors": [
+          {
+            "area_id": 29,
+            "name": "焕明界七杀域"
+          }
+        ],
+        "apk_area_id": 13,
+        "apk_area_name": "丹云界天梁域",
+        "apk_area_type": 1,
+        "apk_office_id": 911,
+        "apk_office_level": 21,
+        "apk_challenge_ids": [
+          10033,
+          10033,
+          10033
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 3,
+        "center_px": [
+          538,
+          359
+        ],
+        "grid": [
+          0,
+          2
+        ],
+        "name": "天地道场",
+        "guide_attribute_rank": 3,
+        "guide_salary_rank": null,
+        "adjacent_markers": [
+          1,
+          4,
+          5,
+          8,
+          9,
+          10
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 11,
+        "apk_area_name": "丹云界天机域",
+        "apk_area_type": 3,
+        "apk_office_id": null,
+        "apk_office_level": null,
+        "apk_challenge_ids": [
+          10031,
+          10031,
+          10031
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ],
+        "guide_functions": [
+          "领悟攻击、生命、闪避、暴击真意",
+          "管理与升级真意"
+        ],
+        "apk_tableheavenearthsite": {
+          "_ID": 1,
+          "_AreaID": 11,
+          "_Name": "丹云界",
+          "_Cost": 550,
+          "_Wu": 50,
+          "_Exp": 100000000,
+          "_Att": 30,
+          "_Def": 30,
+          "_Lif": 300,
+          "_Dod": 30,
+          "_Cri": 30,
+          "_Zhenyi": "1,5;136,10;"
+        },
+        "note": "旧包另列 _Def，_Cost 币种与对应操作未确证，不能算作过路费。"
+      },
+      {
+        "marker": 4,
+        "center_px": [
+          744,
+          253
+        ],
+        "grid": [
+          1,
+          1
+        ],
+        "name": "太阴域",
+        "guide_attribute_rank": 4,
+        "guide_salary_rank": 3,
+        "adjacent_markers": [
+          1,
+          2,
+          3,
+          8
+        ],
+        "apk_external_neighbors": [
+          {
+            "area_id": 29,
+            "name": "焕明界七杀域"
+          },
+          {
+            "area_id": 30,
+            "name": "焕明界破军域"
+          }
+        ],
+        "apk_area_id": 12,
+        "apk_area_name": "丹云界太阴域",
+        "apk_area_type": 1,
+        "apk_office_id": 910,
+        "apk_office_level": 20,
+        "apk_challenge_ids": [
+          10032,
+          10032,
+          10032
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 5,
+        "center_px": [
+          327,
+          250
+        ],
+        "grid": [
+          -1,
+          1
+        ],
+        "name": "巨门域",
+        "guide_attribute_rank": 5,
+        "guide_salary_rank": 4,
+        "adjacent_markers": [
+          1,
+          3,
+          6,
+          10
+        ],
+        "apk_external_neighbors": [
+          {
+            "area_id": 17,
+            "name": "玉宸界廉贞域"
+          },
+          {
+            "area_id": 22,
+            "name": "玉宸界天相域"
+          }
+        ],
+        "apk_area_id": 10,
+        "apk_area_name": "丹云界巨门域",
+        "apk_area_type": 1,
+        "apk_office_id": 909,
+        "apk_office_level": 19,
+        "apk_challenge_ids": [
+          10030,
+          10030,
+          10030
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 6,
+        "center_px": [
+          146,
+          363
+        ],
+        "grid": [
+          -2,
+          2
+        ],
+        "name": "太阳域",
+        "guide_attribute_rank": 6,
+        "guide_salary_rank": 5,
+        "adjacent_markers": [
+          5,
+          10,
+          11
+        ],
+        "apk_external_neighbors": [
+          {
+            "area_id": 15,
+            "name": "玉宸界七杀域"
+          },
+          {
+            "area_id": 17,
+            "name": "玉宸界廉贞域"
+          }
+        ],
+        "apk_area_id": 9,
+        "apk_area_name": "丹云界太阳域",
+        "apk_area_type": 1,
+        "apk_office_id": 908,
+        "apk_office_level": 18,
+        "apk_challenge_ids": [
+          10029,
+          10029,
+          10029
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 7,
+        "center_px": [
+          934,
+          597
+        ],
+        "grid": [
+          2,
+          4
+        ],
+        "name": "天相域",
+        "guide_attribute_rank": 7,
+        "guide_salary_rank": 6,
+        "adjacent_markers": [
+          2,
+          8,
+          12
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 8,
+        "apk_area_name": "丹云界天相域",
+        "apk_area_type": 1,
+        "apk_office_id": 907,
+        "apk_office_level": 17,
+        "apk_challenge_ids": [
+          10028,
+          10028,
+          10028
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 8,
+        "center_px": [
+          732,
+          482
+        ],
+        "grid": [
+          1,
+          3
+        ],
+        "name": "武曲域",
+        "guide_attribute_rank": 8,
+        "guide_salary_rank": 7,
+        "adjacent_markers": [
+          2,
+          3,
+          4,
+          7,
+          9,
+          12
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 7,
+        "apk_area_name": "丹云界武曲域",
+        "apk_area_type": 1,
+        "apk_office_id": 906,
+        "apk_office_level": 16,
+        "apk_challenge_ids": [
+          10027,
+          10027,
+          10027
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 9,
+        "center_px": [
+          538,
+          594
+        ],
+        "grid": [
+          0,
+          4
+        ],
+        "name": "天府域",
+        "guide_attribute_rank": 9,
+        "guide_salary_rank": null,
+        "adjacent_markers": [
+          3,
+          8,
+          10,
+          12,
+          13,
+          14
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 6,
+        "apk_area_name": "丹云界天府域",
+        "apk_area_type": 2,
+        "apk_office_id": null,
+        "apk_office_level": null,
+        "apk_challenge_ids": [
+          10026,
+          10026,
+          10026
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ],
+        "guide_functions": [
+          "本界大帝任命天尊",
+          "本界本源",
+          "九天神树",
+          "天尊",
+          "奇珍会",
+          "愿力祠",
+          "坊市",
+          "神将殿"
+        ],
+        "apk_tablenineheavenshop": [
+          {
+            "_index": 1,
+            "_type": 1,
+            "_name": "丹云坊市",
+            "_needreputation": 0,
+            "_needlevel": 151,
+            "_clientlevel": 0,
+            "_mapid": 1
+          },
+          {
+            "_index": 91,
+            "_type": 2,
+            "_name": "丹云奇珍会",
+            "_needreputation": 0,
+            "_needlevel": 151,
+            "_clientlevel": 0,
+            "_mapid": 1
+          },
+          {
+            "_index": 181,
+            "_type": 4,
+            "_name": "丹云愿力祠",
+            "_needreputation": 0,
+            "_needlevel": 151,
+            "_clientlevel": 0,
+            "_mapid": 1
+          }
+        ],
+        "note": "小界表 _Lingshi、_Shangling、_Yuanli 对应三店索引，_needlevel 为大罗金仙1阶，店铺所在格依据正文。"
+      },
+      {
+        "marker": 10,
+        "center_px": [
+          347,
+          483
+        ],
+        "grid": [
+          -1,
+          3
+        ],
+        "name": "紫薇域",
+        "guide_attribute_rank": 10,
+        "guide_salary_rank": 8,
+        "adjacent_markers": [
+          3,
+          5,
+          6,
+          9,
+          11,
+          13
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 5,
+        "apk_area_name": "丹云界紫微域",
+        "apk_area_type": 1,
+        "apk_office_id": 905,
+        "apk_office_level": 15,
+        "apk_challenge_ids": [
+          10025,
+          10025,
+          10025
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 11,
+        "center_px": [
+          148,
+          592
+        ],
+        "grid": [
+          -2,
+          4
+        ],
+        "name": "贪狼域",
+        "guide_attribute_rank": 11,
+        "guide_salary_rank": 9,
+        "adjacent_markers": [
+          6,
+          10,
+          13
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 4,
+        "apk_area_name": "丹云界贪狼域",
+        "apk_area_type": 1,
+        "apk_office_id": 904,
+        "apk_office_level": 14,
+        "apk_challenge_ids": [
+          10024,
+          10024,
+          10024
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 12,
+        "center_px": [
+          741,
+          710
+        ],
+        "grid": [
+          1,
+          5
+        ],
+        "name": "廉贞域",
+        "guide_attribute_rank": 12,
+        "guide_salary_rank": 10,
+        "adjacent_markers": [
+          7,
+          8,
+          9,
+          14
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 3,
+        "apk_area_name": "丹云界廉贞域",
+        "apk_area_type": 1,
+        "apk_office_id": 903,
+        "apk_office_level": 13,
+        "apk_challenge_ids": [
+          10023,
+          10023,
+          10023
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 13,
+        "center_px": [
+          341,
+          713
+        ],
+        "grid": [
+          -1,
+          5
+        ],
+        "name": "破军域",
+        "guide_attribute_rank": 13,
+        "guide_salary_rank": 11,
+        "adjacent_markers": [
+          9,
+          10,
+          11,
+          14
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 2,
+        "apk_area_name": "丹云界破军域",
+        "apk_area_type": 1,
+        "apk_office_id": 902,
+        "apk_office_level": 12,
+        "apk_challenge_ids": [
+          10022,
+          10022,
+          10022
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "marker": 14,
+        "center_px": [
+          538,
+          823
+        ],
+        "grid": [
+          0,
+          6
+        ],
+        "name": "七杀域",
+        "guide_attribute_rank": 14,
+        "guide_salary_rank": 12,
+        "adjacent_markers": [
+          9,
+          12,
+          13
+        ],
+        "apk_external_neighbors": [],
+        "apk_area_id": 1,
+        "apk_area_name": "丹云界七杀域",
+        "apk_area_type": 1,
+        "apk_office_id": 901,
+        "apk_office_level": 11,
+        "apk_challenge_ids": [
+          10021,
+          10021,
+          10021
+        ],
+        "apk_explore_reward": [
+          {
+            "item_id": 13146,
+            "name": "庚金",
+            "quantity": 30
+          },
+          {
+            "item_id": 13147,
+            "name": "离木",
+            "quantity": 30
+          },
+          {
+            "item_id": 13148,
+            "name": "水玉",
+            "quantity": 30
+          },
+          {
+            "item_id": 13149,
+            "name": "火元",
+            "quantity": 30
+          },
+          {
+            "item_id": 13150,
+            "name": "冢土",
+            "quantity": 30
+          },
+          {
+            "item_id": 13151,
+            "name": "雷晶",
+            "quantity": 30
+          },
+          {
+            "item_id": 668,
+            "name": "愿力",
+            "quantity": 50
+          }
+        ]
+      }
+    ],
+    "apk_world": {
+      "sky_id": 1,
+      "world_id": 1,
+      "name": "丹云界",
+      "map_id": 1309,
+      "map_id2": 1078,
+      "preposition": 1172,
+      "map_cost_raw": 10,
+      "join": "tablenineheaveninetyworld._mapid1 对 tablemap._ID2，同名。_Cost 单位及扣费时点未定。"
+    },
+    "static_path": {
+      "markers": [
+        14,
+        9,
+        3,
+        1
+      ],
+      "edges": 3,
+      "condition": "假设从七杀域出发且相邻格可达，每边等权，经天府域与天机域到天同域。"
+    },
+    "apk_reward_scope": "各格 _Reward 对应探索奖励面板，按 tableitem._ID 解码。未核实首通、重复领取及实际到账条件。_Challenge 保留 NPC 编号序列，不推断波次。_Xing 对 tablenineheaveofficial._ID，核对 _Area、_Word，_Level 不代替工资。"
+  }
+]

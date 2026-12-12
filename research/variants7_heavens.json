@@ -1,0 +1,76 @@
+[
+  {
+    "file": "assets/06f1e2b6dde209c35457cd67.png",
+    "canonical": "images/33.jpg",
+    "canonical_asset": "assets/5a6e47005131b21eb31cfb08.jpg",
+    "source_image": 33,
+    "sha256": "85f325ee9c561010e09e3d7bcc7b5ef5bbc40321dc7748de9ca9e5963b4cee36",
+    "canonical_sha256": "22dc8a2ffae1ea66ecc1bbfef12b931dc0f88f0043b46fd9c5c17cf9b4307d30",
+    "evidence": "对照 proficiency_table.json。上部三栏各9步，仙三升仙四为32万598，右注从仙四升仙五48万897起标推测。后14步逐步按前值乘1.5、半点向上取整均相符，仅为图内规律。中部阵符初始每年1至5点，每升一品上下限各加1。下部不计凡界和奇珍会，融会贯通30小时。8、9红星各两地每地2本，普通7星每本1950点。按12档地点和本数分算，丹书、器典各48本各5716200点，与底栏相符。培育术11318100为另列总数。 PNG双三次对齐核心尺寸后，双向检查全图灰度低于96的像素，均在对图3×3邻域找到灰度低于160的像素。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/202531a218ac6f6bfbc66db6.png",
+    "canonical": "images/34.jpg",
+    "canonical_asset": "assets/55693187b8b49ace6c97e460.jpg",
+    "source_image": 34,
+    "sha256": "ed3442fa41f293db87f26e54decb64192cb2cc323c7f17854ab157945453f4d8",
+    "canonical_sha256": "45212276f10be054e713b95203d86dd0743be7ad7495c0d9aaa136526b3d3c21",
+    "evidence": "对照 core_verified.json 图34十行。上段六属性中，功法×暴击和阵法×速度两格画斜线，均保留空值。符箓行闪避为解退符，速度为急律符。下段改用六抗表头，游历水抗玉琉髓、灵缈园水抗寒炎草，火抗分列岩炎果与火焱芝。游历两行12项与图35蓝区名称及属性方向逐个吻合。Android APK 1.1.6 物品5004、5005的名称与两符一致。 PNG双三次对齐核心尺寸后，双向检查全图灰度低于96的像素，均在对图3×3邻域找到灰度低于160的像素。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/28d42e4c74c951472bbad084.png",
+    "canonical": "images/35.jpg",
+    "canonical_asset": "assets/066d7c0cba30d38c9eaf36d6.jpg",
+    "source_image": 35,
+    "sha256": "c48857f8df6ded5de8ebd078a58a054a9fb9d9f3fe06d2b8c23237699f53e37a",
+    "canonical_sha256": "5ab6cb0cc37674338781eb309923e04ad6aaf2e8b82754ac55e1159201fae37a",
+    "evidence": "对照 round4_images.json 图35的38项。绿区三玄丹和三元丹共享攻防血各100，上限分为5和100。紫区三种罗盘物品共享上限30、攻防各100及生命300。蓝区金纹草写9品、60至90下同，精粹9品与宝露10品均写6种、300至1100、生命3倍。橙区每六行上限依次100、150、200。两图均如此，原图口径须与 Android APK 1.1.6 分开。apk_tableitem 816至923的12类游历物品一至九品为50至90点，赤元果生命150至270点。玉灵果、星元草、明心草图示30生命，物品1572、1578、1584各90生命。静态表宝露六类各见一至九品，未见十品。以上为跨来源差异，保留图值。 PNG双三次对齐核心尺寸后，双向检查全图灰度低于96的像素，均在对图3×3邻域找到灰度低于160的像素。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/4d60b725a425acc3be6abc91.png",
+    "canonical": "images/36.jpg",
+    "canonical_asset": "assets/8f0fcbd791cfc1f7132f25bb.jpg",
+    "source_image": 36,
+    "sha256": "e1b55bde464056f0fe2fd4bd76f84b689fed7dac1cd9e84e553129e6e04791f5",
+    "canonical_sha256": "fd105d6ccd72fbb327362d7441790e444a55f4b1321440855b9a88d761bd9f4b",
+    "evidence": "对照 core_verified.json 图36。金抗10名，另五列各9名，末行仅金抗俞长老，其余是合并说明。第8行水抗慕长老、火抗慕容长老分列。两图水抗第一行均为糜长老。按该处勘误后，55个姓名与抗性组合均可在 Android APK 1.1.6 apk_tablefairygangjiangdao 的 _Name 和 _Word2 配对，无新增样本。 PNG双三次对齐核心尺寸后，双向检查全图灰度低于96的像素，均在对图3×3邻域找到灰度低于160的像素。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "field": "research/core_verified.json 图36 records[19].elder",
+        "old": "麋长老",
+        "new": "糜长老",
+        "position": "水抗列首行，PNG 左上原点像素框 [550,170,600,228)，核心 JPG [404,125,441,168)。",
+        "basis": "两图首字均为麻下米。Android APK 1.1.6 apk_tablefairygangjiangdao._ID=17 的 _Name 是糜长老，_Word2 明列水抗。"
+      }
+    ]
+  },
+  {
+    "file": "assets/239368d5d7d46d9f03a983fd.png",
+    "canonical": "images/37.jpg",
+    "canonical_asset": "assets/8f7c37bd62c9c6ac9a8d17d7.jpg",
+    "source_image": 37,
+    "sha256": "3b97b32df50bc5710ffeabd242106c043e179a170889df0e049a1f48b4dd3936",
+    "canonical_sha256": "8e393f8bcfcfd59b44821214e69969b5808b97a79dcab57428379dc68a10e9af",
+    "evidence": "同尺寸对照 core_verified.json 图37。标题为3星石母阵，建造行前三料各999、后两料各499，与 Android APK 1.1.6 apk_tablesetformation 第1条按物品772至776解码一致。1至23级每日基础产量逐行符合5000+1500×(等级−1)。23级为38000，道童11名与22级相同，全部23行与 apk_tableshimuformation._Yaotong 相符。12级材料空白，13级木147900、草铁各73950，14至23级材料仍空白，未插值。 PNG双三次对齐核心尺寸后，双向检查全图灰度低于96的像素，均在对图3×3邻域找到灰度低于160的像素。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/243285650c53340db2dfc234.png",
+    "canonical": "images/38.jpg",
+    "canonical_asset": "assets/b7ed4e61d9b4f8b7b02f48df.jpg",
+    "source_image": 38,
+    "sha256": "8c8329be47d9ae895d1b0cf8b1e5b49c55cbd1c721ab79539c7ce4165096d083",
+    "canonical_sha256": "910bbe2072d6b7f6ad3c9e006e68977e2e79edf6f45f92ec0ea11f27477a7151",
+    "evidence": "同尺寸对照 core_verified.json 图38。表头满级10级，上建下升，列为木材、灵草、玄铁。一品上行3186/5097/2548，下行1711/2757/1728，二品两行相同，三品起下行留白。仙五品上限240至2400，仙九品280至2800。页脚为耗灵气增攻击。按 Android APK 1.1.6 apk_tablesetformation._TypeID 1至18的 _Cost 以物品54、55、56重排，18档54个建造值全部一致。其余四类同品建造成本相同，未据此推算空白升级行。 PNG双三次对齐核心尺寸后，双向检查全图灰度低于96的像素，均在对图3×3邻域找到灰度低于160的像素。",
+    "equivalent": true,
+    "corrections": []
+  }
+]

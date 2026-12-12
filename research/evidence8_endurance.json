@@ -1,0 +1,642 @@
+[
+  {
+    "file": "assets/7d040a101bae135016f3cef9.jpg",
+    "sha256": "840da4a154bbd2bd26c5a673ed6349b983f6960f2cb4ebf9176a7995ca1c3c2e",
+    "guide_id": "659427154747985733",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvkPavVQ6fgcFb1jF7ggCGVq4yo3.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "上部计数分列。仅延康高亮，开始游历按钮可见。探索度详图2。",
+    "title": "上古劫地·五域与游历",
+    "units": "百年内次数，境界按旧包编号",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "按下至上核对五域名称，顶部核对两组计数和五个入口。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "_Level2 按 tablelevel._level 关联，原帖仅提仙尊1起步和境界限制。未证实逐域开放判定、_Level1=495 含义及前置条件。"
+    ],
+    "review": "完整结构化",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "上古劫地次数",
+        "image_box": [
+          0,
+          420,
+          1440,
+          680
+        ],
+        "explore": [
+          0,
+          4
+        ],
+        "travel": [
+          0,
+          1
+        ],
+        "entries": [
+          "劫域遗藏",
+          "虚空裂缝",
+          "劫兽巢穴",
+          "应劫道碑",
+          "劫域机缘"
+        ]
+      },
+      {
+        "name": "延康劫域",
+        "image_box": [
+          0,
+          2490,
+          1440,
+          2675
+        ],
+        "highlighted": true,
+        "apk": {
+          "table": "tabletianrenwushui",
+          "id": 1,
+          "level1_raw": 495,
+          "level2_raw": 181,
+          "tablelevel_candidate": "仙尊1阶"
+        }
+      },
+      {
+        "name": "开皇劫域",
+        "image_box": [
+          0,
+          1960,
+          1440,
+          2145
+        ],
+        "highlighted": false,
+        "apk": {
+          "table": "tabletianrenwushui",
+          "id": 2,
+          "level1_raw": 495,
+          "level2_raw": 191,
+          "tablelevel_candidate": "准帝仙1阶"
+        }
+      },
+      {
+        "name": "上皇劫域",
+        "image_box": [
+          0,
+          1820,
+          1440,
+          2005
+        ],
+        "highlighted": false,
+        "apk": {
+          "table": "tabletianrenwushui",
+          "id": 3,
+          "level1_raw": 495,
+          "level2_raw": 196,
+          "tablelevel_candidate": "准帝仙6阶"
+        }
+      },
+      {
+        "name": "赤明劫域",
+        "image_box": [
+          0,
+          1330,
+          1440,
+          1515
+        ],
+        "highlighted": false,
+        "apk": {
+          "table": "tabletianrenwushui",
+          "id": 4,
+          "level1_raw": 495,
+          "level2_raw": 201,
+          "tablelevel_candidate": "帝仙1阶"
+        }
+      },
+      {
+        "name": "龙汉劫域",
+        "image_box": [
+          0,
+          1110,
+          1440,
+          1295
+        ],
+        "highlighted": false,
+        "apk": {
+          "table": "tabletianrenwushui",
+          "id": 5,
+          "level1_raw": 495,
+          "level2_raw": 210,
+          "tablelevel_candidate": "帝仙10阶"
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/61c04780721696fceaec0110.jpg",
+    "sha256": "1f295c30edadf53a25642657d7327ea312f994db16fc9217042269cd5ab1c0cd",
+    "guide_id": "659427154747985733",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnwG5eT9_KI3BVa0Jm9hIK0eB3zx.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "与图1相同的55/300，不能作为两次独立进度观测。",
+    "title": "延康劫域·探索进度",
+    "units": "探索度，次数/百年",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "顶部横栏与图1对读，旧包路线编号包含0。",
+    "unresolved_regions": [
+      "未逐一定位浮岛及分支连线。"
+    ],
+    "unverified_mechanics": [
+      "作者称每日3步，开元后加1，约70天一域，并认为境界跟不上时收益有限。未验证时间换算、每日步数或清图周期。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "延康劫域",
+        "image_box": [
+          0,
+          450,
+          1440,
+          710
+        ],
+        "progress": 55,
+        "total": 300,
+        "gap": 245,
+        "explore": [
+          0,
+          4
+        ],
+        "apk": {
+          "table": "tableshanggujiediroad",
+          "jyu": 1,
+          "route_range": [
+            0,
+            300
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/0b98f0dfdcae4a977268d91e.jpg",
+    "sha256": "0385de8bd04c1ac54dc49a85eb16f4d30031a42f6d330bb57eb9b5b7a830a8b5",
+    "guide_id": "659427154747985733",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FksAr0VW46-X6Oug9i2t2pwSO5s4.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "仅当前最优选择提示。",
+    "title": "第一座延康应劫道碑",
+    "units": "次/百年，防御点",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "顶部核对次数、累计防御，底部核对单次范围。",
+    "unresolved_regions": [
+      "九宫符文未转写或建立选法。"
+    ],
+    "unverified_mechanics": [
+      "未实测收益分布、溢出和刷新。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "参悟",
+        "image_box": [
+          0,
+          450,
+          1440,
+          555
+        ],
+        "attempts": [
+          0,
+          1
+        ],
+        "defense": 107,
+        "cap": 1000,
+        "apk": {
+          "table": "tableshanggujiedidaobei",
+          "id": 1,
+          "type_raw": 3
+        }
+      },
+      {
+        "name": "当前最优选择",
+        "image_box": [
+          0,
+          2980,
+          1440,
+          3100
+        ],
+        "defense_per_attempt": [
+          95,
+          110
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/a97f71c9dbd0be8954dea2b9.jpg",
+    "sha256": "e37abdc9cee368704080b9eb1c4fd4742c5968ca40fc0996c62a7976188aaf7d",
+    "guide_id": "659427154747985733",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fm04wxTr_Z6ieTQ3uFA24gl3j09v.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "此阶界面读数。修复材料和累计服果是两个计数。",
+    "title": "肉身衰相·复苏四阶",
+    "units": "修复进度，劫源份，果实颗，精元之气/百年",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "顶部五行逐项核对。旧包复苏四阶修复0至10对应行133至143。",
+    "unresolved_regions": [
+      "底栏综合属性未归因或收录。"
+    ],
+    "unverified_mechanics": [
+      "_Overcome 在进度10为1，不代表成功率。未见失败结算，扣除量、重试消耗、保留进度均未知。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "复苏四阶",
+        "image_box": [
+          0,
+          450,
+          1440,
+          610
+        ],
+        "repair": [
+          0,
+          10
+        ],
+        "apk": {
+          "table": "tabletianrenwushuiupgrade",
+          "ids": [
+            133,
+            143
+          ],
+          "need_item": 16653,
+          "overcome_at_10": 1
+        }
+      },
+      {
+        "name": "精元之气产出",
+        "image_box": [
+          0,
+          567,
+          1440,
+          664
+        ],
+        "per_century": 1140
+      },
+      {
+        "name": "本次修复所需延康劫源",
+        "image_box": [
+          0,
+          634,
+          1440,
+          742
+        ],
+        "held": 10,
+        "required": 22,
+        "gap": 12,
+        "apk": {
+          "item_id": 16630,
+          "use_limit": 0
+        }
+      },
+      {
+        "name": "已服延康劫源果",
+        "image_box": [
+          0,
+          695,
+          1440,
+          787
+        ],
+        "consumed": 11,
+        "display_target": 24,
+        "gap": 13
+      }
+    ]
+  },
+  {
+    "file": "assets/712d37852b5b86d54ebeccd9.jpg",
+    "sha256": "9688aaf32107f938d5a254f1e97c869a668c0238f2c992413ad929a27f9718a5",
+    "guide_id": "659427154747985733",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkJIc24QdWORkVGHU8pfRo5DFH4a.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "图5只写既定数量。若图4的24为本阶累计目标，且无存果、缺额全兑换，按旧包单价计算。",
+    "title": "延康劫源果·肉身衰劫达标条件",
+    "units": "每颗属性点，成功率%，兑换消耗按精元之气",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "核对弹窗正文和旧包物品描述。兑换价格仅来自旧包。",
+    "unresolved_regions": [
+      "弹窗遮挡商店中段，未核全表。"
+    ],
+    "unverified_mechanics": [
+      "24未证实适用于其他阶段。144为旧包使用上限及兑换次数字段，不能当作本阶要求。未测未达标概率、失败损失或实际兑换。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "延康劫源果",
+        "image_box": [
+          0,
+          1160,
+          1440,
+          2140
+        ],
+        "attack": 20,
+        "defense": 20,
+        "hp": 100,
+        "applies_to": "精元",
+        "apk": {
+          "item_id": 16653,
+          "use_limit": 144
+        }
+      },
+      {
+        "name": "肉身衰劫累计服果达标",
+        "image_box": [
+          0,
+          1700,
+          1440,
+          1970
+        ],
+        "success_percent": 100,
+        "condition": "累计服用达到既定数量",
+        "estimate": {
+          "reference_ordinal": 4,
+          "missing_fruit": 13,
+          "energy": 5200,
+          "apk": {
+            "table": "tablejieyutreasure",
+            "index": 5,
+            "item_id": 16653,
+            "quantity": 1,
+            "currency_id": 16600,
+            "price": 400,
+            "times_raw": 144
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/6a75cee0c84894be0c610296.jpg",
+    "sha256": "b6187ea2a7a62e89196e59e5d021751e2f92cc26d1a732e7d529fbbf5abda524",
+    "guide_id": "659427154747985733",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fqm4GBlpx6L1BIueaLaNcYQWCb02.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "持有上限和本次提升需求分别记录。",
+    "title": "五气朝元·精元炼气六星",
+    "units": "残纹份，劫珠颗，精元之气点",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "核对上方三道残纹及下方六星、容量和两项材料。",
+    "unresolved_regions": [
+      "底栏综合属性及其加成来源未收录。"
+    ],
+    "unverified_mechanics": [
+      "延康劫珠与天元延康劫珠名称不同，不能据图8推算此处购买成本。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "天道残纹",
+        "image_box": [
+          0,
+          450,
+          1440,
+          660
+        ],
+        "held": 9,
+        "cap": 200
+      },
+      {
+        "name": "地道残纹",
+        "image_box": [
+          0,
+          450,
+          1440,
+          660
+        ],
+        "held": 14,
+        "cap": 200
+      },
+      {
+        "name": "人道残纹",
+        "image_box": [
+          0,
+          450,
+          1440,
+          660
+        ],
+        "held": 12,
+        "cap": 200
+      },
+      {
+        "name": "精元",
+        "image_box": [
+          0,
+          2330,
+          1440,
+          2620
+        ],
+        "realm": "炼气",
+        "stars": 6,
+        "apk": {
+          "table": "tablewuqichaoyuan",
+          "id": 7
+        }
+      },
+      {
+        "name": "延康劫珠",
+        "image_box": [
+          0,
+          2580,
+          1440,
+          2690
+        ],
+        "held": 4,
+        "required": 8,
+        "gap": 4
+      },
+      {
+        "name": "精元之气",
+        "image_box": [
+          0,
+          2330,
+          1440,
+          2760
+        ],
+        "held": 189,
+        "cap": 28500,
+        "required": 864,
+        "gap": 675
+      }
+    ]
+  },
+  {
+    "file": "assets/fc69a745c1e3f378cef61ac9.jpg",
+    "sha256": "9bf9f062e31954b502c6ad5c9a00e6b8575daa4ce2c3bfd7bbc329201ea9c60b",
+    "guide_id": "659427154747985733",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrmJqK7wvIo5tooU4ttiaCc5FwmK.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "图7说明效果，图8背景可辨同名兑换行。原帖称100上灵。",
+    "title": "五劫开元诀·探索加次",
+    "units": "探索次数/百年，上品灵石",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "图7正文对照物品16594，图8纵坐标2140至2480交叉核价。",
+    "unresolved_regions": [
+      "弹窗下的其他兑换行未全核。"
+    ],
+    "unverified_mechanics": [
+      "仅劫域探索加次，未证实游历或参悟加次，也未验证购买收益。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "五劫开元诀",
+        "image_box": [
+          0,
+          1160,
+          1440,
+          2140
+        ],
+        "extra_explorations_per_century": 1,
+        "apk": {
+          "item_id": 16594,
+          "use_limit": 1
+        },
+        "exchange": {
+          "table": "tablejieyutreasure",
+          "index": 6,
+          "item_id": 16594,
+          "quantity": 1,
+          "currency_id": 1694,
+          "price": 100,
+          "times_raw": 1
+        },
+        "price_image_ordinal": 8
+      }
+    ]
+  },
+  {
+    "file": "assets/079a5af0d39cddb3b95df171.jpg",
+    "sha256": "d552c4f6a6453015bf90a25768c2ae8d252d217efed3cdebb996c46cd394161f",
+    "guide_id": "659427154747985733",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmKdlM5LpYAjjdnQ9Q05jcmp4vTY.jpg",
+    "source_post": "https://www.taptap.cn/moment/659427154747985733",
+    "author": "执笔",
+    "post_edited_unix": 1744766269,
+    "version": null,
+    "scope": "首行劫蕴兑换和旧包上品灵石兑换分列。",
+    "title": "天元延康劫珠·属性与产出",
+    "units": "每颗增幅%，颗，延康劫蕴份",
+    "confidence": "公开原图目视转录，图中无版本号。APK 对照仅限 Android 1.1.6 静态配置，未验证当前服或 iOS。差额为计算值。",
+    "image_review": "弹窗正文核对两项增幅和上限，背景首行核对品名及标价。",
+    "unresolved_regions": [
+      "商店中部受遮挡，上品灵石途径仅据旧包。"
+    ],
+    "unverified_mechanics": [
+      "两颗叠加方式、取整及兑换刷新未知，不能从图4倒推裸产出。"
+    ],
+    "review": "部分核对",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "records": [
+      {
+        "name": "天元延康劫珠",
+        "image_box": [
+          0,
+          1160,
+          1440,
+          2140
+        ],
+        "essence_stat_pct": 5,
+        "energy_output_pct": 5,
+        "max_uses": 2,
+        "apk": {
+          "item_id": 16605,
+          "use_limit": 2
+        },
+        "apk_alternative": {
+          "table": "tablejieyutreasure",
+          "index": 7,
+          "item_id": 16605,
+          "quantity": 1,
+          "currency_id": 1694,
+          "price": 50,
+          "times_raw": 1
+        }
+      },
+      {
+        "name": "延康劫蕴兑换天元延康劫珠",
+        "image_box": [
+          0,
+          490,
+          1440,
+          810
+        ],
+        "price": 3960,
+        "quantity": 1,
+        "apk": {
+          "table": "tablejieyutreasure",
+          "index": 1,
+          "item_id": 16605,
+          "quantity": 1,
+          "currency_id": 16625,
+          "price": 3960,
+          "times_raw": 1
+        }
+      }
+    ]
+  }
+]

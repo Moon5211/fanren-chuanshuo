@@ -1,0 +1,342 @@
+[
+  {
+    "file": "assets/e65b4c9943f93eb3ae8023bc.jpg",
+    "sha256": "7d45f1537b6a5b2a714480206b4994713ad5a5b8ad2cae3386dd5971da99172b",
+    "guide_id": "698260898921316949",
+    "ordinal": 6,
+    "title": "太玄天罡剑【仙一】基础效果与器纹",
+    "review": "完整结构化",
+    "units": "概率和增伤为百分数，固定伤害及无视抗性为点，触发上限为次/场",
+    "scope": "已装备的单件仙一法宝，图5是神四，不能合并器纹或发动次数。",
+    "image_review": "逐栏核对品阶、出售标记、使用境界，基础说明、三条彩色器纹、祭炼值及底部操作。金伤百分比与固定值分列。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "鸡蛋饼",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "post_edited_unix": 1755874749,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhrvVHJltuC-3IxwrmQ5xwjDH0-Q.jpg",
+    "confidence": "原图已目视核对，截图未标明客户端版本。Android 1.1.6 静态配置单列，不代表当前服实测。",
+    "image_size_px": [
+      972,
+      1501
+    ],
+    "apk_check": {
+      "join": "tableweapon._ItemID = tableitem._ID = 7516，tableitem._Level = tablelevel._level = 101（散仙1阶）",
+      "tableweapon": {
+        "_ItemID": 7516,
+        "_LimitID": 175,
+        "_Name": "太玄天罡剑【仙一】",
+        "_Wuxing": 1,
+        "_Damage": 31320,
+        "_Start1": "8",
+        "_Time": 2,
+        "_Effect1": "29,20,1",
+        "_Word2": ""
+      },
+      "tableitem_desc": "装备后，在战斗中有8%几率发动太玄天罡剑对敌人造成自身攻击20%加上31320点金属性伤害。每场战斗仅可发动2次。",
+      "tableqiwen_types_in_display_order": [
+        27,
+        13,
+        21
+      ]
+    },
+    "unverified_mechanics": [
+      "三条器纹为图示个体属性。未确认先加固定还是先乘百分比，未确认暴击、抗性减免及多件法宝排队规则。"
+    ],
+    "records": [
+      {
+        "item_id": 7516,
+        "name": "太玄天罡剑【仙一】",
+        "red_stars": 1,
+        "grade": "一品神级仙器",
+        "requires": "散仙1阶",
+        "sale_label": "无法出售",
+        "equipped": true,
+        "element": "金",
+        "chance_pct": 8,
+        "attack_pct": 20,
+        "flat": 31320,
+        "base_activations_per_battle": 2,
+        "runes": {
+          "element_bonus_pct": 29,
+          "element_bonus_flat": 4099,
+          "ignore_metal_resistance": 5955
+        },
+        "refinement_level": 0,
+        "refinement_bonus_pct": 0,
+        "actions": [
+          "祭炼",
+          "脱下",
+          "更换"
+        ]
+      }
+    ],
+    "guide_hypotheses": []
+  },
+  {
+    "file": "assets/87aab50617ae56121a6d35fc.jpg",
+    "sha256": "64b3b16f17790289cf5641733df4855d01d2a7cad945d0b9576984481ece46d0",
+    "guide_id": "706625801080015931",
+    "ordinal": 17,
+    "title": "神界帝君资格、征服度及换位规则",
+    "review": "完整结构化",
+    "units": "周期为游戏年，挑战和领奖为次/周期，征服度只记变化规则",
+    "scope": "九天十地帝君。大帝为前置职位，非三界界主、星君、功德或守卫。",
+    "image_review": "按图中挑战帝君规则编号1至6逐项核对，拆分资格、保位、奖励和换位结算。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "茄茄茄",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "post_edited_unix": 1758991882,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkLpbTaYs-saCWFBO2tbPEm0vmkC.jpg",
+    "confidence": "原图已目视核对，截图未标明客户端版本。Android 1.1.6 静态配置单列，不代表当前服实测。",
+    "image_size_px": [
+      1080,
+      719
+    ],
+    "apk_check": {
+      "join": "tablenineheaveninetyworld._Tian → tablenineheaven._ID。前者90个大帝位，后者9个帝君位。比较所属重天，不直接比较两表的_level。",
+      "sample": {
+        "_Tian": 1,
+        "world_master": "丹云大帝",
+        "heaven_master": "丹阳帝君",
+        "world_level": 10,
+        "heaven_level": 19,
+        "world_degree": 300,
+        "heaven_degree": 50
+      }
+    },
+    "unverified_mechanics": [
+      "图中未列具体上限、单胜增加量及跨位挑战计次方式。_Degree只作静态字段，不当作单次增量。",
+      "第6条只在现任帝君转任其他帝君时成立，不能外推至失去大帝资格。"
+    ],
+    "records": [
+      {
+        "rule": 1,
+        "name": "挑战帝君",
+        "period_game_years": 100,
+        "max_challenges": 1,
+        "on_victory": "增加相应征服度",
+        "gain": null
+      },
+      {
+        "rule": 2,
+        "name": "成为帝君",
+        "requires": "率先达到征服度上限",
+        "cap": null
+      },
+      {
+        "rule": 3,
+        "name": "挑战资格",
+        "requires_office": "大帝",
+        "allowed_heaven": [
+          "本重天",
+          "势力等级更高天域"
+        ]
+      },
+      {
+        "rule": 4,
+        "name": "资格变动",
+        "lose_qualifying_office": "自动失去帝君之位",
+        "transfer_between_qualifying_offices": "保留帝君之位"
+      },
+      {
+        "rule": 5,
+        "name": "帝君领奖",
+        "period_game_years": 100,
+        "max_claims": 1,
+        "can_reclaim_when_switching_within_period": false
+      },
+      {
+        "rule": 6,
+        "name": "现任转任其他帝君",
+        "all_challengers_conquest_after": 0,
+        "wish_power_reward": 0
+      }
+    ],
+    "guide_hypotheses": [
+      {
+        "paragraph": 39,
+        "claim": "正文第五节用每天概括频率，原图仅明确每百年。未由此推出实时刷新时刻。"
+      }
+    ]
+  },
+  {
+    "file": "assets/534bfb47ba503675ce6caa3e.jpg",
+    "sha256": "ae4fed53791dd661dada0a8eed0aaed2dfa3064aa9e3d58363ff75fd460a100f",
+    "guide_id": "691737728827523257",
+    "ordinal": 1,
+    "title": "天道拦路·天道化身挑战及三路削弱",
+    "review": "完整结构化",
+    "units": "强度、削弱步长和单项上限均为界面百分数。愿力为点/次，百年为游戏内周期。",
+    "scope": "进入无尽荒域的拦路战，仅适用于天道化身，非三界普通守卫或神界帝君。当前实力为单次界面状态。",
+    "image_review": "核对标题、中央实力与通行条件、挑战频率、黄绿黄三项削弱、底部愿力和挑战按钮。背景地图不作前置要求。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "姑射神人",
+    "source_post": "https://www.taptap.cn/moment/691737728827523257",
+    "post_edited_unix": 1782114056,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgq3QfHs5mvJVmYtFBdJn6cyqBPf.jpg",
+    "confidence": "原图已目视核对，截图未标明客户端版本。Android 1.1.6 静态配置单列，不代表当前服实测。",
+    "image_size_px": [
+      1440,
+      3200
+    ],
+    "apk_check": {
+      "npc_by_name": {
+        "_npcid": 15380,
+        "_name": "天道化身",
+        "_race": 1,
+        "_picture": 156,
+        "_level": 200,
+        "_pkscore": ""
+      },
+      "heaven": {
+        "_ID": 5,
+        "_Name": "元灵天"
+      },
+      "limits": "tablenpc 仅同名匹配，_level=200 不能据此换算攻防血或角色准入要求。"
+    },
+    "unverified_mechanics": [
+      "自元灵天起是否将元灵天本身计为首重、削弱叠加顺序、取整和作用属性均须战报确认。",
+      "截图未给原始攻防血和完整战斗过程，不据此计算胜率。"
+    ],
+    "records": [
+      {
+        "name": "挑战天道化身",
+        "target": "天道化身",
+        "destination": "无尽荒域",
+        "requires_victory": true,
+        "period_game_years": 100,
+        "max_challenges": 1,
+        "cost_wish_power": 1000,
+        "snapshot_power_pct": 80
+      },
+      {
+        "name": "失败削弱",
+        "per": "挑战失败1次",
+        "reduction_pct": 3,
+        "cap_pct": 30
+      },
+      {
+        "name": "境界削弱",
+        "per": "超过仙尊期1个大境界",
+        "reduction_pct": 5,
+        "cap_pct": 15
+      },
+      {
+        "name": "通关削弱",
+        "per": "自元灵天起每多通关1重天",
+        "reduction_pct": 5,
+        "cap_pct": 20
+      }
+    ],
+    "guide_hypotheses": [
+      {
+        "paragraph": 2,
+        "claim": "原帖进门段列仙尊及通关元灵天为前置，原图并无这两项硬性门槛文案。"
+      },
+      {
+        "paragraph": 3,
+        "claim": "攻略作者估值与文中转述测试，非原图数值。",
+        "attack_estimate": 3000000,
+        "hp_estimate": 160000000,
+        "hp_secondhand": 165000000
+      },
+      {
+        "paragraph": 4,
+        "claim": "正文称最多削弱65%并举135万防。若三项按加法且同比削弱攻击，300万×(1−65%)为105万，135万对应削弱55%。不能把二者直接等同或据此承诺通关。",
+        "claimed_max_reduction_pct": 65,
+        "claimed_min_defense": 1350000,
+        "conditional_attack_at_cap": 1050000
+      }
+    ]
+  },
+  {
+    "file": "assets/016c62c3ed2102021af880ad.png",
+    "sha256": "56964baf3037234bc5e80d5d5c41bd9637d96384a47246771c90eb53556cc56d",
+    "guide_id": "385812935169018213",
+    "ordinal": 24,
+    "title": "凡界三秘境准入境界与黑水湖挑战前置",
+    "review": "部分核对",
+    "units": "境界为最低可进入阶数，剩余探索次数为截图时点次/百年",
+    "scope": "云梦泽、古剑冢、黑水湖并排截图。区分已发现遗府和未发现遗府，勿套用宗门秘境规则。",
+    "image_review": "从左至右核对三列地名、道人、可进入境界、百年剩余次数、遗府状态、底部按钮和黑水湖通关提示。黑水湖遗府名称仅在旧包中可见。",
+    "unresolved_regions": [
+      "三列秘境产出均只显示局部图标并有右侧截断，无法确定完整掉落池、数量、概率。"
+    ],
+    "version": null,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "post_edited_unix": 1752736994,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/lj_cw7zvIHM0U5_x9Xjk_4fGXCwk.png",
+    "confidence": "原图已目视核对，截图未标明客户端版本。Android 1.1.6 静态配置单列，不代表当前服实测。",
+    "image_size_px": [
+      3240,
+      2340
+    ],
+    "apk_check": {
+      "join": "tablesecretplace._Level → tablelevel._level，_MapID为秘境地图，_Name2按道人洞府与地点拆分。"
+    },
+    "unverified_mechanics": [
+      "0、0、1是剩余次数，均非每周期上限。发现遗府不能反推已经打过几轮。"
+    ],
+    "records": [
+      {
+        "name": "云梦泽",
+        "panel": "左",
+        "realm": "筑基1阶",
+        "period_game_years": 100,
+        "snapshot_explorations_left": 0,
+        "realm_label_color": "绿",
+        "owner": "王权道人",
+        "discovered_in_snapshot": true,
+        "discovered_venue": "富贵居",
+        "action": "探索秘境",
+        "show_exploration_history": true,
+        "challenge_required_before_exploration": null,
+        "apk_id": 1,
+        "apk_map_id": 2001,
+        "apk_level": 11,
+        "apk_venue": "富贵居"
+      },
+      {
+        "name": "古剑冢",
+        "panel": "中",
+        "realm": "金丹1阶",
+        "period_game_years": 100,
+        "snapshot_explorations_left": 0,
+        "realm_label_color": "绿",
+        "owner": "绝尘道人",
+        "discovered_in_snapshot": true,
+        "discovered_venue": "金鳌岛",
+        "action": "探索秘境",
+        "show_exploration_history": true,
+        "challenge_required_before_exploration": null,
+        "apk_id": 2,
+        "apk_map_id": 2002,
+        "apk_level": 21,
+        "apk_venue": "金鳌岛"
+      },
+      {
+        "name": "黑水湖",
+        "panel": "右",
+        "realm": "出窍1阶",
+        "period_game_years": 100,
+        "snapshot_explorations_left": 1,
+        "realm_label_color": "红",
+        "owner": "伏奇道人",
+        "discovered_in_snapshot": false,
+        "discovered_venue": null,
+        "action": "通关挑战",
+        "show_exploration_history": false,
+        "challenge_required_before_exploration": true,
+        "apk_id": 3,
+        "apk_map_id": 2003,
+        "apk_level": 41,
+        "apk_venue": "妖人乐园"
+      }
+    ],
+    "guide_hypotheses": []
+  }
+]

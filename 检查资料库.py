@@ -177,8 +177,59 @@ def check_exports(files,counts,apk_rows,errors):
         if 'record_parts' in r:
             require(len(rows(r['record_parts']))==r['record_count'],r['file'])
     tally=Counter(i['review_status'] for i in images)
+    require(tally['部分字段已核对']==quality['images_partially_reviewed'],'部分核对计数')
+    for evidence in rows(names['gear_condition_evidence']):
+        img=by_file[evidence['file']]
+        if evidence.get('full_review')=='additional_images':
+            matches=[r for r in extras if r['file']==img['file'] and r.get('related_section')=='gear_condition_evidence']
+            full=matches[0] if len(matches)==1 else {}
+            expected=[(evidence['previous_item_id'],evidence['previous_name'],evidence['previous_realm']),
+                      (evidence['item_id'],evidence['target_name'],evidence['wear_realm'])]
+            require(full.get('review')==img['review_status']=='完整结构化' and
+                    not img['unresolved_regions'] and img['sha256']==evidence['sha256']==full['sha256']
+                    and img['new_verified_field_count']==full['verified_field_count']>6
+                    and full['apk_check']['_ID']==evidence['id']
+                    and [(r['item_id'],r['name'],r['requires']) for r in full['records']]==expected
+                    and all(full['conditions'][k]==evidence[k] for k in ('mixer_name','furnace_name')),
+                    evidence['file']+' 精炼条件与整图记录一致')
+            continue
+        require(img['sha256']==evidence['sha256'] and img['review_status']=='部分字段已核对'
+                and img['new_verified_field_count']==6 and img['unresolved_regions'],evidence['file']+' 精炼条件')
     complete=sum(r['status']=='完整结构化' for r in core)
     duplicates=fetch(names['verified_duplicates'])
+    refs={d['file']:d for d in duplicates}
+    require(len(refs)==len(duplicates) and not set(refs).intersection(r['file'] for r in extras),
+            '重复图不可计为独立结构化')
+    for d in duplicates:
+        original=by_file[d['canonical_asset']]
+        require(by_file[d['file']]['sha256']==d['sha256'] and original['sha256']==d['canonical_sha256']
+                and original['review_status']=='完整结构化' and d['evidence'],d['file']+' 同图依据')
+    for r in rows(names['image_cross_checks']):
+        require(refs[r['file']]['source_image']==r['canonical_review']['source_image'] and
+                r['sha256']==refs[r['file']]['sha256'],r['file']+' 交叉复核')
+        if 'record_parts' in r:
+            require(len(rows(r['record_parts']))==r['record_count'],r['file']+' 交叉复核分片')
+    for r in rows(names.get('variant_reviews',[])):
+        fragment = r.get('selection_equivalent',False)
+        require(type(fragment) is bool and type(r['equivalent']) is bool and
+                not (fragment and r['equivalent']) and
+                (r['file'] in refs)==(r['equivalent'] or fragment) and by_file[r['file']]['sha256']==r['sha256'],
+                r['file']+' 高清复核')
+        if fragment:
+            ref=r['reference_scope']
+            page, = [p for p in core if p['source_image']==r['source_image']]
+            chart, = [t for t in fetch(page['table_part']) if t['source_image']==page['source_image']]
+            selection=[{k:row[k] for k in ref['fields']} for row in chart[ref['group']]]
+            raw=json.dumps(selection,sort_keys=True,ensure_ascii=False,separators=(',',':'))
+            require(not r['corrections'] and ref['fields'] and ref['source_image']==r['source_image']
+                    and refs.get(r['file'],{}).get('reference_scope')==ref
+                    and 0<len(selection)==ref['row_count']
+                    and hashlib.sha256(raw.encode()).hexdigest()==ref['sha256_of_selection'],
+                    r['file']+' 摘录选区原值')
+    routes=rows(names['merit_routes'])
+    require(len({r['task_id'] for r in routes})==len(routes)==quality['round_8_merit_routes']
+            and sum(bool(r['guide_candidate']) for r in routes)==quality['round_8_merit_guide_candidates'],
+            '功曹殿任务与原图候选')
     require(tally['完整结构化']==quality['images_fully_structured']==complete+
             sum(t['review']=='完整结构化' for t in extras),'结构化数量')
     require(tally['同内容复核引用']==len(duplicates)==quality['verified_duplicate_references_excluded'],'同图引用')
@@ -189,6 +240,30 @@ def check_exports(files,counts,apk_rows,errors):
     require(len({r['table'] for r in audit})==len(audit)==quality['apk_tables_semantically_reviewed']
             and all(r['finding'] for r in audit),'语义审核表重复或无依据')
     require(quality['apk_rows']==apk_rows and quality['apk_tables']==counts['apk_catalog'],'APK 行数')
+    clients=rows(names['client_tables'])
+    require(quality['audit_basis']==dict(Counter(x['audit_basis'] for x in clients)),'审核证据分组')
+    require(len(clients)==len({x['name'] for x in clients})==quality['apk_tables'],'客户端核对表清单')
+    require({x['name'] for x in clients if x['review']}=={x['table'] for x in audit},'语义摘要与详表')
+    require(quality['tables_without_semantic_review']==[x['name'] for x in clients if not x['review']],
+            '待复核表清单')
+    for x in clients:
+        require(bool(x.get('pending'))!=bool(x['review']) and
+                (not x['review'] or (x['name']==x['review']['table'] and x['review']['finding'])),
+                x['name']+' 复核依据')
+        require(len(x['columns'])==len(x['codes'])==len(x['sqlite_columns'])
+                and set(x['readers'])<=set(x['columns']), x['name']+' 客户端字段')
+        require(sum(len(fetch(p)) for p in x['source_parts'])==x['rows'],x['name']+' 溯源行数')
+    require(sum(x['rows'] for x in clients)==apk_rows and sum(x['rows']*len(x['columns']) for x in clients)
+            ==quality['client_sql_verification']['matched_cells'],'客户端核对值数量')
+    index=fetch(names['quick_lookup'])
+    titles=index['additional']+rows(index.get('additional_parts',[]))
+    expected={(r['title'],p,r['file']) for p in names['additional_images'] for r in fetch(p)}
+    require(len(titles)==len(extras) and set(map(tuple,titles))==expected,'附图检索与数据分片一致')
+    for group in [index['domains'],fetch(index['extra_domains'])]:
+        for topic,refs in group.items():
+            require(all(names[k]==p for k,p in refs.items()),topic+' 专题入口')
+    for k,n in quality['expanded_decision_views'].items():
+        require(n>0 and sum(len(fetch(p)) for p in names[k])==n,k+' 关联记录数')
     return {'files':len(files),'max_bytes':max(files.values()),'core_complete':complete,
             'complete':tally['完整结构化'],'duplicates':len(duplicates),'image_status':dict(tally),
             'reviewed_tables':len(audit),'name_count':fetch(names['quick_lookup'])['name_count']}

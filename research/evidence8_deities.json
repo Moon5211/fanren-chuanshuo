@@ -1,0 +1,1011 @@
+[
+  {
+    "file": "assets/303177c965b68ba011a3c6ea.jpg",
+    "sha256": "fc0f02c0f1b05d00b2761ddeac65cdf835d8923620892fef1f2bc43c4198f704",
+    "guide_id": "706625801080015931",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmgB0cJPNoEydI6jtfwnRfjG7-8h.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "只列初次探索。图标依旧包奖励组及排列识别。",
+    "title": "丹阳天两域初探奖励",
+    "units": "材料按个，愿力按点",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1944,
+      2160
+    ],
+    "image_review": "以 x=972 分屏，核对 y=800–1400 两弹窗的域名和上五下二七格。",
+    "unresolved_regions": [
+      "暗背景地图未核。"
+    ],
+    "unverified_mechanics": [
+      "不可套用为重复探索或尊者供奉。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 19
+      },
+      {
+        "guides_text_line_1based": 20
+      }
+    ],
+    "records": [
+      {
+        "name": "丹云界天梁域",
+        "area_id": 13,
+        "materials": {
+          "庚金": 30,
+          "离木": 30,
+          "水玉": 30,
+          "火元": 30,
+          "冢土": 30,
+          "雷晶": 30
+        },
+        "wish": 50,
+        "image_box": [
+          30,
+          800,
+          930,
+          1400
+        ]
+      },
+      {
+        "name": "玉宸界廉贞域",
+        "area_id": 17,
+        "materials": {
+          "庚金": 31,
+          "离木": 31,
+          "水玉": 31,
+          "火元": 31,
+          "冢土": 31,
+          "雷晶": 31
+        },
+        "wish": 55,
+        "image_box": [
+          1002,
+          800,
+          1902,
+          1400
+        ]
+      }
+    ],
+    "apk_check": "nineheavearea._Reward 按物品 ID 顺序连接 tableitem 13146–13151、668。"
+  },
+  {
+    "file": "assets/ae94ef925aa648007e6e5648.jpg",
+    "sha256": "40930aaad9f526fdfcdec727bba03f032c16c3cd1194f282d7dcd2ba393bc8b5",
+    "guide_id": "706625801080015931",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkUOwXrcp2yY6tqPDaLgntJ1Rr24.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "原文第20行提及尊者。图中没有职衔，图标名按图6同形图标推定。",
+    "title": "百年供奉三格",
+    "units": "愿力按点，材料按个",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      987,
+      281
+    ],
+    "image_review": "标题下从左到右逐格核对，首格为四位数。",
+    "unresolved_regions": [
+      "缺界名及职衔。"
+    ],
+    "unverified_mechanics": [
+      "不能推定固定俸禄或加成构成。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 20
+      }
+    ],
+    "records": [
+      {
+        "name": "愿力",
+        "count": 1178,
+        "column": 1
+      },
+      {
+        "name": "冢土",
+        "count": 20,
+        "column": 2
+      },
+      {
+        "name": "雷晶",
+        "count": 20,
+        "column": 3
+      }
+    ]
+  },
+  {
+    "file": "assets/33c9dfc6970d058bd8025aaf.jpg",
+    "sha256": "16a85cc0714c3802c2672646709a875cd046f3cccdd05be153a4a94c23be7665",
+    "guide_id": "706625801080015931",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkJW4p2C_Bv6Rtw14RIHPkm_-rTC.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "原文称每天一次。属性依次为攻、防、生命、闪避、暴击。基础值和额外值分列。",
+    "title": "丹云与玉宸天地道场",
+    "units": "愿力、天地感悟、修为和属性按点，真意门槛按领悟次数",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1080,
+      1083
+    ],
+    "image_review": "按 y=190–580、585–980 两张卡分别核对左右栏与括号。",
+    "unresolved_regions": [
+      "个人累计感悟次数不收录。"
+    ],
+    "unverified_mechanics": [
+      "额外属性因人而异，未验证每日重置及跨界共享规则。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 22
+      },
+      {
+        "guides_text_line_1based": 23
+      },
+      {
+        "guides_text_line_1based": 24
+      }
+    ],
+    "records": [
+      {
+        "name": "丹云界",
+        "site_id": 1,
+        "area_id": 11,
+        "wish": 550,
+        "insight": 50,
+        "xp": 100000000,
+        "base": [
+          30,
+          30,
+          300,
+          30,
+          30
+        ],
+        "bonus": [
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "total": [
+          32,
+          32,
+          300,
+          30,
+          30
+        ],
+        "milestones": [
+          {
+            "count": 5,
+            "name": "云锋"
+          },
+          {
+            "count": 10,
+            "name": "疾风"
+          }
+        ]
+      },
+      {
+        "name": "玉宸界",
+        "site_id": 2,
+        "area_id": 25,
+        "wish": 572,
+        "insight": 51,
+        "xp": 110000000,
+        "base": [
+          31,
+          31,
+          310,
+          31,
+          31
+        ],
+        "bonus": [
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "total": [
+          33,
+          33,
+          310,
+          31,
+          31
+        ],
+        "milestones": [
+          {
+            "count": 5,
+            "name": "生花"
+          },
+          {
+            "count": 10,
+            "name": "惊雷"
+          }
+        ]
+      }
+    ],
+    "apk_check": "heavenearthsite 按 _ID，_Zhenyi 各对为 heavenearthidea._ID 和次数。"
+  },
+  {
+    "file": "assets/ababea28c8a23de4e58160ff.jpg",
+    "sha256": "fab6651fd36dc7397883e0443e9ce689f3fe0b944006ce39b54ddae87eae8cc6",
+    "guide_id": "706625801080015931",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjFV-_JyjCU_Dy2VIZtFoTyj6ZIQ.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "左右分别为当前第三、第四重。按钮下数字对应升入下一重，霜雪也见图15。",
+    "title": "霜雪第三重与第四重",
+    "units": "防御按点，按钮消耗按天地感悟",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1280,
+      853
+    ],
+    "image_review": "左右卡逐项比对重数、防御、感悟防御与按钮下消耗。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "两卡只支持这一阶段的感悟防御不变。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 25
+      }
+    ],
+    "records": [
+      {
+        "name": "霜雪",
+        "level": 3,
+        "defense": 300,
+        "insight_defense": 2,
+        "next_cost": 100,
+        "displayed_stars": 9,
+        "star_color": "紫",
+        "apk_xing_raw": 27
+      },
+      {
+        "name": "霜雪",
+        "level": 4,
+        "defense": 400,
+        "insight_defense": 2,
+        "next_cost": 125,
+        "displayed_stars": 9,
+        "star_color": "紫",
+        "apk_xing_raw": 27
+      }
+    ],
+    "apk_check": "heavenearthidea 226 的 _Effect=100、_Wueffect=2、_Cost4=100、_Cost5=125。 图中九颗紫星，保留 _Xing 原值 27，不推断其他星级映射。"
+  },
+  {
+    "file": "assets/7a07ce6a591084944be9ebe4.jpg",
+    "sha256": "3472433070599719e931cc233c3b89dae64dc2763c2e8d95fe94530761b56d4f",
+    "guide_id": "706625801080015931",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnBj5oS02mZtnBBQaX1o2LHgLy5U.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "图上是入口。原文第27–29行依次将大帝、天尊、神将类比界主、仙官、天将。",
+    "title": "丹云界天府域入口与神职",
+    "units": "入口按处，等级为旧包编号",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      864,
+      1920
+    ],
+    "image_review": "中部 y=550–1360 按建筑位置核对六处。",
+    "unresolved_regions": [
+      "顶部动态状态未录。"
+    ],
+    "unverified_mechanics": [
+      "入口可见不能证明任职或交易权限。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 26
+      },
+      {
+        "guides_text_line_1based": 27
+      },
+      {
+        "guides_text_line_1based": 28
+      },
+      {
+        "guides_text_line_1based": 29
+      }
+    ],
+    "records": [
+      {
+        "name": "丹云界天宫",
+        "position": "上中"
+      },
+      {
+        "name": "天尊殿",
+        "position": "左上"
+      },
+      {
+        "name": "愿力祠",
+        "position": "右上"
+      },
+      {
+        "name": "奇珍会",
+        "position": "左下"
+      },
+      {
+        "name": "坊市",
+        "position": "下中"
+      },
+      {
+        "name": "神将殿",
+        "position": "右下"
+      }
+    ],
+    "apk_check": {
+      "world_id": 1,
+      "master": "丹云大帝",
+      "official_rows": {
+        "天尊": 10,
+        "尊者": 12,
+        "神将": 1
+      },
+      "source": "nineheaveninetyworld._Master 与 nineheaveofficial._Word=1 按 _Type 分组，配置行数不代表可任命人数。"
+    }
+  },
+  {
+    "file": "assets/2caa66ec3d7f2ed8a5dffcae.jpg",
+    "sha256": "67fb17eb6370710d0d744705bef34738479398c15d831a7ff20c348bb3965930",
+    "guide_id": "706625801080015931",
+    "ordinal": 11,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FizJ4_wJxd7aJ8KafuphbD86QBMN.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "只列当前可见货位，角标不计入商品条件。",
+    "title": "丹云奇珍会四排货位",
+    "units": "上品灵石按点计单价，库存按件，进货按每日小时",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      864,
+      1920
+    ],
+    "image_review": "核对顶部店名、进货提示及货币，按从上到下、从左到右读取四排三列。",
+    "unresolved_regions": [
+      "未核画面之外的货位。"
+    ],
+    "unverified_mechanics": [
+      "库存不等于限购量，进货时间不能证明固定上架或唯一来源。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 30
+      },
+      {
+        "guides_text_line_1based": 31
+      }
+    ],
+    "records": [
+      {
+        "name": "五品须弥神石",
+        "item_id": 523,
+        "row": 1,
+        "column": 1,
+        "price": 25,
+        "stock": 12,
+        "image_box": [
+          50,
+          510,
+          300,
+          775
+        ]
+      },
+      {
+        "name": "六品须弥神石",
+        "item_id": 524,
+        "row": 1,
+        "column": 2,
+        "price": 25,
+        "stock": 12,
+        "image_box": [
+          313,
+          510,
+          554,
+          775
+        ]
+      },
+      {
+        "name": "八品须弥神石",
+        "item_id": 526,
+        "row": 1,
+        "column": 3,
+        "price": 25,
+        "stock": 12,
+        "image_box": [
+          571,
+          510,
+          820,
+          775
+        ]
+      },
+      {
+        "name": "九品须弥神石",
+        "item_id": 527,
+        "row": 2,
+        "column": 1,
+        "price": 25,
+        "stock": 12,
+        "image_box": [
+          50,
+          775,
+          300,
+          1105
+        ]
+      },
+      {
+        "name": "落岩",
+        "item_id": 13435,
+        "row": 2,
+        "column": 2,
+        "price": 50,
+        "stock": 1,
+        "image_box": [
+          313,
+          775,
+          554,
+          1105
+        ],
+        "apk_insight_defense": 2
+      },
+      {
+        "name": "飞星",
+        "item_id": 13437,
+        "row": 2,
+        "column": 3,
+        "price": 50,
+        "stock": 1,
+        "image_box": [
+          571,
+          775,
+          820,
+          1105
+        ],
+        "apk_insight_defense": 2
+      },
+      {
+        "name": "望月",
+        "item_id": 13438,
+        "row": 3,
+        "column": 1,
+        "price": 50,
+        "stock": 1,
+        "image_box": [
+          50,
+          1105,
+          300,
+          1435
+        ],
+        "apk_insight_defense": 2
+      },
+      {
+        "name": "元阳金液集",
+        "item_id": 13674,
+        "row": 3,
+        "column": 2,
+        "price": 300,
+        "stock": 1,
+        "image_box": [
+          313,
+          1105,
+          554,
+          1435
+        ]
+      },
+      {
+        "name": "三光引神妙经",
+        "item_id": 13686,
+        "row": 3,
+        "column": 3,
+        "price": 400,
+        "stock": 1,
+        "image_box": [
+          571,
+          1105,
+          820,
+          1435
+        ]
+      },
+      {
+        "name": "玄黄九光真经",
+        "item_id": 13692,
+        "row": 4,
+        "column": 1,
+        "price": 450,
+        "stock": 1,
+        "image_box": [
+          50,
+          1435,
+          300,
+          1775
+        ]
+      },
+      {
+        "name": "太乙元真明道真经",
+        "item_id": 13704,
+        "row": 4,
+        "column": 2,
+        "price": 550,
+        "stock": 1,
+        "image_box": [
+          313,
+          1435,
+          554,
+          1775
+        ]
+      },
+      {
+        "name": "玉清无上神章真经",
+        "item_id": 13710,
+        "row": 4,
+        "column": 3,
+        "price": 600,
+        "stock": 1,
+        "image_box": [
+          571,
+          1435,
+          820,
+          1775
+        ]
+      }
+    ],
+    "currency": "上品灵石",
+    "restock_hours": [
+      0,
+      12
+    ],
+    "apk_check": {
+      "source": "nineheaveninetyworld 1 的 _Shangling 关联 nineheavenshop._index。tablelevel 映射境界，tableitem 核名及真意说明。价格、库存只来自原图。",
+      "shop_id": 91,
+      "needlevel": 151,
+      "realm": "大罗金仙1阶",
+      "needreputation": 0,
+      "clientlevel": 0,
+      "mapid": 1
+    }
+  },
+  {
+    "file": "assets/535fb0f2a55256c2cecf9ca7.jpg",
+    "sha256": "5d27c8f208e5082241b0dcb04ca093aec5094b0e0685ccdad39a641d310cb895",
+    "guide_id": "706625801080015931",
+    "ordinal": 15,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrV8h7_SOkWILHsoDv-Dc_LPI2nV.jpg",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "只列当前可见货位，角标不计入商品条件。原文第35行仅反映撰文时六转劫丹的兑换经验。",
+    "title": "丹云愿力祠四排货位",
+    "units": "愿力按点计单价，库存按件，进货按每日小时",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      864,
+      1920
+    ],
+    "image_review": "核对顶部店名、进货提示及货币，按从上到下、从左到右读取四排三列。",
+    "unresolved_regions": [
+      "未核画面之外的货位。"
+    ],
+    "unverified_mechanics": [
+      "库存不等于限购量，进货时间不能证明固定上架或唯一来源。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 32
+      },
+      {
+        "guides_text_line_1based": 34
+      },
+      {
+        "guides_text_line_1based": 35
+      },
+      {
+        "guides_text_line_1based": 36
+      }
+    ],
+    "records": [
+      {
+        "name": "四转劫丹",
+        "item_id": 1942,
+        "row": 1,
+        "column": 1,
+        "price": 10000,
+        "stock": 14,
+        "image_box": [
+          50,
+          510,
+          300,
+          775
+        ]
+      },
+      {
+        "name": "五转劫丹",
+        "item_id": 1943,
+        "row": 1,
+        "column": 2,
+        "price": 11000,
+        "stock": 14,
+        "image_box": [
+          313,
+          510,
+          554,
+          775
+        ]
+      },
+      {
+        "name": "六转劫丹",
+        "item_id": 1944,
+        "row": 1,
+        "column": 3,
+        "price": 12000,
+        "stock": 14,
+        "image_box": [
+          571,
+          510,
+          820,
+          775
+        ]
+      },
+      {
+        "name": "一品洗髓神丹丹方",
+        "item_id": 13254,
+        "row": 2,
+        "column": 1,
+        "price": 39000,
+        "stock": 1,
+        "image_box": [
+          50,
+          775,
+          300,
+          1105
+        ]
+      },
+      {
+        "name": "一品浑天神丹丹方",
+        "item_id": 13255,
+        "row": 2,
+        "column": 2,
+        "price": 39000,
+        "stock": 1,
+        "image_box": [
+          313,
+          775,
+          554,
+          1105
+        ]
+      },
+      {
+        "name": "一品体魄神丹丹方",
+        "item_id": 13256,
+        "row": 2,
+        "column": 3,
+        "price": 39000,
+        "stock": 1,
+        "image_box": [
+          571,
+          775,
+          820,
+          1105
+        ]
+      },
+      {
+        "name": "一品灵动神丹丹方",
+        "item_id": 13257,
+        "row": 3,
+        "column": 1,
+        "price": 39000,
+        "stock": 1,
+        "image_box": [
+          50,
+          1105,
+          300,
+          1435
+        ]
+      },
+      {
+        "name": "一品血煞神丹丹方",
+        "item_id": 13258,
+        "row": 3,
+        "column": 2,
+        "price": 39000,
+        "stock": 1,
+        "image_box": [
+          313,
+          1105,
+          554,
+          1435
+        ]
+      },
+      {
+        "name": "一品风行神丹丹方",
+        "item_id": 13259,
+        "row": 3,
+        "column": 3,
+        "price": 39000,
+        "stock": 1,
+        "image_box": [
+          571,
+          1105,
+          820,
+          1435
+        ]
+      },
+      {
+        "name": "霜雪",
+        "item_id": 13614,
+        "row": 4,
+        "column": 1,
+        "price": 5000,
+        "stock": 1,
+        "image_box": [
+          50,
+          1435,
+          300,
+          1775
+        ],
+        "apk_insight_defense": 2
+      },
+      {
+        "name": "连云",
+        "item_id": 13615,
+        "row": 4,
+        "column": 2,
+        "price": 5000,
+        "stock": 1,
+        "image_box": [
+          313,
+          1435,
+          554,
+          1775
+        ],
+        "apk_insight_defense": 2
+      },
+      {
+        "name": "玄台",
+        "item_id": 13616,
+        "row": 4,
+        "column": 3,
+        "price": 5000,
+        "stock": 1,
+        "image_box": [
+          571,
+          1435,
+          820,
+          1775
+        ],
+        "apk_insight_defense": 2
+      }
+    ],
+    "currency": "愿力",
+    "restock_hours": [
+      0,
+      12
+    ],
+    "apk_check": {
+      "source": "nineheaveninetyworld 1 的 _Yuanli 关联 nineheavenshop._index。tablelevel 映射境界，tableitem 核名及真意说明。价格、库存只来自原图。",
+      "shop_id": 181,
+      "needlevel": 151,
+      "realm": "大罗金仙1阶",
+      "needreputation": 0,
+      "clientlevel": 0,
+      "mapid": 1
+    }
+  },
+  {
+    "file": "assets/e7916f4121ba52237b32441b.png",
+    "sha256": "b855a7478ca3bbf6f69d23be7c545a706bbd541f11d876301ff3b90eb54871b3",
+    "guide_id": "706625801080015931",
+    "ordinal": 18,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fj13rT4fPx0f7VcEIT6gwR764n76.png",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "供奉说明指近百年，由飞剑传书自动领取。图标参照图6，数字仅为图示。",
+    "title": "大帝管理本界与供奉",
+    "units": "入口按处，供奉按图标数量",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1021,
+      1770
+    ],
+    "image_review": "核对供奉面板 y=790–1210 与下方三入口，右侧红框标出九天神树。",
+    "unresolved_regions": [
+      "首排前两格无文字物名，未归类。"
+    ],
+    "unverified_mechanics": [
+      "不推算基础俸禄、任命资格及额外奖励。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 41
+      },
+      {
+        "guides_text_line_1based": 42
+      }
+    ],
+    "records": [
+      {
+        "name": "任命天尊",
+        "marked": false
+      },
+      {
+        "name": "本界本源",
+        "marked": false
+      },
+      {
+        "name": "九天神树",
+        "marked": true
+      },
+      {
+        "name": "供奉",
+        "amounts": {
+          "庚金": 114,
+          "离木": 114,
+          "水玉": 114,
+          "火元": 114,
+          "冢土": 114
+        },
+        "wish": 2350,
+        "unidentified_first_two": [
+          5,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/4a2676487e863fcf60318eab.png",
+    "sha256": "9516ef8ebbd9cc6d52c2a86dc674b98c846dfa5ca6c71a204fb2c9b0c3c44751",
+    "guide_id": "706625801080015931",
+    "ordinal": 21,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtDDuBId7bVbZet9aSTgLvJRGsI4.png",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "图示本界大帝可勾动星辰，本人境界越高每次勾动越多。原文第45行称每天一次。",
+    "title": "本界本源三级的神职愿力加成",
+    "units": "加成按愿力点，成长按点",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1021,
+      1770
+    ],
+    "image_review": "上部说明，中央从左上至右下四角，核对下方三级成长上限。",
+    "unresolved_regions": [
+      "不记录即时成长进度和个人剩余次数。"
+    ],
+    "unverified_mechanics": [
+      "两项同为10，不能仅据此图区分 _UP3 与 _UP4 的次序。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 44
+      },
+      {
+        "guides_text_line_1based": 45
+      }
+    ],
+    "records": [
+      {
+        "name": "大帝",
+        "wish_bonus": 30
+      },
+      {
+        "name": "天尊",
+        "wish_bonus": 20
+      },
+      {
+        "name": "尊者",
+        "wish_bonus": 10
+      },
+      {
+        "name": "神将",
+        "wish_bonus": 10
+      }
+    ],
+    "source_level": 3,
+    "growth_cap": 400,
+    "apk_check": "nineheavensource._Level=3 的 _Benyuan 与 _UP1–4，先核对数值集合。"
+  },
+  {
+    "file": "assets/fefcd613904bf8ff2f644f95.png",
+    "sha256": "c08df11bbebb30aac17a0e15dd28e5a259bde21b5c35eeb46cbe0165128ba6b7",
+    "guide_id": "706625801080015931",
+    "ordinal": 22,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmH6RM8L6yqE-5ICqeVthnZanX1O.png",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "scope": "每界一棵，势力等级越高越可能孕育新果。图示当前上限与规则最高上限分开。原文第47行另称一重天二百年、二重天三百年。",
+    "title": "九天神树孕育、炼化与百年神果",
+    "units": "时间按游戏年，果实按颗，属性按点",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1021,
+      1770
+    ],
+    "image_review": "核对顶部规则、树下上限、底部果龄与效果、赐予和采摘。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "不外推各重天概率或其他果龄收益。“提高2倍”保留原文，不换算最终倍率。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 46
+      },
+      {
+        "guides_text_line_1based": 47
+      }
+    ],
+    "records": [
+      {
+        "name": "九天神树",
+        "trees_per_world": 1,
+        "interval_years": 100,
+        "new_fruits_range": [
+          1,
+          2
+        ],
+        "max_fruits": 12,
+        "global_max_age": 1000,
+        "shown_max_age": 200,
+        "absorb_per_person_per_interval": 1,
+        "actions": [
+          "赐予",
+          "采摘"
+        ],
+        "fruit_growth_on_tree_interval_years": 100,
+        "growth_amount_per_interval": null
+      },
+      {
+        "name": "九天神果",
+        "age": 100,
+        "speed_text": "提高自身修炼速度2倍",
+        "duration_years": 1,
+        "permanent": {
+          "defense": 30,
+          "attack": 30,
+          "life": 300
+        }
+      }
+    ]
+  }
+]

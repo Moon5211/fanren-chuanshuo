@@ -1,0 +1,283 @@
+[
+  {
+    "file": "assets/bbb52b2bb5cc372e3b49ac53.jpg",
+    "sha256": "9651bf285b222556fc696352ac0e7650be86616802a4e7aa85229b35c8fe36fc",
+    "guide_id": "385812935169018213",
+    "ordinal": 30,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpEs0HCLRGTMhhiUq-1xDV3UP3Y2.jpg",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "图示每五百年可进入一次。原帖第169段另称每种每5天各能进1次，两种口径分列，不换算。",
+    "title": "宗门福地·准入、令牌与矿脉修速",
+    "units": "游戏年、次、枚，修速按界面原句",
+    "confidence": "公开原图局部目视核对，截图版本不详。Android APK 1.1.6 静态对照仅限列明字段，未验证现服。",
+    "image_size_px": [
+      864,
+      1920
+    ],
+    "image_review": "上方 y=110–265 核职务、令牌和周期，y=1190–1250 核修速原句，y=1250–1530 核入口奖励。",
+    "unresolved_regions": [
+      "未核地图路径、倒计时及未探索地点奖励。入口图标未标名称。"
+    ],
+    "unverified_mechanics": [
+      "原图未说明不同区域是否共享次数。提升2倍的计算基数及叠加方式未确认。入口数量仅为一次样例。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 167
+      },
+      {
+        "paragraphs_index": 169
+      }
+    ],
+    "records": [
+      {
+        "name": "宗门福地",
+        "minimum_duty": "宗门长老",
+        "item": "宗门令牌",
+        "item_id": 114,
+        "per_entry": 1,
+        "period_game_years": 500,
+        "entries": 1
+      },
+      {
+        "name": "宗门矿脉",
+        "effect_text": "矿脉探索中，修炼速度提升2倍"
+      },
+      {
+        "name": "矿脉入口",
+        "item": null,
+        "item_status": "只有图标，名称未核",
+        "example_amount": 128
+      }
+    ],
+    "apk_check": "apk_tablegangduty._Level=5 对应宗门长老，apk_tableitem._ID=114 说明入场用途。数量与周期取自原图。"
+  },
+  {
+    "file": "assets/443c7eb844dd2353d1ecbb87.jpg",
+    "sha256": "3423b1504f4b0bc79c86a16fc069361910feca70afc1f37a23020b6962aafdbc",
+    "guide_id": "385812935169018213",
+    "ordinal": 31,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fo3XOVTnb3DRJM_TIYmV-El9E8Du.jpg",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "五系已分配栏与待分配栏单独显示。各系上限随道童居条件变化，图中分母只代表该示例。",
+    "title": "洗髓池·五系容纳分母与待分配栏",
+    "units": "名，仅读容量分母",
+    "confidence": "公开原图局部目视核对，截图版本不详。Android APK 1.1.6 静态对照仅限列明字段，未验证现服。",
+    "image_size_px": [
+      1080,
+      2340
+    ],
+    "image_review": "y=1070–1260 依金木水火土顺序读取五个分母，右侧 x=750–1080、y=1440–1530 核待分配分母。",
+    "unresolved_regions": [
+      "未记录当前人数、资源余额和抽取结果。图中未见单次洗髓的价目。"
+    ],
+    "unverified_mechanics": [
+      "不能从五系分母反推道童居等级。原帖第171段所述单次消耗未获该图验证。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 171
+      },
+      {
+        "paragraphs_index": 175
+      },
+      {
+        "paragraphs_index": 176
+      }
+    ],
+    "records": [
+      {
+        "name": "已有道童",
+        "capacity_by_root": {
+          "金": 3,
+          "木": 3,
+          "水": 3,
+          "火": 3,
+          "土": 3
+        },
+        "sum_of_denominators": 15
+      },
+      {
+        "name": "待分配道童",
+        "display_capacity": 10
+      }
+    ],
+    "apk_check": "apk_tablehelpcontent._id=30 说明容量与道童居灵气有关。五项分母合计15，与 apk_tabledaotongroom._ID=1 的 _Number 数字相同，仅作对照。"
+  },
+  {
+    "file": "assets/f18c8faaebae7a83eba47f95.png",
+    "sha256": "7736f32bf1a7eeadc420d25b28096d744c055f8f22aac04dd38e46606eb6a52d",
+    "guide_id": "385812935169018213",
+    "ordinal": 32,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fr3GxkQsPppjvyEuA6Nx5KeiGXKE.png",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "左屏炼丹加速分项，中屏炼器推衍，右屏聚灵阵。右屏四个已选位合计10+54+62+62=188，与下方总增量一致。木位明确未选。",
+    "title": "推衍室震位建造与五行聚灵阵上阵增量",
+    "units": "建造材料按份，炼丹速度按百分比，灵气增量及推衍读数按界面值",
+    "confidence": "公开原图局部目视核对，截图版本不详。Android APK 1.1.6 静态对照仅限列明字段，未验证现服。",
+    "image_size_px": [
+      3225,
+      2263
+    ],
+    "image_review": "按 x=1075、2150 分屏。左屏 y=420–830 看三项效果。中屏 y=350–2050 核乾位能力和产出角标、震位三项材料、巽坎前置。右屏 y=500–1590 逐行核灵根及增量，y=1980–2110 核总数。",
+    "unresolved_regions": [
+      "坤位显示尚无道童使用，离位仅露标题，不推断二者造价。未录其余队列与背景。"
+    ],
+    "unverified_mechanics": [
+      "两项炼丹加速未验证叠加方式。推衍能力与角标同为13，不能推出单位时间收益。灵气增量不推为同阶通用公式。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 174
+      },
+      {
+        "paragraphs_index": 177
+      },
+      {
+        "paragraphs_index": 183
+      }
+    ],
+    "records": [
+      {
+        "panel": "主丹房",
+        "name": "凡火",
+        "effect": "无特殊作用"
+      },
+      {
+        "panel": "主丹房",
+        "name": "二品炼丹炉",
+        "speed_increase_pct": 10
+      },
+      {
+        "panel": "主丹房",
+        "name": "药童",
+        "speed_increase_pct": 6
+      },
+      {
+        "panel": "炼器室",
+        "name": "乾位推衍室",
+        "room_id": 1,
+        "root": "金",
+        "grade": "中品六阶",
+        "ability": 13,
+        "talent": "无",
+        "output_label": "炼器心得",
+        "output_icon_amount": 13,
+        "scroll_status": "尚无正在推衍的图纸残卷"
+      },
+      {
+        "panel": "炼器室",
+        "name": "震位推衍室",
+        "room_id": 3,
+        "materials": {
+          "木材": 7000,
+          "灵草": 5000,
+          "玄铁": 4000
+        }
+      },
+      {
+        "panel": "炼器室",
+        "name": "巽位推衍室",
+        "room_id": 4,
+        "requires_room": 3
+      },
+      {
+        "panel": "炼器室",
+        "name": "坎位推衍室",
+        "room_id": 5,
+        "requires_room": 4
+      },
+      {
+        "panel": "五行聚灵阵",
+        "name": "金位",
+        "status": "已上阵",
+        "grade": "凡品九阶",
+        "spirit_output_added": 10
+      },
+      {
+        "panel": "五行聚灵阵",
+        "name": "木位",
+        "status": "未选择",
+        "grade": null,
+        "spirit_output_added": null
+      },
+      {
+        "panel": "五行聚灵阵",
+        "name": "水位",
+        "status": "已上阵",
+        "grade": "中品六阶",
+        "spirit_output_added": 54
+      },
+      {
+        "panel": "五行聚灵阵",
+        "name": "火位",
+        "status": "已上阵",
+        "grade": "中品十阶",
+        "spirit_output_added": 62
+      },
+      {
+        "panel": "五行聚灵阵",
+        "name": "土位",
+        "status": "已上阵",
+        "grade": "中品十阶",
+        "spirit_output_added": 62
+      }
+    ],
+    "apk_check": "apk_tabledanfire 1、apk_tabledanfurnace 2 核效果。apk_tabletuiyanroom 1–6 核名称，3 的 _Cost1 连 apk_tableitem 54–56 核材料数量。帮助28及物品105核炼器心得用途。旧研究的炼丹巽位和炼器坎位造价未重复收录。"
+  },
+  {
+    "file": "assets/8622709ded45cc13de6a2b91.jpg",
+    "sha256": "9ab97d9765d95aec96109d4a224f7e1c8dcf227aa4e4f27d6778ee02228ff391",
+    "guide_id": "385812935169018213",
+    "ordinal": 33,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fr_1lAcEk1V3n3uGFn7JgUzRBzee.jpg",
+    "source_post": "https://www.taptap.cn/moment/385812935169018213",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752736994,
+    "version": null,
+    "scope": "灵魂强度越高，百年内心魔滋扰时间越短，可元婴出窍探索地图的次数越多。所需数量取该境界界面分母。",
+    "title": "养魂室·懵懂境第十重的养魂所需",
+    "units": "所需物品按枚，时段按游戏年",
+    "confidence": "公开原图局部目视核对，截图版本不详。Android APK 1.1.6 静态对照仅限列明字段，未验证现服。",
+    "image_size_px": [
+      1080,
+      2280
+    ],
+    "image_review": "y=180–280 核规则说明，y=1715–2050 对读灵魂境界和养魂所需图标右下分母。",
+    "unresolved_regions": [
+      "图标未显示物品名，未采集个人持有量及道心读数。"
+    ],
+    "unverified_mechanics": [
+      "原帖与旧包支持养魂丹用途，图标身份未单独核实。界面未说明下一境界及新增轮数。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 191
+      }
+    ],
+    "records": [
+      {
+        "name": "养魂",
+        "displayed_realm": "懵懂境第十重",
+        "required_count": 2,
+        "item_name": null,
+        "item_candidate": "养魂丹",
+        "candidate_basis": "原帖第191段与旧包物品用途"
+      }
+    ],
+    "apk_check": "apk_tableitem._ID=183 的 _Desc 说明养魂丹需在养魂室使用。该字段未给出本阶用量。"
+  }
+]

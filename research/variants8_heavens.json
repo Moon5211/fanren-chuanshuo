@@ -1,0 +1,376 @@
+[
+  {
+    "file": "assets/bcb979137b2a51ddbc6a6fd9.jpg",
+    "canonical": "images/32.jpg",
+    "canonical_asset": "assets/fd766b69b2b6518a6690a002.jpg",
+    "source_image": 32,
+    "sha256": "5edd93c3280b1bec054728660862726860a8c84d9fade2cb4cf229972fddcb2b",
+    "canonical_sha256": "22dead371af53d0093c9aab2f792344742fd3d49292975f7f3c361ffda8c3477",
+    "evidence": "全图对应 images/32.jpg。按九宫格逐栏核对9个帝君标题及90位大帝。帝君显示值160至400，逐天加30；大帝125至392，按图序每行加3。图未标单位，9个帝君分别乘万与核心05攻击参考相符，不能直接当所需防御。第6天第3位天恒、第8天第1位玄魄与旧包天桓、玄魂相异，核心32已保留两个原名和apk_name。图中未给出征服进度、守卫或大帝生命。",
+    "equivalent": true,
+    "corrections": [],
+    "guide_id": "706625801080015931",
+    "ordinal": 16,
+    "title": "九重天（神界）攻略",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvDhPA4Y2udEGU9syNygWhuu21vO.jpeg",
+    "version": null,
+    "image_size_px": [
+      904,
+      1638
+    ],
+    "full_chart": true,
+    "independent_sample": false,
+    "confidence": "攻略图逐行目视复核。Android 1.1.6 静态配置作为交叉证据，原图无客户端版本。",
+    "apk_check": {
+      "heaven_join": "tablenineheaven._ID = tablenineheaveninetyworld._Tian，分天按_SID定位。tablenineheaven._Master = tablenpc._name 对应9个帝君，NPC 13351至13359。",
+      "world_name_matches": 88,
+      "world_name_conflicts": [
+        {
+          "world_id": 53,
+          "chart": "天恒大帝",
+          "apk": "天桓大帝"
+        },
+        {
+          "world_id": 71,
+          "chart": "玄魄大帝",
+          "apk": "玄魂大帝"
+        }
+      ],
+      "npc_limit": "按大帝_Master直接等值连tablenpc._name为0条，不用同界神将、天尊或普通守卫数值代替。",
+      "reference": "research/round4_images.json 图32与research/core_verified.json 图05。"
+    },
+    "alignment": {
+      "method": "灰度双三次缩至参考尺寸，逐方向检查低于96的像素在对图3×3邻域是否存在低于160的像素。",
+      "mean_absolute_delta": 0.104,
+      "unmatched_source": 0,
+      "unmatched_reference": 0
+    }
+  },
+  {
+    "file": "assets/a89802e430207267d9f76c2a.jpg",
+    "canonical": "images/26.jpg",
+    "canonical_asset": "assets/3b8718a8b8268e58675116ed.jpg",
+    "source_image": 26,
+    "sha256": "7fc8973bf14836592ce8750329b8016e3bfb69471f705c0f8941771c39138214",
+    "canonical_sha256": "30e8eca055bb8d8e00305d1319607ccd7ec7f0b999949ba681bccdc597741f2e",
+    "evidence": "图29左中工资栏，等同核心26 emperors 1至9星前五列及脚注。九档愿力均保留加号，2000+至10000+受本界本源等级影响，不保证固定下限。七转金丹5至13，神功材料100至260，火髓200至360。非帝君工资。",
+    "equivalent": false,
+    "corrections": [],
+    "guide_id": "706625801080015931",
+    "ordinal": 19,
+    "title": "九重天（神界）攻略",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FiKNMyevoEcXx_RwW-AnlChcZ6-9.jpg",
+    "version": null,
+    "image_size_px": [
+      1280,
+      665
+    ],
+    "full_chart": false,
+    "independent_sample": false,
+    "confidence": "攻略图逐行目视复核。Android 1.1.6 静态配置作为交叉证据，原图无客户端版本。",
+    "apk_check": {
+      "boundary": "tablenineheavensource._Level和_UP1至_UP4缺少明确的工资结算式。本表不能从帝君_Dailyreward逆推出大帝工资，也不将大帝神功材料直接乘六。",
+      "item_ids": {
+        "愿力": 668,
+        "七转金丹": 31,
+        "火髓": 212
+      }
+    },
+    "alignment": {
+      "method": "灰度双三次缩至参考尺寸，逐方向检查低于96的像素在对图3×3邻域是否存在低于160的像素。",
+      "mean_absolute_delta": 11.334,
+      "unmatched_source": 0,
+      "unmatched_reference": 0,
+      "guide_ordinal": 29,
+      "box_xyxy_exclusive": [
+        11,
+        438,
+        819,
+        857
+      ]
+    },
+    "selection_equivalent": true,
+    "reference_scope": {
+      "source_image": 26,
+      "record_path": "research/core_verified.json",
+      "group": "emperors",
+      "fields": [
+        "stars",
+        "will_reference_min",
+        "seventh_gold_pills",
+        "technique_material",
+        "fire_marrow"
+      ],
+      "row_count": 9,
+      "sha256_of_selection": "73d407bb46ffc0ef99f27d7faf65008987746adcd01a7f04748744f75fc7be4f"
+    },
+    "chart_author": "桃小林",
+    "attribution": "正文第54行署名，图29为原总表。"
+  },
+  {
+    "file": "assets/2c1a67d21f4f3feac25d1e0a.jpg",
+    "canonical": "images/26.jpg",
+    "canonical_asset": "assets/3b8718a8b8268e58675116ed.jpg",
+    "source_image": 26,
+    "sha256": "f40e1954cd67e0c36342e543d1f8d26fab19900914012ff3c1763d39d21aadf9",
+    "canonical_sha256": "30e8eca055bb8d8e00305d1319607ccd7ec7f0b999949ba681bccdc597741f2e",
+    "evidence": "图29中下修速栏，等同核心26 emperors 1至9星的星级和修速上下界。每星对应十界，从3万至3.45万按每星升5000，末档7万至7.45万。左中工资表不在这张截取图内。",
+    "equivalent": false,
+    "corrections": [],
+    "guide_id": "706625801080015931",
+    "ordinal": 20,
+    "title": "九重天（神界）攻略",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fl3qYSXEGC0aBEmez0_pqsMXotGr.jpg",
+    "version": null,
+    "image_size_px": [
+      885,
+      749
+    ],
+    "full_chart": false,
+    "independent_sample": false,
+    "confidence": "攻略图逐行目视复核。Android 1.1.6 静态配置作为交叉证据，原图无客户端版本。",
+    "apk_check": {
+      "table": "tablenineheaveninetyworld",
+      "columns": [
+        "_Tian",
+        "_SID",
+        "_Qi"
+      ],
+      "range_matches": 9,
+      "matches": 90,
+      "pattern": "每界_Qi = 30000 + 5000×(_Tian−1) + 500×(_SID−1)。按每重天汇总最小、最大值与图中区间两端一致。",
+      "boundary": "只核实静态对应关系，不能把大帝修速移用于帝君或当作额外日薪。"
+    },
+    "alignment": {
+      "method": "灰度双三次缩至参考尺寸，逐方向检查低于96的像素在对图3×3邻域是否存在低于160的像素。",
+      "mean_absolute_delta": 9.422,
+      "unmatched_source": 0,
+      "unmatched_reference": 0,
+      "guide_ordinal": 29,
+      "box_xyxy_exclusive": [
+        818,
+        859,
+        1279,
+        1249
+      ]
+    },
+    "selection_equivalent": true,
+    "reference_scope": {
+      "source_image": 26,
+      "record_path": "research/core_verified.json",
+      "group": "emperors",
+      "fields": [
+        "stars",
+        "speed_min",
+        "speed_max"
+      ],
+      "row_count": 9,
+      "sha256_of_selection": "de61394634529138248654c6907e757b1d22ab86c47fccb78825d805d5ee8d66"
+    },
+    "chart_author": "桃小林",
+    "attribution": "正文第54行署名，图29为原总表。"
+  },
+  {
+    "file": "assets/9a18029a34dfc6d91e3ab9d0.jpg",
+    "canonical": "images/26.jpg",
+    "canonical_asset": "assets/3b8718a8b8268e58675116ed.jpg",
+    "source_image": 26,
+    "sha256": "ce04494fb1f90c33761d1dd84fb0daf9277ea2d09ee8ac2f85950b0513a2ca28",
+    "canonical_sha256": "30e8eca055bb8d8e00305d1319607ccd7ec7f0b999949ba681bccdc597741f2e",
+    "evidence": "图29右上神果栏，等同核心26 heavenly_fruit 十行。百年至千年为果名年限，非大帝任职年限。修速提高2倍持续1至10年，攻防各30至75，生命300至750。正文第47行说一重天大帝孕育二百年神果，图中百年起列是效果表，不能按第一行直接分配给第一重天。原图不说明叠乘规则。",
+    "equivalent": false,
+    "corrections": [],
+    "guide_id": "706625801080015931",
+    "ordinal": 23,
+    "title": "九重天（神界）攻略",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuykvwGhaSIQB8GWL6rDKsdt6IC0.jpg",
+    "version": null,
+    "image_size_px": [
+      1197,
+      822
+    ],
+    "full_chart": false,
+    "independent_sample": false,
+    "confidence": "攻略图逐行目视复核。Android 1.1.6 静态配置作为交叉证据，原图无客户端版本。",
+    "apk_check": {
+      "table": "tableitem",
+      "id_inclusive": [
+        13659,
+        13668
+      ],
+      "matches": 10,
+      "description": "逐条核对_Desc。每条均写明永久增加自身防御、攻击和生命；只有修速加成以游戏年计时。",
+      "boundary": "reign_years为既有历史键，取自果名。静态说明未给出与其他修速加成的组合算法。"
+    },
+    "alignment": {
+      "method": "灰度双三次缩至参考尺寸，逐方向检查低于96的像素在对图3×3邻域是否存在低于160的像素。",
+      "mean_absolute_delta": 12.41,
+      "unmatched_source": 0,
+      "unmatched_reference": 0,
+      "guide_ordinal": 29,
+      "box_xyxy_exclusive": [
+        1285,
+        8,
+        1908,
+        435
+      ]
+    },
+    "selection_equivalent": true,
+    "reference_scope": {
+      "source_image": 26,
+      "record_path": "research/core_verified.json",
+      "group": "heavenly_fruit",
+      "fields": [
+        "reign_years",
+        "buff_years",
+        "rate_multiple",
+        "attack",
+        "defense",
+        "hp"
+      ],
+      "row_count": 10,
+      "sha256_of_selection": "f5707b4899b745b7a218d84cccb6662781ed678e06a3aef26ee922c65c55383f"
+    },
+    "chart_author": "桃小林",
+    "attribution": "正文第54行署名，图29为原总表。"
+  },
+  {
+    "file": "assets/60a71fd6245d638f634180a6.jpg",
+    "canonical": "images/26.jpg",
+    "canonical_asset": "assets/3b8718a8b8268e58675116ed.jpg",
+    "source_image": 26,
+    "sha256": "f646b15afc0bfad218e4cab60e132b15a5526b74af322476705152f7fbe82055",
+    "canonical_sha256": "30e8eca055bb8d8e00305d1319607ccd7ec7f0b999949ba681bccdc597741f2e",
+    "evidence": "图29左下帝君栏，等同核心26 monarchs 丹阳至中极9行。九天神露100至180、七转金丹5至13、神功材料120至280、火髓218至378。核心表键 heavenly_artifacts 是九天神露。图内神功材料一栏没有细分品种，旧包列六种各自的数量。",
+    "equivalent": false,
+    "corrections": [],
+    "guide_id": "706625801080015931",
+    "ordinal": 24,
+    "title": "九重天（神界）攻略",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnRtKssuqtS70hxL3SkiOrgtcUVS.jpg",
+    "version": null,
+    "image_size_px": [
+      1280,
+      623
+    ],
+    "full_chart": false,
+    "independent_sample": false,
+    "confidence": "攻略图逐行目视复核。Android 1.1.6 静态配置作为交叉证据，原图无客户端版本。",
+    "apk_check": {
+      "table": "tablenineheaven",
+      "column": "_Dailyreward",
+      "item_ids": {
+        "七转金丹": 31,
+        "火髓": 212,
+        "庚金": 13146,
+        "离木": 13147,
+        "水玉": 13148,
+        "火元": 13149,
+        "冢土": 13150,
+        "雷晶": 13151,
+        "九天神露": 13163
+      },
+      "matches": 9,
+      "material_ids": [
+        13146,
+        13147,
+        13148,
+        13149,
+        13150,
+        13151
+      ],
+      "material_scope": "逐档解析物品号和数量。每一档六种材料各列图示数值，丹阳各120，中极各280。属于配置清单，非已实领总数。",
+      "currency": "9档均列九天神露13163，不含愿力668。图17规定百年限领一次，换任不重置。"
+    },
+    "alignment": {
+      "method": "灰度双三次缩至参考尺寸，逐方向检查低于96的像素在对图3×3邻域是否存在低于160的像素。",
+      "mean_absolute_delta": 12.173,
+      "unmatched_source": 0,
+      "unmatched_reference": 0,
+      "guide_ordinal": 29,
+      "box_xyxy_exclusive": [
+        12,
+        858,
+        815,
+        1249
+      ]
+    },
+    "selection_equivalent": true,
+    "reference_scope": {
+      "source_image": 26,
+      "record_path": "research/core_verified.json",
+      "group": "monarchs",
+      "fields": [
+        "title",
+        "heavenly_artifacts",
+        "seventh_gold_pills",
+        "technique_material",
+        "fire_marrow"
+      ],
+      "row_count": 9,
+      "sha256_of_selection": "3177bce4e24cc649e9726a136803d5df23a0c2169f8753f9b92348ea461503ad"
+    },
+    "chart_author": "桃小林",
+    "attribution": "正文第54行署名，图29为原总表。"
+  },
+  {
+    "file": "assets/6b6bf4d1e904ae8ff2596989.jpg",
+    "canonical": "images/26.jpg",
+    "canonical_asset": "assets/3b8718a8b8268e58675116ed.jpg",
+    "source_image": 26,
+    "sha256": "fbe2136a8b6df7de1e0d2f92b0fd46ce2550cab32b1f132a8e77636785c29096",
+    "canonical_sha256": "30e8eca055bb8d8e00305d1319607ccd7ec7f0b999949ba681bccdc597741f2e",
+    "evidence": "全图对应 images/26.jpg。逐项核对三界界主工资、修速，神界大帝工资、修速、神果、帝君工资和荒域道主工资共七栏。三界共用合并格为1000灵液、9999灵识碎片、1万灵石，功德与愿力两条脚注分别指本界气运、本界本源。1星道庭15枚七转金丹、150大道碎片、200+玄黄之气和30道花材料，2至10星原表写待补充，不按零处理。正文末行明确这张是分图所用总表，图19、20、23、24均不算新样本。",
+    "equivalent": true,
+    "corrections": [],
+    "guide_id": "706625801080015931",
+    "ordinal": 29,
+    "title": "九重天（神界）攻略",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkFo92xiZHrWOyBkj5MJ3gyuYnRz.jpg",
+    "version": null,
+    "image_size_px": [
+      1920,
+      1259
+    ],
+    "full_chart": true,
+    "independent_sample": false,
+    "confidence": "攻略图逐行目视复核。Android 1.1.6 静态配置作为交叉证据，原图无客户端版本。",
+    "apk_check": {
+      "wage_sections": [
+        19,
+        20,
+        23,
+        24
+      ],
+      "three_world_check": "tablethreeworldpower._Qiyun 按_level分组，67张图的9档最小、最大值全部对应，档内排序步长500。9星无间炼狱37000、魔神界37500、玉皇天38000，不能按主键顺序递增。",
+      "boundary": "不以_Qiyun直接计算功德，不从神界大帝_Qi推导帝君工资。"
+    },
+    "alignment": {
+      "method": "灰度双三次缩至参考尺寸，逐方向检查低于96的像素在对图3×3邻域是否存在低于160的像素。",
+      "mean_absolute_delta": 4.955,
+      "unmatched_source": 0,
+      "unmatched_reference": 3,
+      "unmatched_reference_note": "核心26右上外框 x=1074, y=5至7，仅3个边框像素，不涉及文字。"
+    },
+    "chart_author": "桃小林",
+    "attribution": "正文第54行署名，图29为原总表。"
+  }
+]

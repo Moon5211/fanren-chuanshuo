@@ -1,0 +1,2595 @@
+[
+  {
+    "file": "assets/605e908515d578c69a5560fd.png",
+    "sha256": "e3bcf68750be5c7cd8e55a2950e6b30179e4cba5901c345d9b94b2286fb34c9a",
+    "guide_id": "730529854058924822",
+    "ordinal": 7,
+    "title": "剑楼·攻防剑阵兑换价",
+    "review": "完整结构化",
+    "units": "剑印／阵",
+    "scope": "每列组各十阵，按原图顺序。第三行与第二行同价。",
+    "image_review": "431×364 全表，表头下十行，左攻右防，各自读取相邻剑印列。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuYwPERl-suSYlun9FQpR6bpUvvG_20251023193151.png",
+    "confidence": "原图目视抄录。攻略未标明版本，Android 1.1.6 静态配置仅作交叉核对，现服未验证。",
+    "image_size_px": [
+      431,
+      364
+    ],
+    "apk_check": "按阵名关联 apk_tableswordmatrix._PropID、apk_tableswordbuiling._ItemID 与 apk_tableitem，20 项价格一致，第三行对应 ID 19、20。",
+    "post_locations": [
+      "guides.text 第46行「剑阵」",
+      "guides.text 第68行「各十个」"
+    ],
+    "unverified_mechanics": [
+      "未核实现服兑换条件及限次。"
+    ],
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "name": "无相雷火剑阵",
+        "attribute": "攻击",
+        "seal_cost": 3000,
+        "apk": {
+          "matrix_id": 1,
+          "item_id": 16224,
+          "shop_index": 21,
+          "currency_id": 16194,
+          "seal_cost": 3000
+        }
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "name": "诸天护体剑阵",
+        "attribute": "防御",
+        "seal_cost": 3000,
+        "apk": {
+          "matrix_id": 2,
+          "item_id": 16225,
+          "shop_index": 22,
+          "currency_id": 16194,
+          "seal_cost": 3000
+        }
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "name": "天罡地煞剑阵",
+        "attribute": "攻击",
+        "seal_cost": 3500,
+        "apk": {
+          "matrix_id": 3,
+          "item_id": 16226,
+          "shop_index": 23,
+          "currency_id": 16194,
+          "seal_cost": 3500
+        }
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "name": "八方归元剑阵",
+        "attribute": "防御",
+        "seal_cost": 3500,
+        "apk": {
+          "matrix_id": 4,
+          "item_id": 16227,
+          "shop_index": 24,
+          "currency_id": 16194,
+          "seal_cost": 3500
+        }
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "name": "两仪微尘剑阵",
+        "attribute": "攻击",
+        "seal_cost": 3500,
+        "apk": {
+          "matrix_id": 19,
+          "item_id": 16242,
+          "shop_index": 39,
+          "currency_id": 16194,
+          "seal_cost": 3500
+        }
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "name": "太极阴阳剑阵",
+        "attribute": "防御",
+        "seal_cost": 3500,
+        "apk": {
+          "matrix_id": 20,
+          "item_id": 16243,
+          "shop_index": 40,
+          "currency_id": 16194,
+          "seal_cost": 3500
+        }
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "name": "九阳焚天剑阵",
+        "attribute": "攻击",
+        "seal_cost": 4000,
+        "apk": {
+          "matrix_id": 5,
+          "item_id": 16228,
+          "shop_index": 25,
+          "currency_id": 16194,
+          "seal_cost": 4000
+        }
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "name": "九天星辰剑阵",
+        "attribute": "防御",
+        "seal_cost": 4000,
+        "apk": {
+          "matrix_id": 6,
+          "item_id": 16229,
+          "shop_index": 26,
+          "currency_id": 16194,
+          "seal_cost": 4000
+        }
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "name": "太上无极剑阵",
+        "attribute": "攻击",
+        "seal_cost": 4500,
+        "apk": {
+          "matrix_id": 7,
+          "item_id": 16230,
+          "shop_index": 27,
+          "currency_id": 16194,
+          "seal_cost": 4500
+        }
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "name": "四象玄武剑阵",
+        "attribute": "防御",
+        "seal_cost": 4500,
+        "apk": {
+          "matrix_id": 8,
+          "item_id": 16231,
+          "shop_index": 28,
+          "currency_id": 16194,
+          "seal_cost": 4500
+        }
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "name": "玄天神威剑阵",
+        "attribute": "攻击",
+        "seal_cost": 5000,
+        "apk": {
+          "matrix_id": 9,
+          "item_id": 16232,
+          "shop_index": 29,
+          "currency_id": 16194,
+          "seal_cost": 5000
+        }
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "name": "须弥金刚剑阵",
+        "attribute": "防御",
+        "seal_cost": 5000,
+        "apk": {
+          "matrix_id": 10,
+          "item_id": 16233,
+          "shop_index": 30,
+          "currency_id": 16194,
+          "seal_cost": 5000
+        }
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "name": "六合八荒剑阵",
+        "attribute": "攻击",
+        "seal_cost": 5500,
+        "apk": {
+          "matrix_id": 11,
+          "item_id": 16234,
+          "shop_index": 31,
+          "currency_id": 16194,
+          "seal_cost": 5500
+        }
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "name": "八极分光剑阵",
+        "attribute": "防御",
+        "seal_cost": 5500,
+        "apk": {
+          "matrix_id": 12,
+          "item_id": 16235,
+          "shop_index": 32,
+          "currency_id": 16194,
+          "seal_cost": 5500
+        }
+      },
+      {
+        "row": 8,
+        "column": 1,
+        "name": "八卦飞星剑阵",
+        "attribute": "攻击",
+        "seal_cost": 6000,
+        "apk": {
+          "matrix_id": 13,
+          "item_id": 16236,
+          "shop_index": 33,
+          "currency_id": 16194,
+          "seal_cost": 6000
+        }
+      },
+      {
+        "row": 8,
+        "column": 2,
+        "name": "天地玄黄剑阵",
+        "attribute": "防御",
+        "seal_cost": 6000,
+        "apk": {
+          "matrix_id": 14,
+          "item_id": 16237,
+          "shop_index": 34,
+          "currency_id": 16194,
+          "seal_cost": 6000
+        }
+      },
+      {
+        "row": 9,
+        "column": 1,
+        "name": "四象天罗剑阵",
+        "attribute": "攻击",
+        "seal_cost": 6500,
+        "apk": {
+          "matrix_id": 15,
+          "item_id": 16238,
+          "shop_index": 35,
+          "currency_id": 16194,
+          "seal_cost": 6500
+        }
+      },
+      {
+        "row": 9,
+        "column": 2,
+        "name": "乾坤无极剑阵",
+        "attribute": "防御",
+        "seal_cost": 6500,
+        "apk": {
+          "matrix_id": 16,
+          "item_id": 16239,
+          "shop_index": 36,
+          "currency_id": 16194,
+          "seal_cost": 6500
+        }
+      },
+      {
+        "row": 10,
+        "column": 1,
+        "name": "万剑归宗剑阵",
+        "attribute": "攻击",
+        "seal_cost": 7000,
+        "apk": {
+          "matrix_id": 17,
+          "item_id": 16240,
+          "shop_index": 37,
+          "currency_id": 16194,
+          "seal_cost": 7000
+        }
+      },
+      {
+        "row": 10,
+        "column": 2,
+        "name": "紫霄云隐剑阵",
+        "attribute": "防御",
+        "seal_cost": 7000,
+        "apk": {
+          "matrix_id": 18,
+          "item_id": 16241,
+          "shop_index": 38,
+          "currency_id": 16194,
+          "seal_cost": 7000
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/cd3c08e3313db3ae94ff7c6f.png",
+    "sha256": "5751d675c2c7800b5357bf21526047384a838637cc2b47d47ae90ec42d3f3ce5",
+    "guide_id": "730529854058924822",
+    "ordinal": 9,
+    "title": "剑道境界·人道之境 1–27 级",
+    "review": "部分核对",
+    "units": "剑气为单级和累计点数，攻防为面板点数，境界增幅为百分数",
+    "scope": "仅人道之境。1% 为合并单元格，不能逐级累加。",
+    "image_review": "表头及 y=112–1003，黄红紫各九行，逐行复算累计和攻防列。",
+    "unresolved_regions": [
+      "28 级起其余境界未逐行核对。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrijQ-thI_bOb_tbHeHECX3eFMWY_20251023200639.png",
+    "confidence": "原图目视抄录。攻略未标明版本，Android 1.1.6 静态配置仅作交叉核对，现服未验证。",
+    "image_size_px": [
+      853,
+      8142
+    ],
+    "apk_check": "apk_tableswordlevel 仅核对境界名和 _MinGrade 序列，剑气与属性取自图表。",
+    "post_locations": [
+      "guides.text 第62行「剑气」"
+    ],
+    "unverified_mechanics": [
+      "未核实增幅基数和结算顺序。"
+    ],
+    "records": [
+      {
+        "level": 1,
+        "realm": "人道之境",
+        "star": "黄1星",
+        "qi_cost": 65,
+        "qi_total": 65,
+        "attack": 300,
+        "defense": 300,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 2,
+        "image_box": [
+          0,
+          112,
+          853,
+          145
+        ]
+      },
+      {
+        "level": 2,
+        "realm": "人道之境",
+        "star": "黄2星",
+        "qi_cost": 95,
+        "qi_total": 160,
+        "attack": 425,
+        "defense": 425,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 3,
+        "image_box": [
+          0,
+          145,
+          853,
+          178
+        ]
+      },
+      {
+        "level": 3,
+        "realm": "人道之境",
+        "star": "黄3星",
+        "qi_cost": 125,
+        "qi_total": 285,
+        "attack": 550,
+        "defense": 550,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 4,
+        "image_box": [
+          0,
+          178,
+          853,
+          211
+        ]
+      },
+      {
+        "level": 4,
+        "realm": "人道之境",
+        "star": "黄4星",
+        "qi_cost": 155,
+        "qi_total": 440,
+        "attack": 675,
+        "defense": 675,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 5,
+        "image_box": [
+          0,
+          211,
+          853,
+          244
+        ]
+      },
+      {
+        "level": 5,
+        "realm": "人道之境",
+        "star": "黄5星",
+        "qi_cost": 185,
+        "qi_total": 625,
+        "attack": 800,
+        "defense": 800,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 6,
+        "image_box": [
+          0,
+          244,
+          853,
+          277
+        ]
+      },
+      {
+        "level": 6,
+        "realm": "人道之境",
+        "star": "黄6星",
+        "qi_cost": 215,
+        "qi_total": 840,
+        "attack": 925,
+        "defense": 925,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 7,
+        "image_box": [
+          0,
+          277,
+          853,
+          310
+        ]
+      },
+      {
+        "level": 7,
+        "realm": "人道之境",
+        "star": "黄7星",
+        "qi_cost": 245,
+        "qi_total": 1085,
+        "attack": 1050,
+        "defense": 1050,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 8,
+        "image_box": [
+          0,
+          310,
+          853,
+          343
+        ]
+      },
+      {
+        "level": 8,
+        "realm": "人道之境",
+        "star": "黄8星",
+        "qi_cost": 275,
+        "qi_total": 1360,
+        "attack": 1175,
+        "defense": 1175,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 9,
+        "image_box": [
+          0,
+          343,
+          853,
+          376
+        ]
+      },
+      {
+        "level": 9,
+        "realm": "人道之境",
+        "star": "黄9星",
+        "qi_cost": 305,
+        "qi_total": 1665,
+        "attack": 1300,
+        "defense": 1300,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 10,
+        "image_box": [
+          0,
+          376,
+          853,
+          409
+        ]
+      },
+      {
+        "level": 10,
+        "realm": "人道之境",
+        "star": "红1星",
+        "qi_cost": 340,
+        "qi_total": 2005,
+        "attack": 1425,
+        "defense": 1425,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 11,
+        "image_box": [
+          0,
+          409,
+          853,
+          442
+        ]
+      },
+      {
+        "level": 11,
+        "realm": "人道之境",
+        "star": "红2星",
+        "qi_cost": 375,
+        "qi_total": 2380,
+        "attack": 1550,
+        "defense": 1550,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 12,
+        "image_box": [
+          0,
+          442,
+          853,
+          475
+        ]
+      },
+      {
+        "level": 12,
+        "realm": "人道之境",
+        "star": "红3星",
+        "qi_cost": 410,
+        "qi_total": 2790,
+        "attack": 1675,
+        "defense": 1675,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 13,
+        "image_box": [
+          0,
+          475,
+          853,
+          508
+        ]
+      },
+      {
+        "level": 13,
+        "realm": "人道之境",
+        "star": "红4星",
+        "qi_cost": 445,
+        "qi_total": 3235,
+        "attack": 1800,
+        "defense": 1800,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 14,
+        "image_box": [
+          0,
+          508,
+          853,
+          541
+        ]
+      },
+      {
+        "level": 14,
+        "realm": "人道之境",
+        "star": "红5星",
+        "qi_cost": 480,
+        "qi_total": 3715,
+        "attack": 1925,
+        "defense": 1925,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 15,
+        "image_box": [
+          0,
+          541,
+          853,
+          574
+        ]
+      },
+      {
+        "level": 15,
+        "realm": "人道之境",
+        "star": "红6星",
+        "qi_cost": 515,
+        "qi_total": 4230,
+        "attack": 2050,
+        "defense": 2050,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 16,
+        "image_box": [
+          0,
+          574,
+          853,
+          607
+        ]
+      },
+      {
+        "level": 16,
+        "realm": "人道之境",
+        "star": "红7星",
+        "qi_cost": 550,
+        "qi_total": 4780,
+        "attack": 2175,
+        "defense": 2175,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 17,
+        "image_box": [
+          0,
+          607,
+          853,
+          640
+        ]
+      },
+      {
+        "level": 17,
+        "realm": "人道之境",
+        "star": "红8星",
+        "qi_cost": 585,
+        "qi_total": 5365,
+        "attack": 2300,
+        "defense": 2300,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 18,
+        "image_box": [
+          0,
+          640,
+          853,
+          673
+        ]
+      },
+      {
+        "level": 18,
+        "realm": "人道之境",
+        "star": "红9星",
+        "qi_cost": 620,
+        "qi_total": 5985,
+        "attack": 2425,
+        "defense": 2425,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 19,
+        "image_box": [
+          0,
+          673,
+          853,
+          706
+        ]
+      },
+      {
+        "level": 19,
+        "realm": "人道之境",
+        "star": "紫1星",
+        "qi_cost": 665,
+        "qi_total": 6650,
+        "attack": 2550,
+        "defense": 2550,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 20,
+        "image_box": [
+          0,
+          706,
+          853,
+          739
+        ]
+      },
+      {
+        "level": 20,
+        "realm": "人道之境",
+        "star": "紫2星",
+        "qi_cost": 710,
+        "qi_total": 7360,
+        "attack": 2675,
+        "defense": 2675,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 21,
+        "image_box": [
+          0,
+          739,
+          853,
+          772
+        ]
+      },
+      {
+        "level": 21,
+        "realm": "人道之境",
+        "star": "紫3星",
+        "qi_cost": 755,
+        "qi_total": 8115,
+        "attack": 2800,
+        "defense": 2800,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 22,
+        "image_box": [
+          0,
+          772,
+          853,
+          805
+        ]
+      },
+      {
+        "level": 22,
+        "realm": "人道之境",
+        "star": "紫4星",
+        "qi_cost": 800,
+        "qi_total": 8915,
+        "attack": 2925,
+        "defense": 2925,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 23,
+        "image_box": [
+          0,
+          805,
+          853,
+          838
+        ]
+      },
+      {
+        "level": 23,
+        "realm": "人道之境",
+        "star": "紫5星",
+        "qi_cost": 845,
+        "qi_total": 9760,
+        "attack": 3050,
+        "defense": 3050,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 24,
+        "image_box": [
+          0,
+          838,
+          853,
+          871
+        ]
+      },
+      {
+        "level": 24,
+        "realm": "人道之境",
+        "star": "紫6星",
+        "qi_cost": 890,
+        "qi_total": 10650,
+        "attack": 3175,
+        "defense": 3175,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 25,
+        "image_box": [
+          0,
+          871,
+          853,
+          904
+        ]
+      },
+      {
+        "level": 25,
+        "realm": "人道之境",
+        "star": "紫7星",
+        "qi_cost": 935,
+        "qi_total": 11585,
+        "attack": 3300,
+        "defense": 3300,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 26,
+        "image_box": [
+          0,
+          904,
+          853,
+          937
+        ]
+      },
+      {
+        "level": 26,
+        "realm": "人道之境",
+        "star": "紫8星",
+        "qi_cost": 980,
+        "qi_total": 12565,
+        "attack": 3425,
+        "defense": 3425,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 27,
+        "image_box": [
+          0,
+          937,
+          853,
+          970
+        ]
+      },
+      {
+        "level": 27,
+        "realm": "人道之境",
+        "star": "紫9星",
+        "qi_cost": 1025,
+        "qi_total": 13590,
+        "attack": 3550,
+        "defense": 3550,
+        "realm_bonus_pct": 1,
+        "apk_level_id": 28,
+        "image_box": [
+          0,
+          970,
+          853,
+          1003
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/731a60ae74728a6edb7fc19a.png",
+    "sha256": "3c54964917e24adf48525b52f6f29a40816119a3aa7575e30a4aa09db8e0528b",
+    "guide_id": "730529854058924822",
+    "ordinal": 11,
+    "title": "剑诀·道剑产出与残剑存量增幅",
+    "review": "部分核对",
+    "units": "增幅为百分数，旧包兑换价为剑印／本",
+    "scope": "前两排各三本。界面说明正在祭剑的残剑存量不受后续学习影响。第三排仅录名称及旧包价格。",
+    "image_review": "核对弹窗说明、前六张完整卡片及下排三个标题。",
+    "unresolved_regions": [
+      "第三排增幅被截断，未录界面合计状态。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlJXeRfZLOttT0rrxGu1KtEHiwCV_20251023194544.png",
+    "confidence": "原图目视抄录。攻略未标明版本，Android 1.1.6 静态配置仅作交叉核对，现服未验证。",
+    "image_size_px": [
+      905,
+      1528
+    ],
+    "apk_check": "apk_tableswordspell 与 apk_tableswordbuiling 按物品 ID 关联。九本旧包单价均为 2500 剑印，前六本可见效果与 _Effect1、_Effect2 一致。",
+    "post_locations": [
+      "guides.text 第66行「剑诀」"
+    ],
+    "unverified_mechanics": [
+      "不据单本效果推断不同加成的结算次序。"
+    ],
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "name": "元灵剑诀",
+        "apk": {
+          "spell_id": 1,
+          "item_id": 16244,
+          "shop_index": 1,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        },
+        "output_per_100_years_pct": 3,
+        "broken_sword_stock_pct": 5
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "name": "玄霜剑诀",
+        "apk": {
+          "spell_id": 2,
+          "item_id": 16245,
+          "shop_index": 2,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        },
+        "output_per_100_years_pct": 3,
+        "broken_sword_stock_pct": 5
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "name": "紫霄剑诀",
+        "apk": {
+          "spell_id": 3,
+          "item_id": 16246,
+          "shop_index": 3,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        },
+        "output_per_100_years_pct": 3,
+        "broken_sword_stock_pct": 5
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "name": "天罡剑诀",
+        "apk": {
+          "spell_id": 4,
+          "item_id": 16247,
+          "shop_index": 4,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        },
+        "output_per_100_years_pct": 3,
+        "broken_sword_stock_pct": 5
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "name": "灵虚剑诀",
+        "apk": {
+          "spell_id": 5,
+          "item_id": 16248,
+          "shop_index": 5,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        },
+        "output_per_100_years_pct": 3,
+        "broken_sword_stock_pct": 5
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "name": "乾坤剑诀",
+        "apk": {
+          "spell_id": 6,
+          "item_id": 16249,
+          "shop_index": 6,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        },
+        "output_per_100_years_pct": 3,
+        "broken_sword_stock_pct": 5
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "name": "无极剑诀",
+        "apk": {
+          "spell_id": 7,
+          "item_id": 16250,
+          "shop_index": 7,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        }
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "name": "游龙剑诀",
+        "apk": {
+          "spell_id": 8,
+          "item_id": 16251,
+          "shop_index": 8,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        }
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "name": "流云剑诀",
+        "apk": {
+          "spell_id": 9,
+          "item_id": 16252,
+          "shop_index": 9,
+          "currency_id": 16194,
+          "seal_cost": 2500
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/15d8b738b6bbddfa7e7804ad.jpg",
+    "sha256": "d1ad5c1e71420286216e77f41dafb933082677ad69cbbfd457ec023daf2bfea9",
+    "guide_id": "730529854058924822",
+    "ordinal": 12,
+    "title": "剑阵·三组阵法效果与升级需求",
+    "review": "部分核对",
+    "units": "剑意点、攻防点、上阵道剑数、星级、属性百分数",
+    "scope": "剑意取斜线右侧需求。增加攻防是该组合显示值，不能当作升级净收益。",
+    "image_review": "从左到右核对三栏标题及 y=155–335 的级别、星数、效果、需求、加成和上阵数。",
+    "unresolved_regions": [
+      "未逐槽核对阵盘及下方区域，省略余额。"
+    ],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnJIkluzu5l0b3-_2RF5bk0cZlgN_20251023195415.jpeg",
+    "confidence": "原图目视抄录。攻略未标明版本，Android 1.1.6 静态配置仅作交叉核对，现服未验证。",
+    "image_size_px": [
+      1920,
+      1081
+    ],
+    "apk_check": "apk_tableswordmatrix 核对阵名及攻防类型，apk_tableswordmatrixupgrade 核对级别和星级组合。效果与需求来自原图。",
+    "post_locations": [
+      "guides.text 第68行「最多装备8个」",
+      "guides.text 第69行「卦象」"
+    ],
+    "unverified_mechanics": [
+      "未验证卦位额外加成算法。"
+    ],
+    "records": [
+      {
+        "column": 1,
+        "name": "太极阴阳剑阵",
+        "tier": "皇道剑阵",
+        "stars": 2,
+        "effect_pct": 19.5,
+        "attribute": "防御",
+        "intent_required": 620,
+        "attribute_gain": 408,
+        "equipped": 4,
+        "capacity": 8,
+        "apk": {
+          "matrix_id": 20,
+          "upgrade_id": 20
+        }
+      },
+      {
+        "column": 2,
+        "name": "两仪微尘剑阵",
+        "tier": "人道剑阵",
+        "stars": 1,
+        "effect_pct": 10.0,
+        "attribute": "攻击",
+        "intent_required": 50,
+        "attribute_gain": 200,
+        "equipped": 4,
+        "capacity": 8,
+        "apk": {
+          "matrix_id": 19,
+          "upgrade_id": 1
+        }
+      },
+      {
+        "column": 3,
+        "name": "诸天护体剑阵",
+        "tier": "人道剑阵",
+        "stars": 7,
+        "effect_pct": 13.0,
+        "attribute": "防御",
+        "intent_required": 230,
+        "attribute_gain": 266,
+        "equipped": 8,
+        "capacity": 8,
+        "apk": {
+          "matrix_id": 2,
+          "upgrade_id": 7
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/e4c180172376a18fb4ad203d.png",
+    "sha256": "99da22851da8b3e8edd6b97c7928e20ff824021f7c97dea3d66861884d3c734a",
+    "guide_id": "730529854058924822",
+    "ordinal": 13,
+    "title": "剑座·0% 至 50% 契合度剑意消耗",
+    "review": "完整结构化",
+    "units": "契合度为百分数，单档及累计均为剑意点",
+    "scope": "左右两组接续，每档 0.5 个百分点。攻击与防御两列同值，总消耗按单列累计。",
+    "image_review": "左侧 51 行、右侧 50 行有值，逐行对照攻防两列并用累计差核验。右下 50.5% 后三格为空。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/730529854058924822",
+    "post_edited_unix": 1761224689,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fs0WL5SA1rnqWkAlPfMiA2DJx8zz_20251023200828.png",
+    "confidence": "原图目视抄录。攻略未标明版本，Android 1.1.6 静态配置仅作交叉核对，现服未验证。",
+    "image_size_px": [
+      1145,
+      1798
+    ],
+    "apk_check": "apk_tableswordfitness 前 101 行 _Grade 与图示百分数乘十逐项相符，费用仅按图核对。",
+    "post_locations": [
+      "guides.text 第71行「契合度」"
+    ],
+    "unverified_mechanics": [
+      "不外推 50.5% 及以上费用，未认定 50% 为上限。"
+    ],
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "fitness_pct": 0.0,
+        "attack_intent_cost": 0,
+        "defense_intent_cost": 0,
+        "intent_total": 0,
+        "apk_grade_raw": 0,
+        "image_box": [
+          0,
+          112,
+          532,
+          145
+        ]
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "fitness_pct": 0.5,
+        "attack_intent_cost": 100,
+        "defense_intent_cost": 100,
+        "intent_total": 100,
+        "apk_grade_raw": 5,
+        "image_box": [
+          0,
+          145,
+          532,
+          178
+        ]
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "fitness_pct": 1.0,
+        "attack_intent_cost": 125,
+        "defense_intent_cost": 125,
+        "intent_total": 225,
+        "apk_grade_raw": 10,
+        "image_box": [
+          0,
+          178,
+          532,
+          211
+        ]
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "fitness_pct": 1.5,
+        "attack_intent_cost": 150,
+        "defense_intent_cost": 150,
+        "intent_total": 375,
+        "apk_grade_raw": 15,
+        "image_box": [
+          0,
+          211,
+          532,
+          244
+        ]
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "fitness_pct": 2.0,
+        "attack_intent_cost": 175,
+        "defense_intent_cost": 175,
+        "intent_total": 550,
+        "apk_grade_raw": 20,
+        "image_box": [
+          0,
+          244,
+          532,
+          277
+        ]
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "fitness_pct": 2.5,
+        "attack_intent_cost": 200,
+        "defense_intent_cost": 200,
+        "intent_total": 750,
+        "apk_grade_raw": 25,
+        "image_box": [
+          0,
+          277,
+          532,
+          310
+        ]
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "fitness_pct": 3.0,
+        "attack_intent_cost": 225,
+        "defense_intent_cost": 225,
+        "intent_total": 975,
+        "apk_grade_raw": 30,
+        "image_box": [
+          0,
+          310,
+          532,
+          343
+        ]
+      },
+      {
+        "row": 8,
+        "column": 1,
+        "fitness_pct": 3.5,
+        "attack_intent_cost": 250,
+        "defense_intent_cost": 250,
+        "intent_total": 1225,
+        "apk_grade_raw": 35,
+        "image_box": [
+          0,
+          343,
+          532,
+          376
+        ]
+      },
+      {
+        "row": 9,
+        "column": 1,
+        "fitness_pct": 4.0,
+        "attack_intent_cost": 275,
+        "defense_intent_cost": 275,
+        "intent_total": 1500,
+        "apk_grade_raw": 40,
+        "image_box": [
+          0,
+          376,
+          532,
+          409
+        ]
+      },
+      {
+        "row": 10,
+        "column": 1,
+        "fitness_pct": 4.5,
+        "attack_intent_cost": 300,
+        "defense_intent_cost": 300,
+        "intent_total": 1800,
+        "apk_grade_raw": 45,
+        "image_box": [
+          0,
+          409,
+          532,
+          442
+        ]
+      },
+      {
+        "row": 11,
+        "column": 1,
+        "fitness_pct": 5.0,
+        "attack_intent_cost": 330,
+        "defense_intent_cost": 330,
+        "intent_total": 2130,
+        "apk_grade_raw": 50,
+        "image_box": [
+          0,
+          442,
+          532,
+          475
+        ]
+      },
+      {
+        "row": 12,
+        "column": 1,
+        "fitness_pct": 5.5,
+        "attack_intent_cost": 360,
+        "defense_intent_cost": 360,
+        "intent_total": 2490,
+        "apk_grade_raw": 55,
+        "image_box": [
+          0,
+          475,
+          532,
+          508
+        ]
+      },
+      {
+        "row": 13,
+        "column": 1,
+        "fitness_pct": 6.0,
+        "attack_intent_cost": 390,
+        "defense_intent_cost": 390,
+        "intent_total": 2880,
+        "apk_grade_raw": 60,
+        "image_box": [
+          0,
+          508,
+          532,
+          541
+        ]
+      },
+      {
+        "row": 14,
+        "column": 1,
+        "fitness_pct": 6.5,
+        "attack_intent_cost": 420,
+        "defense_intent_cost": 420,
+        "intent_total": 3300,
+        "apk_grade_raw": 65,
+        "image_box": [
+          0,
+          541,
+          532,
+          574
+        ]
+      },
+      {
+        "row": 15,
+        "column": 1,
+        "fitness_pct": 7.0,
+        "attack_intent_cost": 450,
+        "defense_intent_cost": 450,
+        "intent_total": 3750,
+        "apk_grade_raw": 70,
+        "image_box": [
+          0,
+          574,
+          532,
+          607
+        ]
+      },
+      {
+        "row": 16,
+        "column": 1,
+        "fitness_pct": 7.5,
+        "attack_intent_cost": 480,
+        "defense_intent_cost": 480,
+        "intent_total": 4230,
+        "apk_grade_raw": 75,
+        "image_box": [
+          0,
+          607,
+          532,
+          640
+        ]
+      },
+      {
+        "row": 17,
+        "column": 1,
+        "fitness_pct": 8.0,
+        "attack_intent_cost": 510,
+        "defense_intent_cost": 510,
+        "intent_total": 4740,
+        "apk_grade_raw": 80,
+        "image_box": [
+          0,
+          640,
+          532,
+          673
+        ]
+      },
+      {
+        "row": 18,
+        "column": 1,
+        "fitness_pct": 8.5,
+        "attack_intent_cost": 540,
+        "defense_intent_cost": 540,
+        "intent_total": 5280,
+        "apk_grade_raw": 85,
+        "image_box": [
+          0,
+          673,
+          532,
+          706
+        ]
+      },
+      {
+        "row": 19,
+        "column": 1,
+        "fitness_pct": 9.0,
+        "attack_intent_cost": 570,
+        "defense_intent_cost": 570,
+        "intent_total": 5850,
+        "apk_grade_raw": 90,
+        "image_box": [
+          0,
+          706,
+          532,
+          739
+        ]
+      },
+      {
+        "row": 20,
+        "column": 1,
+        "fitness_pct": 9.5,
+        "attack_intent_cost": 600,
+        "defense_intent_cost": 600,
+        "intent_total": 6450,
+        "apk_grade_raw": 95,
+        "image_box": [
+          0,
+          739,
+          532,
+          772
+        ]
+      },
+      {
+        "row": 21,
+        "column": 1,
+        "fitness_pct": 10.0,
+        "attack_intent_cost": 635,
+        "defense_intent_cost": 635,
+        "intent_total": 7085,
+        "apk_grade_raw": 100,
+        "image_box": [
+          0,
+          772,
+          532,
+          805
+        ]
+      },
+      {
+        "row": 22,
+        "column": 1,
+        "fitness_pct": 10.5,
+        "attack_intent_cost": 670,
+        "defense_intent_cost": 670,
+        "intent_total": 7755,
+        "apk_grade_raw": 105,
+        "image_box": [
+          0,
+          805,
+          532,
+          838
+        ]
+      },
+      {
+        "row": 23,
+        "column": 1,
+        "fitness_pct": 11.0,
+        "attack_intent_cost": 705,
+        "defense_intent_cost": 705,
+        "intent_total": 8460,
+        "apk_grade_raw": 110,
+        "image_box": [
+          0,
+          838,
+          532,
+          871
+        ]
+      },
+      {
+        "row": 24,
+        "column": 1,
+        "fitness_pct": 11.5,
+        "attack_intent_cost": 740,
+        "defense_intent_cost": 740,
+        "intent_total": 9200,
+        "apk_grade_raw": 115,
+        "image_box": [
+          0,
+          871,
+          532,
+          904
+        ]
+      },
+      {
+        "row": 25,
+        "column": 1,
+        "fitness_pct": 12.0,
+        "attack_intent_cost": 775,
+        "defense_intent_cost": 775,
+        "intent_total": 9975,
+        "apk_grade_raw": 120,
+        "image_box": [
+          0,
+          904,
+          532,
+          937
+        ]
+      },
+      {
+        "row": 26,
+        "column": 1,
+        "fitness_pct": 12.5,
+        "attack_intent_cost": 810,
+        "defense_intent_cost": 810,
+        "intent_total": 10785,
+        "apk_grade_raw": 125,
+        "image_box": [
+          0,
+          937,
+          532,
+          970
+        ]
+      },
+      {
+        "row": 27,
+        "column": 1,
+        "fitness_pct": 13.0,
+        "attack_intent_cost": 845,
+        "defense_intent_cost": 845,
+        "intent_total": 11630,
+        "apk_grade_raw": 130,
+        "image_box": [
+          0,
+          970,
+          532,
+          1003
+        ]
+      },
+      {
+        "row": 28,
+        "column": 1,
+        "fitness_pct": 13.5,
+        "attack_intent_cost": 880,
+        "defense_intent_cost": 880,
+        "intent_total": 12510,
+        "apk_grade_raw": 135,
+        "image_box": [
+          0,
+          1003,
+          532,
+          1036
+        ]
+      },
+      {
+        "row": 29,
+        "column": 1,
+        "fitness_pct": 14.0,
+        "attack_intent_cost": 915,
+        "defense_intent_cost": 915,
+        "intent_total": 13425,
+        "apk_grade_raw": 140,
+        "image_box": [
+          0,
+          1036,
+          532,
+          1069
+        ]
+      },
+      {
+        "row": 30,
+        "column": 1,
+        "fitness_pct": 14.5,
+        "attack_intent_cost": 950,
+        "defense_intent_cost": 950,
+        "intent_total": 14375,
+        "apk_grade_raw": 145,
+        "image_box": [
+          0,
+          1069,
+          532,
+          1102
+        ]
+      },
+      {
+        "row": 31,
+        "column": 1,
+        "fitness_pct": 15.0,
+        "attack_intent_cost": 990,
+        "defense_intent_cost": 990,
+        "intent_total": 15365,
+        "apk_grade_raw": 150,
+        "image_box": [
+          0,
+          1102,
+          532,
+          1135
+        ]
+      },
+      {
+        "row": 32,
+        "column": 1,
+        "fitness_pct": 15.5,
+        "attack_intent_cost": 1030,
+        "defense_intent_cost": 1030,
+        "intent_total": 16395,
+        "apk_grade_raw": 155,
+        "image_box": [
+          0,
+          1135,
+          532,
+          1168
+        ]
+      },
+      {
+        "row": 33,
+        "column": 1,
+        "fitness_pct": 16.0,
+        "attack_intent_cost": 1070,
+        "defense_intent_cost": 1070,
+        "intent_total": 17465,
+        "apk_grade_raw": 160,
+        "image_box": [
+          0,
+          1168,
+          532,
+          1201
+        ]
+      },
+      {
+        "row": 34,
+        "column": 1,
+        "fitness_pct": 16.5,
+        "attack_intent_cost": 1110,
+        "defense_intent_cost": 1110,
+        "intent_total": 18575,
+        "apk_grade_raw": 165,
+        "image_box": [
+          0,
+          1201,
+          532,
+          1234
+        ]
+      },
+      {
+        "row": 35,
+        "column": 1,
+        "fitness_pct": 17.0,
+        "attack_intent_cost": 1150,
+        "defense_intent_cost": 1150,
+        "intent_total": 19725,
+        "apk_grade_raw": 170,
+        "image_box": [
+          0,
+          1234,
+          532,
+          1267
+        ]
+      },
+      {
+        "row": 36,
+        "column": 1,
+        "fitness_pct": 17.5,
+        "attack_intent_cost": 1190,
+        "defense_intent_cost": 1190,
+        "intent_total": 20915,
+        "apk_grade_raw": 175,
+        "image_box": [
+          0,
+          1267,
+          532,
+          1300
+        ]
+      },
+      {
+        "row": 37,
+        "column": 1,
+        "fitness_pct": 18.0,
+        "attack_intent_cost": 1230,
+        "defense_intent_cost": 1230,
+        "intent_total": 22145,
+        "apk_grade_raw": 180,
+        "image_box": [
+          0,
+          1300,
+          532,
+          1333
+        ]
+      },
+      {
+        "row": 38,
+        "column": 1,
+        "fitness_pct": 18.5,
+        "attack_intent_cost": 1270,
+        "defense_intent_cost": 1270,
+        "intent_total": 23415,
+        "apk_grade_raw": 185,
+        "image_box": [
+          0,
+          1333,
+          532,
+          1366
+        ]
+      },
+      {
+        "row": 39,
+        "column": 1,
+        "fitness_pct": 19.0,
+        "attack_intent_cost": 1310,
+        "defense_intent_cost": 1310,
+        "intent_total": 24725,
+        "apk_grade_raw": 190,
+        "image_box": [
+          0,
+          1366,
+          532,
+          1399
+        ]
+      },
+      {
+        "row": 40,
+        "column": 1,
+        "fitness_pct": 19.5,
+        "attack_intent_cost": 1350,
+        "defense_intent_cost": 1350,
+        "intent_total": 26075,
+        "apk_grade_raw": 195,
+        "image_box": [
+          0,
+          1399,
+          532,
+          1432
+        ]
+      },
+      {
+        "row": 41,
+        "column": 1,
+        "fitness_pct": 20.0,
+        "attack_intent_cost": 1400,
+        "defense_intent_cost": 1400,
+        "intent_total": 27475,
+        "apk_grade_raw": 200,
+        "image_box": [
+          0,
+          1432,
+          532,
+          1465
+        ]
+      },
+      {
+        "row": 42,
+        "column": 1,
+        "fitness_pct": 20.5,
+        "attack_intent_cost": 1450,
+        "defense_intent_cost": 1450,
+        "intent_total": 28925,
+        "apk_grade_raw": 205,
+        "image_box": [
+          0,
+          1465,
+          532,
+          1498
+        ]
+      },
+      {
+        "row": 43,
+        "column": 1,
+        "fitness_pct": 21.0,
+        "attack_intent_cost": 1500,
+        "defense_intent_cost": 1500,
+        "intent_total": 30425,
+        "apk_grade_raw": 210,
+        "image_box": [
+          0,
+          1498,
+          532,
+          1531
+        ]
+      },
+      {
+        "row": 44,
+        "column": 1,
+        "fitness_pct": 21.5,
+        "attack_intent_cost": 1550,
+        "defense_intent_cost": 1550,
+        "intent_total": 31975,
+        "apk_grade_raw": 215,
+        "image_box": [
+          0,
+          1531,
+          532,
+          1564
+        ]
+      },
+      {
+        "row": 45,
+        "column": 1,
+        "fitness_pct": 22.0,
+        "attack_intent_cost": 1600,
+        "defense_intent_cost": 1600,
+        "intent_total": 33575,
+        "apk_grade_raw": 220,
+        "image_box": [
+          0,
+          1564,
+          532,
+          1597
+        ]
+      },
+      {
+        "row": 46,
+        "column": 1,
+        "fitness_pct": 22.5,
+        "attack_intent_cost": 1650,
+        "defense_intent_cost": 1650,
+        "intent_total": 35225,
+        "apk_grade_raw": 225,
+        "image_box": [
+          0,
+          1597,
+          532,
+          1630
+        ]
+      },
+      {
+        "row": 47,
+        "column": 1,
+        "fitness_pct": 23.0,
+        "attack_intent_cost": 1700,
+        "defense_intent_cost": 1700,
+        "intent_total": 36925,
+        "apk_grade_raw": 230,
+        "image_box": [
+          0,
+          1630,
+          532,
+          1663
+        ]
+      },
+      {
+        "row": 48,
+        "column": 1,
+        "fitness_pct": 23.5,
+        "attack_intent_cost": 1750,
+        "defense_intent_cost": 1750,
+        "intent_total": 38675,
+        "apk_grade_raw": 235,
+        "image_box": [
+          0,
+          1663,
+          532,
+          1696
+        ]
+      },
+      {
+        "row": 49,
+        "column": 1,
+        "fitness_pct": 24.0,
+        "attack_intent_cost": 1800,
+        "defense_intent_cost": 1800,
+        "intent_total": 40475,
+        "apk_grade_raw": 240,
+        "image_box": [
+          0,
+          1696,
+          532,
+          1729
+        ]
+      },
+      {
+        "row": 50,
+        "column": 1,
+        "fitness_pct": 24.5,
+        "attack_intent_cost": 1850,
+        "defense_intent_cost": 1850,
+        "intent_total": 42325,
+        "apk_grade_raw": 245,
+        "image_box": [
+          0,
+          1729,
+          532,
+          1762
+        ]
+      },
+      {
+        "row": 51,
+        "column": 1,
+        "fitness_pct": 25.0,
+        "attack_intent_cost": 1910,
+        "defense_intent_cost": 1910,
+        "intent_total": 44235,
+        "apk_grade_raw": 250,
+        "image_box": [
+          0,
+          1762,
+          532,
+          1795
+        ]
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "fitness_pct": 25.5,
+        "attack_intent_cost": 1970,
+        "defense_intent_cost": 1970,
+        "intent_total": 46205,
+        "apk_grade_raw": 255,
+        "image_box": [
+          532,
+          112,
+          1145,
+          145
+        ]
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "fitness_pct": 26.0,
+        "attack_intent_cost": 2030,
+        "defense_intent_cost": 2030,
+        "intent_total": 48235,
+        "apk_grade_raw": 260,
+        "image_box": [
+          532,
+          145,
+          1145,
+          178
+        ]
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "fitness_pct": 26.5,
+        "attack_intent_cost": 2090,
+        "defense_intent_cost": 2090,
+        "intent_total": 50325,
+        "apk_grade_raw": 265,
+        "image_box": [
+          532,
+          178,
+          1145,
+          211
+        ]
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "fitness_pct": 27.0,
+        "attack_intent_cost": 2150,
+        "defense_intent_cost": 2150,
+        "intent_total": 52475,
+        "apk_grade_raw": 270,
+        "image_box": [
+          532,
+          211,
+          1145,
+          244
+        ]
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "fitness_pct": 27.5,
+        "attack_intent_cost": 2210,
+        "defense_intent_cost": 2210,
+        "intent_total": 54685,
+        "apk_grade_raw": 275,
+        "image_box": [
+          532,
+          244,
+          1145,
+          277
+        ]
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "fitness_pct": 28.0,
+        "attack_intent_cost": 2270,
+        "defense_intent_cost": 2270,
+        "intent_total": 56955,
+        "apk_grade_raw": 280,
+        "image_box": [
+          532,
+          277,
+          1145,
+          310
+        ]
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "fitness_pct": 28.5,
+        "attack_intent_cost": 2330,
+        "defense_intent_cost": 2330,
+        "intent_total": 59285,
+        "apk_grade_raw": 285,
+        "image_box": [
+          532,
+          310,
+          1145,
+          343
+        ]
+      },
+      {
+        "row": 8,
+        "column": 2,
+        "fitness_pct": 29.0,
+        "attack_intent_cost": 2390,
+        "defense_intent_cost": 2390,
+        "intent_total": 61675,
+        "apk_grade_raw": 290,
+        "image_box": [
+          532,
+          343,
+          1145,
+          376
+        ]
+      },
+      {
+        "row": 9,
+        "column": 2,
+        "fitness_pct": 29.5,
+        "attack_intent_cost": 2450,
+        "defense_intent_cost": 2450,
+        "intent_total": 64125,
+        "apk_grade_raw": 295,
+        "image_box": [
+          532,
+          376,
+          1145,
+          409
+        ]
+      },
+      {
+        "row": 10,
+        "column": 2,
+        "fitness_pct": 30.0,
+        "attack_intent_cost": 2525,
+        "defense_intent_cost": 2525,
+        "intent_total": 66650,
+        "apk_grade_raw": 300,
+        "image_box": [
+          532,
+          409,
+          1145,
+          442
+        ]
+      },
+      {
+        "row": 11,
+        "column": 2,
+        "fitness_pct": 30.5,
+        "attack_intent_cost": 2600,
+        "defense_intent_cost": 2600,
+        "intent_total": 69250,
+        "apk_grade_raw": 305,
+        "image_box": [
+          532,
+          442,
+          1145,
+          475
+        ]
+      },
+      {
+        "row": 12,
+        "column": 2,
+        "fitness_pct": 31.0,
+        "attack_intent_cost": 2675,
+        "defense_intent_cost": 2675,
+        "intent_total": 71925,
+        "apk_grade_raw": 310,
+        "image_box": [
+          532,
+          475,
+          1145,
+          508
+        ]
+      },
+      {
+        "row": 13,
+        "column": 2,
+        "fitness_pct": 31.5,
+        "attack_intent_cost": 2750,
+        "defense_intent_cost": 2750,
+        "intent_total": 74675,
+        "apk_grade_raw": 315,
+        "image_box": [
+          532,
+          508,
+          1145,
+          541
+        ]
+      },
+      {
+        "row": 14,
+        "column": 2,
+        "fitness_pct": 32.0,
+        "attack_intent_cost": 2825,
+        "defense_intent_cost": 2825,
+        "intent_total": 77500,
+        "apk_grade_raw": 320,
+        "image_box": [
+          532,
+          541,
+          1145,
+          574
+        ]
+      },
+      {
+        "row": 15,
+        "column": 2,
+        "fitness_pct": 32.5,
+        "attack_intent_cost": 2900,
+        "defense_intent_cost": 2900,
+        "intent_total": 80400,
+        "apk_grade_raw": 325,
+        "image_box": [
+          532,
+          574,
+          1145,
+          607
+        ]
+      },
+      {
+        "row": 16,
+        "column": 2,
+        "fitness_pct": 33.0,
+        "attack_intent_cost": 2975,
+        "defense_intent_cost": 2975,
+        "intent_total": 83375,
+        "apk_grade_raw": 330,
+        "image_box": [
+          532,
+          607,
+          1145,
+          640
+        ]
+      },
+      {
+        "row": 17,
+        "column": 2,
+        "fitness_pct": 33.5,
+        "attack_intent_cost": 3050,
+        "defense_intent_cost": 3050,
+        "intent_total": 86425,
+        "apk_grade_raw": 335,
+        "image_box": [
+          532,
+          640,
+          1145,
+          673
+        ]
+      },
+      {
+        "row": 18,
+        "column": 2,
+        "fitness_pct": 34.0,
+        "attack_intent_cost": 3125,
+        "defense_intent_cost": 3125,
+        "intent_total": 89550,
+        "apk_grade_raw": 340,
+        "image_box": [
+          532,
+          673,
+          1145,
+          706
+        ]
+      },
+      {
+        "row": 19,
+        "column": 2,
+        "fitness_pct": 34.5,
+        "attack_intent_cost": 3200,
+        "defense_intent_cost": 3200,
+        "intent_total": 92750,
+        "apk_grade_raw": 345,
+        "image_box": [
+          532,
+          706,
+          1145,
+          739
+        ]
+      },
+      {
+        "row": 20,
+        "column": 2,
+        "fitness_pct": 35.0,
+        "attack_intent_cost": 3290,
+        "defense_intent_cost": 3290,
+        "intent_total": 96040,
+        "apk_grade_raw": 350,
+        "image_box": [
+          532,
+          739,
+          1145,
+          772
+        ]
+      },
+      {
+        "row": 21,
+        "column": 2,
+        "fitness_pct": 35.5,
+        "attack_intent_cost": 3380,
+        "defense_intent_cost": 3380,
+        "intent_total": 99420,
+        "apk_grade_raw": 355,
+        "image_box": [
+          532,
+          772,
+          1145,
+          805
+        ]
+      },
+      {
+        "row": 22,
+        "column": 2,
+        "fitness_pct": 36.0,
+        "attack_intent_cost": 3470,
+        "defense_intent_cost": 3470,
+        "intent_total": 102890,
+        "apk_grade_raw": 360,
+        "image_box": [
+          532,
+          805,
+          1145,
+          838
+        ]
+      },
+      {
+        "row": 23,
+        "column": 2,
+        "fitness_pct": 36.5,
+        "attack_intent_cost": 3560,
+        "defense_intent_cost": 3560,
+        "intent_total": 106450,
+        "apk_grade_raw": 365,
+        "image_box": [
+          532,
+          838,
+          1145,
+          871
+        ]
+      },
+      {
+        "row": 24,
+        "column": 2,
+        "fitness_pct": 37.0,
+        "attack_intent_cost": 3650,
+        "defense_intent_cost": 3650,
+        "intent_total": 110100,
+        "apk_grade_raw": 370,
+        "image_box": [
+          532,
+          871,
+          1145,
+          904
+        ]
+      },
+      {
+        "row": 25,
+        "column": 2,
+        "fitness_pct": 37.5,
+        "attack_intent_cost": 3740,
+        "defense_intent_cost": 3740,
+        "intent_total": 113840,
+        "apk_grade_raw": 375,
+        "image_box": [
+          532,
+          904,
+          1145,
+          937
+        ]
+      },
+      {
+        "row": 26,
+        "column": 2,
+        "fitness_pct": 38.0,
+        "attack_intent_cost": 3830,
+        "defense_intent_cost": 3830,
+        "intent_total": 117670,
+        "apk_grade_raw": 380,
+        "image_box": [
+          532,
+          937,
+          1145,
+          970
+        ]
+      },
+      {
+        "row": 27,
+        "column": 2,
+        "fitness_pct": 38.5,
+        "attack_intent_cost": 3920,
+        "defense_intent_cost": 3920,
+        "intent_total": 121590,
+        "apk_grade_raw": 385,
+        "image_box": [
+          532,
+          970,
+          1145,
+          1003
+        ]
+      },
+      {
+        "row": 28,
+        "column": 2,
+        "fitness_pct": 39.0,
+        "attack_intent_cost": 4010,
+        "defense_intent_cost": 4010,
+        "intent_total": 125600,
+        "apk_grade_raw": 390,
+        "image_box": [
+          532,
+          1003,
+          1145,
+          1036
+        ]
+      },
+      {
+        "row": 29,
+        "column": 2,
+        "fitness_pct": 39.5,
+        "attack_intent_cost": 4100,
+        "defense_intent_cost": 4100,
+        "intent_total": 129700,
+        "apk_grade_raw": 395,
+        "image_box": [
+          532,
+          1036,
+          1145,
+          1069
+        ]
+      },
+      {
+        "row": 30,
+        "column": 2,
+        "fitness_pct": 40.0,
+        "attack_intent_cost": 4210,
+        "defense_intent_cost": 4210,
+        "intent_total": 133910,
+        "apk_grade_raw": 400,
+        "image_box": [
+          532,
+          1069,
+          1145,
+          1102
+        ]
+      },
+      {
+        "row": 31,
+        "column": 2,
+        "fitness_pct": 40.5,
+        "attack_intent_cost": 4320,
+        "defense_intent_cost": 4320,
+        "intent_total": 138230,
+        "apk_grade_raw": 405,
+        "image_box": [
+          532,
+          1102,
+          1145,
+          1135
+        ]
+      },
+      {
+        "row": 32,
+        "column": 2,
+        "fitness_pct": 41.0,
+        "attack_intent_cost": 4430,
+        "defense_intent_cost": 4430,
+        "intent_total": 142660,
+        "apk_grade_raw": 410,
+        "image_box": [
+          532,
+          1135,
+          1145,
+          1168
+        ]
+      },
+      {
+        "row": 33,
+        "column": 2,
+        "fitness_pct": 41.5,
+        "attack_intent_cost": 4540,
+        "defense_intent_cost": 4540,
+        "intent_total": 147200,
+        "apk_grade_raw": 415,
+        "image_box": [
+          532,
+          1168,
+          1145,
+          1201
+        ]
+      },
+      {
+        "row": 34,
+        "column": 2,
+        "fitness_pct": 42.0,
+        "attack_intent_cost": 4650,
+        "defense_intent_cost": 4650,
+        "intent_total": 151850,
+        "apk_grade_raw": 420,
+        "image_box": [
+          532,
+          1201,
+          1145,
+          1234
+        ]
+      },
+      {
+        "row": 35,
+        "column": 2,
+        "fitness_pct": 42.5,
+        "attack_intent_cost": 4760,
+        "defense_intent_cost": 4760,
+        "intent_total": 156610,
+        "apk_grade_raw": 425,
+        "image_box": [
+          532,
+          1234,
+          1145,
+          1267
+        ]
+      },
+      {
+        "row": 36,
+        "column": 2,
+        "fitness_pct": 43.0,
+        "attack_intent_cost": 4870,
+        "defense_intent_cost": 4870,
+        "intent_total": 161480,
+        "apk_grade_raw": 430,
+        "image_box": [
+          532,
+          1267,
+          1145,
+          1300
+        ]
+      },
+      {
+        "row": 37,
+        "column": 2,
+        "fitness_pct": 43.5,
+        "attack_intent_cost": 4980,
+        "defense_intent_cost": 4980,
+        "intent_total": 166460,
+        "apk_grade_raw": 435,
+        "image_box": [
+          532,
+          1300,
+          1145,
+          1333
+        ]
+      },
+      {
+        "row": 38,
+        "column": 2,
+        "fitness_pct": 44.0,
+        "attack_intent_cost": 5090,
+        "defense_intent_cost": 5090,
+        "intent_total": 171550,
+        "apk_grade_raw": 440,
+        "image_box": [
+          532,
+          1333,
+          1145,
+          1366
+        ]
+      },
+      {
+        "row": 39,
+        "column": 2,
+        "fitness_pct": 44.5,
+        "attack_intent_cost": 5200,
+        "defense_intent_cost": 5200,
+        "intent_total": 176750,
+        "apk_grade_raw": 445,
+        "image_box": [
+          532,
+          1366,
+          1145,
+          1399
+        ]
+      },
+      {
+        "row": 40,
+        "column": 2,
+        "fitness_pct": 45.0,
+        "attack_intent_cost": 5330,
+        "defense_intent_cost": 5330,
+        "intent_total": 182080,
+        "apk_grade_raw": 450,
+        "image_box": [
+          532,
+          1399,
+          1145,
+          1432
+        ]
+      },
+      {
+        "row": 41,
+        "column": 2,
+        "fitness_pct": 45.5,
+        "attack_intent_cost": 5460,
+        "defense_intent_cost": 5460,
+        "intent_total": 187540,
+        "apk_grade_raw": 455,
+        "image_box": [
+          532,
+          1432,
+          1145,
+          1465
+        ]
+      },
+      {
+        "row": 42,
+        "column": 2,
+        "fitness_pct": 46.0,
+        "attack_intent_cost": 5590,
+        "defense_intent_cost": 5590,
+        "intent_total": 193130,
+        "apk_grade_raw": 460,
+        "image_box": [
+          532,
+          1465,
+          1145,
+          1498
+        ]
+      },
+      {
+        "row": 43,
+        "column": 2,
+        "fitness_pct": 46.5,
+        "attack_intent_cost": 5720,
+        "defense_intent_cost": 5720,
+        "intent_total": 198850,
+        "apk_grade_raw": 465,
+        "image_box": [
+          532,
+          1498,
+          1145,
+          1531
+        ]
+      },
+      {
+        "row": 44,
+        "column": 2,
+        "fitness_pct": 47.0,
+        "attack_intent_cost": 5850,
+        "defense_intent_cost": 5850,
+        "intent_total": 204700,
+        "apk_grade_raw": 470,
+        "image_box": [
+          532,
+          1531,
+          1145,
+          1564
+        ]
+      },
+      {
+        "row": 45,
+        "column": 2,
+        "fitness_pct": 47.5,
+        "attack_intent_cost": 5980,
+        "defense_intent_cost": 5980,
+        "intent_total": 210680,
+        "apk_grade_raw": 475,
+        "image_box": [
+          532,
+          1564,
+          1145,
+          1597
+        ]
+      },
+      {
+        "row": 46,
+        "column": 2,
+        "fitness_pct": 48.0,
+        "attack_intent_cost": 6110,
+        "defense_intent_cost": 6110,
+        "intent_total": 216790,
+        "apk_grade_raw": 480,
+        "image_box": [
+          532,
+          1597,
+          1145,
+          1630
+        ]
+      },
+      {
+        "row": 47,
+        "column": 2,
+        "fitness_pct": 48.5,
+        "attack_intent_cost": 6240,
+        "defense_intent_cost": 6240,
+        "intent_total": 223030,
+        "apk_grade_raw": 485,
+        "image_box": [
+          532,
+          1630,
+          1145,
+          1663
+        ]
+      },
+      {
+        "row": 48,
+        "column": 2,
+        "fitness_pct": 49.0,
+        "attack_intent_cost": 6370,
+        "defense_intent_cost": 6370,
+        "intent_total": 229400,
+        "apk_grade_raw": 490,
+        "image_box": [
+          532,
+          1663,
+          1145,
+          1696
+        ]
+      },
+      {
+        "row": 49,
+        "column": 2,
+        "fitness_pct": 49.5,
+        "attack_intent_cost": 6500,
+        "defense_intent_cost": 6500,
+        "intent_total": 235900,
+        "apk_grade_raw": 495,
+        "image_box": [
+          532,
+          1696,
+          1145,
+          1729
+        ]
+      },
+      {
+        "row": 50,
+        "column": 2,
+        "fitness_pct": 50.0,
+        "attack_intent_cost": 6650,
+        "defense_intent_cost": 6650,
+        "intent_total": 242550,
+        "apk_grade_raw": 500,
+        "image_box": [
+          532,
+          1729,
+          1145,
+          1762
+        ]
+      }
+    ],
+    "display_check": {
+      "ordinal": 8,
+      "file": "assets/605b7aabc1043e96c929b576.png",
+      "sha256": "be7d37204c13da72689948444062d08047a2409dc2257dde720c8ba253837b9c",
+      "attack_pct": 41.5,
+      "defense_pct": 41,
+      "scope": "同帖剑阁双剑座，按显示百分数对照。界面不显示旧包编号或扣费。"
+    }
+  }
+]

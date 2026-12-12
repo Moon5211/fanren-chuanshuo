@@ -1,0 +1,52 @@
+{
+  "inventory": {
+    "天青菊": 2260, "活气果": 2160, "龙鳞果": 1500, "醉龙草": 260,
+    "灵液": 700, "忘忧草": 10, "灵墨": 50, "玄天灵液": 65,
+    "墨烛铁": 1200, "不周石": 1200, "星蓝石": 1200, "火髓": 150
+  },
+  "reforge": {"item_id":7516, "attempts":2, "level_id":101, "ordinary_furnace":true},
+  "rune_compare": {
+    "position": 1, "attack": 100000, "order":[{"category":"artifact","id":7516}],
+    "resist":{"金":9000}, "turns":[1,20,50],
+    "choices":[{"name":"攻略图6", "runes":[{"type_id":27,"value":29},{"type_id":13,"value":4099},{"type_id":21,"value":5955}]}]
+  },
+  "treasure": {"level_id": 91, "bottle": 9, "lotus": 8, "reserve": ["天引罗盘"], "trial_cleared": 80},
+  "aptitude": {"stars": 3, "current": 1, "target": 2, "potential": 1},
+  "challenge": {
+    "encounter": {"task_id": 2164, "attack": 150000, "defense": 200000, "hp": 120000, "actions": 40,
+                  "enemy_hits": 40, "enemy_defense": 1000, "pet_damage": 9000},
+    "talismans": ["五品乾天符", "五品坤地符"],
+    "queue": {"order": [{"category": "spell", "id": 152, "rank": 1}, {"category": "artifact", "id": 6457}],
+              "resist": {"金": 1000, "火": 2000}}
+  },
+  "skill_budget": {
+    "level_id": 91, "budget": 720, "stat": "防御", "unit": "raw",
+    "skills": {
+      "灵寂心法": {"level": 6, "target": 9, "root_percent": 420},
+      "魔月心法": {"level": 6, "target": 9, "root_percent": 420},
+      "天道心法": {"level": 6, "target": 9, "root_percent": 420}
+    }
+  },
+  "merit_switch": {
+    "current_task_id": 2164, "task_ids": [2126, 2189, 2193, 2195], "balance": 0, "target_merit": 1000,
+    "settlements": {"2164": 10, "2126": 10, "2189": 8}
+  },
+  "inner_route": {
+    "start_level": 91, "target_level": 101, "balance": 0, "base_per_tick": 150000,
+    "orders": [{"at_level": 93, "id": 40, "current": 0, "target": 5}]
+  },
+  "supply": {
+    "route": {"start_level": 91, "target_level": 101, "orders": {"一品仙丹": {"sect": "仙宗", "quantity": 1}}},
+    "pills": {"七品洗髓丹": {"used": 40}},
+    "talismans": {"五品乾天符": 1},
+    "reserve_days": 1,
+    "daily_crafts": {"养魂丹": {"attempts": 10}, "金琼酒": {"attempts": 1}},
+    "sect_exchange": "仙宗",
+    "exploration": {"maps": ["天一", "玄胎天", "枉死地狱", "始皇天"], "daily_rounds": 300}
+  },
+  "encounter": {
+    "map_id": 1173, "attack": 100000, "defense": 193020, "hp": 49000,
+    "actions": [40, 50], "enemy_hits": 50, "defense_talismans": ["五品坤地符"]
+  },
+  "gear_gate": {"level_id": 140, "item_ids": [6150, 6152, 5333]}
+}

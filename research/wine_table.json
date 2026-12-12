@@ -279,9 +279,15 @@
       "recipe_location": "孟婆亭秘库",
       "rank_up_proficiency": null,
       "material_quantity": 500,
-      "recipe_price": {
-        "宝物碎片": 1
-      }
+      "recipe_price": null,
+      "attack": 200,
+      "shown_materials": {
+        "宝物碎片": 1,
+        "魂晶": 500
+      },
+      "apk_item_id": 16064,
+      "source": "tablehellmengpotreasure 2类16–25项，兑换成品，非购买图纸。图中碎片与魂晶均在材料栏。",
+      "scope": "10年修速结束后加机缘攻击、防御各200，生命500。未列入18条醉仙葫配方。"
     },
     {
       "name": "双龙曲",
@@ -345,6 +351,9 @@
   "artifact_note": {
     "name": "醉仙葫",
     "historical_multiplier": 3,
-    "duration_slightly_increases": true
+    "duration_slightly_increases": true,
+    "artifact_source": "玄天秘藏",
+    "resource": "玄天灵液",
+    "scope": "原图脚注为旧攻略，旧包18种仅修速3倍，机缘攻闪暴2倍，均10年。不可将补充灵力的玄天灵液与普通灵液合并。"
   }
 }

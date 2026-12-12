@@ -1,0 +1,204 @@
+[
+  {
+    "file": "assets/c9f4066032b3cc969ba55b3f.png",
+    "canonical": "images/46.jpg",
+    "canonical_asset": "assets/62ecc6efea1a235f191a7524.jpg",
+    "source_image": 46,
+    "sha256": "5a60a83343a2c585db3dfaa9f76c9801148b770e15fc38685abce4b522e06319",
+    "canonical_sha256": "027c3a97ed9645c2c5f636d72c8e64099c9ca490d821a3f316338b0d5ec68727",
+    "evidence": "core_verified.json 的14层及8条递增规则与同尺寸PNG一致。5层沅仙心法83、10层沅仙诀82，黄色区尾数2或7火髓初始50每25层加50，3或8黄品天妖髓固定1个。下表55层止仙心法102，100层望仙秘诀200。 PNG左上为原点，锚区(431,1518,890,1577)映射核心图双三次缩放对照，区内最大灰差39/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/8e8b73f4e3ef62aba3f6e9c2.png",
+    "canonical": "images/47.jpg",
+    "canonical_asset": "assets/8ec3210741f51dec05175cfc.jpg",
+    "source_image": 47,
+    "sha256": "e3442a00858610d9a9ebbdd9d3708827074336e5cfe00216b6819b7538cb07e0",
+    "canonical_sha256": "a0eb9fd564c5060fdf577f942addcad1930f4a59f71169c967e6b788bb33e004",
+    "evidence": "round4_images.json 的126组与5项特方。凡一至九各料5、45、90、120、150、180、210、270、330，仙一499至仙九1299步长100，神一1499至神九3099步长200，道玄丹止于仙九。紫行体魄丹第三料星璇草。右下养魂丹人参、何首乌各50及忘忧草1，黄玄天妖髓三料各30、60。 PNG左上为原点，锚区(3840,1695,4670,1760)映射核心图双三次缩放对照，区内最大灰差37/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/12bb54aebda69735d7f908b8.png",
+    "canonical": "images/48.jpg",
+    "canonical_asset": "assets/abfa14dfed8256b8dcb6be98.jpg",
+    "source_image": 48,
+    "sha256": "1c03b6b647cf5e3dfc7a8ecda72b53347c6e080cfb44aef1b35fe6a76a8142c1",
+    "canonical_sha256": "0cc60b7783cdeb5ef865148ce5e59cf5ee3b9ba3d39f10fdb2a767f632d6b35a",
+    "evidence": "round4_images.json 的129行与脚注。两图同版，旧抄录差异见纠错。左表须弥石每档加30至810，丹器炉七品999至神九20999。右侧星辰戒本体落青岩1999、星辰晶50、赤云石1999，乾与元均为100晶，极450晶。虚天戒奖励行末为10虚天石。图中文字与APK物品名分开保留。 PNG左上为原点，锚区(3710,1240,4910,1308)映射核心图双三次缩放对照，区内最大灰差52/255。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "location": "穿戴法宝600行及七星前置",
+        "old": "碧龙",
+        "new": {
+          "image": "磬龙",
+          "apk": "磐龙"
+        },
+        "basis": "PNG x2390–2730,y550–626及七星右列字形为磬，下部石。APK物品1017为磐龙冠；保留图字，关联按磐龙。"
+      },
+      {
+        "location": "穿戴法宝2999行及青玉前置",
+        "old": "紫魂",
+        "new": "肃魂",
+        "basis": "PNG x2390–2730,y855–930，两处首字为肃；物品1020肃魂冠。"
+      },
+      {
+        "location": "穿戴法宝玄罡至乾元9行第二料",
+        "old": "异阳璃",
+        "new": "昇阳璃",
+        "basis": "蓝表头y1690–1770为昇，物品13161同名。"
+      },
+      {
+        "location": "轮回戒本体，右上绿色表头及首行",
+        "old": {
+          "墨烛铁": 300,
+          "冥河砂": 300,
+          "墨铁块": 500
+        },
+        "new": {
+          "墨魂铁": 300,
+          "冥河砂": 300,
+          "墨烛铁": 500
+        },
+        "basis": "前两列共用300，第三列图写墨蚀铁500。APK forgingformula 352按物品773、16018、16019分别500、300、300，新值用物品规范名。"
+      },
+      {
+        "location": "须弥石七至仙九、丹器炉七至仙九及仙道宝材料表头",
+        "old": "墨烛铁",
+        "new": {
+          "image": "墨蚀铁",
+          "apk": "墨烛铁"
+        },
+        "basis": "图左粉色及下方绿色表头均见饣旁。仅补原图异写，保留物品773规范名。"
+      },
+      {
+        "location": "轮回戒图纸来源",
+        "old": "冥界孟婆亭宝库",
+        "new": "冥界孟婆亭秘库",
+        "basis": "右上极轮回戒下方合并行写秘库。"
+      },
+      {
+        "location": "虚天戒首次精炼与递增",
+        "old": {
+          "first_craft": 5,
+          "later_upgrade": 5
+        },
+        "new": {
+          "first_refine": 5,
+          "increment_per_refine": 5
+        },
+        "basis": "绿色表头下为精炼消耗，后续每次递增5虚天石，非固定费用。"
+      },
+      {
+        "location": "虚天鼎第10次给戒之后每10次的虚天石数量",
+        "old": 1,
+        "new": 10,
+        "basis": "右栏y1235–1310，第二个10紧接虚天石，与每炼10次的间隔分列理解。"
+      },
+      {
+        "location": "右下橙色寻仙问道概率获得的戒指",
+        "old": "金銮戒",
+        "new": "金蚕戒",
+        "basis": "y2300–2375可见蚕，APK物品1068。"
+      },
+      {
+        "location": "右下帝君之戒精炼材料",
+        "old": "九天神器",
+        "new": "九天神露",
+        "basis": "y2525–2600，右端末字被裁但神露两字完整，物品13163。"
+      },
+      {
+        "location": "防具优先部位后半句",
+        "old": null,
+        "new": "凡界至少金防词条",
+        "basis": "太乙与玄罡之间粗体行，为作者建议，不作硬性前置。"
+      },
+      {
+        "location": "右下六戒说明括号",
+        "old": null,
+        "new": "帝君之戒为火云戒上位替代",
+        "basis": "作者配装建议，非额外戒指位。"
+      }
+    ]
+  },
+  {
+    "file": "assets/30fba87e03e09aec537bdc17.png",
+    "canonical": "images/49.jpg",
+    "canonical_asset": "assets/a3e26010e37c87263c70f536.jpg",
+    "source_image": 49,
+    "sha256": "60e7ef9afad8f952d1ea88da944533e019776ec56233a52db2011ff3a38bd83f",
+    "canonical_sha256": "18cce7cb6056849ffdca2f6c82061d3ee28a2853eda93b8121f5240f4d472607",
+    "evidence": "wine_table.json 的19行。金仙1天香醇与轮回酒共用右侧12510合并格，不能重复计升级。轮回酒灵液0，材料栏1宝物碎片、500魂晶，孟婆亭秘库兑换。大罗金仙6龙凤樽修速5.5万、灵液1800，右下另列44730和67095。两图同版，攻防及醉仙葫条件见纠错。 PNG左上为原点，锚区(620,1108,1610,1164)映射核心图双三次缩放对照，区内最大灰差41/255。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "location": "金仙1轮回酒效果栏.attack",
+        "old": null,
+        "new": 200,
+        "basis": "图写200攻防、500生命，保留防御200。APK物品16064说明为10年修速加成结束后机缘攻击、防御各200，机缘生命500。"
+      },
+      {
+        "location": "底部醉仙葫脚注条件",
+        "old": null,
+        "new": {
+          "artifact_source": "玄天秘藏",
+          "resource": "玄天灵液"
+        },
+        "basis": "图中三倍效果以兑换醉仙葫及消耗玄天灵液为条件，时间只称略增。APK醉仙葫说明灵液用于补充灵力，不推定每次固定消耗。"
+      },
+      {
+        "location": "轮回酒材料栏与兑换栏",
+        "old": {
+          "recipe_price": {
+            "宝物碎片": 1
+          }
+        },
+        "new": {
+          "shown_materials": {
+            "宝物碎片": 1,
+            "魂晶": 500
+          },
+          "recipe_price": null
+        },
+        "basis": "两项均在材料栏，兑换栏只说明孟婆亭秘库。图未单独指明碎片是图纸价格，费用用途待另证。"
+      }
+    ]
+  },
+  {
+    "file": "assets/2b5a23728ce208fb367c915b.png",
+    "canonical": "images/50.jpg",
+    "canonical_asset": "assets/f68ad1af0494d4c046a5f10a.jpg",
+    "source_image": 50,
+    "sha256": "a4c1844ee31cfb74870eecf7b1dd3b09fe6f1d3c5e7f25b96059bdc924eebf52",
+    "canonical_sha256": "73d53839c63fe1c32f7bd60d91e45c2ab505ea06172001995add5dbf5d836074",
+    "evidence": "core_verified.json 的23行。标题灵药园，5级7田3道童、木4.4万草铁各3.3万；22级24田11道童、木262.8万草铁各197.1万；23级25田11道童，三料留空。APK 1.1.6 herbalgarden 前22行六列相符，末行另有2888000、2166000、2166000，不回填原图或推断可升24级。 PNG左上为原点，锚区(750,1341,1430,1388)映射核心图双三次缩放对照，区内最大灰差34/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/80a53cb78b92a62fa5b25ef5.png",
+    "canonical": "images/51.jpg",
+    "canonical_asset": "assets/6899a5edfd56fd1542f6e0a2.jpg",
+    "source_image": 51,
+    "sha256": "8d407b05a4f889fbe0a90467e35359c10f81cc997a652633078f5d56018930b2",
+    "canonical_sha256": "0693811d2a8dc0786afade29ee9ae3b00d5209e1684dca1ca5db4b4ad822da93",
+    "evidence": "core_verified.json 的18行。道童居9级容量55、聚灵阵150，10级60、180；17级95、450，木草铁281.5万、211.1万、175.9万；18级仅容量100，其余空白。APK 1.1.6 daotongroom 前17行六列相符，末行配置0与图面空格分存。 PNG左上为原点，锚区(510,1040,1440,1090)映射核心图双三次缩放对照，区内最大灰差31/255。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/8b76aad8c2b3fd08f87098b4.png",
+    "canonical": "images/52.jpg",
+    "canonical_asset": "assets/4be446ede6adf430d027b3c6.jpg",
+    "source_image": 52,
+    "sha256": "83c82b223b3201efed7e0d5a6fd804f7cd35e9fafdee4b36b86b019524e51373",
+    "canonical_sha256": "85b3ee57add348c78cc53fb9f16b788534a36422d154102701005b7427fffe21",
+    "evidence": "core_verified.json 的8卦位。乾位横跨三料标免费，坤位木草铁3000、2000、1500，坎位3.1万、2.3万、1.9万，兑位25.5万、19.1万、15.9万。APK 1.1.6 tuiyanroom 按乾坤震巽坎离艮兑，空串及物品54至56的七组费用与图相符。 PNG左上为原点，锚区(265,502,960,548)映射核心图双三次缩放对照，区内最大灰差30/255。",
+    "equivalent": true,
+    "corrections": []
+  }
+]

@@ -1,0 +1,1670 @@
+[
+  {
+    "file": "assets/09f17358539f6d0f0dcff9e2.png",
+    "sha256": "468325b9aa21f156e6e701b0060168a80f69974faa76217a48006efc5811e39f",
+    "guide_id": "406784100133766389",
+    "ordinal": 17,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FraotRq--OIC1E9X_Aw8o5_pz_JP.png",
+    "source_post": "https://www.taptap.cn/moment/406784100133766389",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752737999,
+    "version": null,
+    "image_size_px": [
+      2160,
+      1446
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "仙宗地图·器殿等十七处入口",
+    "units": "左上角为原点，坐标按像素",
+    "scope": "同帖第54行称洞虚起寻仙问道有机会发现仙宗。图中器殿在丹塔右下、仙道塔下方。",
+    "image_review": "按横坐标逐列读完拼图竖牌，框仅覆盖标签。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "入口可见不能证明职位、解锁或炼制费用。器殿与遗址炼器室分开，未将图18奖励重复计入。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 54
+      },
+      {
+        "guides_text_line_1based": 59
+      },
+      {
+        "guides_text_line_1based": 60
+      },
+      {
+        "guides_text_line_1based": 62
+      },
+      {
+        "guides_text_line_1based": 64
+      },
+      {
+        "guides_text_line_1based": 66
+      },
+      {
+        "guides_text_line_1based": 68
+      },
+      {
+        "guides_text_line_1based": 70
+      },
+      {
+        "guides_text_line_1based": 73
+      },
+      {
+        "guides_text_line_1based": 75
+      },
+      {
+        "guides_text_line_1based": 77
+      },
+      {
+        "guides_text_line_1based": 81
+      }
+    ],
+    "records": [
+      {
+        "name": "仙元阵",
+        "image_box": [
+          126,
+          897,
+          184,
+          1110
+        ]
+      },
+      {
+        "name": "宗门秘境",
+        "image_box": [
+          424,
+          526,
+          482,
+          739
+        ]
+      },
+      {
+        "name": "宗门大阵",
+        "image_box": [
+          487,
+          995,
+          545,
+          1208
+        ]
+      },
+      {
+        "name": "门派大比",
+        "image_box": [
+          572,
+          703,
+          630,
+          916
+        ]
+      },
+      {
+        "name": "凡书楼",
+        "image_box": [
+          658,
+          356,
+          716,
+          569
+        ]
+      },
+      {
+        "name": "应门",
+        "image_box": [
+          841,
+          881,
+          899,
+          1094
+        ]
+      },
+      {
+        "name": "事务堂",
+        "image_box": [
+          857,
+          244,
+          915,
+          457
+        ]
+      },
+      {
+        "name": "门派宝库",
+        "image_box": [
+          1006,
+          624,
+          1064,
+          837
+        ]
+      },
+      {
+        "name": "宗门大殿",
+        "image_box": [
+          1228,
+          203,
+          1286,
+          416
+        ]
+      },
+      {
+        "name": "仙道殿",
+        "image_box": [
+          1468,
+          372,
+          1526,
+          585
+        ]
+      },
+      {
+        "name": "传道殿",
+        "image_box": [
+          1556,
+          727,
+          1614,
+          940
+        ]
+      },
+      {
+        "name": "悟道碑",
+        "image_box": [
+          1668,
+          215,
+          1726,
+          428
+        ]
+      },
+      {
+        "name": "仙术阁",
+        "image_box": [
+          1755,
+          579,
+          1813,
+          792
+        ]
+      },
+      {
+        "name": "符阁",
+        "image_box": [
+          1790,
+          923,
+          1848,
+          1136
+        ]
+      },
+      {
+        "name": "丹塔",
+        "image_box": [
+          1889,
+          367,
+          1947,
+          580
+        ]
+      },
+      {
+        "name": "器殿",
+        "image_box": [
+          2028,
+          674,
+          2086,
+          887
+        ]
+      },
+      {
+        "name": "仙道塔",
+        "image_box": [
+          2038,
+          99,
+          2096,
+          312
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/2061d970cba386d5f14421bf.jpg",
+    "sha256": "9c85032f28450159c04a4cc70ef0942cadad14c893ee957f9906c04d30433df2",
+    "guide_id": "698260898921316949",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrU7SMCrB-LYhQuNRKszk29XH1Y_.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "version": null,
+    "image_size_px": [
+      945,
+      1287
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "磐龙靴·装备要求、器纹及炼制材料",
+    "units": "属性按点，材料按件，配方 _Time 与宗门 _Cost 保留原值",
+    "scope": "面板值只作实例。表中宗门条目按 _Tu 连接配方 _dan，配方与重铸用成品 ID 连接。",
+    "image_review": "从上到下核对标题、出售标志、星数、品质、境界、基础属性、器纹颜色和数值、描述区间及脱下与更换。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "不推算洗炼概率或实际结算。重铸两栏分列，未确认其组合方式和锁定倍率。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 3
+      }
+    ],
+    "records": [
+      {
+        "item_id": 1062,
+        "name": "磐龙靴",
+        "stars": 6,
+        "star_color": "金",
+        "grade": "六品玄级法宝",
+        "requires": "练气1阶",
+        "sale_label": "无法出售",
+        "base": {
+          "闪避": 1926,
+          "速度": 2097
+        },
+        "base_ranges": {
+          "闪避": [
+            1800,
+            2500
+          ],
+          "速度": [
+            1800,
+            2500
+          ]
+        },
+        "runes": [
+          {
+            "name": "防御",
+            "value": 1376,
+            "color": "金"
+          }
+        ],
+        "actions": [
+          "脱下",
+          "更换"
+        ],
+        "image_box": [
+          0,
+          0,
+          945,
+          1287
+        ]
+      }
+    ],
+    "apk_check": {
+      "fairygangforging": {
+        "_ID": 27,
+        "_Tu": 87,
+        "_Level": 6,
+        "_Job": 1,
+        "_Skill": 14,
+        "_Cost": 250,
+        "_Name": "磐龙靴"
+      },
+      "forgingformula": {
+        "_dan": 87,
+        "_name": "磐龙靴",
+        "_quality": 6,
+        "_itemid": 1062,
+        "_Difficult": 0,
+        "_Time": 720,
+        "_needitemid1": 1061,
+        "_needitemid2": 62,
+        "_needitemid3": 93,
+        "_needitemnum1": 1,
+        "_needitemnum2": 600,
+        "_needitemnum3": 600
+      },
+      "materials": [
+        {
+          "item_id": 1061,
+          "name": "天罡靴",
+          "quantity": 1
+        },
+        {
+          "item_id": 62,
+          "name": "空冥石",
+          "quantity": 600
+        },
+        {
+          "item_id": 93,
+          "name": "玄星石",
+          "quantity": 600
+        }
+      ],
+      "chongzhu": {
+        "_ItemID": 1062,
+        "_Name": "磐龙靴",
+        "_Cost1": "62,300;64,300;93,300;",
+        "_Cost2": "212,30;"
+      },
+      "cost1": [
+        {
+          "item_id": 62,
+          "name": "空冥石",
+          "quantity": 300
+        },
+        {
+          "item_id": 64,
+          "name": "陨母",
+          "quantity": 300
+        },
+        {
+          "item_id": 93,
+          "name": "玄星石",
+          "quantity": 300
+        }
+      ],
+      "cost2": [
+        {
+          "item_id": 212,
+          "name": "火髓",
+          "quantity": 30
+        }
+      ],
+      "item_1964": "元天炉可保留一条器纹，材料增加。",
+      "other_post": {
+        "guide_id": "406784100133766389",
+        "line": 92,
+        "claim": "保留一条时消耗翻倍，仅作攻略说法。"
+      }
+    }
+  },
+  {
+    "file": "assets/610bacab01747529a7e32a0f.jpg",
+    "sha256": "7b3db665194690e2b73f5d6a6574c97c772b743192705d8166020bba3c060365",
+    "guide_id": "698260898921316949",
+    "ordinal": 2,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrrmPTqyzVQGwS9ilqBBP0W_E2F9.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "version": null,
+    "image_size_px": [
+      953,
+      1281
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "火绫神冠·装备要求、器纹及炼制材料",
+    "units": "属性按点，材料按件，配方 _Time 与宗门 _Cost 保留原值",
+    "scope": "面板值只作实例。表中宗门条目按 _Tu 连接配方 _dan，配方与重铸用成品 ID 连接。",
+    "image_review": "从上到下核对标题、出售标志、星数、品质、境界、基础属性、器纹颜色和数值、描述区间及脱下与更换。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "不推算洗炼概率或实际结算。重铸两栏分列，未确认其组合方式和锁定倍率。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 3
+      }
+    ],
+    "records": [
+      {
+        "item_id": 5751,
+        "name": "火绫神冠",
+        "stars": 5,
+        "star_color": "紫",
+        "grade": "五品地级神器",
+        "requires": "大罗金仙1阶",
+        "sale_label": "允许出售",
+        "base": {
+          "防御": 18637,
+          "闪避": 18653
+        },
+        "base_ranges": {
+          "防御": [
+            18300,
+            19400
+          ],
+          "闪避": [
+            18300,
+            19400
+          ]
+        },
+        "runes": [
+          {
+            "name": "攻击",
+            "value": 16634,
+            "color": "金"
+          },
+          {
+            "name": "防御",
+            "value": 16417,
+            "color": "金"
+          },
+          {
+            "name": "火抗",
+            "value": 13255,
+            "color": "紫"
+          },
+          {
+            "name": "金抗",
+            "value": 10600,
+            "color": "蓝"
+          },
+          {
+            "name": "雷抗",
+            "value": 10730,
+            "color": "蓝"
+          }
+        ],
+        "actions": [
+          "脱下",
+          "更换"
+        ],
+        "image_box": [
+          0,
+          0,
+          953,
+          1281
+        ]
+      }
+    ],
+    "apk_check": {
+      "godgangforging": {
+        "_ID": 83,
+        "_Tu": 256,
+        "_Level": 23,
+        "_Job": 3,
+        "_Skill": 31,
+        "_Cost": 11000,
+        "_Name": "火绫神冠"
+      },
+      "forgingformula": {
+        "_dan": 256,
+        "_name": "火绫神冠",
+        "_quality": 23,
+        "_itemid": 5751,
+        "_Difficult": 0,
+        "_Time": 3240,
+        "_needitemid1": 5750,
+        "_needitemid2": 13158,
+        "_needitemid3": 13161,
+        "_needitemnum1": 1,
+        "_needitemnum2": 16999,
+        "_needitemnum3": 16999
+      },
+      "materials": [
+        {
+          "item_id": 5750,
+          "name": "天霜神冠",
+          "quantity": 1
+        },
+        {
+          "item_id": 13158,
+          "name": "赤云石",
+          "quantity": 16999
+        },
+        {
+          "item_id": 13161,
+          "name": "昇阳璃",
+          "quantity": 16999
+        }
+      ],
+      "chongzhu": {
+        "_ItemID": 5751,
+        "_Name": "火绫神冠",
+        "_Cost1": "13159,500;13160,500;13162,500;",
+        "_Cost2": "212,50;"
+      },
+      "cost1": [
+        {
+          "item_id": 13159,
+          "name": "落青岩",
+          "quantity": 500
+        },
+        {
+          "item_id": 13160,
+          "name": "天玄钢",
+          "quantity": 500
+        },
+        {
+          "item_id": 13162,
+          "name": "紫龙晶",
+          "quantity": 500
+        }
+      ],
+      "cost2": [
+        {
+          "item_id": 212,
+          "name": "火髓",
+          "quantity": 50
+        }
+      ],
+      "item_1964": "元天炉可保留一条器纹，材料增加。",
+      "other_post": {
+        "guide_id": "406784100133766389",
+        "line": 92,
+        "claim": "保留一条时消耗翻倍，仅作攻略说法。"
+      }
+    }
+  },
+  {
+    "file": "assets/672aa4dff418b73d13180831.jpg",
+    "sha256": "834aa25fa1c9c158213bdd93e4915b1551bb96b2f47cb1cd3e8960fd351011d9",
+    "guide_id": "698260898921316949",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fim35Kp-CDQt_4XBcD8WBnyOWOew.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "version": null,
+    "image_size_px": [
+      1125,
+      1854
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "神功·大防御与相邻节点",
+    "units": "节点当前级/上限，坐标为像素",
+    "scope": "图下注释标大防御，其他名称仅描述图形。原文第18行建议经小防御先点大防御。",
+    "image_review": "逐点核对中部及右侧完整分支，以图标中心定位。大防御下邻树形节点，上邻锤形节点。",
+    "unresolved_regions": [
+      "左缘裁切分支、最上排两侧小节点和左下孤立节点未纳入，未重建全部连线。"
+    ],
+    "unverified_mechanics": [
+      "亮线不证明唯一前置、必点顺序或每级成本。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 18
+      }
+    ],
+    "records": [
+      {
+        "name": "人形",
+        "center_px": [
+          726,
+          103
+        ],
+        "level": 0,
+        "limit": 10
+      },
+      {
+        "name": "水滴",
+        "center_px": [
+          615,
+          308
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "火",
+        "center_px": [
+          846,
+          308
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "树",
+        "center_px": [
+          504,
+          489
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "雷",
+        "center_px": [
+          728,
+          489
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "坐像",
+        "center_px": [
+          952,
+          489
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "靴",
+        "center_px": [
+          615,
+          655
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "剑弧",
+        "center_px": [
+          846,
+          655
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "锤",
+        "center_px": [
+          728,
+          797
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "雷",
+        "center_px": [
+          394,
+          810
+        ],
+        "level": 5,
+        "limit": 5
+      },
+      {
+        "name": "双点",
+        "center_px": [
+          257,
+          904
+        ],
+        "level": 5,
+        "limit": 5
+      },
+      {
+        "name": "剑弧",
+        "center_px": [
+          531,
+          904
+        ],
+        "level": 5,
+        "limit": 5
+      },
+      {
+        "name": "人形",
+        "center_px": [
+          394,
+          1007
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "大防御",
+        "center_px": [
+          726,
+          1014
+        ],
+        "level": 10,
+        "limit": 10
+      },
+      {
+        "name": "剑",
+        "center_px": [
+          931,
+          1007
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "山",
+        "center_px": [
+          257,
+          1105
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "靴",
+        "center_px": [
+          531,
+          1105
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "火",
+        "center_px": [
+          394,
+          1200
+        ],
+        "level": 0,
+        "limit": 5
+      },
+      {
+        "name": "树",
+        "center_px": [
+          728,
+          1200
+        ],
+        "level": 5,
+        "limit": 5
+      },
+      {
+        "name": "水滴",
+        "center_px": [
+          627,
+          1317
+        ],
+        "level": 5,
+        "limit": 5
+      },
+      {
+        "name": "小盾",
+        "center_px": [
+          832,
+          1317
+        ],
+        "level": 5,
+        "limit": 5
+      },
+      {
+        "name": "坐像",
+        "center_px": [
+          728,
+          1431
+        ],
+        "level": 5,
+        "limit": 5
+      }
+    ]
+  },
+  {
+    "file": "assets/9adefe941fd81a224ea38c38.jpg",
+    "sha256": "60774eb4b8dd9d012a0636988b2e077f706b3ba540472413edd684f5deb017cc",
+    "guide_id": "698260898921316949",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsXMFpR05I6OeSrqq_KxrGE-B5A7.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "version": null,
+    "image_size_px": [
+      1125,
+      1722
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "炼器室·法宝精炼与重铸入口",
+    "units": "材料按件，固定伤害按点",
+    "scope": "截图尚未选法宝。含光剑仅为旧包精炼示例，未出现在截图。",
+    "image_review": "核对四页签、销毁、重铸、炉中加号和条件区标题。",
+    "unresolved_regions": [
+      "精炼条件底部文字被截断，无法读取已选法宝的成本。"
+    ],
+    "unverified_mechanics": [
+      "原文称升星，旧包示例为升品，不能外推到防具或本命。未核 _Lu、_Lu2 含义及成功率。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 24
+      }
+    ],
+    "records": [
+      {
+        "name": "法宝精炼",
+        "tabs": [
+          "主器室",
+          "精炼室",
+          "推衍室",
+          "器道"
+        ],
+        "selected": "精炼室",
+        "side_actions": [
+          "销毁物品",
+          "重铸"
+        ],
+        "prompt": "请选择精炼法宝",
+        "conditions_title": "精炼条件",
+        "image_box": [
+          72,
+          124,
+          1053,
+          1420
+        ]
+      }
+    ],
+    "apk_check": {
+      "example": "含光剑一品至六品，jinglian._ID1 → _ID2，目标境界和固定值对照 item。",
+      "jinglian": [
+        {
+          "_ID1": 4001,
+          "_Name": "二品含光剑",
+          "_Qi": 2,
+          "_Level": 21,
+          "_ID": 1,
+          "_ID2": 4002,
+          "_cost": "63,100;64,100;94,100;",
+          "_Limmit": 6,
+          "_Lu": 2,
+          "_Lu2": 2,
+          "realm": "金丹1阶",
+          "flat": 2886
+        },
+        {
+          "_ID1": 4002,
+          "_Name": "三品含光剑",
+          "_Qi": 3,
+          "_Level": 31,
+          "_ID": 49,
+          "_ID2": 4003,
+          "_cost": "63,150;64,150;94,150;",
+          "_Limmit": 6,
+          "_Lu": 3,
+          "_Lu2": 3,
+          "realm": "元婴1阶",
+          "flat": 3774
+        },
+        {
+          "_ID1": 4003,
+          "_Name": "四品含光剑",
+          "_Qi": 4,
+          "_Level": 41,
+          "_ID": 97,
+          "_ID2": 4004,
+          "_cost": "63,200;64,200;94,200;",
+          "_Limmit": 6,
+          "_Lu": 4,
+          "_Lu2": 4,
+          "realm": "出窍1阶",
+          "flat": 4884
+        },
+        {
+          "_ID1": 4004,
+          "_Name": "五品含光剑",
+          "_Qi": 5,
+          "_Level": 51,
+          "_ID": 145,
+          "_ID2": 4005,
+          "_cost": "63,250;64,250;94,250;",
+          "_Limmit": 6,
+          "_Lu": 5,
+          "_Lu2": 5,
+          "realm": "分神1阶",
+          "flat": 6216
+        },
+        {
+          "_ID1": 4005,
+          "_Name": "六品含光剑",
+          "_Qi": 6,
+          "_Level": 61,
+          "_ID": 193,
+          "_ID2": 4006,
+          "_cost": "63,300;64,300;94,300;",
+          "_Limmit": 6,
+          "_Lu": 6,
+          "_Lu2": 6,
+          "realm": "合体1阶",
+          "flat": 8880
+        }
+      ],
+      "total": [
+        {
+          "item_id": 63,
+          "name": "金岭砂",
+          "quantity": 1000
+        },
+        {
+          "item_id": 64,
+          "name": "陨母",
+          "quantity": 1000
+        },
+        {
+          "item_id": 94,
+          "name": "蓝晶石",
+          "quantity": 1000
+        }
+      ],
+      "base_flat": 2442,
+      "chance_pct": 9,
+      "attack_pct": 8,
+      "element": "金",
+      "max_per_battle": 1
+    }
+  },
+  {
+    "file": "assets/a3a01407440c7296650315fd.jpg",
+    "sha256": "5cd4b252f26c136cbbaeaf2aba251e48473ae6f80703c1e3cf765ca538ee85cb",
+    "guide_id": "698260898921316949",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrXZWLLLvGGiDTgUfsMv6VExiujv.jpg",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "author": "鸡蛋饼",
+    "post_edited_unix": 1755874749,
+    "version": null,
+    "image_size_px": [
+      1125,
+      2436
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "灵田·四种资源的用工上限及升级木材",
+    "units": "储量和木材按点，仆役按人，结算间隔10秒",
+    "scope": "只录界面规则、等级对应上限及升级成本。食物仆役产出，其余仆役消耗。",
+    "image_review": "核对各栏等级、储量分母、人数分母、每人食物增减和所需木材。顶部说明缺粮停工，满仓停止增加。",
+    "unresolved_regions": [
+      "闲置人数、实际分工、当前库存及升级队列属于即时状态，不录入。"
+    ],
+    "unverified_mechanics": [
+      "不从当前产量推算离线结算、超仓处理或队列工期。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 28
+      },
+      {
+        "guides_text_line_1based": 29
+      }
+    ],
+    "records": [
+      {
+        "name": "食物",
+        "level": 160,
+        "capacity": 9543600,
+        "servant_limit": 482,
+        "food_change_per_worker_per_tick": 1,
+        "wood_for_upgrade": 3340260,
+        "spiritfield_id": 160,
+        "image_box": [
+          20,
+          574,
+          1106,
+          912
+        ]
+      },
+      {
+        "name": "木材",
+        "level": 137,
+        "capacity": 3378420,
+        "servant_limit": 274,
+        "food_change_per_worker_per_tick": -2,
+        "wood_for_upgrade": 1858131,
+        "spiritfield_id": 437,
+        "image_box": [
+          20,
+          920,
+          1106,
+          1258
+        ]
+      },
+      {
+        "name": "灵草",
+        "level": 136,
+        "capacity": 1720128,
+        "servant_limit": 136,
+        "food_change_per_worker_per_tick": -4,
+        "wood_for_upgrade": 1066479,
+        "spiritfield_id": 736,
+        "image_box": [
+          20,
+          1267,
+          1106,
+          1605
+        ]
+      },
+      {
+        "name": "玄铁",
+        "level": 95,
+        "capacity": 812250,
+        "servant_limit": 95,
+        "food_change_per_worker_per_tick": -4,
+        "wood_for_upgrade": 487350,
+        "spiritfield_id": 995,
+        "image_box": [
+          20,
+          1614,
+          1106,
+          1952
+        ]
+      }
+    ],
+    "apk_check": {
+      "source": "spiritfield 按 _yield 和 _level 定位，核 _capcity、_servantlimit、_cost、_updata。"
+    }
+  },
+  {
+    "file": "assets/4545247c6893a225d3a17591.jpg",
+    "sha256": "97e144a365b5023c9eca5b75f575ba41150323c7e38334ef6ae92a79abfd38a7",
+    "guide_id": "706820252637335143",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FixJzHSHNuVZXqGiUs5gI5mfjhVz.jpg",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "author": "该用户已注销",
+    "post_edited_unix": 1755660082,
+    "version": null,
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "confidence": "公开原图目视核对。图未标版本。原文按 guides.text 从 1 起计行。APK 仅对照 Android 1.1.6 静态配置，当前服未实测。",
+    "title": "魔界·四处入口与区域前置",
+    "units": "区域编号、前置、_Cost、_Step 按旧包原值，另列功德和材料件数",
+    "scope": "图为魔界。按 threeworldentry._MapID 连 map._ID2，东域 _Preposition 再连 map._ID。原文的本命法宝信息单列在 post_check。",
+    "image_review": "自上而下核对四块竖牌，前三块有锁，剧毒魔界为金色无锁。底部从左至右为机缘事件、魔渊、悟道圣地。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "区域前置字段不足以证明全部开门条件或胜率，未将魔门列作迷雾之海前置。",
+      "定海珠单价、九品要求及熔炼出战条件仅据攻略。未确认精确开放阶数、进度需求、岛屿掉率、守卫必打顺序和灵符成功率。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 19
+      },
+      {
+        "guides_text_line_1based": 22
+      },
+      {
+        "guides_text_line_1based": 23
+      },
+      {
+        "guides_text_line_1based": 24
+      },
+      {
+        "guides_text_line_1based": 29
+      },
+      {
+        "guides_text_line_1based": 30
+      },
+      {
+        "guides_text_line_1based": 31
+      },
+      {
+        "guides_text_line_1based": 32
+      },
+      {
+        "guides_text_line_1based": 34
+      },
+      {
+        "guides_text_line_1based": 36
+      }
+    ],
+    "records": [
+      {
+        "name": "恐惧魔界",
+        "lock_icon": true,
+        "image_box": [
+          188,
+          251,
+          300,
+          675
+        ],
+        "apk": {
+          "threeworldentry": {
+            "_ID": 56,
+            "_World": 4,
+            "_MapID": 1066
+          },
+          "map_by_ID2": [
+            {
+              "_ID": 1261,
+              "_Name": "恐惧魔界东域",
+              "_Preposition": 1260,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "恐惧魔界东域魔王"
+            },
+            {
+              "_ID": 1262,
+              "_Name": "恐惧魔界西域",
+              "_Preposition": 1261,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "恐惧魔界西域妖王"
+            },
+            {
+              "_ID": 1263,
+              "_Name": "恐惧魔界南域",
+              "_Preposition": 1262,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "恐惧魔界南域鬼王"
+            },
+            {
+              "_ID": 1264,
+              "_Name": "恐惧魔界北域",
+              "_Preposition": 1263,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "恐惧魔界北域魔王"
+            }
+          ],
+          "first_preposition": {
+            "_ID": 1260,
+            "_Name": "诅咒魔界北域"
+          }
+        }
+      },
+      {
+        "name": "诅咒魔界",
+        "lock_icon": true,
+        "image_box": [
+          999,
+          937,
+          1111,
+          1361
+        ],
+        "apk": {
+          "threeworldentry": {
+            "_ID": 55,
+            "_World": 4,
+            "_MapID": 1065
+          },
+          "map_by_ID2": [
+            {
+              "_ID": 1257,
+              "_Name": "诅咒魔界东域",
+              "_Preposition": 1256,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "诅咒魔界东域魔王"
+            },
+            {
+              "_ID": 1258,
+              "_Name": "诅咒魔界西域",
+              "_Preposition": 1257,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "诅咒魔界西域妖王"
+            },
+            {
+              "_ID": 1259,
+              "_Name": "诅咒魔界南域",
+              "_Preposition": 1258,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "诅咒魔界南域鬼王"
+            },
+            {
+              "_ID": 1260,
+              "_Name": "诅咒魔界北域",
+              "_Preposition": 1259,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "诅咒魔界北域魔王"
+            }
+          ],
+          "first_preposition": {
+            "_ID": 1256,
+            "_Name": "火焰魔界北域"
+          }
+        }
+      },
+      {
+        "name": "火焰魔界",
+        "lock_icon": true,
+        "image_box": [
+          159,
+          1515,
+          271,
+          1939
+        ],
+        "apk": {
+          "threeworldentry": {
+            "_ID": 54,
+            "_World": 4,
+            "_MapID": 1064
+          },
+          "map_by_ID2": [
+            {
+              "_ID": 1253,
+              "_Name": "火焰魔界东域",
+              "_Preposition": 1252,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "火焰魔界东域魔王"
+            },
+            {
+              "_ID": 1254,
+              "_Name": "火焰魔界西域",
+              "_Preposition": 1253,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "火焰魔界西域妖王"
+            },
+            {
+              "_ID": 1255,
+              "_Name": "火焰魔界南域",
+              "_Preposition": 1254,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "火焰魔界南域鬼王"
+            },
+            {
+              "_ID": 1256,
+              "_Name": "火焰魔界北域",
+              "_Preposition": 1255,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "火焰魔界北域魔王"
+            }
+          ],
+          "first_preposition": {
+            "_ID": 1252,
+            "_Name": "剧毒魔界北域"
+          }
+        }
+      },
+      {
+        "name": "剧毒魔界",
+        "lock_icon": false,
+        "image_box": [
+          999,
+          2116,
+          1111,
+          2540
+        ],
+        "apk": {
+          "threeworldentry": {
+            "_ID": 53,
+            "_World": 4,
+            "_MapID": 1063
+          },
+          "map_by_ID2": [
+            {
+              "_ID": 1249,
+              "_Name": "剧毒魔界东域",
+              "_Preposition": 1040,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "剧毒魔界东域魔王"
+            },
+            {
+              "_ID": 1250,
+              "_Name": "剧毒魔界西域",
+              "_Preposition": 1249,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "剧毒魔界西域妖王"
+            },
+            {
+              "_ID": 1251,
+              "_Name": "剧毒魔界南域",
+              "_Preposition": 1250,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "剧毒魔界南域鬼王"
+            },
+            {
+              "_ID": 1252,
+              "_Name": "剧毒魔界北域",
+              "_Preposition": 1251,
+              "_Cost": 5,
+              "_Step": 100,
+              "_BossName": "剧毒魔界北域魔王"
+            }
+          ],
+          "first_preposition": {
+            "_ID": 1040,
+            "_Name": "焦源山北域"
+          }
+        }
+      }
+    ],
+    "state": {
+      "page": "魔界",
+      "actions": [
+        "机缘事件",
+        "魔渊",
+        "悟道圣地"
+      ]
+    },
+    "post_check": {
+      "scope": "以下为同帖文字和旧包旁证，不计入图中记录。",
+      "guide_claims": [
+        [
+          19,
+          "七品符尝试魔门，防御25万以上、人宠合计攻击约17万，仅为作者经验。"
+        ],
+        [
+          22,
+          "荣华天功德司用1000功德买定海珠。"
+        ],
+        [
+          23,
+          "灵宝岛和七星岛供本命材料。"
+        ],
+        [
+          24,
+          "玄晶、灵髓矿脉可派仆役，每种仅占一处腹地或核心。"
+        ],
+        [
+          29,
+          "炼制需要九品炼器师。"
+        ],
+        [
+          30,
+          "龙宫图纸和一枚灵胚合计1500功德，推荐如意、莲花或瓶。"
+        ],
+        [
+          31,
+          "临近散仙可开始熔炼，进度满后可出战。"
+        ],
+        [
+          32,
+          "灵髓加固定伤害、玄晶加成长、万年灵髓加百分比伤害。"
+        ],
+        [
+          34,
+          "原文写水元果，称来自七星岛或龙元草兑换。"
+        ],
+        [
+          36,
+          "推荐前期青魔，称漄海中域火云岛起有灵核。"
+        ]
+      ],
+      "cross_post": [
+        {
+          "guide_id": "406784100133766389",
+          "line": 103,
+          "claim": "洞真且持荣华天功德司定海珠可进迷雾之海。"
+        },
+        {
+          "guide_id": "698260898921316949",
+          "line": 23,
+          "claim": "偏好莲花、死狱、墨魂。与前期青魔建议分列。"
+        }
+      ],
+      "entry_item": {
+        "_ID": 1959,
+        "_Name": "定海珠",
+        "_Desc": "迷雾之海迷雾重重，非借助定海珠之力难以辨别方位，贸然进入只会迷失期间。洞真期修士借助定海珠的协助方可前往探索。"
+      },
+      "threeworldshop": {
+        "_index": 143,
+        "_type": 3,
+        "_name": "荣华天功德司",
+        "_needreputation": 0,
+        "_needlevel": 51,
+        "_clientlevel": 0,
+        "_mapid": 1019
+      },
+      "fogsea": {
+        "_ID": 1,
+        "_Name": "漄海",
+        "_Level": 91,
+        "_Include": "1;2;3;",
+        "_Long": "漄海龙宫",
+        "_Challenge": 5801,
+        "_Reward": "11735,100;12029,100;12199,1;",
+        "_Treasury": 1
+      },
+      "level": {
+        "_level": 91,
+        "_name": "洞真1阶"
+      },
+      "fogseaarea": [
+        {
+          "_ID": 1,
+          "_Name": "漄海前域",
+          "_Explore": 3000,
+          "_Guard": 5651
+        },
+        {
+          "_ID": 2,
+          "_Name": "漄海中域",
+          "_Explore": 3500,
+          "_Guard": 5652
+        },
+        {
+          "_ID": 3,
+          "_Name": "漄海后域",
+          "_Explore": 4000,
+          "_Guard": 5653
+        }
+      ],
+      "npc": [
+        {
+          "_npcid": 5651,
+          "_name": "漄海前域龙宫强者"
+        },
+        {
+          "_npcid": 5652,
+          "_name": "漄海中域龙宫强者"
+        },
+        {
+          "_npcid": 5653,
+          "_name": "漄海后域龙宫强者"
+        },
+        {
+          "_npcid": 5801,
+          "_name": "漄海龙宫龙族强者"
+        }
+      ],
+      "dragontreasure": [
+        {
+          "_ID": 1,
+          "_KuID": 1,
+          "_PlaceID": 1,
+          "_Get": "11727,1;",
+          "_Name": "本命法宝图纸",
+          "_Need": "737,1000;",
+          "_Time": 1
+        },
+        {
+          "_ID": 2,
+          "_KuID": 1,
+          "_PlaceID": 2,
+          "_Get": "11728,1;",
+          "_Name": "金灵胚",
+          "_Need": "737,500;",
+          "_Time": 3
+        },
+        {
+          "_ID": 3,
+          "_KuID": 1,
+          "_PlaceID": 3,
+          "_Get": "11729,1;",
+          "_Name": "木灵胚",
+          "_Need": "737,500;",
+          "_Time": 3
+        },
+        {
+          "_ID": 4,
+          "_KuID": 1,
+          "_PlaceID": 4,
+          "_Get": "11730,1;",
+          "_Name": "水灵胚",
+          "_Need": "737,500;",
+          "_Time": 3
+        },
+        {
+          "_ID": 5,
+          "_KuID": 1,
+          "_PlaceID": 5,
+          "_Get": "11731,1;",
+          "_Name": "火灵胚",
+          "_Need": "737,500;",
+          "_Time": 3
+        },
+        {
+          "_ID": 6,
+          "_KuID": 1,
+          "_PlaceID": 6,
+          "_Get": "11732,1;",
+          "_Name": "土灵胚",
+          "_Need": "737,500;",
+          "_Time": 3
+        },
+        {
+          "_ID": 7,
+          "_KuID": 1,
+          "_PlaceID": 7,
+          "_Get": "11733,1;",
+          "_Name": "雷灵胚",
+          "_Need": "737,500;",
+          "_Time": 3
+        },
+        {
+          "_ID": 19,
+          "_KuID": 1,
+          "_PlaceID": 19,
+          "_Get": "11739,1;",
+          "_Name": "水云果",
+          "_Need": "12201,1;",
+          "_Time": 999
+        }
+      ],
+      "budget": {
+        "currency_id": 737,
+        "currency": "功德",
+        "blueprint": 1000,
+        "one_embryo": 500,
+        "dragon_total": 1500,
+        "pearl_guide_only": 1000,
+        "conditional_sum": 2500,
+        "scope": "均未持有时三项相加，不含其他消耗。"
+      },
+      "fogseaisland": [
+        {
+          "_ID": 1,
+          "_Name": "灵宝岛",
+          "_Area": 1,
+          "_Order": 1,
+          "_Type": 3,
+          "_TypeID": 6,
+          "_explore": 300
+        },
+        {
+          "_ID": 2,
+          "_Name": "玄晶矿脉",
+          "_Area": 1,
+          "_Order": 2,
+          "_Type": 1,
+          "_TypeID": 1,
+          "_explore": 600
+        },
+        {
+          "_ID": 3,
+          "_Name": "灵髓矿脉",
+          "_Area": 1,
+          "_Order": 3,
+          "_Type": 2,
+          "_TypeID": 1,
+          "_explore": 900
+        },
+        {
+          "_ID": 6,
+          "_Name": "七星岛",
+          "_Area": 1,
+          "_Order": 6,
+          "_Type": 3,
+          "_TypeID": 7,
+          "_explore": 1800
+        },
+        {
+          "_ID": 11,
+          "_Name": "火云岛",
+          "_Area": 2,
+          "_Order": 1,
+          "_Type": 3,
+          "_TypeID": 8,
+          "_explore": 350
+        }
+      ],
+      "secretplace": [
+        {
+          "_ID": 6,
+          "_Name": "灵宝岛",
+          "_MapID": 2006,
+          "_Level": 91,
+          "_Word": "迷雾之海中有名的宝岛，丰富的矿脉出产了无数适合作为法宝熔炼材料的天材地宝，数万年来前来此地探索的修士络绎不绝。"
+        },
+        {
+          "_ID": 7,
+          "_Name": "七星岛",
+          "_MapID": 2007,
+          "_Level": 91,
+          "_Word": "主岛之上的七座主峰排列和北斗七星颇为神似，因而得名。此岛处于数处灵脉的交汇之处，孕育天材地宝无数，数万年来前来此地探索的修士络绎不绝。"
+        },
+        {
+          "_ID": 8,
+          "_Name": "火云岛",
+          "_MapID": 2008,
+          "_Level": 91,
+          "_Word": "岛上巨大的火山常年喷发不息，将附近的云层都映照成火烧一般。充沛的火灵力孕育出了无数灵核，吸引众多六界修士前来此地探寻。"
+        }
+      ],
+      "mineshape": [
+        {
+          "_ID": 10,
+          "_Name": "如意",
+          "_Word": "本命法宝恢复自身生命的效果提高10%"
+        },
+        {
+          "_ID": 11,
+          "_Name": "莲花",
+          "_Word": "本命法宝恢复自身生命的效果提高10%"
+        },
+        {
+          "_ID": 12,
+          "_Name": "瓶",
+          "_Word": "本命法宝恢复自身生命的效果提高10%"
+        }
+      ],
+      "minehe": [
+        {
+          "_ID": 1,
+          "_Name": "一品灵核·青魔",
+          "_ItemID": 12358,
+          "_Word1": "本命法宝发动后，恢复自身攻击20%的生命值。"
+        },
+        {
+          "_ID": 55,
+          "_Name": "一品灵核·墨魂",
+          "_ItemID": 12412,
+          "_Word1": "本命法宝发动后，本次攻击附加敌方最大生命值1.0%的伤害。"
+        },
+        {
+          "_ID": 82,
+          "_Name": "一品灵核·死狱",
+          "_ItemID": 12439,
+          "_Word1": "本命法宝发动后，恢复自身防御10%的生命值。"
+        }
+      ],
+      "core_note": "仅对应列明的物品 ID。形制加成指恢复效果提高10%，不可直接写成生命上限。灵核同名异值，未推定星级。",
+      "minefu": {
+        "_ID": 1,
+        "_Name": "一品本命灵符",
+        "_Need": 2,
+        "_Cost": "11739,1;739,1;757,100;",
+        "_Reward": 11740
+      },
+      "recipe": [
+        {
+          "item_id": 11739,
+          "name": "水云果",
+          "quantity": 1
+        },
+        {
+          "item_id": 739,
+          "name": "一品符纸",
+          "quantity": 1
+        },
+        {
+          "item_id": 757,
+          "name": "一品灵墨",
+          "quantity": 100
+        }
+      ],
+      "item_checks": [
+        {
+          "_ID": 11739,
+          "_Name": "水云果",
+          "_Desc": "具有调和灵力之效的灵果，也是绘制本命灵符的绝佳材料。听闻漄海前域的七星岛上可寻得此果，也可在漄海龙宫中换取。"
+        },
+        {
+          "_ID": 11740,
+          "_Name": "一品本命灵符",
+          "_Desc": "一品本命灵符，可放置在本命法宝的灵阵中提高本命法宝的属性。随机提高攻击，防御，生命，闪避，暴击，速度中的1-3项100-300点。"
+        },
+        {
+          "_ID": 12029,
+          "_Name": "玄晶",
+          "_Desc": "富含灵性的宝材，多出产于迷雾之海灵气充沛处演化的矿脉中。用于祭炼本命法宝可提高本命法宝的成长1点。"
+        }
+      ],
+      "conflict": "旧包物品11739为水云果。龙宫库1第19条用龙元草12201一株换一枚。物品说明指向七星岛，一品灵符配方也用11739。保留攻略异名。"
+    }
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "sword_fitness": {"side":"攻击","current_pct":41,"target_pct":41.5,"available":4500},
+  "queue": {
+    "order": [
+      {"category":"spell","id":9},
+      {"category":"spell","id":26},
+      {"category":"spell","id":28},
+      {"category":"spell","id":41},
+      {"category":"spell","id":43},
+      {"category":"spell","id":80},
+      {"category":"spell","id":340,"study":6,"rank":8},
+      {"category":"artifact","id":6150},
+      {"category":"artifact","id":7157}
+    ],
+    "turns": [5,20],
+    "resist": {"水":[0,1000],"金":0,"土":0,"雷":0,"火":0},
+    "alternative": [1,2,3,4,5,6,7,9,8],
+    "attack": 100000
+  },
+  "inventory": {
+    "灵液": 1200,
+    "千年人参": 100,
+    "千年虫草": 100,
+    "血精草": 100,
+    "太玄果": 100,
+    "金岭砂": 260,
+    "陨母": 300,
+    "蓝晶石": 260,
+    "空冥石": 500,
+    "玄星石": 400,
+    "仙石": 350
+  },
+  "keep": {
+    "血精草": 100,
+    "陨母": 100
+  },
+  "furnace": {
+    "current": "一品炼器仙炉",
+    "candidates": ["三品炼器仙炉","四品炼器仙炉"],
+    "smith": "九品炼器师",
+    "sect": "仙宗",
+    "budget": 1300
+  },
+  "seed": {
+    "target": "血精草",
+    "quantity": 30,
+    "budget": 600,
+    "sect": "仙宗",
+    "title_id": 5,
+    "batches": 1
+  },
+  "wine": {
+    "level_id": 91,
+    "wines": ["金琼酒","紫清醇","赤元酿","天青酿"],
+    "energy": 70
+  },
+  "gear": {
+    "equipped": [
+      4001
+    ],
+    "level_id": 41
+  },
+  "trials": {
+    "cleared": 79,
+    "target": 81,
+    "level_id": 91,
+    "liquid": 15,
+    "reserve": 40
+  },
+  "ascend": {
+    "start_level": 81,
+    "target_level": 82
+  },
+  "soul": {
+    "current": 148,
+    "target": 150,
+    "owned": 3
+  },
+  "pet": {
+    "current": 7,
+    "target": 8,
+    "potential": 2,
+    "progress": 4
+  },
+  "tea": {
+    "current": 5,
+    "target": 7
+  },
+  "mentors": {
+    "available": [
+      "玉宸帝君",
+      "释魂帝君",
+      "兰特真人"
+    ],
+    "deficits": {
+      "防御": 850
+    },
+    "slots": 2
+  },
+  "ring": {
+    "current": 1,
+    "target": 2
+  }
+}

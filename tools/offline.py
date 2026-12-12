@@ -3,10 +3,10 @@ import argparse
 import json
 from pathlib import Path
 if __package__:
-    from .planner import Catalog, herb_exchanges
+    from .planner import Catalog, herb_exchanges, stone_bases, batches
     from .discovery import ALIASES
 else:
-    from planner import Catalog, herb_exchanges
+    from planner import Catalog, herb_exchanges, stone_bases, batches
     from discovery import ALIASES
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -17,9 +17,12 @@ def snapshot(c):
     fx = {r["name"]:r for r in c.get("craft_recipes") if r["kind"]=="talisman"}
     buffs = [[r["name"],r["points"],r["ink"],fx[r["name"]]["ingredients"]]
              for r in c.get("talisman_stat_buffs") if r.get("stat")=="防御"]
+    if any(a[1]>=b[1] for a,b in zip(buffs,buffs[1:])):
+        raise ValueError("Expected strictly increasing defense bonuses")
     worlds = {r["map"]:{"stars":r["stars"],"guard":[],"office":[]} for r in c.get("region_guards")}
     for r in c.get("region_guards"):
-        worlds[r["map"]]["guard"].append([r["name"][-2:],r["attack_reference"],None,r["boss"]])
+        worlds[r["map"]]["guard"].append([r["name"][-2:],r["attack_reference"],None,r["boss"],
+                                          r["boss_npc_id"],r["area_templates"][r["boss"]]["level"],r["prerequisite_name"]])
     for r in c.get("world_offices"):
         worlds[r["map"]]["office"].append([r["slot"],r["attack_reference"],r["hp_reference"],
                                          r.get("alternate_15",{}).get("attack_reference")])
@@ -32,10 +35,12 @@ def snapshot(c):
     maps = {r["map"]:{ALIASES.get(name,name):[v["per_round"],v["rounds"]] for name,v in r["materials"].items()}
             for r in c.get("exploration_summary")}
     trade,limits = herb_exchanges(c,True)
+    costs = {r["name"]:r["stones_per_round"] for r in c.get("exploration_costs")}
+    bases = stone_bases(batches(c.get("exploration_samples")))
     source = {str(r["source_image"]):r["original"] for r in c.get("core_image_review")}
     links = {str(r["source_image"]):r["image_url"] for r in c.get("core_image_review")}
     return {"worlds":worlds,"special":special,"inner":inner,"meds":meds,"maps":maps,"buffs":buffs,
-            "trade":trade,"limits":dict(limits),"source":source,"links":links,
+            "trade":trade,"limits":dict(limits),"source":source,"links":links,"costs":costs,"bases":bases,
             "sources":sorted({url for r in c.get("exploration_summary") for v in r["materials"].values()
                               for url in v["sources"]})}
 

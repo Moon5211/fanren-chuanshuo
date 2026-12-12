@@ -1,0 +1,953 @@
+[
+  {
+    "file": "assets/39344c81f078a97084658859.png",
+    "sha256": "60378fe0542a38305abf34931d60d53b56d6d0bcd544ac77c759f36cc66e7a42",
+    "guide_id": "692953341533095065",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FiaFAaA6q2VuwEW7mhs4D3zVkPJK.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "两项择一。与图2直接凝聚成本分开。",
+    "title": "太乙凝道诀的两种兑换方式",
+    "units": "每份消耗按对应货币点数",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      889,
+      1534
+    ],
+    "image_review": "弹窗 y=410–1010，左功德、右上品灵石，各显示一份。",
+    "unresolved_regions": [
+      "背景未录。"
+    ],
+    "unverified_mechanics": [
+      "不能推定兑换次数或返还。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 5,
+        "guides_text_line_1based": 6
+      },
+      {
+        "paragraphs_index": 6,
+        "guides_text_line_1based": 7
+      }
+    ],
+    "records": [
+      {
+        "name": "太乙凝道诀",
+        "quantity": 1,
+        "currency": "功德",
+        "cost": 1000
+      },
+      {
+        "name": "太乙凝道诀",
+        "quantity": 1,
+        "currency": "上品灵石",
+        "cost": 100
+      }
+    ],
+    "apk_check": {
+      "item_id": 16482,
+      "source": "tableitem 说明提到紫府晋升一阶小世界后凝聚意志。价格由图与原文互核。"
+    }
+  },
+  {
+    "file": "assets/48acb9b775bba3c86dbf46ee.png",
+    "sha256": "5dbf09c36647e9eedbdd34a0ec6154f35dee85913a60d71257d25ef948d8ce97",
+    "guide_id": "692953341533095065",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhiZHHco_v3eRRyblbJCWFgRN8R3.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "两屏为同一界面，不叠加两次额度。每日一次且不可增购来自原文。",
+    "title": "天墓双屏与探索次数上限",
+    "units": "天墓按座，探索按次",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      1200,
+      1200
+    ],
+    "image_review": "左右顶部均见探索次数分母1，分别核对五座墓名。",
+    "unresolved_regions": [
+      "右缘黄天印记有裁切，名称以旧包关联。底部消息不录。"
+    ],
+    "unverified_mechanics": [
+      "墓名排列不表示随机概率或解锁进度。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 18,
+        "guides_text_line_1based": 15
+      }
+    ],
+    "records": [
+      {
+        "name": "苍天之墓",
+        "side": "左",
+        "apk_id": 3
+      },
+      {
+        "name": "幽天之墓",
+        "side": "左",
+        "apk_id": 4
+      },
+      {
+        "name": "阳天之墓",
+        "side": "左",
+        "apk_id": 2
+      },
+      {
+        "name": "丹天之墓",
+        "side": "左",
+        "apk_id": 5
+      },
+      {
+        "name": "青天之墓",
+        "side": "左",
+        "apk_id": 1
+      },
+      {
+        "name": "昊天之墓",
+        "side": "右",
+        "apk_id": 10
+      },
+      {
+        "name": "钧天之墓",
+        "side": "右",
+        "apk_id": 9
+      },
+      {
+        "name": "碧天之墓",
+        "side": "右",
+        "apk_id": 8
+      },
+      {
+        "name": "玄天之墓",
+        "side": "右",
+        "apk_id": 6
+      },
+      {
+        "name": "黄天之墓",
+        "side": "右",
+        "apk_id": 7
+      }
+    ],
+    "explore_cap": 1,
+    "apk_check": {
+      "source": "tianmu._ID 对 _Name1，仅核十座墓名。"
+    }
+  },
+  {
+    "file": "assets/46618188f4dc107b5c7b4035.png",
+    "sha256": "4263db98f227ac15fce18dfc0d644887ee4c02cb43dffde52829a67d8ea2e4a2",
+    "guide_id": "692953341533095065",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgl87GJEA4wAZabouxnayEf3jkfo.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "连接十个星域后可探索。图中勾选自动使用法旨，未显示具体品级。",
+    "title": "丹天之墓最优星路",
+    "units": "节点按个，增幅按百分数",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      762,
+      1315
+    ],
+    "image_review": "标题下看连接条件，y=885–995 核路径和绿色加成提示。",
+    "unresolved_regions": [
+      "中间连线与底部消息未收录。"
+    ],
+    "unverified_mechanics": [
+      "100%指基础奖励额外增幅。与法旨的合并方式未验证，计时读数不能作总用时。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 18,
+        "guides_text_line_1based": 15
+      },
+      {
+        "paragraphs_index": 23,
+        "guides_text_line_1based": 19
+      }
+    ],
+    "records": [
+      {
+        "name": "最优星路",
+        "nodes": [
+          "一元",
+          "二仪",
+          "三才",
+          "四象",
+          "五行",
+          "六合",
+          "七星",
+          "八卦",
+          "九宫",
+          "十方"
+        ],
+        "required_nodes": 10,
+        "extra_base_reward_pct": 100
+      }
+    ],
+    "apk_check": {
+      "source": "tianmu 5 核丹天之墓，路线与增幅取图。"
+    }
+  },
+  {
+    "file": "assets/d2053411c6c56609610dd3f6.png",
+    "sha256": "6f9a8502bf9964940dfc4439366b18ea81d5ff722c1eab8789aa120f9f4cb915",
+    "guide_id": "692953341533095065",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FumzNNEy7DWQSoVk6XrYV94eOCnn.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "青天印记，每百年可收获一次。图示挑战上限5，原文称每日5次、冷却半分钟。",
+    "title": "青天印记十个主位及附近参悟",
+    "units": "每百年天心印记碎片数，挑战按次",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      762,
+      1315
+    ],
+    "image_review": "上方规则与挑战分母，环形甲至己、下排庚至癸及底部附近参悟。",
+    "unresolved_regions": [
+      "未录个人剩余次数。"
+    ],
+    "unverified_mechanics": [
+      "不可直接乘系数推算其他墓奖励。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 31,
+        "guides_text_line_1based": 26
+      },
+      {
+        "paragraphs_index": 33,
+        "guides_text_line_1based": 28
+      }
+    ],
+    "records": [
+      {
+        "name": "青天印记甲位",
+        "fragments": 320,
+        "position_id": 11
+      },
+      {
+        "name": "青天印记乙位",
+        "fragments": 300,
+        "position_id": 10
+      },
+      {
+        "name": "青天印记丙位",
+        "fragments": 280,
+        "position_id": 9
+      },
+      {
+        "name": "青天印记丁位",
+        "fragments": 260,
+        "position_id": 8
+      },
+      {
+        "name": "青天印记戊位",
+        "fragments": 240,
+        "position_id": 7
+      },
+      {
+        "name": "青天印记己位",
+        "fragments": 220,
+        "position_id": 6
+      },
+      {
+        "name": "青天印记庚位",
+        "fragments": 200,
+        "position_id": 5
+      },
+      {
+        "name": "青天印记辛位",
+        "fragments": 200,
+        "position_id": 4
+      },
+      {
+        "name": "青天印记壬位",
+        "fragments": 200,
+        "position_id": 3
+      },
+      {
+        "name": "青天印记癸位",
+        "fragments": 200,
+        "position_id": 2
+      },
+      {
+        "name": "青天印记附近",
+        "fragments": 180,
+        "position_id": 1
+      }
+    ],
+    "period_years": 100,
+    "challenge_cap": 5,
+    "apk_check": {
+      "source": "tianxinyinjiposition._ID 和 _PName 核位置，不含产量。"
+    }
+  },
+  {
+    "file": "assets/fdea093c99c9be86a52b61da.png",
+    "sha256": "47671b81365e17ee97d971b1f0bc9c8aababc04a54670886ff0a9fa15e6bcacb",
+    "guide_id": "692953341533095065",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkULvFILvqyyS8kTkWeKn6NgX1wz.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "只适用于排行榜。累计奖励看图9。",
+    "title": "天道尸煞上榜门槛",
+    "units": "累计磨灭煞气按点",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      722,
+      1315
+    ],
+    "image_review": "中间重复四次的红色提示只计一条。",
+    "unresolved_regions": [
+      "略去个人进度和活动倒计时。"
+    ],
+    "unverified_mechanics": [
+      "正文称1伤害对应1煞气，图上不能单独验证换算。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 41,
+        "guides_text_line_1based": 35
+      }
+    ],
+    "records": [
+      {
+        "name": "逆伐天道榜",
+        "threshold": 15000000,
+        "comparison": ">=",
+        "display": "1500万"
+      }
+    ]
+  },
+  {
+    "file": "assets/a841188faa7d3f3ef30cb769.png",
+    "sha256": "8c7c8cfa0bebb4f8a3b9f81267d11bbe5be5fccc8c8d8172ebd4ca22bfe29baf",
+    "guide_id": "692953341533095065",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FiJ71ypJWvawiZtBHabKQ73jebAA.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "活动结束后邮件发放。按榜单名次读取。两列为图标，左按图19与正文资源说明、右按图6同形图标推定，物名未明示。",
+    "title": "天道尸煞·大道酬勤排行榜奖励",
+    "units": "名次按名，煞气门槛按万点，天道法则按点，天心印记碎片按枚",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      762,
+      1315
+    ],
+    "image_review": "核对顶部说明和底部选中页签。由上到下五行各两格。",
+    "unresolved_regions": [
+      "第六行数量被页签挡住，留为未知。"
+    ],
+    "unverified_mechanics": [
+      "不外推后续档位或两类奖励能否同时领取。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 41,
+        "guides_text_line_1based": 35
+      },
+      {
+        "paragraphs_index": 99,
+        "guides_text_line_1based": 82
+      }
+    ],
+    "records": [
+      {
+        "name": "排行榜",
+        "rank": 1,
+        "law": 2500,
+        "fragments": 500
+      },
+      {
+        "name": "排行榜",
+        "rank": 2,
+        "law": 2300,
+        "fragments": 460
+      },
+      {
+        "name": "排行榜",
+        "rank": 3,
+        "law": 2100,
+        "fragments": 420
+      },
+      {
+        "name": "排行榜",
+        "rank": 4,
+        "law": 1900,
+        "fragments": 380
+      },
+      {
+        "name": "排行榜",
+        "rank": 5,
+        "law": 1700,
+        "fragments": 340
+      }
+    ],
+    "icon_names_inferred": true
+  },
+  {
+    "file": "assets/de9c95f09e660382b796a697.png",
+    "sha256": "c662de648da1a35be797595ddc8f3376f1be770d9ed78be61864c5807b76aa8b",
+    "guide_id": "692953341533095065",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FliLF08Mz21w2FOUvJhg0lXdxGzM.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "活动结束后邮件发放。只发达到的最高一项，不累加。两列为图标，左按图19与正文资源说明、右按图6同形图标推定，物名未明示。",
+    "title": "天道尸煞·大道酬勤磨灭煞气奖励",
+    "units": "名次按名，煞气门槛按万点，天道法则按点，天心印记碎片按枚",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      762,
+      1315
+    ],
+    "image_review": "核对顶部说明和底部选中页签。由上到下五行各两格。",
+    "unresolved_regions": [
+      "第六行数量被页签挡住，留为未知。"
+    ],
+    "unverified_mechanics": [
+      "不外推后续档位或两类奖励能否同时领取。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 41,
+        "guides_text_line_1based": 35
+      },
+      {
+        "paragraphs_index": 99,
+        "guides_text_line_1based": 82
+      }
+    ],
+    "records": [
+      {
+        "name": "磨灭煞气",
+        "threshold_wan": 100,
+        "law": 100,
+        "fragments": 20
+      },
+      {
+        "name": "磨灭煞气",
+        "threshold_wan": 300,
+        "law": 200,
+        "fragments": 40
+      },
+      {
+        "name": "磨灭煞气",
+        "threshold_wan": 500,
+        "law": 300,
+        "fragments": 60
+      },
+      {
+        "name": "磨灭煞气",
+        "threshold_wan": 700,
+        "law": 400,
+        "fragments": 80
+      },
+      {
+        "name": "磨灭煞气",
+        "threshold_wan": 1000,
+        "law": 500,
+        "fragments": 100
+      }
+    ],
+    "icon_names_inferred": true
+  },
+  {
+    "file": "assets/266f02f3a7de16869a270d98.png",
+    "sha256": "3df6370d3979901cf4d9b913b944e23583c7c5168d0a8a00aa41216943539559",
+    "guide_id": "692953341533095065",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrFZbF5YeAG-Mf1XYLFdV0sh8sqg.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "探索奖励三档，难度100%。两行独立日志均为净化一只，灵晶仅按明确出现的文字记录。",
+    "title": "苍天境天启·净化消耗和感悟记录",
+    "units": "天道印记和灵晶按枚，感悟按点",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      842,
+      1534
+    ],
+    "image_review": "顶部境界与感悟分母，下方三道具分母及末两条完整事件。",
+    "unresolved_regions": [
+      "上方残行不可配对。省略棋盘布局与个人信息。"
+    ],
+    "unverified_mechanics": [
+      "两次同值不构成固定兑换率，未提及灵晶不等于零掉落。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 56,
+        "guides_text_line_1based": 48
+      },
+      {
+        "paragraphs_index": 58,
+        "guides_text_line_1based": 50
+      },
+      {
+        "paragraphs_index": 71,
+        "guides_text_line_1based": 61
+      }
+    ],
+    "records": [
+      {
+        "name": "苍天境-天启",
+        "insight_target": 6000,
+        "reward_tier": 3,
+        "difficulty_pct": 100
+      },
+      {
+        "name": "净化",
+        "crystals_required": 5
+      },
+      {
+        "name": "双倍",
+        "crystals_required": 5
+      },
+      {
+        "name": "挪移",
+        "crystals_required": 5
+      },
+      {
+        "name": "苍天贪煞",
+        "count": 1,
+        "marks_spent": 7,
+        "insight_gained": 107,
+        "extra": {
+          "挪移灵晶": 1
+        }
+      },
+      {
+        "name": "苍天嗔煞",
+        "count": 1,
+        "marks_spent": 7,
+        "insight_gained": 107,
+        "extra": null
+      }
+    ],
+    "apk_check": {
+      "source": "tiandaolingwu 11 核境界、档次和感悟物品16454，tiandaozhisha 11、12 核煞名。"
+    }
+  },
+  {
+    "file": "assets/39e95badaf13c6380ef4b2d3.png",
+    "sha256": "3f8d0f06aad225d8b1fe0e8026e08c2f9eb33677142552d74f716d7a8fdef648",
+    "guide_id": "692953341533095065",
+    "ordinal": 11,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlUaBOf64Ka_TGhb7WtNAaHjLPc8.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "首格名称按原文与图标推定，后两格仅标颜色，不推断丹名。按画面自上而下排列。",
+    "title": "领悟之礼·苍天两阶与青天四阶",
+    "units": "首格天道法则按点，后两格按枚",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      722,
+      1315
+    ],
+    "image_review": "弹窗内逐行核左栏阶段、三列数字。第六行贴近裁切边，数量仍可读。",
+    "unresolved_regions": [
+      "领取状态不录。"
+    ],
+    "unverified_mechanics": [
+      "展示顺序未必等于提升顺序，不能据此推算漏掉的阶段。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 61,
+        "guides_text_line_1based": 52
+      }
+    ],
+    "records": [
+      {
+        "name": "苍天境-天化",
+        "law": 2000,
+        "second_color": "赤",
+        "second_qty": 3,
+        "third_color": "绿",
+        "third_qty": 3
+      },
+      {
+        "name": "苍天境-天极",
+        "law": 2000,
+        "second_color": "黄",
+        "second_qty": 3,
+        "third_color": "绿",
+        "third_qty": 3
+      },
+      {
+        "name": "青天境-天元",
+        "law": 1000,
+        "second_color": "赤",
+        "second_qty": 1,
+        "third_color": "绿",
+        "third_qty": 1
+      },
+      {
+        "name": "青天境-天灵",
+        "law": 1000,
+        "second_color": "黄",
+        "second_qty": 1,
+        "third_color": "绿",
+        "third_qty": 1
+      },
+      {
+        "name": "青天境-天化",
+        "law": 1000,
+        "second_color": "赤",
+        "second_qty": 1,
+        "third_color": "绿",
+        "third_qty": 1
+      },
+      {
+        "name": "青天境-天极",
+        "law": 1000,
+        "second_color": "黄",
+        "second_qty": 1,
+        "third_color": "绿",
+        "third_qty": 1
+      }
+    ],
+    "apk_check": {
+      "source": "tiandaolingwu 按 _Name1 与 _Name3 校验境界名，数量取图。"
+    }
+  },
+  {
+    "file": "assets/1b56fb1131caccd8805e5f84.png",
+    "sha256": "b4f69c5ed31d85d34828d34923c4ab0bc39f69649a0a0a5513645dfc55328607",
+    "guide_id": "692953341533095065",
+    "ordinal": 12,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjV4ifXjs_yFQk61iotWelGRjMHA.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "悟道茶叶消耗天意。正文第66行写作“真意”，图示和旧包一致采用天意。按显示顺序匹配，茶壶本源索引为14。",
+    "title": "天道宝库前六项兑换与法旨效果",
+    "units": "每次换一件，成本按货币点，次数按右侧分母",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      762,
+      1315
+    ],
+    "image_review": "左栏产物，中栏货币及分母，右栏次数分母，逐行配对。",
+    "unresolved_regions": [
+      "第七行被截断，个人持有量不录。"
+    ],
+    "unverified_mechanics": [
+      "次数重置周期未明。法旨效果取旧包说明和正文，不从价格反推。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 23,
+        "guides_text_line_1based": 19
+      },
+      {
+        "paragraphs_index": 76,
+        "guides_text_line_1based": 65
+      },
+      {
+        "paragraphs_index": 77,
+        "guides_text_line_1based": 66
+      },
+      {
+        "paragraphs_index": 82,
+        "guides_text_line_1based": 70
+      }
+    ],
+    "records": [
+      {
+        "name": "天道茶壶",
+        "quantity": 1,
+        "currency": "天意",
+        "cost": 2000,
+        "limit_display": 1,
+        "apk_index": 1,
+        "show_order": 1
+      },
+      {
+        "name": "悟道茶叶",
+        "quantity": 1,
+        "currency": "天意",
+        "cost": 100,
+        "limit_display": 10,
+        "apk_index": 2,
+        "show_order": 2
+      },
+      {
+        "name": "普通天道法旨",
+        "quantity": 1,
+        "currency": "愿力",
+        "cost": 500,
+        "limit_display": 30,
+        "apk_index": 3,
+        "show_order": 3,
+        "apk_effect": {
+          "max_used_per_explore": 1,
+          "reward_multiplier": 1.5,
+          "exploration_points": 1.5
+        }
+      },
+      {
+        "name": "极品天道法旨",
+        "quantity": 1,
+        "currency": "上品灵石",
+        "cost": 10,
+        "limit_display": 30,
+        "apk_index": 4,
+        "show_order": 4,
+        "apk_effect": {
+          "max_used_per_explore": 1,
+          "reward_multiplier": 2,
+          "exploration_points": 2
+        }
+      },
+      {
+        "name": "天道茶壶本源",
+        "quantity": 1,
+        "currency": "上品灵石",
+        "cost": 50,
+        "limit_display": 1,
+        "apk_index": 14,
+        "show_order": 5
+      },
+      {
+        "name": "造化道鼎",
+        "quantity": 1,
+        "currency": "上品灵石",
+        "cost": 50,
+        "limit_display": 1,
+        "apk_index": 5,
+        "show_order": 6
+      }
+    ],
+    "apk_check": {
+      "source": "tiandaobaoku 按 _Show，拆 _ItemID 和 _ItemNum 关联 tableitem，核 _Times。法旨说明见16449、16450。"
+    }
+  },
+  {
+    "file": "assets/2193797f463dc5c0be296c27.png",
+    "sha256": "e77d4acd0fc95487a6e2bfb7f8715d83ab89631c99b81b5734be46faacadf8c4",
+    "guide_id": "692953341533095065",
+    "ordinal": 13,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoVgWS2YtngmU1VJVYBCHtJHi0Jb.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "图示熟练度分母200。基础产量和临时加杯分开，单次耗时由正文与旧包核对。",
+    "title": "灵宝级天道茶壶单次配方和本源加杯",
+    "units": "茶叶按片，灵石与灵液按点，茶按杯，时间按小时",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      762,
+      1315
+    ],
+    "image_review": "顶部级别、每次可得、熟练度分母，右侧本源，底部材料分母与绿色次数。",
+    "unresolved_regions": [
+      "略去持有量。"
+    ],
+    "unverified_mechanics": [
+      "不能把200解释为泡茶次数，未验证每泡增加的熟练度或提升后的消耗。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 76,
+        "guides_text_line_1based": 65
+      },
+      {
+        "paragraphs_index": 77,
+        "guides_text_line_1based": 66
+      }
+    ],
+    "records": [
+      {
+        "name": "灵宝",
+        "proficiency_target": 200,
+        "cost": {
+          "灵石": 40000,
+          "灵液": 1000,
+          "悟道茶叶": 3
+        },
+        "base_cups": 1,
+        "hours": 24
+      },
+      {
+        "name": "天道茶壶本源",
+        "required": 1,
+        "brews": 30,
+        "extra_cups_per_brew": 1
+      }
+    ],
+    "apk_check": {
+      "source": "skywaytea._Grade1、_Time 对级别与时间。tableitem 16477 对临时加杯，16475 说明使用茶壶时额外获得6片茶叶，属旧包一次性说明，不是每泡返还。",
+      "activation_leaves": 6
+    }
+  },
+  {
+    "file": "assets/6e5b7dd63b9bd440a1f14e59.png",
+    "sha256": "6e7963d7ec02c8a9089820cfbb1fcee01530b177b23165e7ca43156519619e3b",
+    "guide_id": "692953341533095065",
+    "ordinal": 18,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhFDIvsMLdbrSSEKd3GOtn-96oKe.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "与既有图15同为88级面板。仅新增按色槽对应的喂养单位值，未重复录入属性总额。游历状态和数字共存，不能说明此时能操作。",
+    "title": "外出游历时三色符文喂养与反哺",
+    "units": "每枚符文永久增加的对应属性点数",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      722,
+      1315
+    ],
+    "image_review": "上部取攻防血括号第二项，下部取红黄绿已喂养分子。依次相除为1090/109、1100/110、5700/114。",
+    "unresolved_regions": [
+      "个人进度、消息及已有升级表不重复收录。"
+    ],
+    "unverified_mechanics": [
+      "颜色到名称的对应由商数、属性类型和旧包说明推定。图15非独立样本，另用图16复算。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 97,
+        "guides_text_line_1based": 81
+      },
+      {
+        "paragraphs_index": 100,
+        "guides_text_line_1based": 83
+      }
+    ],
+    "records": [
+      {
+        "name": "天道灵纹",
+        "color": "红",
+        "stat": "攻击",
+        "per_rune": 10,
+        "item_id": 16479
+      },
+      {
+        "name": "天道元纹",
+        "color": "黄",
+        "stat": "防御",
+        "per_rune": 10,
+        "item_id": 16480
+      },
+      {
+        "name": "天道祖纹",
+        "color": "绿",
+        "stat": "生命",
+        "per_rune": 50,
+        "item_id": 16481
+      }
+    ],
+    "apk_check": {
+      "source": "skywayfuwen._PropID 连接 tableitem._Desc。以 evidence8_worldspirit.json 图16的非零喂养数乘单位值，复核其反哺第二项。"
+    }
+  },
+  {
+    "file": "assets/baf1875e92135e8966143cee.png",
+    "sha256": "6a84021869cd7f04e09dedfb04ea1eb00ec2788e126451d3c63bdd532ed69d39",
+    "guide_id": "692953341533095065",
+    "ordinal": 19,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkjMP-iL7DX5hOKdYQcK7ctyIa5W.png",
+    "source_post": "https://www.taptap.cn/moment/692953341533095065",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1752290017,
+    "version": null,
+    "scope": "仅一次窗口读数。图示保留最新三份，超出自动销毁。按正文与图18识别符文，未标本次合并份数。",
+    "title": "游历奖励窗口与留存上限",
+    "units": "法则按点，符文按枚，留存按份",
+    "confidence": "公开原图目视核对，图中未标版本。旧包仅指 Android 1.1.6 静态配置，当前服未实测。",
+    "image_size_px": [
+      860,
+      1560
+    ],
+    "image_review": "弹窗 y=550–1035。第一格左缘略裁，数量完整。中间三格按红黄绿读取。",
+    "unresolved_regions": [
+      "右侧第五格被截，名称与数量未知，后续格不可见。"
+    ],
+    "unverified_mechanics": [
+      "无法推定每趟固定产量、概率或按游历时长计算的公式。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "paragraphs_index": 99,
+        "guides_text_line_1based": 82
+      },
+      {
+        "paragraphs_index": 100,
+        "guides_text_line_1based": 83
+      },
+      {
+        "paragraphs_index": 102,
+        "guides_text_line_1based": 84
+      },
+      {
+        "paragraphs_index": 103,
+        "guides_text_line_1based": 85
+      }
+    ],
+    "records": [
+      {
+        "name": "天道法则",
+        "shown_quantity": 2579
+      },
+      {
+        "name": "天道灵纹",
+        "shown_quantity": 29
+      },
+      {
+        "name": "天道元纹",
+        "shown_quantity": 29
+      },
+      {
+        "name": "天道祖纹",
+        "shown_quantity": 28
+      }
+    ],
+    "retention_latest": 3,
+    "icon_names_inferred": true
+  }
+]

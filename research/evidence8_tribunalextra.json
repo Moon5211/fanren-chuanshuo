@@ -1,0 +1,180 @@
+[
+  {
+    "file": "assets/c1c45bc25683b7d93d0ff05e.png",
+    "sha256": "7b8d15e48e4c72ec7c4f2337f617174c50d61e9113475eeb342bcadf377de442",
+    "guide_id": "706625801080015931",
+    "ordinal": 12,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fvn1vDHz84n6g9BTiElIzx8eEbNL.png",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "title": "九重天奇珍会·获取范围与领悟频次差异",
+    "scope": "两行标价与核心图07重复，仅作证据对照。原图未写币种，获取限定和优先级属于作者判断。",
+    "units": "防御按点，百分比单列，价格按图示数字",
+    "confidence": "公开原图目视核对，截图无版本。旧包仅对照 Android 1.1.6 静态字段，观点未经实测。",
+    "image_size_px": [
+      3402,
+      205
+    ],
+    "image_review": "上下两行各六栏。神功示例与核心07防御两字段一致。真意行明写每天，非另一攻略的每百年。两行均写只能氪金，并建议有预算者搭配购买，属于攻略判断。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "无法由同价确定真意货架归属，也不能由静态表证明仅可付费获取或自动每日增长。",
+      "右栏括号内50/个为展示单价。45个的依据是效果栏，不把50当成购买数量。"
+    ],
+    "review": "完整结构化",
+    "records": [
+      {
+        "name": "奇珍会神功与真意的获取限定",
+        "image_box": [
+          2,
+          1,
+          3400,
+          204
+        ],
+        "compared_core_image": 7,
+        "compared_rows": [
+          5,
+          8
+        ],
+        "image_claim": "两行均称只能氪金获取",
+        "post_line_36": "正文另列愿力兑换防御真意，不能把奇珍会渠道扩大到全部真意。",
+        "frequency": "每天天地道场领悟",
+        "other_frequency": "攻略664941210875462850图12写每百年天地道场领悟，两者未做时间换算。",
+        "displayed_rows": [
+          {
+            "name": "神界神功",
+            "realm": "大罗金仙",
+            "place": "九重天奇珍会",
+            "example_defense": 121630,
+            "skill_defense_pct": 9,
+            "listed_total": 4500
+          },
+          {
+            "name": "神界真意",
+            "realm": "大罗金仙",
+            "place": "九重天奇珍会",
+            "defense_per_daily_insight": 2,
+            "quantity_in_effect": 45,
+            "listed_total": 2250,
+            "price_parentheses": "50/个"
+          }
+        ]
+      }
+    ],
+    "independent_sample": false,
+    "apk_check": {
+      "shop": "nineheavenshop 类型2的90家奇珍会均需等级151（大罗金仙1阶）。与凡间奇珍会顶层不同。",
+      "skill": "按 evidence7_gong 图1、4的九本奇珍会神功逐本核对。item._Level 均151，_GoldPrice 合计4500。辅纹类型3逐本求和 Base×Max 得121630，主纹类型3合计 Base 为9，与图中+9%相符，不再乘Max。",
+      "idea": "heavenearthidea 类型2与 item 联表有90项同为每次悟道防御+2、GoldPrice 50。图示可购45个，不能拿90项代替购买上限。"
+    }
+  },
+  {
+    "file": "assets/6aef149fb280e3a0ae475d08.png",
+    "sha256": "8915ef9c5fafa83a157d629420af88370d86f53069094d101eccb2f5a4955cbc",
+    "guide_id": "706625801080015931",
+    "ordinal": 13,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FroIFbxU2zF5KuTHAlShbW415mJy.png",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "title": "神功真意与心法的预算差额",
+    "scope": "截图比较两种投入方式。全神功、全真意仅沿用该图用语。神功的百分比与真意的逐次收益分开。",
+    "units": "预算按图示数字，未标币种。攻诀按本，防御按点。",
+    "confidence": "公开原图目视核对，截图无版本。旧包仅对照 Android 1.1.6 静态字段，观点未经实测。",
+    "image_size_px": [
+      1648,
+      303
+    ],
+    "image_review": "蓝底正文第一行核总价与差额，第二至四行核对阶段、攻诀差额、百分比、日增量及争夺星级。",
+    "unresolved_regions": [
+      "省略界面身份标识及末行与本次比较无关的评论。"
+    ],
+    "unverified_mechanics": [
+      "攻诀差额、全心法增幅、争夺界主和进度优势均未由实战验证。图12写功法百分比防御，图13写全心法，不合并为两次加成。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "两组预算",
+        "image_box": [
+          31,
+          68,
+          1596,
+          115
+        ],
+        "skill_total": 4500,
+        "idea_total": 2250,
+        "combined": 6750,
+        "heart_total": 5200,
+        "difference": 1550,
+        "comparison": "核心07第9、10行相加为150+5050=5200，截图未明列此拆分。"
+      },
+      {
+        "name": "神功路线相对心法路线的作者估算",
+        "image_box": [
+          31,
+          111,
+          1596,
+          217
+        ],
+        "attack_manuals_delta": -30,
+        "heart_bonus_pct": 9,
+        "defense_delta_per_day": 90,
+        "contested_stars": [
+          8,
+          9
+        ],
+        "condition": "作者认为心法优势集中在开局至玄仙。按图12每个真意加2、45个均已领悟、每天悟道一次，且对照组无此加成，才得90。"
+      }
+    ],
+    "apk_check": {
+      "shop": "凡间 shop 奇珍会顶层 _needlevel=51（分神1阶）、_chongz=3000。该字段与预算5200及九重天入口等级151含义不同。"
+    }
+  },
+  {
+    "file": "assets/53b151fc7970ba80c58902ce.png",
+    "sha256": "77f3b188a26a6d0ceeddb47461a78a4b23362e2e80baed09f8d24f6ce71aaf88",
+    "guide_id": "706625801080015931",
+    "ordinal": 14,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnIQdUBaTtv2hO1wjNDIkei2D05m.png",
+    "source_post": "https://www.taptap.cn/moment/706625801080015931",
+    "author": "茄茄茄",
+    "post_edited_unix": 1758991882,
+    "version": null,
+    "title": "两种顶楼路线的阶段判断",
+    "scope": "上下两段均为攻略观点。图13另用境界描述，未给境界与年数的换算。",
+    "units": "按原图年数，不换算现实天数",
+    "confidence": "公开原图目视核对，截图无版本。旧包仅对照 Android 1.1.6 静态字段，观点未经实测。",
+    "image_size_px": [
+      894,
+      197
+    ],
+    "image_review": "上段对照心法收集、攻诀与额外防御，下段分别写两万前和两万年后。",
+    "unresolved_regions": [
+      "省略社交界面身份标识。"
+    ],
+    "unverified_mechanics": [
+      "两万年仅是原作者估计，不是商店解锁条件或已测交叉点。恰好两万年未说明。"
+    ],
+    "review": "部分核对",
+    "records": [
+      {
+        "name": "路线强弱的时间分界说法",
+        "image_box": [
+          56,
+          32,
+          864,
+          193
+        ],
+        "years": 20000,
+        "before": "心法顶楼",
+        "after": "神功顶楼",
+        "at_boundary": null,
+        "premise": "作者假设后期心法可集齐，差异还包括攻诀数量及神功的额外防御等属性。"
+      }
+    ]
+  }
+]

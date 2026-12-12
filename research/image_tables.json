@@ -36,7 +36,10 @@
       },
       {
         "cycle_position": 8,
-        "material": "墨烛铁"
+        "material": "墨蚀铁",
+        "apk_material": "墨烛铁",
+        "apk_item_id": 773,
+        "note": "核心图17及仙界攻略图18均作墨蚀铁。物品名用旧包原文，实物映射待确认。"
       },
       {
         "cycle_position": 9,

@@ -48,7 +48,11 @@ def compare_treasures(levels, current, *, liquid, income_per_day, days_to_unlock
         if not 1 <= rank < len(levels):
             raise ValueError("Current rank does not have a known adjacent upgrade")
         previous, next_level = levels[rank-1:rank+1]
-        cost = next_level["upgrade_liquid"]
+        # In figure 11 each row gives the price of LEAVING the displayed
+        # star. A caller supplying a target-only quote may omit the first fee.
+        cost = previous.get("upgrade_liquid")
+        if cost is None:
+            cost = next_level["upgrade_liquid"]
         if item == "purple_bottle":
             delta = (next_level["purple_pill_count"] * pill_xp[next_level["purple_pill_tier"]] -
                      previous["purple_pill_count"] * pill_xp[previous["purple_pill_tier"]])

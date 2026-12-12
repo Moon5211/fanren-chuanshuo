@@ -1,0 +1,364 @@
+[
+  {
+    "file": "assets/c56c68942b2a23883d9301e1.png",
+    "sha256": "0b903b3ba7c91ca20eecd3bb38b6d83d8a7b88d3548bdb93ce21d67cc4e2c744",
+    "guide_id": "708110454823586424",
+    "ordinal": 1,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fmf6fNT3PQanl2czAjeWfbTpNS6J_20260205152140.png",
+    "source_post": "https://www.taptap.cn/moment/708110454823586424",
+    "author": "伸爪爪剑圣",
+    "post_edited_unix": 1771152083,
+    "image_size_px": [
+      3652,
+      4528
+    ],
+    "title": "3.2版氪金优先级表·T0至T2.5（已作废）",
+    "version": "3.2",
+    "review": "部分核对",
+    "scope": "原帖已作废，仅作历史对照。档位为作者的道具优先级，条件为作者判断。2026年预算分档另图，不并入本表。",
+    "units": "价格按图中数值，万按10000换算，原图未标币种。unit_price为每个标价，count为件数或本数。属性按点，探索按图示周期。",
+    "confidence": "逐行目视核对两版表格，复算组合价。Android APK 1.1.6 静态描述仅旁证部分条目，不代表现服或iOS。",
+    "image_review": "原图自上而下第1至17行，y=105至1228，列界x=134、396、1229、3446。对照2026图第1至17行（y约132至1253），按名称匹配，17项标价均相同。道花T1降至T2，神界真意T1降至T1.5，二层六星心法T1.5升至T1。2026图新增道具定位栏。",
+    "unresolved_regions": [
+      "第18行起T3至T6未逐项核对，不计入本次记录。"
+    ],
+    "unverified_mechanics": [
+      "旧包方舟、天渊灵引诀写每百年，图写每天，未验证换算。旧包天渊灵引诀另有每百年悟道属性获取效率增加50%，两表未列。",
+      "旧包造化玉碟与表中造化玉蝶用字不同。元婴出窍真诀旧包_GoldPrice为0，不能据此推翻图价或认定免费。",
+      "本元匣件数由总价与单价推得，旧包两种各限18个，未证实随机属性必按图均分。丹火等组合未拆价，16%未判定为百分点。",
+      "满级示例、运转倍率与灵根条件仅按图记录，未实测。"
+    ],
+    "comparison_source": {
+      "file": "assets/f0035853573d840e2e1bf587.png",
+      "sha256": "913d3358a9ed0c639810593173366e3e94b3760145db29d183ce123040641552",
+      "guide_id": "770355251092917948",
+      "ordinal": 1,
+      "image_url": "https://img2-tc.tapimg.com/moment/etag/Fsz7eEzYT6vZwAajVM7qRDrmNTT3_20260218135949.png",
+      "source_post": "https://www.taptap.cn/moment/770355251092917948",
+      "author": "伸爪爪剑圣",
+      "post_edited_unix": 1771394410,
+      "image_size_px": [
+        4154,
+        4885
+      ]
+    },
+    "apk_check": {
+      "source": "Android 1.1.6 apk_tableitem._ID/_Name/_GoldPrice/_Desc",
+      "note": "desc_matches为描述片段。价格字段不推定币种。"
+    },
+    "records": [
+      {
+        "row": 1,
+        "name": "元婴出窍真诀",
+        "tier": "T0",
+        "price": 100,
+        "effect": "出窍每步由3秒降至1秒",
+        "condition": "长期靠出窍积累材料和灵石时优先。",
+        "comparison_2026": {
+          "row": 1,
+          "tier": "T0",
+          "price": 100
+        },
+        "apk": [
+          {
+            "item_id": 97,
+            "name": "元婴出窍真诀",
+            "gold_price": 0,
+            "desc_matches": [
+              "1秒",
+              "出窍1阶"
+            ]
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "name": "天命石",
+        "tier": "T0.5",
+        "price": 300,
+        "effect": "合计天命坛气运+15000点",
+        "condition": "前中期争帝或界主时看重即时属性。半年进度为作者估算。",
+        "comparison_2026": {
+          "row": 2,
+          "tier": "T0.5",
+          "price": 300
+        },
+        "count": 3,
+        "unit_price": 100,
+        "apk": [
+          {
+            "item_id": 1992,
+            "name": "天命石",
+            "gold_price": 100,
+            "desc_matches": [
+              "5000点",
+              "未激活天命坛时无法使用",
+              "最多使用3个"
+            ]
+          }
+        ]
+      },
+      {
+        "row": 3,
+        "name": "奇珍会1层6本书",
+        "tier": "T0.5",
+        "price": 222,
+        "effect": "青云诀修炼速度+5550点，聚灵诀灵气回复速度+1110点",
+        "condition": "作者仅建议开服首日用于抢境界。",
+        "comparison_2026": {
+          "row": 3,
+          "tier": "T0.5",
+          "price": 222
+        },
+        "count": 6
+      },
+      {
+        "row": 4,
+        "name": "极品混沌方舟",
+        "tier": "T0.5",
+        "price": 100,
+        "effect": "无尽荒域探索+1次/天",
+        "condition": "长期推进荒域。",
+        "comparison_2026": {
+          "row": 4,
+          "tier": "T0.5",
+          "price": 100
+        },
+        "apk": [
+          {
+            "item_id": 16905,
+            "name": "极品混沌方舟",
+            "gold_price": 100,
+            "desc_matches": [
+              "1次每百年"
+            ]
+          }
+        ]
+      },
+      {
+        "row": 5,
+        "name": "神界神功",
+        "tier": "T1",
+        "price": 4500,
+        "effect": "永久属性，表内无细项",
+        "condition": "神界阶段看重战力。",
+        "comparison_2026": {
+          "row": 5,
+          "tier": "T1",
+          "price": 4500
+        }
+      },
+      {
+        "row": 6,
+        "name": "奇珍会3层+顶层心法",
+        "tier": "T1",
+        "price": 5050,
+        "effect": "八重、灵根加成500%时防御+78864点",
+        "condition": "中高投入且重视开服至玄仙竞争，后期同类心法齐备后优势缩小。",
+        "comparison_2026": {
+          "row": 6,
+          "tier": "T1",
+          "price": 5050
+        }
+      },
+      {
+        "row": 7,
+        "name": "青龙、朱雀本元匣",
+        "tier": "T1",
+        "price": 3600,
+        "effect": "每个本元攻击或防御+400点或生命+2000点，每次荒域探索进度+1。图列合计攻防各+4800点、生命+24000点、进度+36",
+        "condition": "以长期增加荒域探索进度为目标。",
+        "comparison_2026": {
+          "row": 8,
+          "tier": "T1",
+          "price": 3600
+        },
+        "count": 36,
+        "unit_price": 100,
+        "apk": [
+          {
+            "item_id": 16699,
+            "name": "青龙本元匣",
+            "gold_price": 100,
+            "desc_matches": [
+              "400点攻击或防御",
+              "2000点生命",
+              "增加1点探索度",
+              "18个"
+            ]
+          },
+          {
+            "item_id": 16701,
+            "name": "朱雀本元匣",
+            "gold_price": 100,
+            "desc_matches": [
+              "400点攻击或防御",
+              "2000点生命",
+              "增加1点探索度",
+              "18个"
+            ]
+          }
+        ]
+      },
+      {
+        "row": 8,
+        "name": "道花",
+        "tier": "T1",
+        "price": 10500,
+        "effect": "每朵攻防各500点、生命2500点、两项抗性各125点。满级示例攻防各175000点、生命875000点",
+        "condition": "高投入推进道源殿品级与荒域探索。",
+        "comparison_2026": {
+          "row": 15,
+          "tier": "T2",
+          "price": 10500
+        },
+        "count": 35,
+        "unit_price": 300
+      },
+      {
+        "row": 9,
+        "name": "神界真意",
+        "tier": "T1",
+        "price": 2250,
+        "effect": "天地道场领悟每个每日防御+2点，45个每日+90点，图列满级+45000点",
+        "condition": "持续领悟积累防御。",
+        "comparison_2026": {
+          "row": 9,
+          "tier": "T1.5",
+          "price": 2250
+        },
+        "count": 45,
+        "unit_price": 50
+      },
+      {
+        "row": 10,
+        "name": "奇珍会2层6星心法",
+        "tier": "T1.5",
+        "price": 150,
+        "effect": "六重、灵根加成400%时防御+1620点，运转5倍为8100点",
+        "condition": "开局推图上天优先，洞虚进仙宗学同类后优势消退。",
+        "comparison_2026": {
+          "row": 7,
+          "tier": "T1",
+          "price": 150
+        }
+      },
+      {
+        "row": 11,
+        "name": "奇珍会2层6星攻诀",
+        "tier": "T1.5",
+        "price": 150,
+        "effect": "六重、灵根加成400%时攻击+1620点，运转5倍为8100点",
+        "condition": "自行上天且初期缺攻击时排在心法后，洞虚学同类后优势消退。",
+        "comparison_2026": {
+          "row": 10,
+          "tier": "T1.5",
+          "price": 150
+        }
+      },
+      {
+        "row": 12,
+        "name": "九天造化灵引溯源诀",
+        "tier": "T2",
+        "price": 120,
+        "effect": "每次探索九天神藏图探索度+1，额外获得造化玉蝶基础属性的10%",
+        "condition": "神界初期缺神功材料，探索结束后仍重视基础属性。",
+        "comparison_2026": {
+          "row": 11,
+          "tier": "T2",
+          "price": 120
+        },
+        "apk": [
+          {
+            "item_id": 16298,
+            "name": "九天造化灵引溯源诀",
+            "gold_price": 120,
+            "desc_matches": [
+              "1点探索度",
+              "造化玉碟10%"
+            ]
+          }
+        ]
+      },
+      {
+        "row": 13,
+        "name": "天渊灵引诀",
+        "tier": "T2",
+        "price": 200,
+        "effect": "天渊探索+1次/天，上古道境属性获取上限提高20%",
+        "condition": "长期探索天渊、收集古藏残图等资源。",
+        "comparison_2026": {
+          "row": 12,
+          "tier": "T2",
+          "price": 200
+        },
+        "apk": [
+          {
+            "item_id": 17759,
+            "name": "天渊灵引诀",
+            "gold_price": 200,
+            "desc_matches": [
+              "每百年额外增加1次",
+              "20%的属性获取上限",
+              "50%的属性获取效率"
+            ]
+          }
+        ]
+      },
+      {
+        "row": 14,
+        "name": "奇珍会顶层丹火+器火+三层典籍",
+        "tier": "T2",
+        "price": 600,
+        "effect": "额外获得1颗丹药或取得更高品质器纹的概率提升16%",
+        "condition": "长期炼丹节省草药或打造高品质词条。",
+        "comparison_2026": {
+          "row": 13,
+          "tier": "T2",
+          "price": 600
+        },
+        "unit_price": 300
+      },
+      {
+        "row": 15,
+        "name": "三界秘诀",
+        "tier": "T2",
+        "price": 39825,
+        "effect": "八重、灵根加成500%时修炼速度+509760点",
+        "condition": "侧重境界进度，预算覆盖T0和T1后考虑。",
+        "comparison_2026": {
+          "row": 14,
+          "tier": "T2",
+          "price": 39825
+        }
+      },
+      {
+        "row": 16,
+        "name": "泽天上古仙丹",
+        "tier": "T2",
+        "price": 207000,
+        "effect": "防御+690000点",
+        "condition": "作者建议投入低于10万时略过。",
+        "comparison_2026": {
+          "row": 16,
+          "tier": "T2",
+          "price": 207000
+        },
+        "price_text": "20.7万"
+      },
+      {
+        "row": 17,
+        "name": "奇珍会3层+顶层攻诀",
+        "tier": "T2.5",
+        "price": 5050,
+        "effect": "八重、灵根加成500%时攻击+78864点",
+        "condition": "重视前中期上天、功德和飘渺园守卫，后期攻击充足时价值下降。",
+        "comparison_2026": {
+          "row": 17,
+          "tier": "T2.5",
+          "price": 5050
+        }
+      }
+    ]
+  }
+]

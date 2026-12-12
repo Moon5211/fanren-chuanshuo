@@ -1,0 +1,159 @@
+[
+  {
+    "file": "assets/21ab821c9be85d0c86f501c0.jpg",
+    "canonical": "images/22.jpg",
+    "canonical_asset": "assets/b587ea448d3a49134a954f40.jpg",
+    "source_image": 22,
+    "sha256": "4ced02a787d1cd020d92566b9ebf227e02b0ac532f84c4c647d291570f963e99",
+    "canonical_sha256": "3196224affe3188a7ba865be0266813937ac44f5ed9baa7b51534e9f6a561ae4",
+    "evidence": "round4_images 图例按原行列定位。高清第1行左中右为少、中、大量仙源气，第4行前两格为少量、大量火髓矿，第7行紫韵草对应速度，第9行火焱芝、厚土果、雷仙兰依次对应火土雷抗。第10行中格天魂菊，右格无图；第11行左中均为炼丹药材，右侧岩石有图无题，高清图标约在(853,1513)至(989,1627)，与核心图末格空标签一致。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差40/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/6fe7e38684a32649e97932c3.png",
+    "canonical": "images/23.jpg",
+    "canonical_asset": "assets/e811539d52bdf590fc3a9236.jpg",
+    "source_image": 23,
+    "sha256": "e74e5726f1efc6316ab7811c319f4788c09e6f5f67ded864c5442e1c61359b45",
+    "canonical_sha256": "c9a2a4f33b9d8460649bfdfa9b9a613f801a9f4ebe0c25b8928b8fe3992d23b8",
+    "evidence": "core_verified 第2至3行共用玉隆天奇珍会，第4至6行洞玄灵宝妙诀卷1、定海珠和化灵晶共用荣华天功德司/奇珍会。高清与核心同尺寸，右列x494至990、y358至562内无横向分隔。第7行图作妖国商人信物，保留原字；APK物品1977作妖域商人信物。倒数第二行天命石在太皇天奇珍会，两版均未列价格或限购。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差48/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/b544f8549a34d33a1ca66361.png",
+    "canonical": "images/26.jpg",
+    "canonical_asset": "assets/3b8718a8b8268e58675116ed.jpg",
+    "source_image": 26,
+    "sha256": "c948febe583e9959396a48ba89bfcdf284354a218560b40c01b397924bd03e7b",
+    "canonical_sha256": "30e8eca055bb8d8e00305d1319607ccd7ec7f0b999949ba681bccdc597741f2e",
+    "evidence": "core_verified 三界界主九档合并列均为1000灵液、9999灵识碎片、1万灵石。六星修速2.35万至2.75万，每隔1图递增500。功德和愿力分别受气运、本源影响，图示为约数。右上千年神果为10年内2倍修速、攻防各75、血750。右中仅一星道庭有值，二至十星待补。左下三至五星帝君名及右中材料名有旧抄录差异，图版本一致。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差64/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "kind": "抄录",
+        "position": "左下帝君工资第3行，120九天神露、258火髓",
+        "old": "曜明帝君",
+        "new": "晖明帝君",
+        "basis": "高清左列y1927至1995可见日旁军，apk_tablenineheaven._Master 第3项同。"
+      },
+      {
+        "kind": "抄录",
+        "position": "左下帝君工资第4行，130九天神露、278火髓",
+        "old": "晧元帝君",
+        "new": "皓元帝君",
+        "basis": "高清左列y1996至2064首字白旁，apk_tablenineheaven 第4项同。"
+      },
+      {
+        "kind": "抄录",
+        "position": "左下帝君工资第5行，140九天神露、298火髓",
+        "old": "云昊帝君",
+        "new": "元灵帝君",
+        "basis": "高清左列y2065至2133，apk_tablenineheaven 第5项同。"
+      },
+      {
+        "kind": "物品名",
+        "position": "右中一星道庭首排，高清x3000至3340、y971至1041",
+        "old": "道碎片",
+        "new": "大道碎片",
+        "basis": "原格150大道碎片，APK物品16711同名。数值150不变。"
+      },
+      {
+        "kind": "字段释义",
+        "position": "左下帝君工资第2列",
+        "old": "heavenly_artifacts",
+        "new": "九天神露",
+        "basis": "高清首行100九天神露，末行180九天神露，APK物品13163。建议注明该字段所指物品，保留接口。"
+      }
+    ]
+  },
+  {
+    "file": "assets/1276b55ecbc0751b5fae7f42.png",
+    "canonical": "images/27.jpg",
+    "canonical_asset": "assets/74abd36edfd55b725836354f.jpg",
+    "source_image": 27,
+    "sha256": "6e95509bb4cce158b27f07aeb8536d8e13f51d70663fd7fc993d2cc49efe61a3",
+    "canonical_sha256": "e84b8e6dd70649f6b52c9ab953e3345e1677cd41e8b2dc00ce8ae713e0b14a0c",
+    "evidence": "core_verified 四块依次核对。首块炼气1阶11，金丹1阶7.0万，分神4阶1亿1202.2万。绿块合体8阶5亿9749.3万，橙块大罗金仙5阶255亿0267.3万。紫块准帝仙8阶1兆0413亿3897.7万折1041338977000点，10阶1兆2600亿2016.2万折1260020162000点。万后一位对应1000点显示精度。右下帝仙至一转圣人四列留空，不能当零或累计值。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差46/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/14f28a6f52f64d9d14f7682d.png",
+    "canonical": "images/29.jpg",
+    "canonical_asset": "assets/3cfdf17662c83aee18fc2672.jpg",
+    "source_image": 29,
+    "sha256": "10c67dc9a1e8c63f2b60f0a03294a8daf738f5b24731de1767b2793d8eea06d3",
+    "canonical_sha256": "28775a9d6b45940ef44d1def6981eafff45e310250a45f8f2dcf2500fac752da",
+    "evidence": "core_verified 三栏从凡品境1颗到合道境97至99重每级470颗，右下均印12.244万。按图示闭区间逐级展开共640项，逐项符合Android APK 1.1.6 apk_tablefeedspirit 等级0至639，合计121970。等级640合道境一百重另配470，计入后恰为122440；保留明细与总计两种口径，不推定满级还须支付。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差42/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": []
+  },
+  {
+    "file": "assets/6970a60e392013f51dead715.png",
+    "canonical": "images/31.jpg",
+    "canonical_asset": "assets/16a7e62302f7f5ef71d57f26.jpg",
+    "source_image": 31,
+    "sha256": "e3182d65029329e7c4a9efcd967cda31fba8a43b817d445d9bce24b032702ea2",
+    "canonical_sha256": "a1050d153188849e4c530f2be78c9a156c28d092188ad74862fc8e0ce63c1fb2",
+    "evidence": "core_verified 上表第10层显示抗土雷、昇阳璃、火元，同时注明星辰戒例外。黄底写有戒与晶时无两类材料。下表10、50、90层星辰晶50、100、150，100及400层秘诀初效250、300。末条抗水火只明确水火属性法术和法宝不造成伤害。两图同版，愿力步长与Android APK 1.1.6 不同，详见差异项。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差46/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "kind": "配置差异",
+        "position": "中部黄底愿力规则，rules.step_rewards[0].every_floors",
+        "old": 50,
+        "new": 20,
+        "basis": "两版原图均为50，保留图值。Android APK 1.1.6 apk_tablegodgangxiandaota 物品668在20/21、40/41层分别100/150、150/200，50/51均200。1至400层逐行符合100+50×向下取整((层数−1)/20)。新值只适用于APK。"
+      },
+      {
+        "kind": "配置边界",
+        "position": "上表材料循环外推到397至400层",
+        "old": "按11种炼制、6种神功材料从首层连续循环",
+        "new": "397至400层炼制材料ID为13153至13156，神功槽依次13150、13151、13146、14028",
+        "basis": "图未列末四层普通材料，不回填原图。APK第397层跳过13152，400层末槽为星辰秘诀卷四。尾数5的八转金丹3颗也占用神功材料槽。"
+      }
+    ]
+  },
+  {
+    "file": "assets/27786bd8b84a07a0a1172222.jpg",
+    "canonical": "images/32.jpg",
+    "canonical_asset": "assets/fd766b69b2b6518a6690a002.jpg",
+    "source_image": 32,
+    "sha256": "5edd93c3280b1bec054728660862726860a8c84d9fade2cb4cf229972fddcb2b",
+    "canonical_sha256": "22dead371af53d0093c9aab2f792344742fd3d49292975f7f3c361ffda8c3477",
+    "evidence": "round4_images 九宫格中帝君160至400每星加30，九组各十名大帝从125至392每行加3。图面未印万或攻击单位。两图同尺寸，二星179及七星314的字形一致，旧抄录须修正。六星281天恒、八星335玄魄保留图字，APK异名另列。两图均转RGB，候选按核心尺寸双三次对齐后转L，逐像素最大亮度差12/255，无一处从低于96跨至高于159或反向。",
+    "equivalent": true,
+    "corrections": [
+      {
+        "kind": "抄录",
+        "position": "上中二星第9位大帝，179，x320至448、y503至550",
+        "old": "天煌大帝",
+        "new": "天煊大帝",
+        "basis": "火旁右部为宣，与本列173煌明的煌不同。apk_tablenineheaveninetyworld._Master ID19同。"
+      },
+      {
+        "kind": "抄录",
+        "position": "左下七星第4位大帝，314，x52至179、y1279至1322",
+        "old": "天霆大帝",
+        "new": "天寰大帝",
+        "basis": "两图放大可见宝盖与罒，APK九十界ID64同。"
+      },
+      {
+        "kind": "配置异名",
+        "position": "中右六星第3位大帝，281",
+        "old": "天恒大帝",
+        "new": "天桓大帝",
+        "basis": "图为竖心旁恒，保留原图。APK九十界ID53木旁桓，仅作别名。"
+      },
+      {
+        "kind": "配置异名",
+        "position": "下中八星首位大帝，335",
+        "old": "玄魄大帝",
+        "new": "玄魂大帝",
+        "basis": "图为白鬼魄，保留原图。APK九十界ID71作魂，仅作别名。"
+      }
+    ]
+  }
+]

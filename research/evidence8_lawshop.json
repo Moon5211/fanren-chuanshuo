@@ -1,0 +1,192 @@
+[
+  {
+    "file": "assets/68dd29fc471e9116365e529e.png",
+    "sha256": "686bef1b3dfbea723c7700be0dfbb4cd09d0734faa0e48f56ec47ea5fabfef4c",
+    "guide_id": "579656921561172060",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuSSj9zox28EDQH5EIHnFlOO6XcJ.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "image_size_px": [
+      1080,
+      1920
+    ],
+    "review": "部分核对",
+    "confidence": "公开原图目视核对，未注明版本。apk 字段仅对照 Android 1.1.6 静态配置，不代表当前服。",
+    "title": "天墓·黄天之墓一段星空古路的法旨消耗和五项所得",
+    "units": "同一段结算，法旨按枚，其余按图示数量。探索次数按次。旧包兑换价按愿力。",
+    "scope": "六行属于同一次结算。图示每次随机入墓，黄天之墓来自日志。右上只有天道宝库入口。旧包天意可兑换宝物，勿把天道法则当成天意。天道茶壶本源旧价仅复核 research/round5_extra_tables.json 2026 年氪金优先级第34行，不另录。",
+    "image_review": "顶部 y=266–315 探索次数，右上宝库，底部 y=1630–1860 随机入墓提示、墓名、消耗和跨行五项所得。坐标框均按原图像素。",
+    "unresolved_regions": [
+      "左右边缘地图名称有截断。省略非核心地图位置和日志身份、年份。"
+    ],
+    "unverified_mechanics": [
+      "不能从单样本反推基础收益、保底或概率。图中没有商店报价，旧包 _Times 的重置周期未核。"
+    ],
+    "state": {
+      "exploration_display": [
+        0,
+        1
+      ],
+      "tomb": "黄天之墓",
+      "random_entry": true,
+      "shop_entry": "天道宝库",
+      "apk": {
+        "tianmu_id": 7,
+        "item_table": "apk_tableitem",
+        "ordinary_edict": {
+          "reward_multiplier": 1.5,
+          "exploration_gain": 1.5,
+          "max_per_exploration": 1
+        },
+        "exchange": {
+          "table": "apk_tabletiandaobaoku",
+          "index": 3,
+          "receive": "普通天道法旨",
+          "amount": 1,
+          "currency": "愿力",
+          "cost": 500,
+          "times_field": 30
+        }
+      }
+    },
+    "records": [
+      {
+        "name": "普通天道法旨",
+        "apk_item_id": 16449,
+        "action": "消耗",
+        "quantity": 1,
+        "image_box": [
+          490,
+          1740,
+          727,
+          1779
+        ]
+      },
+      {
+        "name": "天道法则",
+        "apk_item_id": 16451,
+        "action": "获得",
+        "quantity": 1662,
+        "image_box": [
+          91,
+          1784,
+          343,
+          1823
+        ]
+      },
+      {
+        "name": "天心印记碎片",
+        "apk_item_id": 16462,
+        "action": "获得",
+        "quantity": 114,
+        "image_box": [
+          351,
+          1784,
+          626,
+          1823
+        ]
+      },
+      {
+        "name": "黄天法则",
+        "apk_item_id": 16469,
+        "action": "获得",
+        "quantity": 1671,
+        "image_box": [
+          640,
+          1784,
+          847,
+          1823
+        ]
+      },
+      {
+        "name": "天意",
+        "apk_item_id": 16473,
+        "action": "获得",
+        "quantity": 150,
+        "image_box": [
+          42,
+          1824,
+          176,
+          1860
+        ]
+      },
+      {
+        "name": "天道印记",
+        "apk_item_id": 16474,
+        "action": "获得",
+        "quantity": 24,
+        "image_box": [
+          182,
+          1824,
+          388,
+          1860
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/a36848c1bef7782726fb5328.png",
+    "sha256": "c4d2b05a3e76d0f46bb3dea4155f6bd88f85c660256ebd70fac45b047179fb9d",
+    "guide_id": "579656921561172060",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjmT3CINGIDQVgFoI3uD1xiXExG9.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "image_size_px": [
+      1080,
+      1920
+    ],
+    "review": "部分核对",
+    "confidence": "公开原图目视核对，未注明版本。apk 字段仅对照 Android 1.1.6 静态配置，不代表当前服。",
+    "title": "气运之轮·太阳祖脉最优盘珠与单次机缘点",
+    "units": "亮珠按元素记录，机缘点按每次运转。气运仅保留界面斜线后的数值。",
+    "scope": "本图只证太阳祖脉。金、水、火亮边与同帖太阳行相符。旧包 apk_tabledemonbaseqilindongmountainrange 仅核祖脉名。apk_tabledemonbaseqilindong 的 _cost1 关联麒麟信物，物品说明为额外探索，不能当成本源兑换价。",
+    "image_review": "y=293–337 气运栏，顶部起顺时针核五珠光圈，y=1190–1230 最优提示及收益，左下祖脉名。",
+    "unresolved_regions": [
+      "气运持有量及非核心背景未收录。"
+    ],
+    "unverified_mechanics": [
+      "气运分母160是否为单转消耗未验证。亮珠不证明先后顺序。无本源兑换价，不能外推其他祖脉收益。"
+    ],
+    "state": {
+      "qiyun_display_denominator": 160,
+      "clockwise_from_top": [
+        "金",
+        "木",
+        "水",
+        "火",
+        "土"
+      ],
+      "apk_qiyun_id": 16441
+    },
+    "records": [
+      {
+        "name": "太阳祖脉",
+        "apk_range_id": 4,
+        "lit": [
+          "金",
+          "水",
+          "火"
+        ],
+        "unlit": [
+          "木",
+          "土"
+        ],
+        "optimal_shown": true,
+        "opportunity_points_per_spin": 5,
+        "post_combination_match": true,
+        "image_box": [
+          174,
+          1182,
+          925,
+          1239
+        ]
+      }
+    ]
+  }
+]

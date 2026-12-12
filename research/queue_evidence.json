@@ -1,0 +1,110 @@
+[
+  {
+    "file": "assets/a2ace2d7a1fe2a7177eabd35.jpg",
+    "sha256": "09977e107dd97e1aa18b6bc271900764ac28a52c7900559af0d6698ec041b3f5",
+    "guide_id": "698260898921316949",
+    "ordinal": 4,
+    "title": "神·星落九天八重、下一重预览与六重精研",
+    "review": "完整结构化",
+    "units": "重数按界面分别记录。发动几率、攻击系数及精研百分数为%，雷伤定值为点，发动上限为次/场，时间为游戏年。",
+    "scope": "历史法术详情页。八重与九重是同一法术的当前值和预览值，只能选择其一。精研独立列示，不能把法术重数当作精研等级。",
+    "image_review": "逐栏核对名称、星色、五行、技能按钮、精研六重三项增益、当前与下一重的两段文案、修炼门槛及时间。五行栏显示特殊，两重伤害文案均写雷。数值与 Android 1.1.6 的法术和精研配置分栏吻合。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "鸡蛋饼",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "post_edited_unix": 1755874749,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhQK4GR1v8U-NYaUShIYTdBJzxP-.jpg",
+    "confidence": "原图已目视核对。发帖时游戏版本未注明。APK 只核实静态文案及数值。",
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablespells #340 的 _Word、_Level8、_Level9 和 _cost9，tablespellupgrade 的 _Level=6",
+      "next_cost_raw": "191;1080",
+      "condition": "191 关联 tablelevel._level 对应准帝仙1阶。72年直接取图，不从 1080 单例推算通用换算率。"
+    },
+    "unverified_mechanics": ["精研概率加成按百分点还是相对比例计算", "概率加成是否参与100%优先队列", "整体伤害加成与抗性结算顺序"],
+    "records": [
+      {
+        "spell_id": 340,
+        "name": "神·星落九天",
+        "purple_stars": 5,
+        "displayed_affinity": "特殊",
+        "effect_name": "星落九天",
+        "element": "雷",
+        "rank": 8,
+        "chance_pct": 4,
+        "attack_pct": 17,
+        "flat": 143629,
+        "base_activations_per_battle": 2,
+        "study": {
+          "rank": 6,
+          "damage_bonus_pct": 18,
+          "extra_triggers": 1,
+          "chance_bonus_pct": 2
+        },
+        "next_rank_preview": {
+          "rank": 9,
+          "element": "雷",
+          "chance_pct": 4,
+          "attack_pct": 17,
+          "flat": 151501,
+          "base_activations_per_battle": 2,
+          "requires": "准帝仙1阶",
+          "training_years": 72
+        },
+        "actions": ["更换", "精研", "开始修炼"]
+      }
+    ]
+  },
+  {
+    "file": "assets/3f6a04c56b4900f2e639dac1.jpg",
+    "sha256": "1cf51d3ad9691379e9378680e6d0cb27cad5ea76a4d1e6a85242e086be243af7",
+    "guide_id": "698260898921316949",
+    "ordinal": 5,
+    "title": "战斗法宝器纹·太玄天罡剑【神四】",
+    "review": "完整结构化",
+    "units": "发动几率、攻击系数、器纹和祭炼增幅为%，固定金伤与无视抗性为点，发动上限和额外次数为次/场。",
+    "scope": "历史法宝详情页。基础效果需装备后生效，按五条器纹在本件法宝上的显示值记录。两系无视抗性分开保存，不能将无视木抗直接抵扣金抗。",
+    "image_review": "逐栏核对标题、星色、出售开关、品质、装备境界、基础文案、五条器纹、祭炼等级、整体伤害及底部操作。脱下按钮表明当时已装备。基础效果同时核对 tableweapon 和 tableitem。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "鸡蛋饼",
+    "source_post": "https://www.taptap.cn/moment/698260898921316949",
+    "post_edited_unix": 1755874749,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtISpjTJ3_vjnBeH_kMU_oqJkq5W.jpg",
+    "confidence": "原图已目视核对。发帖时游戏版本未注明。APK 可核对法宝基础值及器纹类别，随机器纹数值仅来自此图。",
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableweapon._ItemID = tableitem._ID = 15409。_Start1、_Time、_Damage、_Effect1 与道具说明相符。",
+      "condition": "tableitem._Level=176 关联 tablelevel 得仙君6阶。同系列各品级共用 tableweapon._LimitID=175，该字段不能用作装备境界。",
+      "qiwen_types_in_display_order": [20, 27, 21, 22, 19]
+    },
+    "unverified_mechanics": ["器纹概率加成按百分点还是相对比例计算", "器纹是否改变100%优先队列", "无视抗性是否影响其他技能"],
+    "records": [
+      {
+        "item_id": 15409,
+        "name": "太玄天罡剑【神四】",
+        "purple_stars": 4,
+        "grade": "四品神级神器",
+        "requires": "仙君6阶",
+        "sale_label": "允许出售",
+        "equipped": true,
+        "element": "金",
+        "chance_pct": 8,
+        "attack_pct": 20,
+        "flat": 113027,
+        "base_activations_per_battle": 2,
+        "runes": {
+          "extra_triggers": 3,
+          "element_bonus_pct": 30,
+          "ignore_metal_resistance": 48596,
+          "ignore_wood_resistance": 21967,
+          "chance_bonus_pct": 1
+        },
+        "refinement_level": 0,
+        "refinement_bonus_pct": 0,
+        "actions": ["祭炼", "脱下", "更换"]
+      }
+    ]
+  }
+]

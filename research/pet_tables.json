@@ -21,12 +21,14 @@
       {
         "name": "狂击",
         "damage_per_level": 100,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "狂暴",
         "damage_pct_of_attack": 5,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "狂化",
@@ -132,7 +134,8 @@
       {
         "name": "怒雷破",
         "damage_pct_of_attack": 15,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "御主",
@@ -165,7 +168,8 @@
       {
         "name": "飞龙闪",
         "damage_pct_of_attack": 1.6,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "兽皇诀",
@@ -188,62 +192,74 @@
       {
         "name": "妖刃术",
         "damage_per_level": 22,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "妖咒术",
         "damage_per_level": 20,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "裂天击",
         "damage_pct_of_attack": 10,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "怒元诀",
         "damage_pct_of_attack": 9,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "飞元诀",
         "damage_pct_of_attack": 9,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "妖狂诀",
         "damage_pct_of_attack": 8,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "裂地诀",
         "damage_pct_of_attack": 8,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "碎骨击",
         "damage_pct_of_attack": 7,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "崩山诀",
         "damage_pct_of_attack": 7,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "狂暴打击",
         "damage_pct_of_attack": 6,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "血裂击",
         "damage_pct_of_attack": 6,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "怒意狂击",
         "damage_pct_of_attack": 5,
-        "chance_pct": 10
+        "chance_pct": 10,
+        "trigger_period": "每回合"
       },
       {
         "name": "锻体诀",
@@ -298,7 +314,19 @@
       "shop": "赤明天奇珍会",
       "item": "妖国商人信物",
       "price_upper_spirit": 200,
-      "merit_draw": true
+      "merit_draw": true,
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     },
     "extra_per_levels": 10,
     "max_slots": 10,

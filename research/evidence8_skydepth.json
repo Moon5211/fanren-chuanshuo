@@ -1,0 +1,1164 @@
+[
+  {
+    "file": "assets/c688ebc806049c098a2a4491.png",
+    "sha256": "4a07a04985499e4a07b35fcb788e798f49f2657716d9c8cc70ddc43daf6d1787",
+    "guide_id": "579656921561172060",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkbiAcPj_jVs0T3PqmLL1HQeVldN_20260421091943.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "image_size_px": [
+      523,
+      813
+    ],
+    "title": "荒域祖地·隐玄之域五处探索进度",
+    "units": "挑战和探索按次，进度按界面计数，级别按星",
+    "scope": "只含可见五行。百年挑战祖灵为页顶共用显示，勿按行累加。apk_tablehuangyuzudi 按名称核对 _Total，域名对照 apk_tablewujinhuangyu。",
+    "confidence": "公开原图目视转录，版本未标明。旧包为 Android 1.1.6，不能推定当前服配置。",
+    "image_review": "顶部 y=30–58，五行逐项核对，底部两排从左到右。前两域无锁，其余八域有锁。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "0/3 的分子含义和恢复时点未验证。探索次数与探索进度独立列示。"
+    ],
+    "review": "完整结构化",
+    "state": {
+      "challenge_per_100_years": [
+        0,
+        3
+      ],
+      "hide_completed": false,
+      "selected": "隐玄之域",
+      "tabs": [
+        "隐玄之域",
+        "幽虚之域",
+        "华阳之域",
+        "曜真之域",
+        "紫玉之域",
+        "宝仙之域",
+        "三元之域",
+        "空明之域",
+        "太玄之域",
+        "清虚之域"
+      ],
+      "locked_from_tab": 3
+    },
+    "records": [
+      {
+        "row": 1,
+        "name": "云玄祖地",
+        "spirit": "云玄祖灵",
+        "stars": 1,
+        "explore_count": 0,
+        "progress": 64,
+        "total": 64,
+        "complete": true,
+        "image_box": [
+          23,
+          69,
+          506,
+          201
+        ],
+        "apk": {
+          "id": 1,
+          "npc_id": 17791,
+          "map": 1,
+          "total": 64
+        }
+      },
+      {
+        "row": 2,
+        "name": "白渊祖地",
+        "spirit": "白渊祖灵",
+        "stars": 1,
+        "explore_count": 0,
+        "progress": 64,
+        "total": 64,
+        "complete": true,
+        "image_box": [
+          23,
+          203,
+          506,
+          335
+        ],
+        "apk": {
+          "id": 2,
+          "npc_id": 17792,
+          "map": 1,
+          "total": 64
+        }
+      },
+      {
+        "row": 3,
+        "name": "乾虚祖地",
+        "spirit": "乾虚祖灵",
+        "stars": 1,
+        "explore_count": 0,
+        "progress": 64,
+        "total": 64,
+        "complete": true,
+        "image_box": [
+          23,
+          337,
+          506,
+          469
+        ],
+        "apk": {
+          "id": 3,
+          "npc_id": 17793,
+          "map": 1,
+          "total": 64
+        }
+      },
+      {
+        "row": 4,
+        "name": "离尘祖地",
+        "spirit": "离尘祖灵",
+        "stars": 1,
+        "explore_count": 0,
+        "progress": 64,
+        "total": 64,
+        "complete": true,
+        "image_box": [
+          23,
+          471,
+          506,
+          603
+        ],
+        "apk": {
+          "id": 4,
+          "npc_id": 17794,
+          "map": 1,
+          "total": 64
+        }
+      },
+      {
+        "row": 5,
+        "name": "灵幽祖地",
+        "spirit": "灵幽祖灵",
+        "stars": 1,
+        "explore_count": 0,
+        "progress": 64,
+        "total": 64,
+        "complete": true,
+        "image_box": [
+          23,
+          605,
+          506,
+          737
+        ],
+        "apk": {
+          "id": 5,
+          "npc_id": 17795,
+          "map": 1,
+          "total": 64
+        }
+      }
+    ],
+    "historical_reference": {
+      "source": "research/round5_tables.json",
+      "source_image": 1,
+      "stage": "荒域",
+      "scope": "V3.2 开放表，仅对照玩法名称与阶段"
+    }
+  },
+  {
+    "file": "assets/89107678681b2b9d4939bd8a.png",
+    "sha256": "11198330d0d566513c6a369330e581edb3167d096576013d572f6c046f1bc7eb",
+    "guide_id": "579656921561172060",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjlNyu1wlsN70n4nUTYlz-Ef2xcQ_20260421091754.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "image_size_px": [
+      544,
+      215
+    ],
+    "title": "应劫道碑·四劫域三十六座不选位",
+    "units": "每碑两格，编号 1–9，保留原表顺序",
+    "scope": "四组表头均为“不选”。原文提到ｘ处点亮，本图无ｘ。延康九对均与 research/round5_tables.json 图30红位相同。该图属性对应旧包 apk_tableshanggujiedidaobei 的 2攻、3防、4命。延康首两行图6写攻、防，图30为防御、攻击，保留冲突。",
+    "confidence": "公开原图目视转录，版本未标明。旧包为 Android 1.1.6，不能推定当前服配置。",
+    "image_review": "按左侧红字逐行横读四组，再按组纵核。上皇第四座原序为4、3。坐标覆盖碑名和两数，红字在 x=0–26。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "图30只验证延康红位对应。旧包类型不验证选位，其他三域未见独立最优截图。不能推出点击顺序。"
+    ],
+    "review": "完整结构化",
+    "state": {
+      "header": "不选",
+      "region_order": [
+        "延康",
+        "开皇",
+        "上皇",
+        "赤明"
+      ]
+    },
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "name": "第一座延康应劫道碑",
+        "do_not_select": [
+          2,
+          7
+        ],
+        "row_label": "攻",
+        "apk_id": 1,
+        "apk_type": 3,
+        "label_conflict": true,
+        "image_box": [
+          27,
+          22,
+          141,
+          43
+        ],
+        "image30_attribute": "防御",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "name": "第二座延康应劫道碑",
+        "do_not_select": [
+          3,
+          6
+        ],
+        "row_label": "防",
+        "apk_id": 2,
+        "apk_type": 2,
+        "label_conflict": true,
+        "image_box": [
+          27,
+          43,
+          141,
+          64
+        ],
+        "image30_attribute": "攻击",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "name": "第三座延康应劫道碑",
+        "do_not_select": [
+          8,
+          9
+        ],
+        "row_label": "命",
+        "apk_id": 3,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          64,
+          141,
+          85
+        ],
+        "image30_attribute": "生命",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "name": "第四座延康应劫道碑",
+        "do_not_select": [
+          2,
+          5
+        ],
+        "row_label": "攻",
+        "apk_id": 4,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          85,
+          141,
+          106
+        ],
+        "image30_attribute": "攻击",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "name": "第五座延康应劫道碑",
+        "do_not_select": [
+          1,
+          8
+        ],
+        "row_label": "防",
+        "apk_id": 5,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          106,
+          141,
+          127
+        ],
+        "image30_attribute": "防御",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "name": "第六座延康应劫道碑",
+        "do_not_select": [
+          6,
+          7
+        ],
+        "row_label": "命",
+        "apk_id": 6,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          127,
+          141,
+          148
+        ],
+        "image30_attribute": "生命",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "name": "第七座延康应劫道碑",
+        "do_not_select": [
+          3,
+          9
+        ],
+        "row_label": "攻",
+        "apk_id": 7,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          148,
+          141,
+          169
+        ],
+        "image30_attribute": "攻击",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 8,
+        "column": 1,
+        "name": "第八座延康应劫道碑",
+        "do_not_select": [
+          1,
+          4
+        ],
+        "row_label": "防",
+        "apk_id": 8,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          169,
+          141,
+          190
+        ],
+        "image30_attribute": "防御",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 9,
+        "column": 1,
+        "name": "第九座延康应劫道碑",
+        "do_not_select": [
+          3,
+          5
+        ],
+        "row_label": "命",
+        "apk_id": 9,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          27,
+          190,
+          141,
+          211
+        ],
+        "image30_attribute": "生命",
+        "image30_red_positions_match": true
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "name": "第一座开皇应劫道碑",
+        "do_not_select": [
+          2,
+          4
+        ],
+        "row_label": "攻",
+        "apk_id": 10,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          22,
+          275,
+          43
+        ]
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "name": "第二座开皇应劫道碑",
+        "do_not_select": [
+          4,
+          9
+        ],
+        "row_label": "防",
+        "apk_id": 11,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          43,
+          275,
+          64
+        ]
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "name": "第三座开皇应劫道碑",
+        "do_not_select": [
+          7,
+          9
+        ],
+        "row_label": "命",
+        "apk_id": 12,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          64,
+          275,
+          85
+        ]
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "name": "第四座开皇应劫道碑",
+        "do_not_select": [
+          3,
+          5
+        ],
+        "row_label": "攻",
+        "apk_id": 13,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          85,
+          275,
+          106
+        ]
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "name": "第五座开皇应劫道碑",
+        "do_not_select": [
+          3,
+          8
+        ],
+        "row_label": "防",
+        "apk_id": 14,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          106,
+          275,
+          127
+        ]
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "name": "第六座开皇应劫道碑",
+        "do_not_select": [
+          1,
+          5
+        ],
+        "row_label": "命",
+        "apk_id": 15,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          127,
+          275,
+          148
+        ]
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "name": "第七座开皇应劫道碑",
+        "do_not_select": [
+          5,
+          9
+        ],
+        "row_label": "攻",
+        "apk_id": 16,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          148,
+          275,
+          169
+        ]
+      },
+      {
+        "row": 8,
+        "column": 2,
+        "name": "第八座开皇应劫道碑",
+        "do_not_select": [
+          1,
+          3
+        ],
+        "row_label": "防",
+        "apk_id": 17,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          169,
+          275,
+          190
+        ]
+      },
+      {
+        "row": 9,
+        "column": 2,
+        "name": "第九座开皇应劫道碑",
+        "do_not_select": [
+          4,
+          8
+        ],
+        "row_label": "命",
+        "apk_id": 18,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          161,
+          190,
+          275,
+          211
+        ]
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "name": "第一座上皇应劫道碑",
+        "do_not_select": [
+          1,
+          6
+        ],
+        "row_label": "攻",
+        "apk_id": 19,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          22,
+          409,
+          43
+        ]
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "name": "第二座上皇应劫道碑",
+        "do_not_select": [
+          2,
+          3
+        ],
+        "row_label": "防",
+        "apk_id": 20,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          43,
+          409,
+          64
+        ]
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "name": "第三座上皇应劫道碑",
+        "do_not_select": [
+          7,
+          8
+        ],
+        "row_label": "命",
+        "apk_id": 21,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          64,
+          409,
+          85
+        ]
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "name": "第四座上皇应劫道碑",
+        "do_not_select": [
+          4,
+          3
+        ],
+        "row_label": "攻",
+        "apk_id": 22,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          85,
+          409,
+          106
+        ]
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "name": "第五座上皇应劫道碑",
+        "do_not_select": [
+          4,
+          8
+        ],
+        "row_label": "防",
+        "apk_id": 23,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          106,
+          409,
+          127
+        ]
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "name": "第六座上皇应劫道碑",
+        "do_not_select": [
+          1,
+          2
+        ],
+        "row_label": "命",
+        "apk_id": 24,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          127,
+          409,
+          148
+        ]
+      },
+      {
+        "row": 7,
+        "column": 3,
+        "name": "第七座上皇应劫道碑",
+        "do_not_select": [
+          5,
+          8
+        ],
+        "row_label": "攻",
+        "apk_id": 25,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          148,
+          409,
+          169
+        ]
+      },
+      {
+        "row": 8,
+        "column": 3,
+        "name": "第八座上皇应劫道碑",
+        "do_not_select": [
+          4,
+          6
+        ],
+        "row_label": "防",
+        "apk_id": 26,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          169,
+          409,
+          190
+        ]
+      },
+      {
+        "row": 9,
+        "column": 3,
+        "name": "第九座上皇应劫道碑",
+        "do_not_select": [
+          4,
+          7
+        ],
+        "row_label": "命",
+        "apk_id": 27,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          295,
+          190,
+          409,
+          211
+        ]
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "name": "第一座赤明应劫道碑",
+        "do_not_select": [
+          1,
+          9
+        ],
+        "row_label": "攻",
+        "apk_id": 28,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          22,
+          543,
+          43
+        ]
+      },
+      {
+        "row": 2,
+        "column": 4,
+        "name": "第二座赤明应劫道碑",
+        "do_not_select": [
+          2,
+          9
+        ],
+        "row_label": "防",
+        "apk_id": 29,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          43,
+          543,
+          64
+        ]
+      },
+      {
+        "row": 3,
+        "column": 4,
+        "name": "第三座赤明应劫道碑",
+        "do_not_select": [
+          6,
+          9
+        ],
+        "row_label": "命",
+        "apk_id": 30,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          64,
+          543,
+          85
+        ]
+      },
+      {
+        "row": 4,
+        "column": 4,
+        "name": "第四座赤明应劫道碑",
+        "do_not_select": [
+          1,
+          7
+        ],
+        "row_label": "攻",
+        "apk_id": 31,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          85,
+          543,
+          106
+        ]
+      },
+      {
+        "row": 5,
+        "column": 4,
+        "name": "第五座赤明应劫道碑",
+        "do_not_select": [
+          4,
+          6
+        ],
+        "row_label": "防",
+        "apk_id": 32,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          106,
+          543,
+          127
+        ]
+      },
+      {
+        "row": 6,
+        "column": 4,
+        "name": "第六座赤明应劫道碑",
+        "do_not_select": [
+          1,
+          8
+        ],
+        "row_label": "命",
+        "apk_id": 33,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          127,
+          543,
+          148
+        ]
+      },
+      {
+        "row": 7,
+        "column": 4,
+        "name": "第七座赤明应劫道碑",
+        "do_not_select": [
+          5,
+          7
+        ],
+        "row_label": "攻",
+        "apk_id": 34,
+        "apk_type": 2,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          148,
+          543,
+          169
+        ]
+      },
+      {
+        "row": 8,
+        "column": 4,
+        "name": "第八座赤明应劫道碑",
+        "do_not_select": [
+          2,
+          6
+        ],
+        "row_label": "防",
+        "apk_id": 35,
+        "apk_type": 3,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          169,
+          543,
+          190
+        ]
+      },
+      {
+        "row": 9,
+        "column": 4,
+        "name": "第九座赤明应劫道碑",
+        "do_not_select": [
+          2,
+          7
+        ],
+        "row_label": "命",
+        "apk_id": 36,
+        "apk_type": 4,
+        "label_conflict": false,
+        "image_box": [
+          429,
+          190,
+          543,
+          211
+        ]
+      }
+    ],
+    "historical_reference": {
+      "source": "research/round5_tables.json",
+      "source_image": 1,
+      "stage": "仙尊",
+      "scope": "V3.2 开放表，仅对照玩法名称与阶段"
+    }
+  },
+  {
+    "file": "assets/a5bb0324a5abe9f6ebbcd798.png",
+    "sha256": "20b93b6526dd9a32d0091762acc8d93a77d49c36d46af1ec0da97ab83b9e5be7",
+    "guide_id": "579656921561172060",
+    "ordinal": 7,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuIH3FcIqa76qaK8LupDond0bo5T_20260421092052.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "image_size_px": [
+      552,
+      983
+    ],
+    "title": "应劫道碑·上古劫地入口及百年次数",
+    "units": "百年内按次，劫域显示分母按图，_Route 为旧包路线编号",
+    "scope": "两项次数为劫地页顶，不能当作道碑参悟次数。四个可见分母与 apk_tableshanggujiediroad 各域最大 _Route 一致。龙汉仅记旧包值。",
+    "confidence": "公开原图目视转录，版本未标明。旧包为 Android 1.1.6，不能推定当前服配置。",
+    "image_review": "y=120–148 两个计数栏，下一行五入口。按各域数字中心或灰色域名定位，省略个人进度。",
+    "unresolved_regions": [
+      "龙汉劫域灰显，无可读进度。各域进度分子不收录。"
+    ],
+    "unverified_mechanics": [
+      "不推定次数已用或可用，也不由分母推算消耗。"
+    ],
+    "review": "部分核对",
+    "state": {
+      "explore_per_100_years": [
+        0,
+        3
+      ],
+      "travel_per_100_years": [
+        0,
+        1
+      ],
+      "entries": [
+        "劫域遗藏",
+        "虚空裂缝",
+        "劫兽巢穴",
+        "应劫道碑",
+        "劫域机缘"
+      ]
+    },
+    "records": [
+      {
+        "name": "延康劫域",
+        "image_y": 830,
+        "display_denominator": 300,
+        "apk_jyu": 1,
+        "apk_max_route": 300
+      },
+      {
+        "name": "开皇劫域",
+        "image_y": 606,
+        "display_denominator": 350,
+        "apk_jyu": 2,
+        "apk_max_route": 350
+      },
+      {
+        "name": "上皇劫域",
+        "image_y": 551,
+        "display_denominator": 400,
+        "apk_jyu": 3,
+        "apk_max_route": 400
+      },
+      {
+        "name": "赤明劫域",
+        "image_y": 466,
+        "display_denominator": 450,
+        "apk_jyu": 4,
+        "apk_max_route": 450
+      },
+      {
+        "name": "龙汉劫域",
+        "image_y": 309,
+        "display_denominator": null,
+        "apk_jyu": 5,
+        "apk_max_route": 500
+      }
+    ],
+    "historical_reference": {
+      "source": "research/round5_tables.json",
+      "source_image": 1,
+      "stage": "仙尊",
+      "scope": "V3.2 开放表，仅对照玩法名称与阶段"
+    }
+  },
+  {
+    "file": "assets/5200d403cd4302935c771bf8.png",
+    "sha256": "0645ba7767c5271920bd3f49848c6fc55f6b89652233a3aa965428ed84527cd4",
+    "guide_id": "579656921561172060",
+    "ordinal": 8,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhNLT9EoEGdhUOYLfhGFpj6HdOT6.png",
+    "source_post": "https://www.taptap.cn/moment/579656921561172060",
+    "author": "壹曲阳勇",
+    "post_edited_unix": 1782175830,
+    "version": null,
+    "image_size_px": [
+      1080,
+      1920
+    ],
+    "title": "葬剑谷·九剑冢入口与原文路线",
+    "units": "探索按次，原文路线每字一步，从左至右，等级字段保留旧包原值",
+    "scope": "图中须剑道境界满足要求且击败守冢剑煞。路线来自同帖文字，逐步核对 apk_tableswordvalley、apk_tableswordvalleystep 与 apk_tableswordvalleysence。旧包步骤表编号3写皇道剑宗，按 _Jianz 关联主表皇道剑冢。既有图7单日增加1次是另项，不能加到图示分母。",
+    "confidence": "公开原图目视转录，版本未标明。旧包为 Android 1.1.6，不能推定当前服配置。",
+    "image_review": "顶部 y=120–353 核对说明、探索和加号。九个竖牌按中心定位，鸿蒙、天道、圣道有锁。",
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "未验证加号价格、刷新周期、_MaxGrade 判定方向及当前服路线。"
+    ],
+    "review": "完整结构化",
+    "state": {
+      "exploration": [
+        0,
+        2
+      ],
+      "plus_visible": true,
+      "tombs": 9
+    },
+    "records": [
+      {
+        "name": "人道剑冢",
+        "label_center": [
+          305,
+          1680
+        ],
+        "lock_icon": false,
+        "post_route": "天地风雷水火山泽地雷风水山火泽天雷地天水",
+        "apk_id": 1,
+        "apk_step_name": "人道剑冢",
+        "apk_max_grade": 0,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "王道剑冢",
+        "label_center": [
+          636,
+          1490
+        ],
+        "lock_icon": false,
+        "post_route": "风雷天地泽水火山地风火雷天泽水山水雷地天",
+        "apk_id": 2,
+        "apk_step_name": "王道剑冢",
+        "apk_max_grade": 2,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "皇道剑冢",
+        "label_center": [
+          238,
+          1280
+        ],
+        "lock_icon": false,
+        "post_route": "天雷水山泽火风地火山泽水风雷天山水风地火",
+        "apk_id": 3,
+        "apk_step_name": "皇道剑宗",
+        "apk_max_grade": 3,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "仙道剑冢",
+        "label_center": [
+          975,
+          1190
+        ],
+        "lock_icon": false,
+        "post_route": "雷水山泽火山风地天风水泽雷地山雷火地山天",
+        "apk_id": 4,
+        "apk_step_name": "仙道剑冢",
+        "apk_max_grade": 4,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "神道剑冢",
+        "label_center": [
+          737,
+          912
+        ],
+        "lock_icon": false,
+        "post_route": "水火山泽风雷地天火地风天山泽雷水山地风火",
+        "apk_id": 5,
+        "apk_step_name": "神道剑冢",
+        "apk_max_grade": 5,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "混沌剑冢",
+        "label_center": [
+          397,
+          973
+        ],
+        "lock_icon": false,
+        "post_route": "山地水雷天风火泽风雷地天水火山泽地天火雷",
+        "apk_id": 6,
+        "apk_step_name": "混沌剑冢",
+        "apk_max_grade": 6,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "鸿蒙剑冢",
+        "label_center": [
+          70,
+          739
+        ],
+        "lock_icon": true,
+        "post_route": "泽山火水风雷地天地雷风水火山泽雷水山地风",
+        "apk_id": 7,
+        "apk_step_name": "鸿蒙剑冢",
+        "apk_max_grade": 7,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "天道剑冢",
+        "label_center": [
+          438,
+          571
+        ],
+        "lock_icon": true,
+        "post_route": "山雷天地火水泽风雷水火山泽天地雷水火山风",
+        "apk_id": 8,
+        "apk_step_name": "天道剑冢",
+        "apk_max_grade": 8,
+        "apk_steps": 20,
+        "matched_steps": 20
+      },
+      {
+        "name": "圣道剑冢",
+        "label_center": [
+          837,
+          505
+        ],
+        "lock_icon": true,
+        "post_route": "地风火泽天雷水山火水风地雷天泽水雷火地山",
+        "apk_id": 9,
+        "apk_step_name": "圣道剑冢",
+        "apk_max_grade": 9,
+        "apk_steps": 20,
+        "matched_steps": 20
+      }
+    ],
+    "historical_reference": {
+      "source": "research/round5_tables.json",
+      "source_image": 1,
+      "stage": "玄仙",
+      "scope": "V3.2 开放表，仅对照玩法名称与阶段"
+    }
+  }
+]

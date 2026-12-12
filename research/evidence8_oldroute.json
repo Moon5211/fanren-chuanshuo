@@ -1,0 +1,2114 @@
+[
+  {
+    "file": "assets/7a54a60e0f23e4035de1d5d4.png",
+    "sha256": "251b3dc046530dc3b1cb6d2003ec1eac99433fdee420637ed446e65456dbabb2",
+    "guide_id": "691232380681194979",
+    "ordinal": 3,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Ft7K8-0QXVy7vYQgrbeBlx1xrp7X.png",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "作者的用酒日程。图下注明顺利时第3天可喝分神赐福酒，较慢时第9天才喝不周山的酒。",
+    "title": "322党凡界喝酒表·十日安排",
+    "units": "开服日序，境界编号仅作旧包对照",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "逐行核对日序、来源和酒名，底注位于 y=790–950。前三行写青元。",
+    "image_size_px": [
+      755,
+      989
+    ],
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "第1至3日所写青元与旧包清元仅为近名候选。日序不能确定地图开放日、实际饮用次数或到账时间。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 27,
+        "paragraphs_index": 31
+      },
+      {
+        "guides_text_line_1based": 28,
+        "paragraphs_index": 33
+      },
+      {
+        "guides_text_line_1based": 29,
+        "paragraphs_index": 34
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableitem._Level 关联 tablelevel._level，对照物品说明中的饮用境界。"
+    },
+    "records": [
+      {
+        "day": 1,
+        "source": "境界赐福",
+        "name": "青元灵酒",
+        "apk_candidate": {
+          "_ID": 290,
+          "_Name": "清元灵酒",
+          "_Level": 31,
+          "realm": "元婴1阶"
+        },
+        "exact_name": false,
+        "image_box": [
+          17,
+          86,
+          737,
+          155
+        ]
+      },
+      {
+        "day": 2,
+        "source": "黑水湖",
+        "name": "青元灵酒",
+        "apk_candidate": {
+          "_ID": 290,
+          "_Name": "清元灵酒",
+          "_Level": 31,
+          "realm": "元婴1阶"
+        },
+        "exact_name": false,
+        "image_box": [
+          17,
+          154,
+          737,
+          223
+        ]
+      },
+      {
+        "day": 3,
+        "source": "黑水湖",
+        "name": "青元灵酒",
+        "apk_candidate": {
+          "_ID": 290,
+          "_Name": "清元灵酒",
+          "_Level": 31,
+          "realm": "元婴1阶"
+        },
+        "exact_name": false,
+        "image_box": [
+          17,
+          222,
+          737,
+          291
+        ]
+      },
+      {
+        "day": 4,
+        "source": "境界赐福",
+        "name": "太玄醉",
+        "apk_candidate": {
+          "_ID": 292,
+          "_Name": "太玄醉",
+          "_Level": 51,
+          "realm": "分神1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          290,
+          737,
+          359
+        ]
+      },
+      {
+        "day": 5,
+        "source": "境界赐福",
+        "name": "太玄醉",
+        "apk_candidate": {
+          "_ID": 292,
+          "_Name": "太玄醉",
+          "_Level": 51,
+          "realm": "分神1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          358,
+          737,
+          427
+        ]
+      },
+      {
+        "day": 6,
+        "source": "境界赐福",
+        "name": "太玄醉",
+        "apk_candidate": {
+          "_ID": 292,
+          "_Name": "太玄醉",
+          "_Level": 51,
+          "realm": "分神1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          426,
+          737,
+          495
+        ]
+      },
+      {
+        "day": 7,
+        "source": "大雪山",
+        "name": "赤灵醉",
+        "apk_candidate": {
+          "_ID": 291,
+          "_Name": "赤灵醉",
+          "_Level": 41,
+          "realm": "出窍1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          494,
+          737,
+          563
+        ]
+      },
+      {
+        "day": 8,
+        "source": "不周山",
+        "name": "太玄醉",
+        "apk_candidate": {
+          "_ID": 292,
+          "_Name": "太玄醉",
+          "_Level": 51,
+          "realm": "分神1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          562,
+          737,
+          631
+        ]
+      },
+      {
+        "day": 9,
+        "source": "不周山",
+        "name": "太玄醉",
+        "apk_candidate": {
+          "_ID": 292,
+          "_Name": "太玄醉",
+          "_Level": 51,
+          "realm": "分神1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          630,
+          737,
+          699
+        ]
+      },
+      {
+        "day": 10,
+        "source": "不周山",
+        "name": "太玄醉",
+        "apk_candidate": {
+          "_ID": 292,
+          "_Name": "太玄醉",
+          "_Level": 51,
+          "realm": "分神1阶"
+        },
+        "exact_name": true,
+        "image_box": [
+          17,
+          698,
+          737,
+          767
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/7327103014fb68e1482de8a2.jpg",
+    "sha256": "a97931f412555a2dad674131ef44682a900046bc71a465d68dc64054ee903da9",
+    "guide_id": "691232380681194979",
+    "ordinal": 4,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fs5YZVIzkkJut6Ynef5nfOzdbQWC.jpg",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "正文建议飞升前优先升级紫晶瓶。",
+    "title": "玄天秘藏·两件宝物星标",
+    "units": "可见星标数",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "上部竖排名称和下方两组金星逐个计数。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "unresolved_regions": [
+      "只核顶部 y=0–770 的两件宝物，未记录下方背景。"
+    ],
+    "unverified_mechanics": [
+      "星标与秘藏等级、费用及生效时刻的关系未验证。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 32,
+        "paragraphs_index": 38
+      },
+      {
+        "guides_text_line_1based": 33,
+        "paragraphs_index": 39
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableitem 同名物品，仅确认名称。"
+    },
+    "records": [
+      {
+        "name": "紫晶瓶",
+        "visible_stars": 7,
+        "image_box": [
+          66,
+          242,
+          598,
+          710
+        ],
+        "apk": {
+          "_ID": 995,
+          "_Name": "紫晶瓶",
+          "_Level": 1
+        }
+      },
+      {
+        "name": "净心莲台",
+        "visible_stars": 6,
+        "image_box": [
+          696,
+          242,
+          1220,
+          710
+        ],
+        "apk": {
+          "_ID": 998,
+          "_Name": "净心莲台",
+          "_Level": 1
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/af1002cf9ce468e161724ec5.jpg",
+    "sha256": "997959b6c63277a843708d9821694f878a7484351f21b5ef60ec8f9ca98567bb",
+    "guide_id": "691232380681194979",
+    "ordinal": 5,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjHCajvp41LUOCA1g1tkUFYS_hFh.jpg",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "单件五品玄级法宝，图中要求练气1阶，无法出售。分列法宝与器纹数值。",
+    "title": "天罡腿甲·基础属性与金色防御器纹",
+    "units": "属性点，范围为说明文字",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "原图 y=670–2140 核对品级、两组属性、红圈及说明范围。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "unresolved_regions": [
+      "仅核弹窗，未取暗色背景。"
+    ],
+    "unverified_mechanics": [
+      "不推断重铸概率、其他品级属性或全身防御。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 34,
+        "paragraphs_index": 41
+      },
+      {
+        "guides_text_line_1based": 35,
+        "paragraphs_index": 42
+      },
+      {
+        "guides_text_line_1based": 74,
+        "paragraphs_index": 96
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableitem 防御及速度上下限，器纹仅来自原图。"
+    },
+    "records": [
+      {
+        "name": "天罡腿甲",
+        "stars": 5,
+        "base": {
+          "defence": 1541,
+          "speed": 1265
+        },
+        "inscription": {
+          "gold_defence": 1024,
+          "attack": 344
+        },
+        "description_ranges": {
+          "defence": [
+            1200,
+            1800
+          ],
+          "speed": [
+            1200,
+            1800
+          ]
+        },
+        "image_box": [
+          106,
+          690,
+          1172,
+          1970
+        ],
+        "apk": {
+          "_ID": 1052,
+          "_Name": "天罡腿甲",
+          "_Level": 1,
+          "_Quality": 5,
+          "_MinDefence": 1200,
+          "_MaxDefence": 1800,
+          "_MinASpeed": 1200,
+          "_MaxASpeed": 1800
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/d739ba74242314ff9c1a6bef.png",
+    "sha256": "90012bff3da5c9ed2133e7ef262fabfaf140ada31febc2359b847892bca5acde",
+    "guide_id": "691232380681194979",
+    "ordinal": 6,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoFquHIba_lF126d6StOj8GOqTlM.png",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "正文开局特定功法升完后再参考此表。并列仍按原图排序。正文另给各星建议上限，不能据此补齐表外行。",
+    "title": "心法升级·原图性价比顺序",
+    "units": "星、目标重数、作者评分（无单位）",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "三列共31行，依次读顺序、功法重数、性价比。末三行为7星6重、5星7重、3星6重。",
+    "image_size_px": [
+      901,
+      2215
+    ],
+    "unresolved_regions": [],
+    "unverified_mechanics": [
+      "评分与旧包消耗的比例可复算，无法确认评分的收益单位、灵根倍率、功法运转或实际防御增量。"
+    ],
+    "review": "完整结构化",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 39,
+        "paragraphs_index": 47
+      },
+      {
+        "guides_text_line_1based": 40,
+        "paragraphs_index": 48
+      },
+      {
+        "guides_text_line_1based": 41,
+        "paragraphs_index": 50
+      },
+      {
+        "guides_text_line_1based": 42,
+        "paragraphs_index": 51
+      },
+      {
+        "guides_text_line_1based": 93,
+        "paragraphs_index": 123
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablegongfa 按增加防御和 _Level 分组，对照目标重数 _CostN。每组使用全部匹配记录，example_id 为最小编号。"
+    },
+    "records": [
+      {
+        "rank": 1,
+        "stars": 5,
+        "target_level": 2,
+        "score": 225.0,
+        "apk": {
+          "count": 32,
+          "example_id": 49,
+          "cost": 3
+        },
+        "image_box": [
+          17,
+          87,
+          884,
+          157
+        ]
+      },
+      {
+        "rank": 2,
+        "stars": 4,
+        "target_level": 2,
+        "score": 180.0,
+        "apk": {
+          "count": 14,
+          "example_id": 37,
+          "cost": 3
+        },
+        "image_box": [
+          17,
+          155,
+          884,
+          225
+        ]
+      },
+      {
+        "rank": 3,
+        "stars": 7,
+        "target_level": 2,
+        "score": 157.5,
+        "apk": {
+          "count": 32,
+          "example_id": 475,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          223,
+          884,
+          293
+        ]
+      },
+      {
+        "rank": 4,
+        "stars": 3,
+        "target_level": 2,
+        "score": 135.0,
+        "apk": {
+          "count": 15,
+          "example_id": 25,
+          "cost": 3
+        },
+        "image_box": [
+          17,
+          291,
+          884,
+          361
+        ]
+      },
+      {
+        "rank": 5,
+        "stars": 6,
+        "target_level": 2,
+        "score": 135.0,
+        "apk": {
+          "count": 30,
+          "example_id": 455,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          359,
+          884,
+          429
+        ]
+      },
+      {
+        "rank": 6,
+        "stars": 5,
+        "target_level": 3,
+        "score": 112.5,
+        "apk": {
+          "count": 32,
+          "example_id": 49,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          427,
+          884,
+          497
+        ]
+      },
+      {
+        "rank": 7,
+        "stars": 2,
+        "target_level": 2,
+        "score": 90.0,
+        "apk": {
+          "count": 15,
+          "example_id": 13,
+          "cost": 3
+        },
+        "image_box": [
+          17,
+          495,
+          884,
+          565
+        ]
+      },
+      {
+        "rank": 8,
+        "stars": 4,
+        "target_level": 3,
+        "score": 90.0,
+        "apk": {
+          "count": 14,
+          "example_id": 37,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          563,
+          884,
+          633
+        ]
+      },
+      {
+        "rank": 9,
+        "stars": 7,
+        "target_level": 3,
+        "score": 78.75,
+        "apk": {
+          "count": 32,
+          "example_id": 475,
+          "cost": 12
+        },
+        "image_box": [
+          17,
+          631,
+          884,
+          701
+        ]
+      },
+      {
+        "rank": 10,
+        "stars": 5,
+        "target_level": 4,
+        "score": 75.0,
+        "apk": {
+          "count": 32,
+          "example_id": 49,
+          "cost": 9
+        },
+        "image_box": [
+          17,
+          699,
+          884,
+          769
+        ]
+      },
+      {
+        "rank": 11,
+        "stars": 3,
+        "target_level": 3,
+        "score": 67.5,
+        "apk": {
+          "count": 15,
+          "example_id": 25,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          767,
+          884,
+          837
+        ]
+      },
+      {
+        "rank": 12,
+        "stars": 6,
+        "target_level": 3,
+        "score": 67.5,
+        "apk": {
+          "count": 30,
+          "example_id": 455,
+          "cost": 12
+        },
+        "image_box": [
+          17,
+          835,
+          884,
+          905
+        ]
+      },
+      {
+        "rank": 13,
+        "stars": 4,
+        "target_level": 4,
+        "score": 60.0,
+        "apk": {
+          "count": 14,
+          "example_id": 37,
+          "cost": 9
+        },
+        "image_box": [
+          17,
+          903,
+          884,
+          973
+        ]
+      },
+      {
+        "rank": 14,
+        "stars": 7,
+        "target_level": 4,
+        "score": 52.5,
+        "apk": {
+          "count": 32,
+          "example_id": 475,
+          "cost": 18
+        },
+        "image_box": [
+          17,
+          971,
+          884,
+          1041
+        ]
+      },
+      {
+        "rank": 15,
+        "stars": 1,
+        "target_level": 2,
+        "score": 45.0,
+        "apk": {
+          "count": 15,
+          "example_id": 1,
+          "cost": 3
+        },
+        "image_box": [
+          17,
+          1039,
+          884,
+          1109
+        ]
+      },
+      {
+        "rank": 16,
+        "stars": 2,
+        "target_level": 3,
+        "score": 45.0,
+        "apk": {
+          "count": 15,
+          "example_id": 13,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          1107,
+          884,
+          1177
+        ]
+      },
+      {
+        "rank": 17,
+        "stars": 3,
+        "target_level": 4,
+        "score": 45.0,
+        "apk": {
+          "count": 15,
+          "example_id": 25,
+          "cost": 9
+        },
+        "image_box": [
+          17,
+          1175,
+          884,
+          1245
+        ]
+      },
+      {
+        "rank": 18,
+        "stars": 6,
+        "target_level": 4,
+        "score": 45.0,
+        "apk": {
+          "count": 30,
+          "example_id": 455,
+          "cost": 18
+        },
+        "image_box": [
+          17,
+          1243,
+          884,
+          1313
+        ]
+      },
+      {
+        "rank": 19,
+        "stars": 2,
+        "target_level": 4,
+        "score": 30.0,
+        "apk": {
+          "count": 15,
+          "example_id": 13,
+          "cost": 9
+        },
+        "image_box": [
+          17,
+          1311,
+          884,
+          1381
+        ]
+      },
+      {
+        "rank": 20,
+        "stars": 1,
+        "target_level": 3,
+        "score": 22.5,
+        "apk": {
+          "count": 15,
+          "example_id": 1,
+          "cost": 6
+        },
+        "image_box": [
+          17,
+          1379,
+          884,
+          1449
+        ]
+      },
+      {
+        "rank": 21,
+        "stars": 5,
+        "target_level": 5,
+        "score": 22.5,
+        "apk": {
+          "count": 32,
+          "example_id": 49,
+          "cost": 30
+        },
+        "image_box": [
+          17,
+          1447,
+          884,
+          1517
+        ]
+      },
+      {
+        "rank": 22,
+        "stars": 4,
+        "target_level": 5,
+        "score": 18.0,
+        "apk": {
+          "count": 14,
+          "example_id": 37,
+          "cost": 30
+        },
+        "image_box": [
+          17,
+          1515,
+          884,
+          1585
+        ]
+      },
+      {
+        "rank": 23,
+        "stars": 1,
+        "target_level": 4,
+        "score": 15.0,
+        "apk": {
+          "count": 15,
+          "example_id": 1,
+          "cost": 9
+        },
+        "image_box": [
+          17,
+          1583,
+          884,
+          1653
+        ]
+      },
+      {
+        "rank": 24,
+        "stars": 3,
+        "target_level": 5,
+        "score": 13.5,
+        "apk": {
+          "count": 15,
+          "example_id": 25,
+          "cost": 30
+        },
+        "image_box": [
+          17,
+          1651,
+          884,
+          1721
+        ]
+      },
+      {
+        "rank": 25,
+        "stars": 6,
+        "target_level": 5,
+        "score": 13.5,
+        "apk": {
+          "count": 30,
+          "example_id": 455,
+          "cost": 60
+        },
+        "image_box": [
+          17,
+          1719,
+          884,
+          1789
+        ]
+      },
+      {
+        "rank": 26,
+        "stars": 5,
+        "target_level": 6,
+        "score": 11.25,
+        "apk": {
+          "count": 32,
+          "example_id": 49,
+          "cost": 60
+        },
+        "image_box": [
+          17,
+          1787,
+          884,
+          1857
+        ]
+      },
+      {
+        "rank": 27,
+        "stars": 2,
+        "target_level": 5,
+        "score": 9.0,
+        "apk": {
+          "count": 15,
+          "example_id": 13,
+          "cost": 30
+        },
+        "image_box": [
+          17,
+          1855,
+          884,
+          1925
+        ]
+      },
+      {
+        "rank": 28,
+        "stars": 4,
+        "target_level": 6,
+        "score": 9.0,
+        "apk": {
+          "count": 14,
+          "example_id": 37,
+          "cost": 60
+        },
+        "image_box": [
+          17,
+          1923,
+          884,
+          1993
+        ]
+      },
+      {
+        "rank": 29,
+        "stars": 7,
+        "target_level": 6,
+        "score": 7.875,
+        "apk": {
+          "count": 32,
+          "example_id": 475,
+          "cost": 120
+        },
+        "image_box": [
+          17,
+          1991,
+          884,
+          2061
+        ]
+      },
+      {
+        "rank": 30,
+        "stars": 5,
+        "target_level": 7,
+        "score": 7.5,
+        "apk": {
+          "count": 32,
+          "example_id": 49,
+          "cost": 90
+        },
+        "image_box": [
+          17,
+          2059,
+          884,
+          2129
+        ]
+      },
+      {
+        "rank": 31,
+        "stars": 3,
+        "target_level": 6,
+        "score": 6.75,
+        "apk": {
+          "count": 15,
+          "example_id": 25,
+          "cost": 60
+        },
+        "image_box": [
+          17,
+          2127,
+          884,
+          2197
+        ]
+      }
+    ],
+    "derived_check": "31行均满足 评分×旧包该重消耗=135×星数。仅核对比例。",
+    "post_context": {
+      "qingyun_targets": [
+        {
+          "stage": "开局",
+          "level": 7
+        },
+        {
+          "stage": "开局序列后段",
+          "level": 8
+        },
+        {
+          "stage": "首日晚",
+          "level": 9
+        },
+        {
+          "stage": "第二日晚",
+          "level": 10
+        }
+      ],
+      "apk_qingyun": {
+        "_ID": 857,
+        "_Name": "青云诀",
+        "_Cost7": 90,
+        "_Cost8": 270,
+        "_Cost9": 540,
+        "_Cost10": 1080
+      }
+    },
+    "score_overlap": {
+      "source_image": 4,
+      "group": "凡界与仙界早期",
+      "same_scores": 31,
+      "orders": [
+        [
+          1,
+          22
+        ],
+        [
+          24,
+          32
+        ]
+      ],
+      "note": "只保留短表原排行、耗时核对与差异。短表未列七星五重，不计为新评分样本。"
+    }
+  },
+  {
+    "file": "assets/575578100271810a35c54a60.jpg",
+    "sha256": "44476e58a992f1bd70b0a409d75ead1b25481bf37fa99e06a8ad39aa1439e249",
+    "guide_id": "691232380681194979",
+    "ordinal": 9,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fh2ZZD7nZZn-tJ81lJ2aHBV3vBzi.jpg",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "正文首日青云路线举例，五系同为良品四阶。170%逐系作用于对应功法。正文另述第二日33级及后续74级节点，均未在本图展示。",
+    "title": "五行聚灵阵·26级产出与灵根上限",
+    "units": "产出为灵气点/5秒，功法效果为提升百分数，升级栏为图标旁数量",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "按金木水火土顺时针核对五处数值。y=1690–2060 核对产出、上限和阵级，y=2090–2770 核对升级栏、道童与宝物。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "unresolved_regions": [
+      "不收录中央即时余量、倒计时和可转化灵石。升级资源仅见图标，未验证第一项名称。"
+    ],
+    "unverified_mechanics": [
+      "908中扣除道童0和宝物287后尚余621，来源未知。不能外推全天收益、五行建筑解锁时间或全程修速。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 68,
+        "paragraphs_index": 87
+      },
+      {
+        "guides_text_line_1based": 69,
+        "paragraphs_index": 88
+      },
+      {
+        "guides_text_line_1based": 72,
+        "paragraphs_index": 94
+      },
+      {
+        "guides_text_line_1based": 101,
+        "paragraphs_index": 135
+      },
+      {
+        "guides_text_line_1based": 133,
+        "paragraphs_index": 185
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tablejulingzhen._Yield 与 tablelinggen._next、_effect，未用 _Exp 替代 _next。"
+    },
+    "records": [
+      {
+        "element": "金",
+        "root": "良品四阶",
+        "display_value": 78768,
+        "skill_bonus_pct": 170,
+        "image_box": [
+          455,
+          367,
+          842,
+          700
+        ]
+      },
+      {
+        "element": "木",
+        "root": "良品四阶",
+        "display_value": 78768,
+        "skill_bonus_pct": 170,
+        "image_box": [
+          889,
+          687,
+          1260,
+          1016
+        ]
+      },
+      {
+        "element": "水",
+        "root": "良品四阶",
+        "display_value": 78768,
+        "skill_bonus_pct": 170,
+        "image_box": [
+          754,
+          1162,
+          1140,
+          1500
+        ]
+      },
+      {
+        "element": "火",
+        "root": "良品四阶",
+        "display_value": 78768,
+        "skill_bonus_pct": 170,
+        "image_box": [
+          167,
+          1162,
+          545,
+          1500
+        ]
+      },
+      {
+        "element": "土",
+        "root": "良品四阶",
+        "display_value": 78768,
+        "skill_bonus_pct": 170,
+        "image_box": [
+          42,
+          687,
+          400,
+          1016
+        ]
+      }
+    ],
+    "state": {
+      "level": 26,
+      "root_cap": "良品四阶",
+      "seconds": 5,
+      "total": 934,
+      "base": 26,
+      "bonus": 908,
+      "children": 0,
+      "treasures": 287,
+      "unexplained_difference": 621,
+      "upgrade_icons_left_to_right": [
+        [
+          "矿石状",
+          1380,
+          "绿"
+        ],
+        [
+          "木材状",
+          1104,
+          "绿"
+        ],
+        [
+          "草叶状",
+          2208,
+          "红"
+        ]
+      ]
+    },
+    "apk": {
+      "_level": 35,
+      "_name": "良品四阶",
+      "_next": "78768",
+      "_effect": 170
+    },
+    "apk_base": {
+      "_Level": 26,
+      "_Yield": 26
+    }
+  },
+  {
+    "file": "assets/b973dae75e564dbfc6313c06.png",
+    "sha256": "68aa186f4209345a47ef48b53952533e4c0381e0839d1848b5df2794883fc764",
+    "guide_id": "691232380681194979",
+    "ordinal": 10,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsbEVyxc-6ccohyVqBnsm4FDK7ZG.png",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "正文建议及时衔接典籍。左右每屏按4、4、3排布，六星采用上1下5。状态只说明画面展示时的领悟结果。",
+    "title": "器道和丹道典籍·两栏各十一部",
+    "units": "星标按颗，旧包 _Time 和 _Proficiency 保留原值",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "按 x=1280 分屏。逐卡核书名、星标与融会贯通字样，未按编号反推顺序。",
+    "image_size_px": [
+      2560,
+      2800
+    ],
+    "unresolved_regions": [
+      "只核典籍弹窗，不录背后界面。"
+    ],
+    "unverified_mechanics": [
+      "图中无起始时间、加成叠算或领悟间隔，无法由_Time推断全部典籍学完的日期。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 70,
+        "paragraphs_index": 91
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableqidaodian、tabledandaodian 按名称取值，_ItemID 连接 tableitem 核对名称和品质。"
+    },
+    "records": [
+      {
+        "kind": "器道",
+        "row": 1,
+        "column": 1,
+        "name": "九灵聚焱秘术",
+        "stars": 6,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 10,
+          "_Level": 6,
+          "_ItemID": 560,
+          "_Time": 60,
+          "_Proficiency": 80,
+          "_Effect1": 0,
+          "_Effect2": 0,
+          "_Effect3": 1
+        },
+        "image_box": [
+          78,
+          751,
+          356,
+          1141
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 1,
+        "column": 2,
+        "name": "雷火二法",
+        "stars": 6,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 11,
+          "_Level": 6,
+          "_ItemID": 561,
+          "_Time": 60,
+          "_Proficiency": 80,
+          "_Effect1": 0,
+          "_Effect2": 1,
+          "_Effect3": 0
+        },
+        "image_box": [
+          360,
+          751,
+          638,
+          1141
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 1,
+        "column": 3,
+        "name": "锻金法",
+        "stars": 5,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 8,
+          "_Level": 5,
+          "_ItemID": 558,
+          "_Time": 50,
+          "_Proficiency": 45,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          642,
+          751,
+          920,
+          1141
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 1,
+        "column": 4,
+        "name": "古熔摘注",
+        "stars": 5,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 9,
+          "_Level": 5,
+          "_ItemID": 559,
+          "_Time": 50,
+          "_Proficiency": 45,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          924,
+          751,
+          1202,
+          1141
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 2,
+        "column": 1,
+        "name": "凝金术",
+        "stars": 4,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 6,
+          "_Level": 4,
+          "_ItemID": 556,
+          "_Time": 30,
+          "_Proficiency": 20,
+          "_Effect1": 0,
+          "_Effect2": 1,
+          "_Effect3": 0
+        },
+        "image_box": [
+          78,
+          1145,
+          356,
+          1535
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 2,
+        "column": 2,
+        "name": "金阳器书",
+        "stars": 4,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 7,
+          "_Level": 4,
+          "_ItemID": 557,
+          "_Time": 40,
+          "_Proficiency": 20,
+          "_Effect1": 0,
+          "_Effect2": 1,
+          "_Effect3": 0
+        },
+        "image_box": [
+          360,
+          1145,
+          638,
+          1535
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 2,
+        "column": 3,
+        "name": "百器谱",
+        "stars": 3,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 4,
+          "_Level": 3,
+          "_ItemID": 554,
+          "_Time": 15,
+          "_Proficiency": 8,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          642,
+          1145,
+          920,
+          1535
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 2,
+        "column": 4,
+        "name": "器玄论",
+        "stars": 3,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 5,
+          "_Level": 3,
+          "_ItemID": 555,
+          "_Time": 20,
+          "_Proficiency": 8,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          924,
+          1145,
+          1202,
+          1535
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 3,
+        "column": 1,
+        "name": "器火精要",
+        "stars": 2,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 2,
+          "_Level": 2,
+          "_ItemID": 552,
+          "_Time": 5,
+          "_Proficiency": 4,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          78,
+          1539,
+          356,
+          1929
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 3,
+        "column": 2,
+        "name": "淬火精解",
+        "stars": 2,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 3,
+          "_Level": 2,
+          "_ItemID": 553,
+          "_Time": 10,
+          "_Proficiency": 5,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          360,
+          1539,
+          638,
+          1929
+        ]
+      },
+      {
+        "kind": "器道",
+        "row": 3,
+        "column": 3,
+        "name": "器道初论",
+        "stars": 1,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 1,
+          "_Level": 1,
+          "_ItemID": 551,
+          "_Time": 2,
+          "_Proficiency": 3,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          642,
+          1539,
+          920,
+          1929
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 1,
+        "column": 1,
+        "name": "诸真论还丹诀",
+        "stars": 6,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 10,
+          "_Level": 6,
+          "_ItemID": 547,
+          "_Time": 60,
+          "_Proficiency": 80,
+          "_Effect1": 0,
+          "_Effect2": 0,
+          "_Effect3": 1
+        },
+        "image_box": [
+          1358,
+          751,
+          1636,
+          1141
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 1,
+        "column": 2,
+        "name": "立元论",
+        "stars": 6,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 11,
+          "_Level": 6,
+          "_ItemID": 548,
+          "_Time": 60,
+          "_Proficiency": 80,
+          "_Effect1": 0,
+          "_Effect2": 1,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1640,
+          751,
+          1918,
+          1141
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 1,
+        "column": 3,
+        "name": "月华摘注",
+        "stars": 5,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 8,
+          "_Level": 5,
+          "_ItemID": 545,
+          "_Time": 50,
+          "_Proficiency": 45,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1922,
+          751,
+          2200,
+          1141
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 1,
+        "column": 4,
+        "name": "金液集",
+        "stars": 5,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 9,
+          "_Level": 5,
+          "_ItemID": 546,
+          "_Time": 50,
+          "_Proficiency": 45,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          2204,
+          751,
+          2482,
+          1141
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 2,
+        "column": 1,
+        "name": "凝火法",
+        "stars": 4,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 6,
+          "_Level": 4,
+          "_ItemID": 543,
+          "_Time": 30,
+          "_Proficiency": 20,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1358,
+          1145,
+          1636,
+          1535
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 2,
+        "column": 2,
+        "name": "青叶丹集",
+        "stars": 4,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 7,
+          "_Level": 4,
+          "_ItemID": 544,
+          "_Time": 40,
+          "_Proficiency": 20,
+          "_Effect1": 0,
+          "_Effect2": 1,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1640,
+          1145,
+          1918,
+          1535
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 2,
+        "column": 3,
+        "name": "灵丹九问",
+        "stars": 3,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 4,
+          "_Level": 3,
+          "_ItemID": 541,
+          "_Time": 15,
+          "_Proficiency": 8,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1922,
+          1145,
+          2200,
+          1535
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 2,
+        "column": 4,
+        "name": "丹玄论",
+        "stars": 3,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 5,
+          "_Level": 3,
+          "_ItemID": 542,
+          "_Time": 20,
+          "_Proficiency": 8,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          2204,
+          1145,
+          2482,
+          1535
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 3,
+        "column": 1,
+        "name": "丹火精要",
+        "stars": 2,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 2,
+          "_Level": 2,
+          "_ItemID": 539,
+          "_Time": 5,
+          "_Proficiency": 4,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1358,
+          1539,
+          1636,
+          1929
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 3,
+        "column": 2,
+        "name": "凝丹精解",
+        "stars": 2,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 3,
+          "_Level": 2,
+          "_ItemID": 540,
+          "_Time": 10,
+          "_Proficiency": 5,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1640,
+          1539,
+          1918,
+          1929
+        ]
+      },
+      {
+        "kind": "丹道",
+        "row": 3,
+        "column": 3,
+        "name": "丹道初论",
+        "stars": 1,
+        "status": "融会贯通",
+        "apk": {
+          "_ID": 1,
+          "_Level": 1,
+          "_ItemID": 538,
+          "_Time": 2,
+          "_Proficiency": 3,
+          "_Effect1": 1,
+          "_Effect2": 0,
+          "_Effect3": 0
+        },
+        "image_box": [
+          1922,
+          1539,
+          2200,
+          1929
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/cc0233c5ea909a6e3df7de59.png",
+    "sha256": "db39b7f5570d84f05d6a9046cf9914c495c6446e8125d3173de4c82066913d01",
+    "guide_id": "691232380681194979",
+    "ordinal": 12,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fs7xfNaTXWRl18rTVLw83V5eyaKB.png",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "仅限正文所述周六开区首次开放。正文两日均取攻防血残卷，周六跳过无残卷处其他事件，周日参加并优先仙石。",
+    "title": "天玄秘境首次开放·周六开区示例",
+    "units": "楼层、星期、路线颜色",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "一层左图红线分段，蓝线只在上部。二层右图下方蓝线有分支。颜色与星期来自正文对应。",
+    "image_size_px": [
+      1696,
+      1112
+    ],
+    "unresolved_regions": [
+      "连线没有方向箭头，部分遮字，未逐格重建地形和操作顺序。"
+    ],
+    "unverified_mechanics": [
+      "开放时分、其他开区星期及全路线收益未核。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 86,
+        "paragraphs_index": 112
+      },
+      {
+        "guides_text_line_1based": 87,
+        "paragraphs_index": 114
+      },
+      {
+        "guides_text_line_1based": 89,
+        "paragraphs_index": 116
+      },
+      {
+        "guides_text_line_1based": 90,
+        "paragraphs_index": 117
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "无可确认的静态开放时刻，按图与原文关联。"
+    },
+    "records": [
+      {
+        "floor": 1,
+        "color": "红",
+        "weekday": "周六",
+        "image_box": [
+          75,
+          237,
+          775,
+          946
+        ]
+      },
+      {
+        "floor": 1,
+        "color": "蓝",
+        "weekday": "周日",
+        "image_box": [
+          150,
+          242,
+          390,
+          308
+        ]
+      },
+      {
+        "floor": 2,
+        "color": "蓝",
+        "weekday": "周日",
+        "image_box": [
+          936,
+          605,
+          1620,
+          1015
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/948f64027c92dccc1e5a9cbb.jpg",
+    "sha256": "0555bb37375224f794014aae1ffce6fd2cac73ac4dad0510a1507d7eece26b9a",
+    "guide_id": "691232380681194979",
+    "ordinal": 14,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrsGxG1G6PwWktNJKVPFSI2ICDHQ.jpg",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "第二天段落列出一至三至六品、或一品直升六品两条建议。仅六品显示使用中。",
+    "title": "选择器炉·一、三、六品速度",
+    "units": "炼器速度提升百分数",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "自上而下核对三个炉名、效果及按钮。一品无特殊作用记0。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "unresolved_regions": [
+      "仅核选择器炉弹窗。"
+    ],
+    "unverified_mechanics": [
+      "不叠加三炉效果，不据速度换算耗时、炸炉概率或第二日必定解锁。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 91,
+        "paragraphs_index": 119
+      },
+      {
+        "guides_text_line_1based": 94,
+        "paragraphs_index": 125
+      },
+      {
+        "guides_text_line_1based": 95,
+        "paragraphs_index": 127
+      },
+      {
+        "guides_text_line_1based": 96,
+        "paragraphs_index": 128
+      },
+      {
+        "guides_text_line_1based": 97,
+        "paragraphs_index": 129
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableqifurnace._Word 和 _Effect1。"
+    },
+    "records": [
+      {
+        "name": "六品炼器炉",
+        "speed_bonus_pct": 30,
+        "display": "炼器速度提高30%",
+        "button": "使用中",
+        "apk": {
+          "_ID": 6,
+          "_Level": 6,
+          "_Effect1": 30,
+          "_ItemID": 89
+        },
+        "image_box": [
+          66,
+          501,
+          1215,
+          789
+        ]
+      },
+      {
+        "name": "三品炼器炉",
+        "speed_bonus_pct": 15,
+        "display": "炼器速度提高15%",
+        "button": "使用",
+        "apk": {
+          "_ID": 3,
+          "_Level": 3,
+          "_Effect1": 15,
+          "_ItemID": 86
+        },
+        "image_box": [
+          66,
+          784,
+          1215,
+          1072
+        ]
+      },
+      {
+        "name": "一品炼器炉",
+        "speed_bonus_pct": 0,
+        "display": "无特殊作用",
+        "button": "使用",
+        "apk": {
+          "_ID": 1,
+          "_Level": 1,
+          "_Effect1": 0,
+          "_ItemID": 84
+        },
+        "image_box": [
+          66,
+          1067,
+          1215,
+          1355
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/2b82a9bbe94883c807d20fd4.jpg",
+    "sha256": "b00b794e87f7c3619abb00f908c46032ccbe52f4d2d9ea11e0792a184ce0a3d8",
+    "guide_id": "691232380681194979",
+    "ordinal": 15,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsF0eBofLgaJa-lrtIbBcvn9QeEK.jpg",
+    "source_post": "https://www.taptap.cn/moment/691232380681194979",
+    "author": "该用户已注销",
+    "post_edited_unix": 1752977345,
+    "version": null,
+    "scope": "二品图纸页。两项未编号，六件装备依红字排序。正文强调金防器纹与成功率100%作为建议前提。",
+    "title": "二品图纸·明月装备炼制顺序",
+    "units": "红字为作者顺序，旧包防御按点",
+    "confidence": "公开原图目视复核，帖子为2025年路线，未标客户端版本。旧包仅作静态对照，当前服未实测。",
+    "image_review": "右侧八行按展示顺序读名称、按钮文字和红色编号。",
+    "image_size_px": [
+      1280,
+      2800
+    ],
+    "unresolved_regions": [
+      "左栏下部被截断，不推断未展示图纸。"
+    ],
+    "unverified_mechanics": [
+      "按钮只录原字。图中没有配方成本、成功率或解锁时间。"
+    ],
+    "review": "部分核对",
+    "post_locations": [
+      {
+        "guides_text_line_1based": 98,
+        "paragraphs_index": 130
+      },
+      {
+        "guides_text_line_1based": 99,
+        "paragraphs_index": 132
+      },
+      {
+        "guides_text_line_1based": 100,
+        "paragraphs_index": 133
+      }
+    ],
+    "apk_check": {
+      "version": "Android 1.1.6",
+      "source": "tableitem 按成品同名关联。红字前三件防御区间均为300至600，后三件两字段为0。"
+    },
+    "records": [
+      {
+        "name": "二品须弥石",
+        "button": "隐藏",
+        "red_order": null,
+        "image_box": [
+          365,
+          631,
+          1215,
+          770
+        ],
+        "apk_item": {
+          "_ID": 502,
+          "_Name": "二品须弥石",
+          "_Level": 1,
+          "_MinDefence": 0,
+          "_MaxDefence": 0
+        }
+      },
+      {
+        "name": "三品炼器炉",
+        "button": "显示",
+        "red_order": null,
+        "image_box": [
+          365,
+          773,
+          1215,
+          912
+        ],
+        "apk_item": {
+          "_ID": 86,
+          "_Name": "三品炼器炉",
+          "_Level": 1,
+          "_MinDefence": 0,
+          "_MaxDefence": 0
+        }
+      },
+      {
+        "name": "明月冠",
+        "button": "显示",
+        "red_order": 2,
+        "image_box": [
+          365,
+          915,
+          1215,
+          1054
+        ],
+        "apk_item": {
+          "_ID": 1013,
+          "_Name": "明月冠",
+          "_Level": 1,
+          "_MinDefence": 300,
+          "_MaxDefence": 600
+        }
+      },
+      {
+        "name": "明月坠",
+        "button": "显示",
+        "red_order": 4,
+        "image_box": [
+          365,
+          1057,
+          1215,
+          1196
+        ],
+        "apk_item": {
+          "_ID": 1022,
+          "_Name": "明月坠",
+          "_Level": 1,
+          "_MinDefence": 0,
+          "_MaxDefence": 0
+        }
+      },
+      {
+        "name": "明月袍",
+        "button": "显示",
+        "red_order": 1,
+        "image_box": [
+          365,
+          1199,
+          1215,
+          1338
+        ],
+        "apk_item": {
+          "_ID": 1031,
+          "_Name": "明月袍",
+          "_Level": 1,
+          "_MinDefence": 300,
+          "_MaxDefence": 600
+        }
+      },
+      {
+        "name": "明月手",
+        "button": "显示",
+        "red_order": 5,
+        "image_box": [
+          365,
+          1341,
+          1215,
+          1480
+        ],
+        "apk_item": {
+          "_ID": 1040,
+          "_Name": "明月手",
+          "_Level": 1,
+          "_MinDefence": 0,
+          "_MaxDefence": 0
+        }
+      },
+      {
+        "name": "明月腿甲",
+        "button": "显示",
+        "red_order": 3,
+        "image_box": [
+          365,
+          1483,
+          1215,
+          1622
+        ],
+        "apk_item": {
+          "_ID": 1049,
+          "_Name": "明月腿甲",
+          "_Level": 1,
+          "_MinDefence": 300,
+          "_MaxDefence": 600
+        }
+      },
+      {
+        "name": "明月靴",
+        "button": "隐藏",
+        "red_order": 6,
+        "image_box": [
+          365,
+          1625,
+          1215,
+          1764
+        ],
+        "apk_item": {
+          "_ID": 1058,
+          "_Name": "明月靴",
+          "_Level": 1,
+          "_MinDefence": 0,
+          "_MaxDefence": 0
+        }
+      }
+    ]
+  }
+]

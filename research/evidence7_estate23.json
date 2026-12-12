@@ -1,0 +1,5167 @@
+[
+  {
+    "file": "assets/e98ea97f1cf53d3d641e7f04.png",
+    "sha256": "e1b8281a902941bec6393d9ddab7f0705d2bd4d8de7d0618d51c438a8205e7ea",
+    "guide_id": "703268646566232669",
+    "ordinal": 1,
+    "title": "2阶小世界·从9品26%起算·开地与升级",
+    "review": "完整结构化",
+    "units": "开地按块，灵气为消耗量，时间为分钟，产速按图值，法则按品与百分数。",
+    "scope": "仅计开地60至69及品级、产出两项升级。未列其他材料、突破费或产速周期。图面二阶末列69，不能将此当作客户端二阶_Need值70。",
+    "image_review": "自上而下三组加成，每组按品级递增。逐列核对60至69的速度、灵气与耗时，右侧核对合计、两项升级的速度、费用、耗时及总耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsKEKkT45ND8-YQgzBWrtzPxjuQa.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 2,
+    "start_grade": 9,
+    "start_bonus_pct": 26,
+    "recalculation": "反推开地分钟=灵气/(12×产速−inferred_daily_deduction/1440)，升级分钟=费用/(12×起始产速)，未舍入合计。每日扣量是拟合值，图未给出选择条件。",
+    "records": [
+      {
+        "grade": 9,
+        "bonus_pct": 26,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 10384,
+            "qi": 1667133807,
+            "minutes": 15444.81
+          },
+          {
+            "target_land": 61,
+            "rate": 10560,
+            "qi": 1667133807,
+            "minutes": 15148.42
+          },
+          {
+            "target_land": 62,
+            "rate": 10736,
+            "qi": 1667133807,
+            "minutes": 14863.18
+          },
+          {
+            "target_land": 63,
+            "rate": 10912,
+            "qi": 1667133807,
+            "minutes": 14588.49
+          },
+          {
+            "target_land": 64,
+            "rate": 11088,
+            "qi": 1667133807,
+            "minutes": 14323.77
+          },
+          {
+            "target_land": 65,
+            "rate": 11264,
+            "qi": 1667133807,
+            "minutes": 14068.48
+          },
+          {
+            "target_land": 66,
+            "rate": 11440,
+            "qi": 1667133807,
+            "minutes": 13822.14
+          },
+          {
+            "target_land": 67,
+            "rate": 11616,
+            "qi": 1667133807,
+            "minutes": 13584.27
+          },
+          {
+            "target_land": 68,
+            "rate": 11792,
+            "qi": 1667133807,
+            "minutes": 13354.45
+          },
+          {
+            "target_land": 69,
+            "rate": 11968,
+            "qi": 1667133807,
+            "minutes": 13132.28
+          }
+        ],
+        "land_minutes": 142330.28,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 142330.28,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 26,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 10738,
+            "qi": 1623306111,
+            "minutes": 14469.34
+          },
+          {
+            "target_land": 61,
+            "rate": 10920,
+            "qi": 1623306111,
+            "minutes": 14193.05
+          },
+          {
+            "target_land": 62,
+            "rate": 11102,
+            "qi": 1623306111,
+            "minutes": 13927.1
+          },
+          {
+            "target_land": 63,
+            "rate": 11284,
+            "qi": 1623306111,
+            "minutes": 13670.94
+          },
+          {
+            "target_land": 64,
+            "rate": 11466,
+            "qi": 1623306111,
+            "minutes": 13424.04
+          },
+          {
+            "target_land": 65,
+            "rate": 11648,
+            "qi": 1623306111,
+            "minutes": 13185.89
+          },
+          {
+            "target_land": 66,
+            "rate": 11830,
+            "qi": 1623306111,
+            "minutes": 12956.05
+          },
+          {
+            "target_land": 67,
+            "rate": 12012,
+            "qi": 1623306111,
+            "minutes": 12734.08
+          },
+          {
+            "target_land": 68,
+            "rate": 12194,
+            "qi": 1623306111,
+            "minutes": 12519.59
+          },
+          {
+            "target_land": 69,
+            "rate": 12376,
+            "qi": 1623306111,
+            "minutes": 12312.2
+          }
+        ],
+        "land_minutes": 133392.27,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 1491996576,
+          "minutes": 11973.52
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 145365.79,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 26,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11151,
+            "qi": 1650062598,
+            "minutes": 14085.6
+          },
+          {
+            "target_land": 61,
+            "rate": 11340,
+            "qi": 1650062598,
+            "minutes": 13818.08
+          },
+          {
+            "target_land": 62,
+            "rate": 11529,
+            "qi": 1650062598,
+            "minutes": 13560.52
+          },
+          {
+            "target_land": 63,
+            "rate": 11718,
+            "qi": 1650062598,
+            "minutes": 13312.4
+          },
+          {
+            "target_land": 64,
+            "rate": 11907,
+            "qi": 1650062598,
+            "minutes": 13073.19
+          },
+          {
+            "target_land": 65,
+            "rate": 12096,
+            "qi": 1650062598,
+            "minutes": 12842.42
+          },
+          {
+            "target_land": 66,
+            "rate": 12285,
+            "qi": 1650062598,
+            "minutes": 12619.66
+          },
+          {
+            "target_land": 67,
+            "rate": 12474,
+            "qi": 1650062598,
+            "minutes": 12404.5
+          },
+          {
+            "target_land": 68,
+            "rate": 12663,
+            "qi": 1650062598,
+            "minutes": 12196.55
+          },
+          {
+            "target_land": 69,
+            "rate": 12852,
+            "qi": 1650062598,
+            "minutes": 11995.45
+          }
+        ],
+        "land_minutes": 129908.36,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 3284681205,
+          "minutes": 26360.11
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 156268.47,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 10797,
+            "qi": 1667133807,
+            "minutes": 14766.81
+          },
+          {
+            "target_land": 61,
+            "rate": 10980,
+            "qi": 1667133807,
+            "minutes": 14485.06
+          },
+          {
+            "target_land": 62,
+            "rate": 11163,
+            "qi": 1667133807,
+            "minutes": 14213.86
+          },
+          {
+            "target_land": 63,
+            "rate": 11346,
+            "qi": 1667133807,
+            "minutes": 13952.62
+          },
+          {
+            "target_land": 64,
+            "rate": 11529,
+            "qi": 1667133807,
+            "minutes": 13700.82
+          },
+          {
+            "target_land": 65,
+            "rate": 11712,
+            "qi": 1667133807,
+            "minutes": 13457.94
+          },
+          {
+            "target_land": 66,
+            "rate": 11895,
+            "qi": 1667133807,
+            "minutes": 13223.52
+          },
+          {
+            "target_land": 67,
+            "rate": 12078,
+            "qi": 1667133807,
+            "minutes": 12997.13
+          },
+          {
+            "target_land": 68,
+            "rate": 12261,
+            "qi": 1667133807,
+            "minutes": 12778.37
+          },
+          {
+            "target_land": 69,
+            "rate": 12444,
+            "qi": 1667133807,
+            "minutes": 12566.84
+          }
+        ],
+        "land_minutes": 136142.98,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 739232380,
+          "minutes": 5932.46
+        },
+        "total_minutes": 142075.44,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11151,
+            "qi": 1623306111,
+            "minutes": 13857.2
+          },
+          {
+            "target_land": 61,
+            "rate": 11340,
+            "qi": 1623306111,
+            "minutes": 13594.01
+          },
+          {
+            "target_land": 62,
+            "rate": 11529,
+            "qi": 1623306111,
+            "minutes": 13340.63
+          },
+          {
+            "target_land": 63,
+            "rate": 11718,
+            "qi": 1623306111,
+            "minutes": 13096.53
+          },
+          {
+            "target_land": 64,
+            "rate": 11907,
+            "qi": 1623306111,
+            "minutes": 12861.2
+          },
+          {
+            "target_land": 65,
+            "rate": 12096,
+            "qi": 1623306111,
+            "minutes": 12634.17
+          },
+          {
+            "target_land": 66,
+            "rate": 12285,
+            "qi": 1623306111,
+            "minutes": 12415.03
+          },
+          {
+            "target_land": 67,
+            "rate": 12474,
+            "qi": 1623306111,
+            "minutes": 12203.35
+          },
+          {
+            "target_land": 68,
+            "rate": 12663,
+            "qi": 1623306111,
+            "minutes": 11998.77
+          },
+          {
+            "target_land": 69,
+            "rate": 12852,
+            "qi": 1623306111,
+            "minutes": 11800.94
+          }
+        ],
+        "land_minutes": 127801.84,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 1491996576,
+          "minutes": 11973.52
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 739232380,
+          "minutes": 5932.46
+        },
+        "total_minutes": 145707.82,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11564,
+            "qi": 1650062598,
+            "minutes": 13513.88
+          },
+          {
+            "target_land": 61,
+            "rate": 11760,
+            "qi": 1650062598,
+            "minutes": 13258.48
+          },
+          {
+            "target_land": 62,
+            "rate": 11956,
+            "qi": 1650062598,
+            "minutes": 13012.56
+          },
+          {
+            "target_land": 63,
+            "rate": 12152,
+            "qi": 1650062598,
+            "minutes": 12775.6
+          },
+          {
+            "target_land": 64,
+            "rate": 12348,
+            "qi": 1650062598,
+            "minutes": 12547.11
+          },
+          {
+            "target_land": 65,
+            "rate": 12544,
+            "qi": 1650062598,
+            "minutes": 12326.66
+          },
+          {
+            "target_land": 66,
+            "rate": 12740,
+            "qi": 1650062598,
+            "minutes": 12113.81
+          },
+          {
+            "target_land": 67,
+            "rate": 12936,
+            "qi": 1650062598,
+            "minutes": 11908.19
+          },
+          {
+            "target_land": 68,
+            "rate": 13132,
+            "qi": 1650062598,
+            "minutes": 11709.44
+          },
+          {
+            "target_land": 69,
+            "rate": 13328,
+            "qi": 1650062598,
+            "minutes": 11517.21
+          }
+        ],
+        "land_minutes": 124682.95,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 3284681205,
+          "minutes": 26360.11
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 739232380,
+          "minutes": 5932.46
+        },
+        "total_minutes": 156975.52,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11210,
+            "qi": 1667133807,
+            "minutes": 14145.83
+          },
+          {
+            "target_land": 61,
+            "rate": 11400,
+            "qi": 1667133807,
+            "minutes": 13877.36
+          },
+          {
+            "target_land": 62,
+            "rate": 11590,
+            "qi": 1667133807,
+            "minutes": 13618.89
+          },
+          {
+            "target_land": 63,
+            "rate": 11780,
+            "qi": 1667133807,
+            "minutes": 13369.87
+          },
+          {
+            "target_land": 64,
+            "rate": 11970,
+            "qi": 1667133807,
+            "minutes": 13129.79
+          },
+          {
+            "target_land": 65,
+            "rate": 12160,
+            "qi": 1667133807,
+            "minutes": 12898.19
+          },
+          {
+            "target_land": 66,
+            "rate": 12350,
+            "qi": 1667133807,
+            "minutes": 12674.61
+          },
+          {
+            "target_land": 67,
+            "rate": 12540,
+            "qi": 1667133807,
+            "minutes": 12458.65
+          },
+          {
+            "target_land": 68,
+            "rate": 12730,
+            "qi": 1667133807,
+            "minutes": 12249.93
+          },
+          {
+            "target_land": 69,
+            "rate": 12920,
+            "qi": 1667133807,
+            "minutes": 12048.09
+          }
+        ],
+        "land_minutes": 130471.22,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 1979922935,
+          "minutes": 15889.21
+        },
+        "total_minutes": 146360.43,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11623,
+            "qi": 1623306111,
+            "minutes": 13218.1
+          },
+          {
+            "target_land": 61,
+            "rate": 11820,
+            "qi": 1623306111,
+            "minutes": 12968.47
+          },
+          {
+            "target_land": 62,
+            "rate": 12017,
+            "qi": 1623306111,
+            "minutes": 12728.09
+          },
+          {
+            "target_land": 63,
+            "rate": 12214,
+            "qi": 1623306111,
+            "minutes": 12496.45
+          },
+          {
+            "target_land": 64,
+            "rate": 12411,
+            "qi": 1623306111,
+            "minutes": 12273.1
+          },
+          {
+            "target_land": 65,
+            "rate": 12608,
+            "qi": 1623306111,
+            "minutes": 12057.6
+          },
+          {
+            "target_land": 66,
+            "rate": 12805,
+            "qi": 1623306111,
+            "minutes": 11849.53
+          },
+          {
+            "target_land": 67,
+            "rate": 13002,
+            "qi": 1623306111,
+            "minutes": 11648.52
+          },
+          {
+            "target_land": 68,
+            "rate": 13199,
+            "qi": 1623306111,
+            "minutes": 11454.21
+          },
+          {
+            "target_land": 69,
+            "rate": 13396,
+            "qi": 1623306111,
+            "minutes": 11266.28
+          }
+        ],
+        "land_minutes": 121960.34,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 1491996576,
+          "minutes": 11973.52
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 1979922935,
+          "minutes": 15889.21
+        },
+        "total_minutes": 149823.08,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 12036,
+            "qi": 1650062598,
+            "minutes": 12914.79
+          },
+          {
+            "target_land": 61,
+            "rate": 12240,
+            "qi": 1650062598,
+            "minutes": 12671.99
+          },
+          {
+            "target_land": 62,
+            "rate": 12444,
+            "qi": 1650062598,
+            "minutes": 12438.16
+          },
+          {
+            "target_land": 63,
+            "rate": 12648,
+            "qi": 1650062598,
+            "minutes": 12212.8
+          },
+          {
+            "target_land": 64,
+            "rate": 12852,
+            "qi": 1650062598,
+            "minutes": 11995.45
+          },
+          {
+            "target_land": 65,
+            "rate": 13056,
+            "qi": 1650062598,
+            "minutes": 11785.71
+          },
+          {
+            "target_land": 66,
+            "rate": 13260,
+            "qi": 1650062598,
+            "minutes": 11583.18
+          },
+          {
+            "target_land": 67,
+            "rate": 13464,
+            "qi": 1650062598,
+            "minutes": 11387.49
+          },
+          {
+            "target_land": 68,
+            "rate": 13668,
+            "qi": 1650062598,
+            "minutes": 11198.3
+          },
+          {
+            "target_land": 69,
+            "rate": 13872,
+            "qi": 1650062598,
+            "minutes": 11015.3
+          }
+        ],
+        "land_minutes": 119203.18,
+        "grade_upgrade": {
+          "rate": 10384,
+          "qi": 3284681205,
+          "minutes": 26360.11
+        },
+        "output_upgrade": {
+          "rate": 10384,
+          "qi": 1979922935,
+          "minutes": 15889.21
+        },
+        "total_minutes": 161452.51,
+        "inferred_daily_deduction": 24000000
+      }
+    ]
+  },
+  {
+    "file": "assets/f263ace256845a2b45013caf.png",
+    "sha256": "35887edf6609eb4ddb672b6f89e14f73540e480d1d38d2a2bc192cfc07257426",
+    "guide_id": "703268646566232669",
+    "ordinal": 2,
+    "title": "2阶小世界·从9品26%起算·耗时比较",
+    "review": "完整结构化",
+    "units": "全地灵气按图值，分钟、天、百分数。",
+    "scope": "图1对应的九种组合。rank照录，首行作差值与比率基准，按总分钟取最短。",
+    "image_review": "自上而下核对九行排名、法则、全地灵气、分钟、天、两项差值与相对耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvxjO825-uEJ_520lDZKAItvBudr.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 2,
+    "start_grade": 9,
+    "start_bonus_pct": 26,
+    "fastest_image_rank": 2,
+    "rate_discrepancies": [],
+    "records": [
+      {
+        "rank": 1,
+        "grade": 9,
+        "bonus_pct": 26,
+        "full_rate": 12144,
+        "total_minutes": 142330,
+        "days": 98.84,
+        "extra_minutes": 0.0,
+        "extra_days": 0.0,
+        "relative_pct": 100.0
+      },
+      {
+        "rank": 2,
+        "grade": 9,
+        "bonus_pct": 31,
+        "full_rate": 12627,
+        "total_minutes": 142075,
+        "days": 98.66,
+        "extra_minutes": -254.84,
+        "extra_days": -0.18,
+        "relative_pct": 99.82
+      },
+      {
+        "rank": 3,
+        "grade": 10,
+        "bonus_pct": 26,
+        "full_rate": 12558,
+        "total_minutes": 145366,
+        "days": 100.95,
+        "extra_minutes": 3035.51,
+        "extra_days": 2.11,
+        "relative_pct": 102.13
+      },
+      {
+        "rank": 4,
+        "grade": 10,
+        "bonus_pct": 31,
+        "full_rate": 13041,
+        "total_minutes": 145708,
+        "days": 101.19,
+        "extra_minutes": 3377.54,
+        "extra_days": 2.35,
+        "relative_pct": 102.37
+      },
+      {
+        "rank": 5,
+        "grade": 9,
+        "bonus_pct": 36,
+        "full_rate": 13110,
+        "total_minutes": 146360,
+        "days": 101.64,
+        "extra_minutes": 4030.15,
+        "extra_days": 2.8,
+        "relative_pct": 102.83
+      },
+      {
+        "rank": 6,
+        "grade": 10,
+        "bonus_pct": 36,
+        "full_rate": 13593,
+        "total_minutes": 149823,
+        "days": 104.04,
+        "extra_minutes": 7492.79,
+        "extra_days": 5.2,
+        "relative_pct": 105.26
+      },
+      {
+        "rank": 7,
+        "grade": 11,
+        "bonus_pct": 26,
+        "full_rate": 13041,
+        "total_minutes": 156268,
+        "days": 108.52,
+        "extra_minutes": 13938.19,
+        "extra_days": 9.68,
+        "relative_pct": 109.79
+      },
+      {
+        "rank": 8,
+        "grade": 11,
+        "bonus_pct": 31,
+        "full_rate": 13524,
+        "total_minutes": 156976,
+        "days": 109.01,
+        "extra_minutes": 14645.24,
+        "extra_days": 10.17,
+        "relative_pct": 110.29
+      },
+      {
+        "rank": 9,
+        "grade": 11,
+        "bonus_pct": 36,
+        "full_rate": 14076,
+        "total_minutes": 161453,
+        "days": 112.12,
+        "extra_minutes": 19122.22,
+        "extra_days": 13.28,
+        "relative_pct": 113.44
+      }
+    ],
+    "minutes_per_day": 1440,
+    "conversion_check": "天数和多耗天数按未舍入分钟数除以1440，各保留两位。相对耗时为本行总量除以首行总量的百分数。"
+  },
+  {
+    "file": "assets/d46eeb70b01f753cc58d756f.png",
+    "sha256": "797add34412b698ad23799dacc684d61379e83a759de3f31e1d20f7470a27f39",
+    "guide_id": "703268646566232669",
+    "ordinal": 3,
+    "title": "二阶造化之力·对照一阶9品26%",
+    "review": "完整结构化",
+    "units": "日耗灵力、日产造化之力、灵力/点、图示产速、图标小时/点、相对耗时百分数。",
+    "scope": "原表时间数值按日耗/日产/产速/12复现，不能据此确认实际发放周期。",
+    "image_review": "核对一阶对照行及二阶九行，展开左侧合并的消耗、造化之力及转换效率，逐行核对法则、速度、时间与差值。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FglviN4DsMAUoo0KU0mhE-4FZZzy.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "records": [
+      {
+        "stage": 1,
+        "daily_energy": 18000000,
+        "daily_power": 105,
+        "energy_per_power": 171429,
+        "grade": 9,
+        "bonus_pct": 26,
+        "rate": 10384,
+        "hours_per_power": 1.38,
+        "relative_pct": 100,
+        "inferred_minutes_per_power": 1.375743,
+        "inferred_hours_per_power": 0.02292905
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 11,
+        "bonus_pct": 36,
+        "rate": 12036,
+        "hours_per_power": 1.51,
+        "relative_pct": 109.8,
+        "inferred_minutes_per_power": 1.51062,
+        "inferred_hours_per_power": 0.02517699
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 10,
+        "bonus_pct": 36,
+        "rate": 11623,
+        "hours_per_power": 1.56,
+        "relative_pct": 113.71,
+        "inferred_minutes_per_power": 1.564296,
+        "inferred_hours_per_power": 0.02607161
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 11,
+        "bonus_pct": 31,
+        "rate": 11564,
+        "hours_per_power": 1.57,
+        "relative_pct": 114.29,
+        "inferred_minutes_per_power": 1.572278,
+        "inferred_hours_per_power": 0.02620463
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 9,
+        "bonus_pct": 36,
+        "rate": 11210,
+        "hours_per_power": 1.62,
+        "relative_pct": 117.89,
+        "inferred_minutes_per_power": 1.621928,
+        "inferred_hours_per_power": 0.02703214
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 10,
+        "bonus_pct": 31,
+        "rate": 11151,
+        "hours_per_power": 1.63,
+        "relative_pct": 118.52,
+        "inferred_minutes_per_power": 1.63051,
+        "inferred_hours_per_power": 0.02717517
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 11,
+        "bonus_pct": 26,
+        "rate": 11151,
+        "hours_per_power": 1.63,
+        "relative_pct": 118.52,
+        "inferred_minutes_per_power": 1.63051,
+        "inferred_hours_per_power": 0.02717517
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 9,
+        "bonus_pct": 31,
+        "rate": 10797,
+        "hours_per_power": 1.68,
+        "relative_pct": 122.4,
+        "inferred_minutes_per_power": 1.683969,
+        "inferred_hours_per_power": 0.02806616
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 10,
+        "bonus_pct": 26,
+        "rate": 10738,
+        "hours_per_power": 1.69,
+        "relative_pct": 123.08,
+        "inferred_minutes_per_power": 1.693222,
+        "inferred_hours_per_power": 0.02822037
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 9,
+        "bonus_pct": 26,
+        "rate": 10384,
+        "hours_per_power": 1.75,
+        "relative_pct": 127.27,
+        "inferred_minutes_per_power": 1.750946,
+        "inferred_hours_per_power": 0.02918243
+      }
+    ],
+    "unit_conflict": "hours_per_power照录图头h及原值。若灵气与灵力等量且沿用开地表反推的每分钟12次，日耗/日产/产速/12所得单位为分钟/点，折小时还需除60。图未明确产速周期或资源换算，以下推算不作实测。",
+    "assumed_ticks_per_minute": 12
+  },
+  {
+    "file": "assets/ec2cd392f2846abac5666a24.png",
+    "sha256": "57484afa8f277d10695079f1a83ae65dc358baad02fd19414733a66a976bcf16",
+    "guide_id": "703268646566232669",
+    "ordinal": 4,
+    "title": "2阶小世界·从9品31%起算·开地与升级",
+    "review": "完整结构化",
+    "units": "开地按块，灵气为消耗量，时间为分钟，产速按图值，法则按品与百分数。",
+    "scope": "仅计开地60至69及品级、产出两项升级。未列其他材料、突破费或产速周期。图面二阶末列69，不能将此当作客户端二阶_Need值70。",
+    "image_review": "自上而下三组加成，每组按品级递增。逐列核对60至69的速度、灵气与耗时，右侧核对合计、两项升级的速度、费用、耗时及总耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhUntfSaHGA3dh0Oi2rwR6V_HuRF.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 2,
+    "start_grade": 9,
+    "start_bonus_pct": 31,
+    "recalculation": "反推开地分钟=灵气/(12×产速−inferred_daily_deduction/1440)，升级分钟=费用/(12×起始产速)，未舍入合计。每日扣量是拟合值，图未给出选择条件。",
+    "records": [
+      {
+        "grade": 9,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 10797,
+            "qi": 1667133807,
+            "minutes": 14766.81
+          },
+          {
+            "target_land": 61,
+            "rate": 10980,
+            "qi": 1667133807,
+            "minutes": 14485.06
+          },
+          {
+            "target_land": 62,
+            "rate": 11163,
+            "qi": 1667133807,
+            "minutes": 14213.86
+          },
+          {
+            "target_land": 63,
+            "rate": 11346,
+            "qi": 1667133807,
+            "minutes": 13952.62
+          },
+          {
+            "target_land": 64,
+            "rate": 11529,
+            "qi": 1667133807,
+            "minutes": 13700.82
+          },
+          {
+            "target_land": 65,
+            "rate": 11712,
+            "qi": 1667133807,
+            "minutes": 13457.94
+          },
+          {
+            "target_land": 66,
+            "rate": 11895,
+            "qi": 1667133807,
+            "minutes": 13223.52
+          },
+          {
+            "target_land": 67,
+            "rate": 12078,
+            "qi": 1667133807,
+            "minutes": 12997.13
+          },
+          {
+            "target_land": 68,
+            "rate": 12261,
+            "qi": 1667133807,
+            "minutes": 12778.37
+          },
+          {
+            "target_land": 69,
+            "rate": 12444,
+            "qi": 1667133807,
+            "minutes": 12566.84
+          }
+        ],
+        "land_minutes": 136142.98,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 136142.98,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11151,
+            "qi": 1623306111,
+            "minutes": 13857.2
+          },
+          {
+            "target_land": 61,
+            "rate": 11340,
+            "qi": 1623306111,
+            "minutes": 13594.01
+          },
+          {
+            "target_land": 62,
+            "rate": 11529,
+            "qi": 1623306111,
+            "minutes": 13340.63
+          },
+          {
+            "target_land": 63,
+            "rate": 11718,
+            "qi": 1623306111,
+            "minutes": 13096.53
+          },
+          {
+            "target_land": 64,
+            "rate": 11907,
+            "qi": 1623306111,
+            "minutes": 12861.2
+          },
+          {
+            "target_land": 65,
+            "rate": 12096,
+            "qi": 1623306111,
+            "minutes": 12634.17
+          },
+          {
+            "target_land": 66,
+            "rate": 12285,
+            "qi": 1623306111,
+            "minutes": 12415.03
+          },
+          {
+            "target_land": 67,
+            "rate": 12474,
+            "qi": 1623306111,
+            "minutes": 12203.35
+          },
+          {
+            "target_land": 68,
+            "rate": 12663,
+            "qi": 1623306111,
+            "minutes": 11998.77
+          },
+          {
+            "target_land": 69,
+            "rate": 12852,
+            "qi": 1623306111,
+            "minutes": 11800.94
+          }
+        ],
+        "land_minutes": 127801.84,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 1491996576,
+          "minutes": 11515.52
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 139317.36,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11564,
+            "qi": 1650062598,
+            "minutes": 13513.88
+          },
+          {
+            "target_land": 61,
+            "rate": 11760,
+            "qi": 1650062598,
+            "minutes": 13258.48
+          },
+          {
+            "target_land": 62,
+            "rate": 11956,
+            "qi": 1650062598,
+            "minutes": 13012.56
+          },
+          {
+            "target_land": 63,
+            "rate": 12152,
+            "qi": 1650062598,
+            "minutes": 12775.6
+          },
+          {
+            "target_land": 64,
+            "rate": 12348,
+            "qi": 1650062598,
+            "minutes": 12547.11
+          },
+          {
+            "target_land": 65,
+            "rate": 12544,
+            "qi": 1650062598,
+            "minutes": 12326.66
+          },
+          {
+            "target_land": 66,
+            "rate": 12740,
+            "qi": 1650062598,
+            "minutes": 12113.81
+          },
+          {
+            "target_land": 67,
+            "rate": 12936,
+            "qi": 1650062598,
+            "minutes": 11908.19
+          },
+          {
+            "target_land": 68,
+            "rate": 13132,
+            "qi": 1650062598,
+            "minutes": 11709.44
+          },
+          {
+            "target_land": 69,
+            "rate": 13328,
+            "qi": 1650062598,
+            "minutes": 11517.21
+          }
+        ],
+        "land_minutes": 124682.95,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 3284681205,
+          "minutes": 25351.8
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 150034.75,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11210,
+            "qi": 1667133807,
+            "minutes": 14145.83
+          },
+          {
+            "target_land": 61,
+            "rate": 11400,
+            "qi": 1667133807,
+            "minutes": 13877.36
+          },
+          {
+            "target_land": 62,
+            "rate": 11590,
+            "qi": 1667133807,
+            "minutes": 13618.89
+          },
+          {
+            "target_land": 63,
+            "rate": 11780,
+            "qi": 1667133807,
+            "minutes": 13369.87
+          },
+          {
+            "target_land": 64,
+            "rate": 11970,
+            "qi": 1667133807,
+            "minutes": 13129.79
+          },
+          {
+            "target_land": 65,
+            "rate": 12160,
+            "qi": 1667133807,
+            "minutes": 12898.19
+          },
+          {
+            "target_land": 66,
+            "rate": 12350,
+            "qi": 1667133807,
+            "minutes": 12674.61
+          },
+          {
+            "target_land": 67,
+            "rate": 12540,
+            "qi": 1667133807,
+            "minutes": 12458.65
+          },
+          {
+            "target_land": 68,
+            "rate": 12730,
+            "qi": 1667133807,
+            "minutes": 12249.93
+          },
+          {
+            "target_land": 69,
+            "rate": 12920,
+            "qi": 1667133807,
+            "minutes": 12048.09
+          }
+        ],
+        "land_minutes": 130471.22,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 1240690555,
+          "minutes": 9575.89
+        },
+        "total_minutes": 140047.11,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11623,
+            "qi": 1623306111,
+            "minutes": 13218.1
+          },
+          {
+            "target_land": 61,
+            "rate": 11820,
+            "qi": 1623306111,
+            "minutes": 12968.47
+          },
+          {
+            "target_land": 62,
+            "rate": 12017,
+            "qi": 1623306111,
+            "minutes": 12728.09
+          },
+          {
+            "target_land": 63,
+            "rate": 12214,
+            "qi": 1623306111,
+            "minutes": 12496.45
+          },
+          {
+            "target_land": 64,
+            "rate": 12411,
+            "qi": 1623306111,
+            "minutes": 12273.1
+          },
+          {
+            "target_land": 65,
+            "rate": 12608,
+            "qi": 1623306111,
+            "minutes": 12057.6
+          },
+          {
+            "target_land": 66,
+            "rate": 12805,
+            "qi": 1623306111,
+            "minutes": 11849.53
+          },
+          {
+            "target_land": 67,
+            "rate": 13002,
+            "qi": 1623306111,
+            "minutes": 11648.52
+          },
+          {
+            "target_land": 68,
+            "rate": 13199,
+            "qi": 1623306111,
+            "minutes": 11454.21
+          },
+          {
+            "target_land": 69,
+            "rate": 13396,
+            "qi": 1623306111,
+            "minutes": 11266.28
+          }
+        ],
+        "land_minutes": 121960.34,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 1491996576,
+          "minutes": 11515.52
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 1240690555,
+          "minutes": 9575.89
+        },
+        "total_minutes": 143051.75,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 12036,
+            "qi": 1650062598,
+            "minutes": 12914.79
+          },
+          {
+            "target_land": 61,
+            "rate": 12240,
+            "qi": 1650062598,
+            "minutes": 12671.99
+          },
+          {
+            "target_land": 62,
+            "rate": 12444,
+            "qi": 1650062598,
+            "minutes": 12438.16
+          },
+          {
+            "target_land": 63,
+            "rate": 12648,
+            "qi": 1650062598,
+            "minutes": 12212.8
+          },
+          {
+            "target_land": 64,
+            "rate": 12852,
+            "qi": 1650062598,
+            "minutes": 11995.45
+          },
+          {
+            "target_land": 65,
+            "rate": 13056,
+            "qi": 1650062598,
+            "minutes": 11785.71
+          },
+          {
+            "target_land": 66,
+            "rate": 13260,
+            "qi": 1650062598,
+            "minutes": 11583.18
+          },
+          {
+            "target_land": 67,
+            "rate": 13464,
+            "qi": 1650062598,
+            "minutes": 11387.49
+          },
+          {
+            "target_land": 68,
+            "rate": 13668,
+            "qi": 1650062598,
+            "minutes": 11198.3
+          },
+          {
+            "target_land": 69,
+            "rate": 13872,
+            "qi": 1650062598,
+            "minutes": 11015.3
+          }
+        ],
+        "land_minutes": 119203.18,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 3284681205,
+          "minutes": 25351.8
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 1240690555,
+          "minutes": 9575.89
+        },
+        "total_minutes": 154130.87,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 11623,
+            "qi": 1667133807,
+            "minutes": 13574.98
+          },
+          {
+            "target_land": 61,
+            "rate": 11820,
+            "qi": 1667133807,
+            "minutes": 13318.6
+          },
+          {
+            "target_land": 62,
+            "rate": 12017,
+            "qi": 1667133807,
+            "minutes": 13071.73
+          },
+          {
+            "target_land": 63,
+            "rate": 12214,
+            "qi": 1667133807,
+            "minutes": 12833.85
+          },
+          {
+            "target_land": 64,
+            "rate": 12411,
+            "qi": 1667133807,
+            "minutes": 12604.47
+          },
+          {
+            "target_land": 65,
+            "rate": 12608,
+            "qi": 1667133807,
+            "minutes": 12383.14
+          },
+          {
+            "target_land": 66,
+            "rate": 12805,
+            "qi": 1667133807,
+            "minutes": 12169.45
+          },
+          {
+            "target_land": 67,
+            "rate": 13002,
+            "qi": 1667133807,
+            "minutes": 11963.01
+          },
+          {
+            "target_land": 68,
+            "rate": 13199,
+            "qi": 1667133807,
+            "minutes": 11763.46
+          },
+          {
+            "target_land": 69,
+            "rate": 13396,
+            "qi": 1667133807,
+            "minutes": 11570.46
+          }
+        ],
+        "land_minutes": 125253.15,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 3314531155,
+          "minutes": 25582.19
+        },
+        "total_minutes": 150835.35,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 12036,
+            "qi": 1623306111,
+            "minutes": 12705.37
+          },
+          {
+            "target_land": 61,
+            "rate": 12240,
+            "qi": 1623306111,
+            "minutes": 12466.51
+          },
+          {
+            "target_land": 62,
+            "rate": 12444,
+            "qi": 1623306111,
+            "minutes": 12236.47
+          },
+          {
+            "target_land": 63,
+            "rate": 12648,
+            "qi": 1623306111,
+            "minutes": 12014.76
+          },
+          {
+            "target_land": 64,
+            "rate": 12852,
+            "qi": 1623306111,
+            "minutes": 11800.94
+          },
+          {
+            "target_land": 65,
+            "rate": 13056,
+            "qi": 1623306111,
+            "minutes": 11594.6
+          },
+          {
+            "target_land": 66,
+            "rate": 13260,
+            "qi": 1623306111,
+            "minutes": 11395.35
+          },
+          {
+            "target_land": 67,
+            "rate": 13464,
+            "qi": 1623306111,
+            "minutes": 11202.84
+          },
+          {
+            "target_land": 68,
+            "rate": 13668,
+            "qi": 1623306111,
+            "minutes": 11016.72
+          },
+          {
+            "target_land": 69,
+            "rate": 13872,
+            "qi": 1623306111,
+            "minutes": 10836.68
+          }
+        ],
+        "land_minutes": 117270.25,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 1491996576,
+          "minutes": 11515.52
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 3314531155,
+          "minutes": 25582.19
+        },
+        "total_minutes": 154367.96,
+        "inferred_daily_deduction": 24000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 60,
+            "rate": 12449,
+            "qi": 1650062598,
+            "minutes": 12432.53
+          },
+          {
+            "target_land": 61,
+            "rate": 12660,
+            "qi": 1650062598,
+            "minutes": 12199.79
+          },
+          {
+            "target_land": 62,
+            "rate": 12871,
+            "qi": 1650062598,
+            "minutes": 11975.6
+          },
+          {
+            "target_land": 63,
+            "rate": 13082,
+            "qi": 1650062598,
+            "minutes": 11759.51
+          },
+          {
+            "target_land": 64,
+            "rate": 13293,
+            "qi": 1650062598,
+            "minutes": 11551.07
+          },
+          {
+            "target_land": 65,
+            "rate": 13504,
+            "qi": 1650062598,
+            "minutes": 11349.89
+          },
+          {
+            "target_land": 66,
+            "rate": 13715,
+            "qi": 1650062598,
+            "minutes": 11155.6
+          },
+          {
+            "target_land": 67,
+            "rate": 13926,
+            "qi": 1650062598,
+            "minutes": 10967.85
+          },
+          {
+            "target_land": 68,
+            "rate": 14137,
+            "qi": 1650062598,
+            "minutes": 10786.32
+          },
+          {
+            "target_land": 69,
+            "rate": 14348,
+            "qi": 1650062598,
+            "minutes": 10610.7
+          }
+        ],
+        "land_minutes": 114788.88,
+        "grade_upgrade": {
+          "rate": 10797,
+          "qi": 3284681205,
+          "minutes": 25351.8
+        },
+        "output_upgrade": {
+          "rate": 10797,
+          "qi": 3314531155,
+          "minutes": 25582.19
+        },
+        "total_minutes": 165722.88,
+        "inferred_daily_deduction": 24000000
+      }
+    ]
+  },
+  {
+    "file": "assets/d918c278f45b8723dce4426a.png",
+    "sha256": "3f659fa1b8fed48aeb7c2992c8ad9166c276eeacd7e01c4c3854665397f34b7d",
+    "guide_id": "703268646566232669",
+    "ordinal": 5,
+    "title": "2阶小世界·从9品31%起算·耗时比较",
+    "review": "完整结构化",
+    "units": "全地灵气按图值，分钟、天、百分数。",
+    "scope": "图4对应的九种组合。rank照录，首行作差值与比率基准，按总分钟取最短。",
+    "image_review": "自上而下核对九行排名、法则、全地灵气、分钟、天、两项差值与相对耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fit1mFd8M-TFoazKmdeiB6vNjoZJ.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 2,
+    "start_grade": 9,
+    "start_bonus_pct": 31,
+    "fastest_image_rank": 1,
+    "rate_discrepancies": [
+      {
+        "rank": 6,
+        "shown": 13590,
+        "linear_extrapolation": 13593
+      }
+    ],
+    "records": [
+      {
+        "rank": 1,
+        "grade": 9,
+        "bonus_pct": 31,
+        "full_rate": 12627,
+        "total_minutes": 136143,
+        "days": 94.54,
+        "extra_minutes": 0.0,
+        "extra_days": 0.0,
+        "relative_pct": 100.0
+      },
+      {
+        "rank": 2,
+        "grade": 10,
+        "bonus_pct": 31,
+        "full_rate": 13041,
+        "total_minutes": 139317,
+        "days": 96.75,
+        "extra_minutes": 3174.38,
+        "extra_days": 2.2,
+        "relative_pct": 102.33
+      },
+      {
+        "rank": 3,
+        "grade": 9,
+        "bonus_pct": 36,
+        "full_rate": 13110,
+        "total_minutes": 140047,
+        "days": 97.25,
+        "extra_minutes": 3904.13,
+        "extra_days": 2.71,
+        "relative_pct": 102.87
+      },
+      {
+        "rank": 4,
+        "grade": 10,
+        "bonus_pct": 36,
+        "full_rate": 13593,
+        "total_minutes": 143052,
+        "days": 99.34,
+        "extra_minutes": 6908.77,
+        "extra_days": 4.8,
+        "relative_pct": 105.07
+      },
+      {
+        "rank": 5,
+        "grade": 11,
+        "bonus_pct": 31,
+        "full_rate": 13524,
+        "total_minutes": 150035,
+        "days": 104.19,
+        "extra_minutes": 13891.77,
+        "extra_days": 9.65,
+        "relative_pct": 110.2
+      },
+      {
+        "rank": 6,
+        "grade": 9,
+        "bonus_pct": 41,
+        "full_rate": 13590,
+        "total_minutes": 150835,
+        "days": 104.75,
+        "extra_minutes": 14692.37,
+        "extra_days": 10.2,
+        "relative_pct": 110.79
+      },
+      {
+        "rank": 7,
+        "grade": 11,
+        "bonus_pct": 36,
+        "full_rate": 14076,
+        "total_minutes": 154131,
+        "days": 107.04,
+        "extra_minutes": 17987.9,
+        "extra_days": 12.49,
+        "relative_pct": 113.21
+      },
+      {
+        "rank": 8,
+        "grade": 10,
+        "bonus_pct": 41,
+        "full_rate": 14076,
+        "total_minutes": 154368,
+        "days": 107.2,
+        "extra_minutes": 18224.98,
+        "extra_days": 12.66,
+        "relative_pct": 113.39
+      },
+      {
+        "rank": 9,
+        "grade": 11,
+        "bonus_pct": 41,
+        "full_rate": 14559,
+        "total_minutes": 165723,
+        "days": 115.09,
+        "extra_minutes": 29579.9,
+        "extra_days": 20.54,
+        "relative_pct": 121.73
+      }
+    ],
+    "minutes_per_day": 1440,
+    "conversion_check": "天数和多耗天数按未舍入分钟数除以1440，各保留两位。相对耗时为本行总量除以首行总量的百分数。"
+  },
+  {
+    "file": "assets/dc72754d3f12722761b6505c.png",
+    "sha256": "b421caa773dec39d3d33e4a35b5372d0674f63512d63c5d587457bc5381e8905",
+    "guide_id": "703268646566232669",
+    "ordinal": 6,
+    "title": "二阶造化之力·对照一阶9品31%",
+    "review": "完整结构化",
+    "units": "日耗灵力、日产造化之力、灵力/点、图示产速、图标小时/点、相对耗时百分数。",
+    "scope": "原表时间数值按日耗/日产/产速/12复现，不能据此确认实际发放周期。",
+    "image_review": "核对一阶对照行及二阶九行，展开左侧合并的消耗、造化之力及转换效率，逐行核对法则、速度、时间与差值。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FviCiPYjMN8qAxTyNbC4IHU2huxg.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "warning": "二阶百分比仍按图3产速10384作分母基准对应的耗时，非本图首行10797。11品36%与10品41%均写12063，图4对应起速均为12036。",
+    "records": [
+      {
+        "stage": 1,
+        "daily_energy": 18000000,
+        "daily_power": 105,
+        "energy_per_power": 171429,
+        "grade": 9,
+        "bonus_pct": 31,
+        "rate": 10797,
+        "hours_per_power": 1.32,
+        "relative_pct": 100,
+        "inferred_minutes_per_power": 1.323119,
+        "inferred_hours_per_power": 0.02205198,
+        "relative_pct_vs_shown_first": 100.0
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 11,
+        "bonus_pct": 41,
+        "rate": 12449,
+        "hours_per_power": 1.46,
+        "relative_pct": 106.16,
+        "inferred_minutes_per_power": 1.460504,
+        "inferred_hours_per_power": 0.02434174,
+        "relative_pct_vs_shown_first": 110.38
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 11,
+        "bonus_pct": 36,
+        "rate": 12063,
+        "hours_per_power": 1.51,
+        "relative_pct": 109.56,
+        "inferred_minutes_per_power": 1.507239,
+        "inferred_hours_per_power": 0.02512064,
+        "relative_pct_vs_shown_first": 113.92
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 10,
+        "bonus_pct": 41,
+        "rate": 12063,
+        "hours_per_power": 1.51,
+        "relative_pct": 109.56,
+        "inferred_minutes_per_power": 1.507239,
+        "inferred_hours_per_power": 0.02512064,
+        "relative_pct_vs_shown_first": 113.92
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 10,
+        "bonus_pct": 36,
+        "rate": 11623,
+        "hours_per_power": 1.56,
+        "relative_pct": 113.71,
+        "inferred_minutes_per_power": 1.564296,
+        "inferred_hours_per_power": 0.02607161,
+        "relative_pct_vs_shown_first": 118.23
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 11,
+        "bonus_pct": 31,
+        "rate": 11564,
+        "hours_per_power": 1.57,
+        "relative_pct": 114.29,
+        "inferred_minutes_per_power": 1.572278,
+        "inferred_hours_per_power": 0.02620463,
+        "relative_pct_vs_shown_first": 118.83
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 9,
+        "bonus_pct": 41,
+        "rate": 11623,
+        "hours_per_power": 1.56,
+        "relative_pct": 113.71,
+        "inferred_minutes_per_power": 1.564296,
+        "inferred_hours_per_power": 0.02607161,
+        "relative_pct_vs_shown_first": 118.23
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 10,
+        "bonus_pct": 31,
+        "rate": 11151,
+        "hours_per_power": 1.63,
+        "relative_pct": 118.52,
+        "inferred_minutes_per_power": 1.63051,
+        "inferred_hours_per_power": 0.02717517,
+        "relative_pct_vs_shown_first": 123.23
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 9,
+        "bonus_pct": 36,
+        "rate": 11210,
+        "hours_per_power": 1.62,
+        "relative_pct": 117.89,
+        "inferred_minutes_per_power": 1.621928,
+        "inferred_hours_per_power": 0.02703214,
+        "relative_pct_vs_shown_first": 122.58
+      },
+      {
+        "stage": 2,
+        "daily_energy": 24000000,
+        "daily_power": 110,
+        "energy_per_power": 218182,
+        "grade": 9,
+        "bonus_pct": 31,
+        "rate": 10797,
+        "hours_per_power": 1.68,
+        "relative_pct": 122.4,
+        "inferred_minutes_per_power": 1.683969,
+        "inferred_hours_per_power": 0.02806616,
+        "relative_pct_vs_shown_first": 127.27
+      }
+    ],
+    "unit_conflict": "hours_per_power照录图头h及原值。若灵气与灵力等量且沿用开地表反推的每分钟12次，日耗/日产/产速/12所得单位为分钟/点，折小时还需除60。图未明确产速周期或资源换算，以下推算不作实测。",
+    "assumed_ticks_per_minute": 12
+  },
+  {
+    "file": "assets/95b0da2b5c5963da54240b0e.png",
+    "sha256": "aa3ebe9a897f33f7031089a749b68a66094ea9dd95b7f5d3092720c56f319891",
+    "guide_id": "703268646566232669",
+    "ordinal": 7,
+    "title": "3阶小世界·从9品31%起算·开地与升级",
+    "review": "完整结构化",
+    "units": "开地按块，灵气为消耗量，时间为分钟，产速按图值，法则按品与百分数。",
+    "scope": "仅计开地70至81及品级、产出两项升级。未列其他材料、突破费或产速周期。图面二阶末列69，不能将此当作客户端二阶_Need值70。",
+    "image_review": "自上而下三组加成，每组按品级递增。逐列核对70至81的速度、灵气与耗时，右侧核对合计、两项升级的速度、费用、耗时及总耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fof5r-hBSC5xKxnG8JJN0Y0M27ik.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 3,
+    "start_grade": 9,
+    "start_bonus_pct": 31,
+    "recalculation": "反推开地分钟=灵气/(12×产速−inferred_daily_deduction/1440)，升级分钟=费用/(12×起始产速)，未舍入合计。每日扣量是拟合值，图未给出选择条件。",
+    "warning": "三阶各组反推日扣量混用1500万与3000万，不能直接推广最优顺序。 图7升36%与图4同段不同，升41%亦沿用该差异。APK 1.1.6 的 purplemainsionfiveelement2 第31至35项费用之和乘5与图4一致，五倍仅为对表假设。",
+    "cost_check": {
+      "from_pct": 31,
+      "to_pct": 36,
+      "image_qi": 124065555,
+      "apk_fivefold_sum": 1240690555,
+      "difference": 1116625000,
+      "additional_minutes": 7369.29
+    },
+    "records": [
+      {
+        "grade": 9,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 12627,
+            "qi": 2834516872,
+            "minutes": 21688.75
+          },
+          {
+            "target_land": 71,
+            "rate": 12810,
+            "qi": 2834516872,
+            "minutes": 21330.33
+          },
+          {
+            "target_land": 72,
+            "rate": 12993,
+            "qi": 2834516872,
+            "minutes": 20983.57
+          },
+          {
+            "target_land": 73,
+            "rate": 13176,
+            "qi": 2834516872,
+            "minutes": 20647.91
+          },
+          {
+            "target_land": 74,
+            "rate": 13359,
+            "qi": 2834516872,
+            "minutes": 20322.81
+          },
+          {
+            "target_land": 75,
+            "rate": 13542,
+            "qi": 2834516872,
+            "minutes": 20007.79
+          },
+          {
+            "target_land": 76,
+            "rate": 13725,
+            "qi": 2834516872,
+            "minutes": 19702.39
+          },
+          {
+            "target_land": 77,
+            "rate": 13908,
+            "qi": 2834516872,
+            "minutes": 19406.17
+          },
+          {
+            "target_land": 78,
+            "rate": 14091,
+            "qi": 2834516872,
+            "minutes": 19118.73
+          },
+          {
+            "target_land": 79,
+            "rate": 14274,
+            "qi": 2834516872,
+            "minutes": 18839.67
+          },
+          {
+            "target_land": 80,
+            "rate": 14457,
+            "qi": 2834516872,
+            "minutes": 18568.65
+          },
+          {
+            "target_land": 81,
+            "rate": 14640,
+            "qi": 2834516872,
+            "minutes": 18305.31
+          }
+        ],
+        "land_minutes": 238922.08,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 238922.08,
+        "inferred_daily_deduction": 30000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13041,
+            "qi": 2850389176,
+            "minutes": 19513.15
+          },
+          {
+            "target_land": 71,
+            "rate": 13230,
+            "qi": 2850389176,
+            "minutes": 19214.81
+          },
+          {
+            "target_land": 72,
+            "rate": 13419,
+            "qi": 2850389176,
+            "minutes": 18925.46
+          },
+          {
+            "target_land": 73,
+            "rate": 13608,
+            "qi": 2850389176,
+            "minutes": 18644.7
+          },
+          {
+            "target_land": 74,
+            "rate": 13797,
+            "qi": 2850389176,
+            "minutes": 18372.14
+          },
+          {
+            "target_land": 75,
+            "rate": 13986,
+            "qi": 2850389176,
+            "minutes": 18107.44
+          },
+          {
+            "target_land": 76,
+            "rate": 14175,
+            "qi": 2850389176,
+            "minutes": 17850.26
+          },
+          {
+            "target_land": 77,
+            "rate": 14364,
+            "qi": 2850389176,
+            "minutes": 17600.28
+          },
+          {
+            "target_land": 78,
+            "rate": 14553,
+            "qi": 2850389176,
+            "minutes": 17357.21
+          },
+          {
+            "target_land": 79,
+            "rate": 14742,
+            "qi": 2850389176,
+            "minutes": 17120.76
+          },
+          {
+            "target_land": 80,
+            "rate": 14931,
+            "qi": 2850389176,
+            "minutes": 16890.66
+          },
+          {
+            "target_land": 81,
+            "rate": 15120,
+            "qi": 2850389176,
+            "minutes": 16666.67
+          }
+        ],
+        "land_minutes": 216263.54,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 1650719616,
+          "minutes": 10894.11
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 227157.66,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 31,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13524,
+            "qi": 2877145663,
+            "minutes": 18944.63
+          },
+          {
+            "target_land": 71,
+            "rate": 13720,
+            "qi": 2877145663,
+            "minutes": 18655.71
+          },
+          {
+            "target_land": 72,
+            "rate": 13916,
+            "qi": 2877145663,
+            "minutes": 18375.47
+          },
+          {
+            "target_land": 73,
+            "rate": 14112,
+            "qi": 2877145663,
+            "minutes": 18103.53
+          },
+          {
+            "target_land": 74,
+            "rate": 14308,
+            "qi": 2877145663,
+            "minutes": 17839.52
+          },
+          {
+            "target_land": 75,
+            "rate": 14504,
+            "qi": 2877145663,
+            "minutes": 17583.1
+          },
+          {
+            "target_land": 76,
+            "rate": 14700,
+            "qi": 2877145663,
+            "minutes": 17333.94
+          },
+          {
+            "target_land": 77,
+            "rate": 14896,
+            "qi": 2877145663,
+            "minutes": 17091.75
+          },
+          {
+            "target_land": 78,
+            "rate": 15092,
+            "qi": 2877145663,
+            "minutes": 16856.23
+          },
+          {
+            "target_land": 79,
+            "rate": 15288,
+            "qi": 2877145663,
+            "minutes": 16627.12
+          },
+          {
+            "target_land": 80,
+            "rate": 15484,
+            "qi": 2877145663,
+            "minutes": 16404.15
+          },
+          {
+            "target_land": 81,
+            "rate": 15680,
+            "qi": 2877145663,
+            "minutes": 16187.08
+          }
+        ],
+        "land_minutes": 210002.23,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 3710969115,
+          "minutes": 24490.97
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 234493.2,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13110,
+            "qi": 2834516872,
+            "minutes": 20767.72
+          },
+          {
+            "target_land": 71,
+            "rate": 13300,
+            "qi": 2834516872,
+            "minutes": 20426.5
+          },
+          {
+            "target_land": 72,
+            "rate": 13490,
+            "qi": 2834516872,
+            "minutes": 20096.31
+          },
+          {
+            "target_land": 73,
+            "rate": 13680,
+            "qi": 2834516872,
+            "minutes": 19776.62
+          },
+          {
+            "target_land": 74,
+            "rate": 13870,
+            "qi": 2834516872,
+            "minutes": 19466.94
+          },
+          {
+            "target_land": 75,
+            "rate": 14060,
+            "qi": 2834516872,
+            "minutes": 19166.82
+          },
+          {
+            "target_land": 76,
+            "rate": 14250,
+            "qi": 2834516872,
+            "minutes": 18875.81
+          },
+          {
+            "target_land": 77,
+            "rate": 14440,
+            "qi": 2834516872,
+            "minutes": 18593.5
+          },
+          {
+            "target_land": 78,
+            "rate": 14630,
+            "qi": 2834516872,
+            "minutes": 18319.51
+          },
+          {
+            "target_land": 79,
+            "rate": 14820,
+            "qi": 2834516872,
+            "minutes": 18053.48
+          },
+          {
+            "target_land": 80,
+            "rate": 15010,
+            "qi": 2834516872,
+            "minutes": 17795.07
+          },
+          {
+            "target_land": 81,
+            "rate": 15200,
+            "qi": 2834516872,
+            "minutes": 17543.95
+          }
+        ],
+        "land_minutes": 228882.21,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 124065555,
+          "minutes": 818.78
+        },
+        "total_minutes": 229701,
+        "inferred_daily_deduction": 30000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13593,
+            "qi": 2850389176,
+            "minutes": 18666.68
+          },
+          {
+            "target_land": 71,
+            "rate": 13790,
+            "qi": 2850389176,
+            "minutes": 18382.1
+          },
+          {
+            "target_land": 72,
+            "rate": 13987,
+            "qi": 2850389176,
+            "minutes": 18106.06
+          },
+          {
+            "target_land": 73,
+            "rate": 14184,
+            "qi": 2850389176,
+            "minutes": 17838.2
+          },
+          {
+            "target_land": 74,
+            "rate": 14381,
+            "qi": 2850389176,
+            "minutes": 17578.14
+          },
+          {
+            "target_land": 75,
+            "rate": 14578,
+            "qi": 2850389176,
+            "minutes": 17325.56
+          },
+          {
+            "target_land": 76,
+            "rate": 14775,
+            "qi": 2850389176,
+            "minutes": 17080.13
+          },
+          {
+            "target_land": 77,
+            "rate": 14972,
+            "qi": 2850389176,
+            "minutes": 16841.56
+          },
+          {
+            "target_land": 78,
+            "rate": 15169,
+            "qi": 2850389176,
+            "minutes": 16609.56
+          },
+          {
+            "target_land": 79,
+            "rate": 15366,
+            "qi": 2850389176,
+            "minutes": 16383.87
+          },
+          {
+            "target_land": 80,
+            "rate": 15563,
+            "qi": 2850389176,
+            "minutes": 16164.23
+          },
+          {
+            "target_land": 81,
+            "rate": 15760,
+            "qi": 2850389176,
+            "minutes": 15950.4
+          }
+        ],
+        "land_minutes": 206926.48,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 1650719616,
+          "minutes": 10894.11
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 124065555,
+          "minutes": 818.78
+        },
+        "total_minutes": 218639.38,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2877145663,
+            "minutes": 18152.87
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2877145663,
+            "minutes": 17876.76
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2877145663,
+            "minutes": 17608.92
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2877145663,
+            "minutes": 17348.99
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2877145663,
+            "minutes": 17096.63
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2877145663,
+            "minutes": 16851.5
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2877145663,
+            "minutes": 16613.29
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2877145663,
+            "minutes": 16381.73
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2877145663,
+            "minutes": 16156.54
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2877145663,
+            "minutes": 15937.45
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2877145663,
+            "minutes": 15724.23
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2877145663,
+            "minutes": 15516.63
+          }
+        ],
+        "land_minutes": 201265.55,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 3710969115,
+          "minutes": 24490.97
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 124065555,
+          "minutes": 818.78
+        },
+        "total_minutes": 226575.3,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13593,
+            "qi": 2834516872,
+            "minutes": 18562.73
+          },
+          {
+            "target_land": 71,
+            "rate": 13790,
+            "qi": 2834516872,
+            "minutes": 18279.74
+          },
+          {
+            "target_land": 72,
+            "rate": 13987,
+            "qi": 2834516872,
+            "minutes": 18005.24
+          },
+          {
+            "target_land": 73,
+            "rate": 14184,
+            "qi": 2834516872,
+            "minutes": 17738.86
+          },
+          {
+            "target_land": 74,
+            "rate": 14381,
+            "qi": 2834516872,
+            "minutes": 17480.26
+          },
+          {
+            "target_land": 75,
+            "rate": 14578,
+            "qi": 2834516872,
+            "minutes": 17229.08
+          },
+          {
+            "target_land": 76,
+            "rate": 14775,
+            "qi": 2834516872,
+            "minutes": 16985.02
+          },
+          {
+            "target_land": 77,
+            "rate": 14972,
+            "qi": 2834516872,
+            "minutes": 16747.78
+          },
+          {
+            "target_land": 78,
+            "rate": 15169,
+            "qi": 2834516872,
+            "minutes": 16517.07
+          },
+          {
+            "target_land": 79,
+            "rate": 15366,
+            "qi": 2834516872,
+            "minutes": 16292.64
+          },
+          {
+            "target_land": 80,
+            "rate": 15563,
+            "qi": 2834516872,
+            "minutes": 16074.22
+          },
+          {
+            "target_land": 81,
+            "rate": 15760,
+            "qi": 2834516872,
+            "minutes": 15861.58
+          }
+        ],
+        "land_minutes": 205774.22,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 2197906155,
+          "minutes": 14505.33
+        },
+        "total_minutes": 220279.55,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2850389176,
+            "minutes": 17984.06
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2850389176,
+            "minutes": 17710.51
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2850389176,
+            "minutes": 17445.17
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2850389176,
+            "minutes": 17187.65
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2850389176,
+            "minutes": 16937.63
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2850389176,
+            "minutes": 16694.78
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2850389176,
+            "minutes": 16458.8
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2850389176,
+            "minutes": 16229.39
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2850389176,
+            "minutes": 16006.29
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2850389176,
+            "minutes": 15789.24
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2850389176,
+            "minutes": 15578.0
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2850389176,
+            "minutes": 15372.33
+          }
+        ],
+        "land_minutes": 199393.85,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 1650719616,
+          "minutes": 10894.11
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 2197906155,
+          "minutes": 14505.33
+        },
+        "total_minutes": 224793.3,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14559,
+            "qi": 2877145663,
+            "minutes": 17512.46
+          },
+          {
+            "target_land": 71,
+            "rate": 14770,
+            "qi": 2877145663,
+            "minutes": 17246.66
+          },
+          {
+            "target_land": 72,
+            "rate": 14981,
+            "qi": 2877145663,
+            "minutes": 16988.81
+          },
+          {
+            "target_land": 73,
+            "rate": 15192,
+            "qi": 2877145663,
+            "minutes": 16738.56
+          },
+          {
+            "target_land": 74,
+            "rate": 15403,
+            "qi": 2877145663,
+            "minutes": 16495.57
+          },
+          {
+            "target_land": 75,
+            "rate": 15614,
+            "qi": 2877145663,
+            "minutes": 16259.53
+          },
+          {
+            "target_land": 76,
+            "rate": 15825,
+            "qi": 2877145663,
+            "minutes": 16030.16
+          },
+          {
+            "target_land": 77,
+            "rate": 16036,
+            "qi": 2877145663,
+            "minutes": 15807.16
+          },
+          {
+            "target_land": 78,
+            "rate": 16247,
+            "qi": 2877145663,
+            "minutes": 15590.29
+          },
+          {
+            "target_land": 79,
+            "rate": 16458,
+            "qi": 2877145663,
+            "minutes": 15379.28
+          },
+          {
+            "target_land": 80,
+            "rate": 16669,
+            "qi": 2877145663,
+            "minutes": 15173.91
+          },
+          {
+            "target_land": 81,
+            "rate": 16880,
+            "qi": 2877145663,
+            "minutes": 14973.96
+          }
+        ],
+        "land_minutes": 194196.34,
+        "grade_upgrade": {
+          "rate": 12627,
+          "qi": 3710969115,
+          "minutes": 24490.97
+        },
+        "output_upgrade": {
+          "rate": 12627,
+          "qi": 2197906155,
+          "minutes": 14505.33
+        },
+        "total_minutes": 233192.64,
+        "inferred_daily_deduction": 15000000
+      }
+    ]
+  },
+  {
+    "file": "assets/afd16a017ae6620b2d670f13.png",
+    "sha256": "3e5326942c9f911c4f88dac67ed541210ff0df4d837808dfe4e5abffb26f2368",
+    "guide_id": "703268646566232669",
+    "ordinal": 8,
+    "title": "3阶小世界·从9品36%起算·开地与升级",
+    "review": "完整结构化",
+    "units": "开地按块，灵气为消耗量，时间为分钟，产速按图值，法则按品与百分数。",
+    "scope": "仅计开地70至81及品级、产出两项升级。未列其他材料、突破费或产速周期。图面二阶末列69，不能将此当作客户端二阶_Need值70。",
+    "image_review": "自上而下三组加成，每组按品级递增。逐列核对70至81的速度、灵气与耗时，右侧核对合计、两项升级的速度、费用、耗时及总耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvJDWdhYlJTrBXAVt4jsJwGs3NC9.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 3,
+    "start_grade": 9,
+    "start_bonus_pct": 36,
+    "recalculation": "反推开地分钟=灵气/(12×产速−inferred_daily_deduction/1440)，升级分钟=费用/(12×起始产速)，未舍入合计。每日扣量是拟合值，图未给出选择条件。",
+    "warning": "三阶各组反推日扣量混用1500万与3000万，不能直接推广最优顺序。",
+    "records": [
+      {
+        "grade": 9,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13110,
+            "qi": 2834516872,
+            "minutes": 20767.72
+          },
+          {
+            "target_land": 71,
+            "rate": 13300,
+            "qi": 2834516872,
+            "minutes": 20426.5
+          },
+          {
+            "target_land": 72,
+            "rate": 13490,
+            "qi": 2834516872,
+            "minutes": 20096.31
+          },
+          {
+            "target_land": 73,
+            "rate": 13680,
+            "qi": 2834516872,
+            "minutes": 19776.62
+          },
+          {
+            "target_land": 74,
+            "rate": 13870,
+            "qi": 2834516872,
+            "minutes": 19466.94
+          },
+          {
+            "target_land": 75,
+            "rate": 14060,
+            "qi": 2834516872,
+            "minutes": 19166.82
+          },
+          {
+            "target_land": 76,
+            "rate": 14250,
+            "qi": 2834516872,
+            "minutes": 18875.81
+          },
+          {
+            "target_land": 77,
+            "rate": 14440,
+            "qi": 2834516872,
+            "minutes": 18593.5
+          },
+          {
+            "target_land": 78,
+            "rate": 14630,
+            "qi": 2834516872,
+            "minutes": 18319.51
+          },
+          {
+            "target_land": 79,
+            "rate": 14820,
+            "qi": 2834516872,
+            "minutes": 18053.48
+          },
+          {
+            "target_land": 80,
+            "rate": 15010,
+            "qi": 2834516872,
+            "minutes": 17795.07
+          },
+          {
+            "target_land": 81,
+            "rate": 15200,
+            "qi": 2834516872,
+            "minutes": 17543.95
+          }
+        ],
+        "land_minutes": 228882.21,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 228882.21,
+        "inferred_daily_deduction": 30000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13593,
+            "qi": 2850389176,
+            "minutes": 18666.68
+          },
+          {
+            "target_land": 71,
+            "rate": 13790,
+            "qi": 2850389176,
+            "minutes": 18382.1
+          },
+          {
+            "target_land": 72,
+            "rate": 13987,
+            "qi": 2850389176,
+            "minutes": 18106.06
+          },
+          {
+            "target_land": 73,
+            "rate": 14184,
+            "qi": 2850389176,
+            "minutes": 17838.2
+          },
+          {
+            "target_land": 74,
+            "rate": 14381,
+            "qi": 2850389176,
+            "minutes": 17578.14
+          },
+          {
+            "target_land": 75,
+            "rate": 14578,
+            "qi": 2850389176,
+            "minutes": 17325.56
+          },
+          {
+            "target_land": 76,
+            "rate": 14775,
+            "qi": 2850389176,
+            "minutes": 17080.13
+          },
+          {
+            "target_land": 77,
+            "rate": 14972,
+            "qi": 2850389176,
+            "minutes": 16841.56
+          },
+          {
+            "target_land": 78,
+            "rate": 15169,
+            "qi": 2850389176,
+            "minutes": 16609.56
+          },
+          {
+            "target_land": 79,
+            "rate": 15366,
+            "qi": 2850389176,
+            "minutes": 16383.87
+          },
+          {
+            "target_land": 80,
+            "rate": 15563,
+            "qi": 2850389176,
+            "minutes": 16164.23
+          },
+          {
+            "target_land": 81,
+            "rate": 15760,
+            "qi": 2850389176,
+            "minutes": 15950.4
+          }
+        ],
+        "land_minutes": 206926.48,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 1650719616,
+          "minutes": 10492.75
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 217419.23,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2877145663,
+            "minutes": 18152.87
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2877145663,
+            "minutes": 17876.76
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2877145663,
+            "minutes": 17608.92
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2877145663,
+            "minutes": 17348.99
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2877145663,
+            "minutes": 17096.63
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2877145663,
+            "minutes": 16851.5
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2877145663,
+            "minutes": 16613.29
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2877145663,
+            "minutes": 16381.73
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2877145663,
+            "minutes": 16156.54
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2877145663,
+            "minutes": 15937.45
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2877145663,
+            "minutes": 15724.23
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2877145663,
+            "minutes": 15516.63
+          }
+        ],
+        "land_minutes": 201265.55,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 3710969115,
+          "minutes": 23588.67
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 224854.22,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13593,
+            "qi": 2834516872,
+            "minutes": 18562.73
+          },
+          {
+            "target_land": 71,
+            "rate": 13790,
+            "qi": 2834516872,
+            "minutes": 18279.74
+          },
+          {
+            "target_land": 72,
+            "rate": 13987,
+            "qi": 2834516872,
+            "minutes": 18005.24
+          },
+          {
+            "target_land": 73,
+            "rate": 14184,
+            "qi": 2834516872,
+            "minutes": 17738.86
+          },
+          {
+            "target_land": 74,
+            "rate": 14381,
+            "qi": 2834516872,
+            "minutes": 17480.26
+          },
+          {
+            "target_land": 75,
+            "rate": 14578,
+            "qi": 2834516872,
+            "minutes": 17229.08
+          },
+          {
+            "target_land": 76,
+            "rate": 14775,
+            "qi": 2834516872,
+            "minutes": 16985.02
+          },
+          {
+            "target_land": 77,
+            "rate": 14972,
+            "qi": 2834516872,
+            "minutes": 16747.78
+          },
+          {
+            "target_land": 78,
+            "rate": 15169,
+            "qi": 2834516872,
+            "minutes": 16517.07
+          },
+          {
+            "target_land": 79,
+            "rate": 15366,
+            "qi": 2834516872,
+            "minutes": 16292.64
+          },
+          {
+            "target_land": 80,
+            "rate": 15563,
+            "qi": 2834516872,
+            "minutes": 16074.22
+          },
+          {
+            "target_land": 81,
+            "rate": 15760,
+            "qi": 2834516872,
+            "minutes": 15861.58
+          }
+        ],
+        "land_minutes": 205774.22,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 2073840600,
+          "minutes": 13182.31
+        },
+        "total_minutes": 218956.52,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2850389176,
+            "minutes": 17984.06
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2850389176,
+            "minutes": 17710.51
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2850389176,
+            "minutes": 17445.17
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2850389176,
+            "minutes": 17187.65
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2850389176,
+            "minutes": 16937.63
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2850389176,
+            "minutes": 16694.78
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2850389176,
+            "minutes": 16458.8
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2850389176,
+            "minutes": 16229.39
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2850389176,
+            "minutes": 16006.29
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2850389176,
+            "minutes": 15789.24
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2850389176,
+            "minutes": 15578.0
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2850389176,
+            "minutes": 15372.33
+          }
+        ],
+        "land_minutes": 199393.85,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 1650719616,
+          "minutes": 10492.75
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 2073840600,
+          "minutes": 13182.31
+        },
+        "total_minutes": 223068.91,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14559,
+            "qi": 2877145663,
+            "minutes": 17512.46
+          },
+          {
+            "target_land": 71,
+            "rate": 14770,
+            "qi": 2877145663,
+            "minutes": 17246.66
+          },
+          {
+            "target_land": 72,
+            "rate": 14981,
+            "qi": 2877145663,
+            "minutes": 16988.81
+          },
+          {
+            "target_land": 73,
+            "rate": 15192,
+            "qi": 2877145663,
+            "minutes": 16738.56
+          },
+          {
+            "target_land": 74,
+            "rate": 15403,
+            "qi": 2877145663,
+            "minutes": 16495.57
+          },
+          {
+            "target_land": 75,
+            "rate": 15614,
+            "qi": 2877145663,
+            "minutes": 16259.53
+          },
+          {
+            "target_land": 76,
+            "rate": 15825,
+            "qi": 2877145663,
+            "minutes": 16030.16
+          },
+          {
+            "target_land": 77,
+            "rate": 16036,
+            "qi": 2877145663,
+            "minutes": 15807.16
+          },
+          {
+            "target_land": 78,
+            "rate": 16247,
+            "qi": 2877145663,
+            "minutes": 15590.29
+          },
+          {
+            "target_land": 79,
+            "rate": 16458,
+            "qi": 2877145663,
+            "minutes": 15379.28
+          },
+          {
+            "target_land": 80,
+            "rate": 16669,
+            "qi": 2877145663,
+            "minutes": 15173.91
+          },
+          {
+            "target_land": 81,
+            "rate": 16880,
+            "qi": 2877145663,
+            "minutes": 14973.96
+          }
+        ],
+        "land_minutes": 194196.34,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 3710969115,
+          "minutes": 23588.67
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 2073840600,
+          "minutes": 13182.31
+        },
+        "total_minutes": 230967.31,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 46,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2834516872,
+            "minutes": 17883.91
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2834516872,
+            "minutes": 17611.89
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2834516872,
+            "minutes": 17348.02
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2834516872,
+            "minutes": 17091.95
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2834516872,
+            "minutes": 16843.32
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2834516872,
+            "minutes": 16601.82
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2834516872,
+            "minutes": 16367.15
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2834516872,
+            "minutes": 16139.02
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2834516872,
+            "minutes": 15917.16
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2834516872,
+            "minutes": 15701.32
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2834516872,
+            "minutes": 15491.25
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2834516872,
+            "minutes": 15286.73
+          }
+        ],
+        "land_minutes": 198283.53,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 5527219525,
+          "minutes": 35133.61
+        },
+        "total_minutes": 233417.14,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 46,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14559,
+            "qi": 2850389176,
+            "minutes": 17349.6
+          },
+          {
+            "target_land": 71,
+            "rate": 14770,
+            "qi": 2850389176,
+            "minutes": 17086.27
+          },
+          {
+            "target_land": 72,
+            "rate": 14981,
+            "qi": 2850389176,
+            "minutes": 16830.82
+          },
+          {
+            "target_land": 73,
+            "rate": 15192,
+            "qi": 2850389176,
+            "minutes": 16582.89
+          },
+          {
+            "target_land": 74,
+            "rate": 15403,
+            "qi": 2850389176,
+            "minutes": 16342.16
+          },
+          {
+            "target_land": 75,
+            "rate": 15614,
+            "qi": 2850389176,
+            "minutes": 16108.32
+          },
+          {
+            "target_land": 76,
+            "rate": 15825,
+            "qi": 2850389176,
+            "minutes": 15881.08
+          },
+          {
+            "target_land": 77,
+            "rate": 16036,
+            "qi": 2850389176,
+            "minutes": 15660.16
+          },
+          {
+            "target_land": 78,
+            "rate": 16247,
+            "qi": 2850389176,
+            "minutes": 15445.3
+          },
+          {
+            "target_land": 79,
+            "rate": 16458,
+            "qi": 2850389176,
+            "minutes": 15236.26
+          },
+          {
+            "target_land": 80,
+            "rate": 16669,
+            "qi": 2850389176,
+            "minutes": 15032.8
+          },
+          {
+            "target_land": 81,
+            "rate": 16880,
+            "qi": 2850389176,
+            "minutes": 14834.7
+          }
+        ],
+        "land_minutes": 192390.38,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 1650719616,
+          "minutes": 10492.75
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 5527219525,
+          "minutes": 35133.61
+        },
+        "total_minutes": 238016.74,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 46,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 15111,
+            "qi": 2877145663,
+            "minutes": 16833.75
+          },
+          {
+            "target_land": 71,
+            "rate": 15330,
+            "qi": 2877145663,
+            "minutes": 16578.83
+          },
+          {
+            "target_land": 72,
+            "rate": 15549,
+            "qi": 2877145663,
+            "minutes": 16331.52
+          },
+          {
+            "target_land": 73,
+            "rate": 15768,
+            "qi": 2877145663,
+            "minutes": 16091.48
+          },
+          {
+            "target_land": 74,
+            "rate": 15987,
+            "qi": 2877145663,
+            "minutes": 15858.39
+          },
+          {
+            "target_land": 75,
+            "rate": 16206,
+            "qi": 2877145663,
+            "minutes": 15631.96
+          },
+          {
+            "target_land": 76,
+            "rate": 16425,
+            "qi": 2877145663,
+            "minutes": 15411.9
+          },
+          {
+            "target_land": 77,
+            "rate": 16644,
+            "qi": 2877145663,
+            "minutes": 15197.96
+          },
+          {
+            "target_land": 78,
+            "rate": 16863,
+            "qi": 2877145663,
+            "minutes": 14989.87
+          },
+          {
+            "target_land": 79,
+            "rate": 17082,
+            "qi": 2877145663,
+            "minutes": 14787.4
+          },
+          {
+            "target_land": 80,
+            "rate": 17301,
+            "qi": 2877145663,
+            "minutes": 14590.33
+          },
+          {
+            "target_land": 81,
+            "rate": 17520,
+            "qi": 2877145663,
+            "minutes": 14398.45
+          }
+        ],
+        "land_minutes": 186701.85,
+        "grade_upgrade": {
+          "rate": 13110,
+          "qi": 3710969115,
+          "minutes": 23588.67
+        },
+        "output_upgrade": {
+          "rate": 13110,
+          "qi": 5527219525,
+          "minutes": 35133.61
+        },
+        "total_minutes": 245424.12,
+        "inferred_daily_deduction": 15000000
+      }
+    ]
+  },
+  {
+    "file": "assets/910e9bfb04471408022018ea.png",
+    "sha256": "6f90525e1be6351404c8c532ca61a2346b106754b26e8845add3d2651a680d7b",
+    "guide_id": "703268646566232669",
+    "ordinal": 9,
+    "title": "3阶小世界·从10品36%起算·开地与升级",
+    "review": "完整结构化",
+    "units": "开地按块，灵气为消耗量，时间为分钟，产速按图值，法则按品与百分数。",
+    "scope": "仅计开地70至81及品级、产出两项升级。未列其他材料、突破费或产速周期。图面二阶末列69，不能将此当作客户端二阶_Need值70。",
+    "image_review": "自上而下三组加成，每组按品级递增。逐列核对70至81的速度、灵气与耗时，右侧核对合计、两项升级的速度、费用、耗时及总耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fix6kCFGmOIEdcxs8yhRfSRUniB1.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 3,
+    "start_grade": 10,
+    "start_bonus_pct": 36,
+    "recalculation": "反推开地分钟=灵气/(12×产速−inferred_daily_deduction/1440)，升级分钟=费用/(12×起始产速)，未舍入合计。每日扣量是拟合值，图未给出选择条件。",
+    "warning": "三阶各组反推日扣量混用1500万与3000万，不能直接推广最优顺序。",
+    "records": [
+      {
+        "grade": 10,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 13593,
+            "qi": 2850389176,
+            "minutes": 20033.28
+          },
+          {
+            "target_land": 71,
+            "rate": 13790,
+            "qi": 2850389176,
+            "minutes": 19705.88
+          },
+          {
+            "target_land": 72,
+            "rate": 13987,
+            "qi": 2850389176,
+            "minutes": 19389.0
+          },
+          {
+            "target_land": 73,
+            "rate": 14184,
+            "qi": 2850389176,
+            "minutes": 19082.15
+          },
+          {
+            "target_land": 74,
+            "rate": 14381,
+            "qi": 2850389176,
+            "minutes": 18784.86
+          },
+          {
+            "target_land": 75,
+            "rate": 14578,
+            "qi": 2850389176,
+            "minutes": 18496.69
+          },
+          {
+            "target_land": 76,
+            "rate": 14775,
+            "qi": 2850389176,
+            "minutes": 18217.23
+          },
+          {
+            "target_land": 77,
+            "rate": 14972,
+            "qi": 2850389176,
+            "minutes": 17946.09
+          },
+          {
+            "target_land": 78,
+            "rate": 15169,
+            "qi": 2850389176,
+            "minutes": 17682.9
+          },
+          {
+            "target_land": 79,
+            "rate": 15366,
+            "qi": 2850389176,
+            "minutes": 17427.32
+          },
+          {
+            "target_land": 80,
+            "rate": 15563,
+            "qi": 2850389176,
+            "minutes": 17179.02
+          },
+          {
+            "target_land": 81,
+            "rate": 15760,
+            "qi": 2850389176,
+            "minutes": 16937.7
+          }
+        ],
+        "land_minutes": 220882.11,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 220882.11,
+        "inferred_daily_deduction": 30000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2877145663,
+            "minutes": 18152.87
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2877145663,
+            "minutes": 17876.76
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2877145663,
+            "minutes": 17608.92
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2877145663,
+            "minutes": 17348.99
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2877145663,
+            "minutes": 17096.63
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2877145663,
+            "minutes": 16851.5
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2877145663,
+            "minutes": 16613.29
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2877145663,
+            "minutes": 16381.73
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2877145663,
+            "minutes": 16156.54
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2877145663,
+            "minutes": 15937.45
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2877145663,
+            "minutes": 15724.23
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2877145663,
+            "minutes": 15516.63
+          }
+        ],
+        "land_minutes": 201265.55,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 1922249499,
+          "minutes": 11784.56
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 213050.11,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 12,
+        "bonus_pct": 36,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14490,
+            "qi": 2922052408,
+            "minutes": 17875.89
+          },
+          {
+            "target_land": 71,
+            "rate": 14700,
+            "qi": 2922052408,
+            "minutes": 17604.49
+          },
+          {
+            "target_land": 72,
+            "rate": 14910,
+            "qi": 2922052408,
+            "minutes": 17341.21
+          },
+          {
+            "target_land": 73,
+            "rate": 15120,
+            "qi": 2922052408,
+            "minutes": 17085.69
+          },
+          {
+            "target_land": 74,
+            "rate": 15330,
+            "qi": 2922052408,
+            "minutes": 16837.6
+          },
+          {
+            "target_land": 75,
+            "rate": 15540,
+            "qi": 2922052408,
+            "minutes": 16596.6
+          },
+          {
+            "target_land": 76,
+            "rate": 15750,
+            "qi": 2922052408,
+            "minutes": 16362.4
+          },
+          {
+            "target_land": 77,
+            "rate": 15960,
+            "qi": 2922052408,
+            "minutes": 16134.72
+          },
+          {
+            "target_land": 78,
+            "rate": 16170,
+            "qi": 2922052408,
+            "minutes": 15913.3
+          },
+          {
+            "target_land": 79,
+            "rate": 16380,
+            "qi": 2922052408,
+            "minutes": 15697.86
+          },
+          {
+            "target_land": 80,
+            "rate": 16590,
+            "qi": 2922052408,
+            "minutes": 15488.18
+          },
+          {
+            "target_land": 81,
+            "rate": 16800,
+            "qi": 2922052408,
+            "minutes": 15284.03
+          }
+        ],
+        "land_minutes": 198221.99,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 5562975609,
+          "minutes": 34104.41
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "total_minutes": 232326.4,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14076,
+            "qi": 2850389176,
+            "minutes": 17984.06
+          },
+          {
+            "target_land": 71,
+            "rate": 14280,
+            "qi": 2850389176,
+            "minutes": 17710.51
+          },
+          {
+            "target_land": 72,
+            "rate": 14484,
+            "qi": 2850389176,
+            "minutes": 17445.17
+          },
+          {
+            "target_land": 73,
+            "rate": 14688,
+            "qi": 2850389176,
+            "minutes": 17187.65
+          },
+          {
+            "target_land": 74,
+            "rate": 14892,
+            "qi": 2850389176,
+            "minutes": 16937.63
+          },
+          {
+            "target_land": 75,
+            "rate": 15096,
+            "qi": 2850389176,
+            "minutes": 16694.78
+          },
+          {
+            "target_land": 76,
+            "rate": 15300,
+            "qi": 2850389176,
+            "minutes": 16458.8
+          },
+          {
+            "target_land": 77,
+            "rate": 15504,
+            "qi": 2850389176,
+            "minutes": 16229.39
+          },
+          {
+            "target_land": 78,
+            "rate": 15708,
+            "qi": 2850389176,
+            "minutes": 16006.29
+          },
+          {
+            "target_land": 79,
+            "rate": 15912,
+            "qi": 2850389176,
+            "minutes": 15789.24
+          },
+          {
+            "target_land": 80,
+            "rate": 16116,
+            "qi": 2850389176,
+            "minutes": 15578.0
+          },
+          {
+            "target_land": 81,
+            "rate": 16320,
+            "qi": 2850389176,
+            "minutes": 15372.33
+          }
+        ],
+        "land_minutes": 199393.85,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 2073840600,
+          "minutes": 12713.9
+        },
+        "total_minutes": 212107.75,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14559,
+            "qi": 2877145663,
+            "minutes": 17512.46
+          },
+          {
+            "target_land": 71,
+            "rate": 14770,
+            "qi": 2877145663,
+            "minutes": 17246.66
+          },
+          {
+            "target_land": 72,
+            "rate": 14981,
+            "qi": 2877145663,
+            "minutes": 16988.81
+          },
+          {
+            "target_land": 73,
+            "rate": 15192,
+            "qi": 2877145663,
+            "minutes": 16738.56
+          },
+          {
+            "target_land": 74,
+            "rate": 15403,
+            "qi": 2877145663,
+            "minutes": 16495.57
+          },
+          {
+            "target_land": 75,
+            "rate": 15614,
+            "qi": 2877145663,
+            "minutes": 16259.53
+          },
+          {
+            "target_land": 76,
+            "rate": 15825,
+            "qi": 2877145663,
+            "minutes": 16030.16
+          },
+          {
+            "target_land": 77,
+            "rate": 16036,
+            "qi": 2877145663,
+            "minutes": 15807.16
+          },
+          {
+            "target_land": 78,
+            "rate": 16247,
+            "qi": 2877145663,
+            "minutes": 15590.29
+          },
+          {
+            "target_land": 79,
+            "rate": 16458,
+            "qi": 2877145663,
+            "minutes": 15379.28
+          },
+          {
+            "target_land": 80,
+            "rate": 16669,
+            "qi": 2877145663,
+            "minutes": 15173.91
+          },
+          {
+            "target_land": 81,
+            "rate": 16880,
+            "qi": 2877145663,
+            "minutes": 14973.96
+          }
+        ],
+        "land_minutes": 194196.34,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 1922249499,
+          "minutes": 11784.56
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 2073840600,
+          "minutes": 12713.9
+        },
+        "total_minutes": 218694.79,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 12,
+        "bonus_pct": 41,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 15042,
+            "qi": 2922052408,
+            "minutes": 17179.72
+          },
+          {
+            "target_land": 71,
+            "rate": 15260,
+            "qi": 2922052408,
+            "minutes": 16919.49
+          },
+          {
+            "target_land": 72,
+            "rate": 15478,
+            "qi": 2922052408,
+            "minutes": 16667.03
+          },
+          {
+            "target_land": 73,
+            "rate": 15696,
+            "qi": 2922052408,
+            "minutes": 16421.99
+          },
+          {
+            "target_land": 74,
+            "rate": 15914,
+            "qi": 2922052408,
+            "minutes": 16184.05
+          },
+          {
+            "target_land": 75,
+            "rate": 16132,
+            "qi": 2922052408,
+            "minutes": 15952.91
+          },
+          {
+            "target_land": 76,
+            "rate": 16350,
+            "qi": 2922052408,
+            "minutes": 15728.28
+          },
+          {
+            "target_land": 77,
+            "rate": 16568,
+            "qi": 2922052408,
+            "minutes": 15509.89
+          },
+          {
+            "target_land": 78,
+            "rate": 16786,
+            "qi": 2922052408,
+            "minutes": 15297.48
+          },
+          {
+            "target_land": 79,
+            "rate": 17004,
+            "qi": 2922052408,
+            "minutes": 15090.8
+          },
+          {
+            "target_land": 80,
+            "rate": 17222,
+            "qi": 2922052408,
+            "minutes": 14889.64
+          },
+          {
+            "target_land": 81,
+            "rate": 17440,
+            "qi": 2922052408,
+            "minutes": 14693.77
+          }
+        ],
+        "land_minutes": 190535.05,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 5562975609,
+          "minutes": 34104.41
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 2073840600,
+          "minutes": 12713.9
+        },
+        "total_minutes": 237353.37,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 46,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 14559,
+            "qi": 2850389176,
+            "minutes": 17349.6
+          },
+          {
+            "target_land": 71,
+            "rate": 14770,
+            "qi": 2850389176,
+            "minutes": 17086.27
+          },
+          {
+            "target_land": 72,
+            "rate": 14981,
+            "qi": 2850389176,
+            "minutes": 16830.82
+          },
+          {
+            "target_land": 73,
+            "rate": 15192,
+            "qi": 2850389176,
+            "minutes": 16582.89
+          },
+          {
+            "target_land": 74,
+            "rate": 15403,
+            "qi": 2850389176,
+            "minutes": 16342.16
+          },
+          {
+            "target_land": 75,
+            "rate": 15614,
+            "qi": 2850389176,
+            "minutes": 16108.32
+          },
+          {
+            "target_land": 76,
+            "rate": 15825,
+            "qi": 2850389176,
+            "minutes": 15881.08
+          },
+          {
+            "target_land": 77,
+            "rate": 16036,
+            "qi": 2850389176,
+            "minutes": 15660.16
+          },
+          {
+            "target_land": 78,
+            "rate": 16247,
+            "qi": 2850389176,
+            "minutes": 15445.3
+          },
+          {
+            "target_land": 79,
+            "rate": 16458,
+            "qi": 2850389176,
+            "minutes": 15236.26
+          },
+          {
+            "target_land": 80,
+            "rate": 16669,
+            "qi": 2850389176,
+            "minutes": 15032.8
+          },
+          {
+            "target_land": 81,
+            "rate": 16880,
+            "qi": 2850389176,
+            "minutes": 14834.7
+          }
+        ],
+        "land_minutes": 192390.38,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 0,
+          "minutes": 0.0
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 5527219525,
+          "minutes": 33885.21
+        },
+        "total_minutes": 226275.58,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 46,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 15111,
+            "qi": 2877145663,
+            "minutes": 16833.75
+          },
+          {
+            "target_land": 71,
+            "rate": 15330,
+            "qi": 2877145663,
+            "minutes": 16578.83
+          },
+          {
+            "target_land": 72,
+            "rate": 15549,
+            "qi": 2877145663,
+            "minutes": 16331.52
+          },
+          {
+            "target_land": 73,
+            "rate": 15768,
+            "qi": 2877145663,
+            "minutes": 16091.48
+          },
+          {
+            "target_land": 74,
+            "rate": 15987,
+            "qi": 2877145663,
+            "minutes": 15858.39
+          },
+          {
+            "target_land": 75,
+            "rate": 16206,
+            "qi": 2877145663,
+            "minutes": 15631.96
+          },
+          {
+            "target_land": 76,
+            "rate": 16425,
+            "qi": 2877145663,
+            "minutes": 15411.9
+          },
+          {
+            "target_land": 77,
+            "rate": 16644,
+            "qi": 2877145663,
+            "minutes": 15197.96
+          },
+          {
+            "target_land": 78,
+            "rate": 16863,
+            "qi": 2877145663,
+            "minutes": 14989.87
+          },
+          {
+            "target_land": 79,
+            "rate": 17082,
+            "qi": 2877145663,
+            "minutes": 14787.4
+          },
+          {
+            "target_land": 80,
+            "rate": 17301,
+            "qi": 2877145663,
+            "minutes": 14590.33
+          },
+          {
+            "target_land": 81,
+            "rate": 17520,
+            "qi": 2877145663,
+            "minutes": 14398.45
+          }
+        ],
+        "land_minutes": 186701.85,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 1922249499,
+          "minutes": 11784.56
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 5527219525,
+          "minutes": 33885.21
+        },
+        "total_minutes": 232371.61,
+        "inferred_daily_deduction": 15000000
+      },
+      {
+        "grade": 12,
+        "bonus_pct": 46,
+        "steps": [
+          {
+            "target_land": 70,
+            "rate": 15594,
+            "qi": 2922052408,
+            "minutes": 16535.74
+          },
+          {
+            "target_land": 71,
+            "rate": 15820,
+            "qi": 2922052408,
+            "minutes": 16285.8
+          },
+          {
+            "target_land": 72,
+            "rate": 16046,
+            "qi": 2922052408,
+            "minutes": 16043.3
+          },
+          {
+            "target_land": 73,
+            "rate": 16272,
+            "qi": 2922052408,
+            "minutes": 15807.92
+          },
+          {
+            "target_land": 74,
+            "rate": 16498,
+            "qi": 2922052408,
+            "minutes": 15579.35
+          },
+          {
+            "target_land": 75,
+            "rate": 16724,
+            "qi": 2922052408,
+            "minutes": 15357.29
+          },
+          {
+            "target_land": 76,
+            "rate": 16950,
+            "qi": 2922052408,
+            "minutes": 15141.48
+          },
+          {
+            "target_land": 77,
+            "rate": 17176,
+            "qi": 2922052408,
+            "minutes": 14931.64
+          },
+          {
+            "target_land": 78,
+            "rate": 17402,
+            "qi": 2922052408,
+            "minutes": 14727.54
+          },
+          {
+            "target_land": 79,
+            "rate": 17628,
+            "qi": 2922052408,
+            "minutes": 14528.95
+          },
+          {
+            "target_land": 80,
+            "rate": 17854,
+            "qi": 2922052408,
+            "minutes": 14335.64
+          },
+          {
+            "target_land": 81,
+            "rate": 18080,
+            "qi": 2922052408,
+            "minutes": 14147.41
+          }
+        ],
+        "land_minutes": 183422.06,
+        "grade_upgrade": {
+          "rate": 13593,
+          "qi": 5562975609,
+          "minutes": 34104.41
+        },
+        "output_upgrade": {
+          "rate": 13593,
+          "qi": 5527219525,
+          "minutes": 33885.21
+        },
+        "total_minutes": 251411.68,
+        "inferred_daily_deduction": 15000000
+      }
+    ]
+  },
+  {
+    "file": "assets/6636223118444326b93e01d9.png",
+    "sha256": "7dbb9ac0c996a0be82a2b48a2bd98c0d71f144f6498ec4485c1b25bb8e5cdb07",
+    "guide_id": "703268646566232669",
+    "ordinal": 10,
+    "title": "3阶小世界·从9品31%起算·耗时比较",
+    "review": "完整结构化",
+    "units": "全地灵气按图值，分钟、天、百分数。",
+    "scope": "图7对应的九种组合。rank照录，首行作差值与比率基准，按总分钟取最短。",
+    "image_review": "自上而下核对九行排名、法则、全地灵气、分钟、天、两项差值与相对耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoTILO-4mXkOkbB8sl1bWMlbnzA2.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 3,
+    "start_grade": 9,
+    "start_bonus_pct": 31,
+    "fastest_image_rank": 2,
+    "rate_discrepancies": [
+      {
+        "rank": 5,
+        "shown": 16254,
+        "linear_extrapolation": 16524
+      }
+    ],
+    "records": [
+      {
+        "rank": 1,
+        "grade": 9,
+        "bonus_pct": 31,
+        "full_rate": 14823,
+        "total_minutes": 238922,
+        "days": 165.92,
+        "extra_minutes": 0.0,
+        "extra_days": 0.0,
+        "relative_pct": 100.0
+      },
+      {
+        "rank": 2,
+        "grade": 10,
+        "bonus_pct": 36,
+        "full_rate": 15957,
+        "total_minutes": 218639,
+        "days": 151.83,
+        "extra_minutes": -20282.7,
+        "extra_days": -14.09,
+        "relative_pct": 91.51
+      },
+      {
+        "rank": 3,
+        "grade": 9,
+        "bonus_pct": 41,
+        "full_rate": 15957,
+        "total_minutes": 220280,
+        "days": 152.97,
+        "extra_minutes": -18642.53,
+        "extra_days": -12.95,
+        "relative_pct": 92.2
+      },
+      {
+        "rank": 4,
+        "grade": 10,
+        "bonus_pct": 41,
+        "full_rate": 16524,
+        "total_minutes": 224793,
+        "days": 156.11,
+        "extra_minutes": -14128.78,
+        "extra_days": -9.81,
+        "relative_pct": 94.09
+      },
+      {
+        "rank": 5,
+        "grade": 11,
+        "bonus_pct": 36,
+        "full_rate": 16254,
+        "total_minutes": 226575,
+        "days": 157.34,
+        "extra_minutes": -12346.77,
+        "extra_days": -8.57,
+        "relative_pct": 94.83
+      },
+      {
+        "rank": 6,
+        "grade": 10,
+        "bonus_pct": 31,
+        "full_rate": 15309,
+        "total_minutes": 227158,
+        "days": 157.75,
+        "extra_minutes": -11764.42,
+        "extra_days": -8.17,
+        "relative_pct": 95.08
+      },
+      {
+        "rank": 7,
+        "grade": 9,
+        "bonus_pct": 36,
+        "full_rate": 15390,
+        "total_minutes": 229701,
+        "days": 159.51,
+        "extra_minutes": -9221.08,
+        "extra_days": -6.4,
+        "relative_pct": 96.14
+      },
+      {
+        "rank": 8,
+        "grade": 11,
+        "bonus_pct": 41,
+        "full_rate": 17091,
+        "total_minutes": 233193,
+        "days": 161.94,
+        "extra_minutes": -5729.44,
+        "extra_days": -3.98,
+        "relative_pct": 97.6
+      },
+      {
+        "rank": 9,
+        "grade": 11,
+        "bonus_pct": 31,
+        "full_rate": 15876,
+        "total_minutes": 234493,
+        "days": 162.84,
+        "extra_minutes": -4428.88,
+        "extra_days": -3.08,
+        "relative_pct": 98.15
+      }
+    ],
+    "minutes_per_day": 1440,
+    "conversion_check": "天数和多耗天数按未舍入分钟数除以1440，各保留两位。相对耗时为本行总量除以首行总量的百分数。"
+  },
+  {
+    "file": "assets/68c121dfd5e9b129c2c5270f.png",
+    "sha256": "80ebd46a23f283bba32f18a5be9c49461ef9c3f938ad40bc598aaa4da982708d",
+    "guide_id": "703268646566232669",
+    "ordinal": 11,
+    "title": "3阶小世界·从9品36%起算·耗时比较",
+    "review": "完整结构化",
+    "units": "全地灵气按图值，分钟、天、百分数。",
+    "scope": "图8对应的九种组合。rank照录，首行作差值与比率基准，按总分钟取最短。",
+    "image_review": "自上而下核对九行排名、法则、全地灵气、分钟、天、两项差值与相对耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Ft-wD8vlYqsiJgzRA1BUG66CUVsF.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 3,
+    "start_grade": 9,
+    "start_bonus_pct": 36,
+    "fastest_image_rank": 2,
+    "rate_discrepancies": [
+      {
+        "rank": 5,
+        "shown": 16254,
+        "linear_extrapolation": 16524
+      },
+      {
+        "rank": 9,
+        "shown": 17793,
+        "linear_extrapolation": 17739
+      }
+    ],
+    "records": [
+      {
+        "rank": 1,
+        "grade": 9,
+        "bonus_pct": 36,
+        "full_rate": 15390,
+        "total_minutes": 228882,
+        "days": 158.95,
+        "extra_minutes": 0.0,
+        "extra_days": 0.0,
+        "relative_pct": 100.0
+      },
+      {
+        "rank": 2,
+        "grade": 10,
+        "bonus_pct": 36,
+        "full_rate": 15957,
+        "total_minutes": 217419,
+        "days": 150.99,
+        "extra_minutes": -11462.98,
+        "extra_days": -7.96,
+        "relative_pct": 94.99
+      },
+      {
+        "rank": 3,
+        "grade": 9,
+        "bonus_pct": 41,
+        "full_rate": 15957,
+        "total_minutes": 218957,
+        "days": 152.05,
+        "extra_minutes": -9925.69,
+        "extra_days": -6.89,
+        "relative_pct": 95.66
+      },
+      {
+        "rank": 4,
+        "grade": 10,
+        "bonus_pct": 41,
+        "full_rate": 16524,
+        "total_minutes": 223069,
+        "days": 154.91,
+        "extra_minutes": -5813.3,
+        "extra_days": -4.04,
+        "relative_pct": 97.46
+      },
+      {
+        "rank": 5,
+        "grade": 11,
+        "bonus_pct": 36,
+        "full_rate": 16254,
+        "total_minutes": 224854,
+        "days": 156.15,
+        "extra_minutes": -4027.99,
+        "extra_days": -2.8,
+        "relative_pct": 98.24
+      },
+      {
+        "rank": 6,
+        "grade": 11,
+        "bonus_pct": 41,
+        "full_rate": 17091,
+        "total_minutes": 230967,
+        "days": 160.39,
+        "extra_minutes": 2085.1,
+        "extra_days": 1.45,
+        "relative_pct": 100.91
+      },
+      {
+        "rank": 7,
+        "grade": 9,
+        "bonus_pct": 46,
+        "full_rate": 16524,
+        "total_minutes": 233417,
+        "days": 162.1,
+        "extra_minutes": 4534.93,
+        "extra_days": 3.15,
+        "relative_pct": 101.98
+      },
+      {
+        "rank": 8,
+        "grade": 10,
+        "bonus_pct": 46,
+        "full_rate": 17091,
+        "total_minutes": 238017,
+        "days": 165.29,
+        "extra_minutes": 9134.52,
+        "extra_days": 6.34,
+        "relative_pct": 103.99
+      },
+      {
+        "rank": 9,
+        "grade": 11,
+        "bonus_pct": 46,
+        "full_rate": 17793,
+        "total_minutes": 245424,
+        "days": 170.43,
+        "extra_minutes": 16541.91,
+        "extra_days": 11.49,
+        "relative_pct": 107.23
+      }
+    ],
+    "minutes_per_day": 1440,
+    "conversion_check": "天数和多耗天数按未舍入分钟数除以1440，各保留两位。相对耗时为本行总量除以首行总量的百分数。"
+  },
+  {
+    "file": "assets/f4d733ac9a73bfaee98cfdc6.png",
+    "sha256": "b2ee2fb21094703ee5d0a402bdaeab0939213752bbd1415691ffef9d9dce2995",
+    "guide_id": "703268646566232669",
+    "ordinal": 12,
+    "title": "3阶小世界·从10品36%起算·耗时比较",
+    "review": "完整结构化",
+    "units": "全地灵气按图值，分钟、天、百分数。",
+    "scope": "图9对应的九种组合。rank照录，首行作差值与比率基准，按总分钟取最短。",
+    "image_review": "自上而下核对九行排名、法则、全地灵气、分钟、天、两项差值与相对耗时。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqVDm5O1rKTxxIRbLjsi4xed1X-M.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "stage": 3,
+    "start_grade": 10,
+    "start_bonus_pct": 36,
+    "fastest_image_rank": 2,
+    "rate_discrepancies": [],
+    "records": [
+      {
+        "rank": 1,
+        "grade": 10,
+        "bonus_pct": 36,
+        "full_rate": 15957,
+        "total_minutes": 220882,
+        "days": 153.39,
+        "extra_minutes": 0.0,
+        "extra_days": 0.0,
+        "relative_pct": 100.0
+      },
+      {
+        "rank": 2,
+        "grade": 10,
+        "bonus_pct": 41,
+        "full_rate": 16524,
+        "total_minutes": 212108,
+        "days": 147.3,
+        "extra_minutes": -8774.36,
+        "extra_days": -6.09,
+        "relative_pct": 96.03
+      },
+      {
+        "rank": 3,
+        "grade": 11,
+        "bonus_pct": 36,
+        "full_rate": 16524,
+        "total_minutes": 213050,
+        "days": 147.95,
+        "extra_minutes": -7832.0,
+        "extra_days": -5.44,
+        "relative_pct": 96.45
+      },
+      {
+        "rank": 4,
+        "grade": 11,
+        "bonus_pct": 41,
+        "full_rate": 17091,
+        "total_minutes": 218695,
+        "days": 151.87,
+        "extra_minutes": -2187.32,
+        "extra_days": -1.52,
+        "relative_pct": 99.01
+      },
+      {
+        "rank": 5,
+        "grade": 10,
+        "bonus_pct": 46,
+        "full_rate": 17091,
+        "total_minutes": 226276,
+        "days": 157.14,
+        "extra_minutes": 5393.48,
+        "extra_days": 3.75,
+        "relative_pct": 102.44
+      },
+      {
+        "rank": 6,
+        "grade": 12,
+        "bonus_pct": 46,
+        "full_rate": 18306,
+        "total_minutes": 251412,
+        "days": 174.59,
+        "extra_minutes": 30529.57,
+        "extra_days": 21.2,
+        "relative_pct": 113.82
+      },
+      {
+        "rank": 7,
+        "grade": 12,
+        "bonus_pct": 36,
+        "full_rate": 17010,
+        "total_minutes": 232326,
+        "days": 161.34,
+        "extra_minutes": 11444.29,
+        "extra_days": 7.95,
+        "relative_pct": 105.18
+      },
+      {
+        "rank": 8,
+        "grade": 11,
+        "bonus_pct": 46,
+        "full_rate": 17739,
+        "total_minutes": 232372,
+        "days": 161.37,
+        "extra_minutes": 11489.5,
+        "extra_days": 7.98,
+        "relative_pct": 105.2
+      },
+      {
+        "rank": 9,
+        "grade": 12,
+        "bonus_pct": 41,
+        "full_rate": 17658,
+        "total_minutes": 237353,
+        "days": 164.83,
+        "extra_minutes": 16471.26,
+        "extra_days": 11.44,
+        "relative_pct": 107.46
+      }
+    ],
+    "minutes_per_day": 1440,
+    "conversion_check": "天数和多耗天数按未舍入分钟数除以1440，各保留两位。相对耗时为本行总量除以首行总量的百分数。"
+  },
+  {
+    "file": "assets/84c6500b98982d46a7f1b685.png",
+    "sha256": "e8ca7a8948ef3d17b0355c6190a4333a20635cb6304cb561719a6cb6a5d432e7",
+    "guide_id": "703268646566232669",
+    "ordinal": 13,
+    "title": "一至三阶小世界·六条路线累计天数",
+    "review": "完整结构化",
+    "units": "各阶品级、加成百分数、分段与累计天数。",
+    "scope": "仅限图列六条路线，未核四阶收益。推荐来自正文。原表混用三阶日扣量，图7升级费用存疑，不能自动推荐。",
+    "image_review": "核对上下两组各三行，展开一阶合并单元格。黄色为上组一阶天数、下组首行二阶累计及三阶累计。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/703268646566232669",
+    "post_edited_unix": 1754725395,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsJfCDm9g5QvMb1d_tEKczR5xdCD.png",
+    "confidence": "历史攻略原图目视复核，版本未注明。保留图内矛盾，反推公式仅解释表值，非线上实测。",
+    "recalculation": "前篇676820039281675282图1的9品26%和31%分别74.37、76.96天。只将开地日扣量从1500万改为1800万即复现本图75.82、78.29及六条累计天数。原图未说明变更原因。",
+    "comparison": {
+      "shortest_row": 4,
+      "author_preferred_row": 6,
+      "extra_minutes_from_detail": 377.15,
+      "full_rate_gain": 567,
+      "full_rate_gain_pct": 3.55
+    },
+    "sensitivity_note": "仅作情景试算：三阶全部按同一日扣量，图7升36%与41%各加1116625000灵气对齐图4。每个起点只比较各自九组，保留原图开地数量及其他费用。",
+    "sensitivity": [
+      {
+        "source_ordinal": 7,
+        "daily_deduction": 15000000,
+        "grade": 9,
+        "bonus_pct": 36,
+        "minutes": 222041.16
+      },
+      {
+        "source_ordinal": 7,
+        "daily_deduction": 30000000,
+        "grade": 9,
+        "bonus_pct": 36,
+        "minutes": 237070.29
+      },
+      {
+        "source_ordinal": 8,
+        "daily_deduction": 15000000,
+        "grade": 9,
+        "bonus_pct": 36,
+        "minutes": 213853.09
+      },
+      {
+        "source_ordinal": 8,
+        "daily_deduction": 30000000,
+        "grade": 9,
+        "bonus_pct": 36,
+        "minutes": 228882.21
+      },
+      {
+        "source_ordinal": 9,
+        "daily_deduction": 15000000,
+        "grade": 10,
+        "bonus_pct": 36,
+        "minutes": 206926.48
+      },
+      {
+        "source_ordinal": 9,
+        "daily_deduction": 30000000,
+        "grade": 10,
+        "bonus_pct": 36,
+        "minutes": 220882.11
+      }
+    ],
+    "records": [
+      {
+        "first": {
+          "grade": 9,
+          "bonus_pct": 26,
+          "days": 75.82
+        },
+        "second": {
+          "grade": 9,
+          "bonus_pct": 31,
+          "days": 98.66
+        },
+        "two_stage_days": 174.48,
+        "third": {
+          "grade": 10,
+          "bonus_pct": 36,
+          "days": 151.83
+        },
+        "total_days": 326.32
+      },
+      {
+        "first": {
+          "grade": 9,
+          "bonus_pct": 26,
+          "days": 75.82
+        },
+        "second": {
+          "grade": 9,
+          "bonus_pct": 36,
+          "days": 101.64
+        },
+        "two_stage_days": 177.46,
+        "third": {
+          "grade": 10,
+          "bonus_pct": 36,
+          "days": 150.99
+        },
+        "total_days": 328.45
+      },
+      {
+        "first": {
+          "grade": 9,
+          "bonus_pct": 26,
+          "days": 75.82
+        },
+        "second": {
+          "grade": 10,
+          "bonus_pct": 36,
+          "days": 104.04
+        },
+        "two_stage_days": 179.86,
+        "third": {
+          "grade": 10,
+          "bonus_pct": 41,
+          "days": 147.3
+        },
+        "total_days": 327.16
+      },
+      {
+        "first": {
+          "grade": 9,
+          "bonus_pct": 31,
+          "days": 78.29
+        },
+        "second": {
+          "grade": 9,
+          "bonus_pct": 31,
+          "days": 94.54
+        },
+        "two_stage_days": 172.83,
+        "third": {
+          "grade": 10,
+          "bonus_pct": 36,
+          "days": 151.83
+        },
+        "total_days": 324.67
+      },
+      {
+        "first": {
+          "grade": 9,
+          "bonus_pct": 31,
+          "days": 78.29
+        },
+        "second": {
+          "grade": 9,
+          "bonus_pct": 36,
+          "days": 97.25
+        },
+        "two_stage_days": 175.55,
+        "third": {
+          "grade": 10,
+          "bonus_pct": 36,
+          "days": 150.99
+        },
+        "total_days": 326.53
+      },
+      {
+        "first": {
+          "grade": 9,
+          "bonus_pct": 31,
+          "days": 78.29
+        },
+        "second": {
+          "grade": 10,
+          "bonus_pct": 36,
+          "days": 99.34
+        },
+        "two_stage_days": 177.63,
+        "third": {
+          "grade": 10,
+          "bonus_pct": 41,
+          "days": 147.3
+        },
+        "total_days": 324.93
+      }
+    ]
+  }
+]

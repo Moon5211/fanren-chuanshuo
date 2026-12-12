@@ -1,0 +1,1345 @@
+[
+  {
+    "file": "assets/9bde4ce4049be1aad62a3f0f.jpg",
+    "sha256": "e4a52e22a46cb09b45f1c5b676364fcc491151a4534d7ad28a3a0953e22ca523",
+    "guide_id": "706820252637335143",
+    "ordinal": 1,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsouggTv6zg4IdnH_Rhndv4nuVi5.jpg",
+    "title": "洞真阶段·玄天秘藏星标样本",
+    "review": "完整结构化",
+    "units": "星形标记个数，颜色分列",
+    "scope": "画面显示三件秘藏，不能将不同颜色的星数直接相加或按同一阶数比较。紫晶瓶红一星与原帖建议相符，停止升级属于作者建议。",
+    "image_review": "核对左上紫晶瓶、右上净心莲台和左下虚天鼎名称与图标下方完整星列。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "紫晶瓶",
+        "position": "左上",
+        "color": "红",
+        "stars": 1
+      },
+      {
+        "name": "净心莲台",
+        "position": "右上",
+        "color": "金",
+        "stars": 8
+      },
+      {
+        "name": "虚天鼎",
+        "position": "左下",
+        "color": "金",
+        "stars": 1
+      }
+    ]
+  },
+  {
+    "file": "assets/bcaf2002ed119a7b939fd38c.png",
+    "sha256": "b214beb520e63e79ce03989ba163dbfdb0a4e175a25607f0c358b8cb1668a03c",
+    "guide_id": "706820252637335143",
+    "ordinal": 2,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fh4ruVp7Uoy0A3GGMt1vCpQxvOC_.png",
+    "title": "洞真备料·七品浑天丹和碧霞袍",
+    "review": "完整结构化",
+    "units": "持有量、需求量以件计，耗时以秒计，成功率以百分数计",
+    "scope": "取当前选中配方及一份用量。材料原图只有图标，名称按 APK 配方槽位和数量对应。可炼份数仅按图内材料与批量上限取小值，未计其他消耗。成功率不补足缺料。",
+    "image_review": "左半主丹房第4行右格、右半主器室第3行右格。下方两组三个图标从左到右读持有量和需求量，核对数量选择器、成功率和时间。上半两侧全部筛选下可见的九个丹方和八张图纸均按行记录，未标分数者留空。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "七品浑天丹",
+        "grade": 7,
+        "side": "左",
+        "progress": [
+          50,
+          50
+        ],
+        "selected": 1,
+        "batch_cap": 10,
+        "success_pct": 100,
+        "duration": "03:24:33",
+        "duration_seconds": 12273,
+        "materials": [
+          {
+            "id": 767,
+            "name": "天青菊",
+            "owned": 3167,
+            "need": 210
+          },
+          {
+            "id": 771,
+            "name": "醉龙草",
+            "owned": 894,
+            "need": 210
+          },
+          {
+            "id": 769,
+            "name": "龙鳞果",
+            "owned": 2608,
+            "need": 210
+          }
+        ],
+        "material_limited_batches": 4,
+        "apk_table": "tableelixirsformula",
+        "apk_dan": 68
+      },
+      {
+        "name": "碧霞袍",
+        "grade": 8,
+        "side": "右",
+        "selected": 1,
+        "batch_cap": 5,
+        "success_pct": 100,
+        "duration": "21:10:36",
+        "duration_seconds": 76236,
+        "materials": [
+          {
+            "id": 1036,
+            "name": "七星袍",
+            "owned": 0,
+            "need": 1
+          },
+          {
+            "id": 772,
+            "name": "万年铁精",
+            "owned": 5401,
+            "need": 1999
+          },
+          {
+            "id": 775,
+            "name": "七星石",
+            "owned": 4569,
+            "need": 1999
+          }
+        ],
+        "material_limited_batches": 0,
+        "apk_table": "tableforgingformula",
+        "apk_dan": 62
+      }
+    ],
+    "visible_lists": [
+      {
+        "panel": "主丹房",
+        "filter": "全部",
+        "entries": [
+          {
+            "name": "三品洗髓丹",
+            "grade": 3,
+            "row": 1,
+            "column": 1,
+            "shown_counter": [
+              50,
+              50
+            ],
+            "selected": false
+          },
+          {
+            "name": "四品洗髓丹",
+            "grade": 4,
+            "row": 1,
+            "column": 2,
+            "shown_counter": [
+              19,
+              50
+            ],
+            "selected": false
+          },
+          {
+            "name": "养魂丹",
+            "grade": 4,
+            "row": 2,
+            "column": 1,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "五品洗髓丹",
+            "grade": 5,
+            "row": 2,
+            "column": 2,
+            "shown_counter": [
+              0,
+              50
+            ],
+            "selected": false
+          },
+          {
+            "name": "六品洗髓丹",
+            "grade": 6,
+            "row": 3,
+            "column": 1,
+            "shown_counter": [
+              0,
+              50
+            ],
+            "selected": false
+          },
+          {
+            "name": "六品体魄丹",
+            "grade": 6,
+            "row": 3,
+            "column": 2,
+            "shown_counter": [
+              25,
+              50
+            ],
+            "selected": false
+          },
+          {
+            "name": "破脉丹",
+            "grade": 6,
+            "row": 4,
+            "column": 1,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "七品浑天丹",
+            "grade": 7,
+            "row": 4,
+            "column": 2,
+            "shown_counter": [
+              50,
+              50
+            ],
+            "selected": true
+          },
+          {
+            "name": "八品浑天丹",
+            "grade": 8,
+            "row": 5,
+            "column": 1,
+            "shown_counter": [
+              4,
+              50
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "panel": "主器室",
+        "filter": "全部",
+        "entries": [
+          {
+            "name": "天罡靴",
+            "grade": 5,
+            "row": 1,
+            "column": 1,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "六品须弥石",
+            "grade": 6,
+            "row": 1,
+            "column": 2,
+            "shown_counter": [
+              12,
+              12
+            ],
+            "selected": false
+          },
+          {
+            "name": "磐龙靴",
+            "grade": 6,
+            "row": 2,
+            "column": 1,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "乾.火云戒",
+            "grade": 7,
+            "row": 2,
+            "column": 2,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "碧霞冠",
+            "grade": 8,
+            "row": 3,
+            "column": 1,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "碧霞袍",
+            "grade": 8,
+            "row": 3,
+            "column": 2,
+            "shown_counter": null,
+            "selected": true
+          },
+          {
+            "name": "碧霞腿甲",
+            "grade": 8,
+            "row": 4,
+            "column": 1,
+            "shown_counter": null,
+            "selected": false
+          },
+          {
+            "name": "元.火云戒",
+            "grade": 8,
+            "row": 4,
+            "column": 2,
+            "shown_counter": null,
+            "selected": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/2741b18ccbbf5510d206c845.jpg",
+    "sha256": "4ead551b97a83b40dd9aceb6c20a33bf7aebaf3fa9be4a83350dcb955ad9d56c",
+    "guide_id": "706820252637335143",
+    "ordinal": 3,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fqk6KVyktYaY3nbZtm2UdAvCr8Xa.jpg",
+    "title": "洞真阶段·六个运转功法位",
+    "review": "完整结构化",
+    "units": "星级按星数，修炼层数按重",
+    "scope": "截图中的运转组合。星数按图标上下两排合计，与当前重数分列，不作最低过图要求。",
+    "image_review": "逐项对照左右两栏各三格的类别、名称、重数和图标星数。名称与星级另对照 tablegongfa。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "position": "左上",
+        "slot": "心法",
+        "name": "魔月心法",
+        "stars": 8,
+        "rank": 9,
+        "apk_id": 498
+      },
+      {
+        "position": "右上",
+        "slot": "攻诀",
+        "name": "大禅诀",
+        "stars": 8,
+        "rank": 9,
+        "apk_id": 576
+      },
+      {
+        "position": "左中",
+        "slot": "遁术",
+        "name": "金阳遁术",
+        "stars": 8,
+        "rank": 5,
+        "apk_id": 745
+      },
+      {
+        "position": "右中",
+        "slot": "身法",
+        "name": "飞羽身法",
+        "stars": 7,
+        "rank": 5,
+        "apk_id": 638
+      },
+      {
+        "position": "左下",
+        "slot": "真诀",
+        "name": "长生诀第二卷",
+        "stars": 9,
+        "rank": 7,
+        "apk_id": 371
+      },
+      {
+        "position": "右下",
+        "slot": "秘诀",
+        "name": "无名秘诀十一卷",
+        "stars": 9,
+        "rank": 10,
+        "apk_id": 316
+      }
+    ]
+  },
+  {
+    "file": "assets/8667a0ac7d806aec62a07097.jpg",
+    "sha256": "b86d62788dfa518c302516dcd3bb6e85165747f232ee238287368bcbdb72b663",
+    "guide_id": "706820252637335143",
+    "ordinal": 4,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuZl56eMWPXCK5kD158tFrm8GWZ6.jpg",
+    "title": "161级五行聚灵阵·产耗差",
+    "review": "部分字段已核对",
+    "units": "灵气按每5秒点数，功法提升按百分数，灵石按枚",
+    "scope": "仅按面板总产出减灵药园消耗。道童与宝物两行相加为1433，与括号内1135不同，不能重复加到1649。",
+    "image_review": "五行环从金顺时针核对五个同值面板，下方核对产耗、阵级、灵石及两个上阵加成。",
+    "unresolved_regions": [
+      "升级按钮左侧三种资源未显示文字名称，未认定物品及费用。中央数值与计时含义未标明。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "五行聚灵阵",
+        "level": 161,
+        "display_center": 5625498,
+        "timer": "00:03",
+        "interval_seconds": 5,
+        "base": 514,
+        "extra": 1135,
+        "gross": 1649,
+        "herb_garden": 1140,
+        "net": 509,
+        "convertible_stones": 562,
+        "kids_bonus": 963,
+        "treasure_bonus": 470,
+        "max_root": "先天十阶"
+      },
+      {
+        "name": "金",
+        "grade": "先天十阶",
+        "value": 21304965,
+        "skill_bonus_pct": 450
+      },
+      {
+        "name": "木",
+        "grade": "先天十阶",
+        "value": 21304965,
+        "skill_bonus_pct": 450
+      },
+      {
+        "name": "水",
+        "grade": "先天十阶",
+        "value": 21304965,
+        "skill_bonus_pct": 450
+      },
+      {
+        "name": "火",
+        "grade": "先天十阶",
+        "value": 21304965,
+        "skill_bonus_pct": 450
+      },
+      {
+        "name": "土",
+        "grade": "先天十阶",
+        "value": 21304965,
+        "skill_bonus_pct": 450
+      }
+    ]
+  },
+  {
+    "file": "assets/cc71e6cfb9acea5fb422bc85.jpg",
+    "sha256": "92e0e2e44e7bf883e1cd7d25f2224f83c1cbdf05679475d17e70e9dc3e57c6ca",
+    "guide_id": "706820252637335143",
+    "ordinal": 6,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fpd3VCPFYkd2U4dn_NoDi9tPrQO3.jpg",
+    "title": "迷雾之海·漄海前域探索与矿脉",
+    "review": "部分字段已核对",
+    "units": "探索度和御海术按点，剩余次数按百年，矿产按每百年数量",
+    "scope": "截图为探索已满状态。面板只说明御海术越高，探索度提升越多，未给公式。每千年赠礼另有实力条件，不能将画面产量作为所有矿脉的固定值。",
+    "image_review": "顶栏与底栏核对，图内按方位区分两个玄晶矿脉。前域名及探索上限与 tablefogseaarea 第1行对照。",
+    "unresolved_regions": [
+      "右上有被顶栏遮挡的产出条，未按图标补资源或数值。画面外岛屿不补入。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "漄海前域",
+        "exploration": 3000,
+        "cap": 3000,
+        "remaining_per_century": 0,
+        "sea_skill": 130,
+        "gift_interval_years": 1000,
+        "gift_condition": "证明自身实力",
+        "apk_area_id": 1
+      },
+      {
+        "name": "玄晶矿脉",
+        "position": "上中",
+        "per_century": 15
+      },
+      {
+        "name": "灵髓矿脉",
+        "position": "右中",
+        "per_century": 10
+      },
+      {
+        "name": "玄晶矿脉",
+        "position": "右下",
+        "per_century": 10
+      },
+      {
+        "name": "一品天元宝岛",
+        "position": "左中"
+      },
+      {
+        "name": "七星岛",
+        "position": "中央"
+      },
+      {
+        "name": "无名之岛",
+        "position": "中下"
+      },
+      {
+        "name": "灵宝岛",
+        "position": "左下"
+      }
+    ]
+  },
+  {
+    "file": "assets/760e4b3f6a8ba2c2cd3695d8.jpg",
+    "sha256": "2402aceaeac8c9cd66e9555bc5cf66494592c674172cba21d4ce3e32c663d60f",
+    "guide_id": "706820252637335143",
+    "ordinal": 7,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtUxfvbe3i0kdf_hmJuTNSdNgHmE.jpg",
+    "title": "迷雾之海·两种矿脉与无名之岛",
+    "review": "部分字段已核对",
+    "units": "矿产按每百年数量，倒计时按年，搜索次数按每百年计",
+    "scope": "先战胜妖兽并清出矿区，才可遣仆役长期采集。腹地和核心各按单独占领情形加算，未认定可叠加。核心可争夺，截图倒计时不代表固定周期。",
+    "image_review": "左、中两幅核对矿名、地图点位、倒计时及下方三行产量和当前状态。右幅核对搜索限制、剩余次数及四行状态。",
+    "unresolved_regions": [
+      "第四行仅显示该区域探索完毕，无法从图内确认方向。未记录占领者信息。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "玄晶矿脉",
+        "panel": "左",
+        "resource": "玄晶",
+        "years_to_production_and_contest": 49,
+        "core_sites": 1,
+        "interior_sites": 2,
+        "dispatched": true,
+        "current": 10,
+        "base": 10,
+        "interior_extra": 20,
+        "core_extra": 30,
+        "with_interior": 30,
+        "with_core": 40
+      },
+      {
+        "name": "灵髓矿脉",
+        "panel": "中",
+        "resource": "灵髓",
+        "years_to_production_and_contest": 49,
+        "core_sites": 1,
+        "interior_sites": 2,
+        "dispatched": true,
+        "current": 10,
+        "base": 10,
+        "interior_extra": 20,
+        "core_extra": 30,
+        "with_interior": 30,
+        "with_core": 40
+      },
+      {
+        "name": "无名之岛",
+        "panel": "右",
+        "search_cap_per_century": 1,
+        "remaining": 0,
+        "visible_search_buttons": [
+          "东部",
+          "南部",
+          "西部"
+        ],
+        "completed_rows": 1,
+        "completed_direction": null
+      }
+    ]
+  },
+  {
+    "file": "assets/6600ac8aad4dea7e6270a0cd.jpg",
+    "sha256": "f5dbef7e87c1d1fed9dde3c5eda30ccf49a4835cf402323c1d74b9257e82fed8",
+    "guide_id": "706820252637335143",
+    "ordinal": 8,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fi5xDEaFkaJDppgddg5pVu9qaNY7.jpg",
+    "title": "龙宫宝库·漄海御海诀与功法兑换",
+    "review": "部分字段已核对",
+    "units": "每笔获得1本，费用为龙元草株数或龙珠颗数，右栏按原分数记录",
+    "scope": "同一货币的持有量在各行重复展示，只扣除一次。右侧分数不推断为已兑或剩余次数。按缺书且各可换一次的情形复算，不代表当前可兑换。",
+    "image_review": "第1至3行核对御海诀，第4至8行核对五本功法，按从右向左的兑换箭头核对数量。第9行仅记录可辨认部分。",
+    "unresolved_regions": [
+      "第9行书名及右侧计数下沿被裁切，未将同序 APK 商品作为图内书名。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "calculations": [
+      {
+        "rows": [
+          1,
+          2,
+          3
+        ],
+        "currency": "龙元草",
+        "total": 30,
+        "owned": 2,
+        "missing": 28
+      },
+      {
+        "rows": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "currency": "龙珠",
+        "total": 25,
+        "owned": 2,
+        "missing": 23
+      }
+    ],
+    "post_crosscheck": {
+      "basis": "正文第二节与 Android APK 1.1.6 的 tabledragontreasure 第1至7项，非本图可见价格。",
+      "blueprint_merit": 1000,
+      "one_embryo_merit": 500,
+      "total_merit": 1500,
+      "excluded": "1500仅为图纸及任选一枚灵胚。2500假设另按原帖购买定海珠，均未计熔炼、灵符等费用。",
+      "entry_source": "攻略正文第二节另列荣华天功德司定海珠1000功德，仅据正文报价，tableitem 1959 说明洞真期借珠探索。",
+      "entry_merit_guide_only": 1000,
+      "from_scratch_merit_scenario": 2500
+    },
+    "records": [
+      {
+        "name": "漄海御海诀第一卷",
+        "row": 1,
+        "quantity": 1,
+        "currency": "龙元草",
+        "owned": 2,
+        "price": 10,
+        "right_counter": [
+          0,
+          1
+        ],
+        "apk_dragon_id": 8
+      },
+      {
+        "name": "漄海御海诀第二卷",
+        "row": 2,
+        "quantity": 1,
+        "currency": "龙元草",
+        "owned": 2,
+        "price": 10,
+        "right_counter": [
+          0,
+          1
+        ],
+        "apk_dragon_id": 9
+      },
+      {
+        "name": "漄海御海诀第三卷",
+        "row": 3,
+        "quantity": 1,
+        "currency": "龙元草",
+        "owned": 2,
+        "price": 10,
+        "right_counter": [
+          0,
+          1
+        ],
+        "apk_dragon_id": 10
+      },
+      {
+        "name": "漄海心法",
+        "row": 4,
+        "quantity": 1,
+        "currency": "龙珠",
+        "owned": 2,
+        "price": 5,
+        "right_counter": [
+          1,
+          1
+        ],
+        "apk_dragon_id": 11
+      },
+      {
+        "name": "漄海攻诀",
+        "row": 5,
+        "quantity": 1,
+        "currency": "龙珠",
+        "owned": 2,
+        "price": 5,
+        "right_counter": [
+          1,
+          1
+        ],
+        "apk_dragon_id": 12
+      },
+      {
+        "name": "漄海真诀",
+        "row": 6,
+        "quantity": 1,
+        "currency": "龙珠",
+        "owned": 2,
+        "price": 5,
+        "right_counter": [
+          1,
+          1
+        ],
+        "apk_dragon_id": 13
+      },
+      {
+        "name": "漄海身法",
+        "row": 7,
+        "quantity": 1,
+        "currency": "龙珠",
+        "owned": 2,
+        "price": 5,
+        "right_counter": [
+          1,
+          1
+        ],
+        "apk_dragon_id": 14
+      },
+      {
+        "name": "漄海遁术",
+        "row": 8,
+        "quantity": 1,
+        "currency": "龙珠",
+        "owned": 2,
+        "price": 5,
+        "right_counter": [
+          1,
+          1
+        ],
+        "apk_dragon_id": 15
+      },
+      {
+        "name": "下沿紫色秘诀书图标",
+        "row": 9,
+        "quantity": 1,
+        "currency": "龙珠",
+        "owned": 2,
+        "price": 5,
+        "right_counter": null,
+        "apk_dragon_id": null
+      }
+    ]
+  },
+  {
+    "file": "assets/2c38cd0161528d588221e937.png",
+    "sha256": "b953cac7f80bb7f03b62fe4d0c6ac31fe273cb91e70a033e190d5b051170915e",
+    "guide_id": "706820252637335143",
+    "ordinal": 9,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fqz2yYIvRxXmlzIXtCbu2rp3ATn5.png",
+    "title": "本命法宝炼制·熔炼进度与六属性",
+    "review": "完整结构化",
+    "units": "百年内熔炼按次，进度与各属性分别以面板点数计",
+    "scope": "选择形制后更改代价高，具体金额未列。提示迷雾之海可寻材料。炼制完成后属性才生效，未满项可继续熔炼。进度与属性上限分别计算，不作等比例换算。",
+    "image_review": "顶部核对说明与百年内熔炼次数。下方核对三个空位、进度条、两行六属性和等待添加状态。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "本命法宝熔炼",
+        "smelts_this_century": 0,
+        "empty_slots": 3,
+        "progress": 1500,
+        "cap": 10000,
+        "remaining": 8500,
+        "progress_pct": 15,
+        "material_added": false,
+        "active_after_completion": true,
+        "further_smelting": true
+      },
+      {
+        "name": "攻击",
+        "current": 105,
+        "cap": 10000
+      },
+      {
+        "name": "防御",
+        "current": 0,
+        "cap": 10000
+      },
+      {
+        "name": "生命",
+        "current": 0,
+        "cap": 10000
+      },
+      {
+        "name": "闪避",
+        "current": 105,
+        "cap": 10000
+      },
+      {
+        "name": "暴击",
+        "current": 105,
+        "cap": 10000
+      },
+      {
+        "name": "速度",
+        "current": 0,
+        "cap": 10000
+      }
+    ]
+  },
+  {
+    "file": "assets/8fb228092bfc523d5a6a1f10.jpg",
+    "sha256": "0aa90765467906a9ad011d73af7e2d59ab750b3673ed97b8a154b46fa490bdd8",
+    "guide_id": "706820252637335143",
+    "ordinal": 10,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhtDy3FDQq_p4KnDkOraSTzA7L6w.jpg",
+    "title": "本命形制·镜与三种恢复型形制",
+    "review": "部分字段已核对",
+    "units": "界面所写提高幅度，单位为百分数",
+    "scope": "只比较可见效果。几率提高3%未说明是相对增幅还是百分点。恢复效果提高10%不能直接加到灵核的攻击换血比例上。",
+    "image_review": "弹窗完整可见两行，依次左镜右如意、左莲花右瓶。与 tablemineshape 9至12行逐名核对。",
+    "unresolved_regions": [
+      "弹窗最上方前一排只露出效果尾部及选择按钮，无法确认名称与完整效果。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "镜",
+        "position": "上左",
+        "effect": "本命法宝发动几率",
+        "increase_pct": 3,
+        "apk_id": 9
+      },
+      {
+        "name": "如意",
+        "position": "上右",
+        "effect": "恢复自身生命的效果",
+        "increase_pct": 10,
+        "apk_id": 10
+      },
+      {
+        "name": "莲花",
+        "position": "下左",
+        "effect": "恢复自身生命的效果",
+        "increase_pct": 10,
+        "apk_id": 11
+      },
+      {
+        "name": "瓶",
+        "position": "下右",
+        "effect": "恢复自身生命的效果",
+        "increase_pct": 10,
+        "apk_id": 12
+      }
+    ]
+  },
+  {
+    "file": "assets/de0ec1c96cc8999640cad744.jpg",
+    "sha256": "d285edb35ac8596ccf10c49375007f9591b706b2ffe79c6b92650318dede7668",
+    "guide_id": "706820252637335143",
+    "ordinal": 11,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnfvSAZOhhrb5zGdYukzXNz7rFTo.jpg",
+    "title": "本命法宝·崆峒印成长与战斗属性",
+    "review": "完整结构化",
+    "units": "成长按每百年点数，伤害按攻击百分数加固定点数，发动次数按次，眩晕按回合",
+    "scope": "单件法宝样本。收入元神蕴养后自动成长，境界越高每百年成长越多。未给发动判定频率或眩晕与发动的条件关系，不据此估算期望伤害。",
+    "image_review": "上部印形、星标和成长条，中下部基础属性两排及战斗属性五行。分开发动次数和眩晕次数。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "崆峒印",
+        "form": "印",
+        "stars": 1,
+        "grade": 1,
+        "stage": 2,
+        "progress": 35,
+        "cap": 200,
+        "per_century": 152,
+        "gap": 165,
+        "after_one_gap_if_constant": 13
+      },
+      {
+        "name": "基础属性",
+        "attack": 1150,
+        "defense": 872,
+        "hp": 920,
+        "dodge": 892,
+        "critical": 1152,
+        "speed": 1108
+      },
+      {
+        "name": "战斗属性",
+        "element": "雷",
+        "activation_pct": 10,
+        "activation_count": 2,
+        "bonus_attack_pct": 17,
+        "bonus_flat": 20500,
+        "stun_pct": 2,
+        "stun_turns": 1,
+        "stun_cap_per_battle": 1
+      }
+    ]
+  },
+  {
+    "file": "assets/fbbd07fdfaff4f661ecc17f8.jpg",
+    "sha256": "58d2458832d7265d3b03101270cdea449409ed20b2ac1daf2e15064e9504a178",
+    "guide_id": "706820252637335143",
+    "ordinal": 12,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkJu9kfCkRUE6sT5qmvEPr5bgbP0.jpg",
+    "title": "本命灵阵·太元阵至七星阵",
+    "review": "完整结构化",
+    "units": "灵阵节点按个，增幅为百分数，解锁门槛按法宝品级",
+    "scope": "布阵要求和法宝品级解锁是两列条件。头两行未写法宝门槛，保留为空。当前为双极阵，七星阵仅是本图末行。",
+    "image_review": "自上而下逐行核对阵名、节点、增幅、布阵要求和右侧状态。阵法师称谓用 tableminematrix._Zhen 连接 tablezhenfashi._quality 校验。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "太元阵",
+        "row": 1,
+        "nodes": 1,
+        "boost_pct": 1,
+        "requirement": "阵法学徒",
+        "status": "布阵",
+        "shown_artifact_grade": null,
+        "apk_matrix_id": 1
+      },
+      {
+        "name": "双极阵",
+        "row": 2,
+        "nodes": 2,
+        "boost_pct": 2,
+        "requirement": "二品阵法师",
+        "status": "当前阵法",
+        "shown_artifact_grade": null,
+        "apk_matrix_id": 2
+      },
+      {
+        "name": "三元阵",
+        "row": 3,
+        "nodes": 3,
+        "boost_pct": 3,
+        "requirement": "三品阵法师",
+        "status": "法宝品级未解锁",
+        "shown_artifact_grade": 3,
+        "apk_matrix_id": 3
+      },
+      {
+        "name": "四方阵",
+        "row": 4,
+        "nodes": 4,
+        "boost_pct": 4,
+        "requirement": "四品阵法师",
+        "status": "法宝品级未解锁",
+        "shown_artifact_grade": 4,
+        "apk_matrix_id": 4
+      },
+      {
+        "name": "五灵阵",
+        "row": 5,
+        "nodes": 5,
+        "boost_pct": 5,
+        "requirement": "五品阵法师",
+        "status": "法宝品级未解锁",
+        "shown_artifact_grade": 5,
+        "apk_matrix_id": 5
+      },
+      {
+        "name": "六奇阵",
+        "row": 6,
+        "nodes": 6,
+        "boost_pct": 6,
+        "requirement": "六品阵法师",
+        "status": "法宝品级未解锁",
+        "shown_artifact_grade": 6,
+        "apk_matrix_id": 6
+      },
+      {
+        "name": "七星阵",
+        "row": 7,
+        "nodes": 7,
+        "boost_pct": 7,
+        "requirement": "七品阵法师",
+        "status": "法宝品级未解锁",
+        "shown_artifact_grade": 7,
+        "apk_matrix_id": 7
+      }
+    ]
+  },
+  {
+    "file": "assets/a681135d5c5dea17807679bf.jpg",
+    "sha256": "8c48d5b8e46e432d9e6a0c519f4a81fe3c492e1375b1f8a2543905fea7bb01bb",
+    "guide_id": "706820252637335143",
+    "ordinal": 13,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnhOwK3ox7ig2xN9WlTFrhOIRNmL.jpg",
+    "title": "本命灵阵·按攻击排序的两张候选灵符",
+    "review": "完整结构化",
+    "units": "属性按点，比较值为第一行减第二行",
+    "scope": "仅比较图内两张候选。若只看攻击，第一张高14点。未显示属性不按零填入，不估总战力或随机概率。",
+    "image_review": "上方按攻击排序，下方两条紫色符图标的全部可见属性及选择按钮。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "comparison": {
+      "sort": "攻击",
+      "attack_difference": 14
+    },
+    "records": [
+      {
+        "name": "第一张候选",
+        "row": 1,
+        "attack": 1306,
+        "dodge": 1314,
+        "select_button": true
+      },
+      {
+        "name": "第二张候选",
+        "row": 2,
+        "attack": 1292,
+        "speed": 1290,
+        "critical": 1356,
+        "select_button": true
+      }
+    ]
+  },
+  {
+    "file": "assets/4454cfb4e05bf7801f936e4a.jpg",
+    "sha256": "50f82ed056a402062d22ea502f35eada395756af27b45c5483d44947732dcac3",
+    "guide_id": "706820252637335143",
+    "ordinal": 14,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvhUPg9EKDqZN_IFilBvxjTM3F4B.jpg",
+    "title": "一品灵核·青魔的恢复条件",
+    "review": "完整结构化",
+    "units": "恢复生命量按自身攻击的百分数",
+    "scope": "须已融入该灵核且本命法宝发动。角色自身攻击为基数，不按最大生命计算。仅适用本图这一星标样本。",
+    "image_review": "核对弹窗标题、红星和正文的触发条件及24%。按同名加效果匹配 tableminehe 第3行，不能只按名称查表。 弹窗上方岛名、进入条件和剩余次数与 tablefogseaisland 11 → tablesecretplace 8 → tablelevel 91 交叉核对。剩余次数为样本，不证明掉率。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "一品灵核·青魔",
+        "grade": 1,
+        "stars": 1,
+        "star_color": "红",
+        "requires_embedded": true,
+        "trigger": "本命法宝发动后",
+        "basis": "自身攻击",
+        "heal_pct": 24,
+        "apk_minehe_id": 3,
+        "apk_item_id": 12360,
+        "location": {
+          "name": "火云岛",
+          "area": "漄海中域",
+          "entry": "洞真1阶",
+          "level_id": 91,
+          "map_id": 2008,
+          "island_id": 11,
+          "secret_place_id": 8,
+          "remaining_per_100_years_in_sample": 0
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/a6185abf7f5be356c55b7d73.jpg",
+    "sha256": "3bf9d7be8b2d65fcdc43fb1bb82f6f949943780a734bdbfefc2ccfa25af3fa99",
+    "guide_id": "706820252637335143",
+    "ordinal": 15,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqVX9pHhkomNSlnhMjffMQCV-lcq.jpg",
+    "title": "散仙内修·仙胎五重及四项开启门槛",
+    "review": "部分字段已核对",
+    "units": "修为按点，开启按散仙阶数，当前层数按重",
+    "scope": "总修为是该截图数值。缺口只比较单项与面板总修为，不能忽略境界限制或重复使用同一笔修为。五重仙胎的价格对应第六重。",
+    "image_review": "核对顶部散仙页、中部五项环形排布、总修为及下方基础属性。修为数字与 tableinnertraining 44至48行核对。",
+    "unresolved_regions": [
+      "底部特殊属性第二行及后续被截断。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "仙胎",
+        "position": "上",
+        "current_rank": 5,
+        "shown_unlock_stage": null,
+        "next_cost": 1038020760,
+        "shortfall": 286138641,
+        "apk_id": 44,
+        "speed_increase": 3805
+      },
+      {
+        "name": "仙元",
+        "position": "右上",
+        "current_rank": 0,
+        "shown_unlock_stage": 3,
+        "next_cost": 346006920,
+        "shortfall": 0,
+        "apk_id": 45
+      },
+      {
+        "name": "仙灵",
+        "position": "右下",
+        "current_rank": 0,
+        "shown_unlock_stage": 5,
+        "next_cost": 519010380,
+        "shortfall": 0,
+        "apk_id": 46
+      },
+      {
+        "name": "仙意",
+        "position": "左下",
+        "current_rank": 0,
+        "shown_unlock_stage": 7,
+        "next_cost": 692013840,
+        "shortfall": 0,
+        "apk_id": 47
+      },
+      {
+        "name": "仙体",
+        "position": "左上",
+        "current_rank": 0,
+        "shown_unlock_stage": 9,
+        "next_cost": 865017300,
+        "shortfall": 113135181,
+        "apk_id": 48
+      },
+      {
+        "name": "总修为与属性提高",
+        "cultivation": 751882119,
+        "attack": 6900,
+        "defense": 12702,
+        "dodge": 0,
+        "critical": 2340,
+        "speed": 0,
+        "hp": 15904,
+        "resistance": {
+          "金": 0,
+          "木": 0,
+          "水": 0,
+          "火": 0,
+          "土": 0,
+          "雷": 0
+        },
+        "realm_value": 0,
+        "cultivation_speed": 17281
+      }
+    ]
+  },
+  {
+    "file": "assets/4773030b4ba9c969e65353b0.jpg",
+    "sha256": "18070eaf0e2344fe6308eec8fb38053ebba75e50ba5c86e54e1de79bd3969302",
+    "guide_id": "706820252637335143",
+    "ordinal": 16,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fp3umgYePwxYjCJfpgqoAmRAZN3Y.jpg",
+    "title": "散仙望仙楼·第6层挑战与当前心得",
+    "review": "完整结构化",
+    "units": "奖励按道具数量，仙术心得按每百年点数，挑战按百年内剩余次数",
+    "scope": "击败化身可得本层传承奖励，仙术心得随已通关层数发放。图中每百年1点是当前显示值。APK 第6行 _XinDe 为2，两者不合并，未证明本次已通关。",
+    "image_review": "顶部核对层号、通关条件和剩余次数，中部核对道人名，下部三图标从左到右读数量及每百年心得。奖励名按 tablewangxianlou 第6行同名、同序、同量匹配 tableitem。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "昊然道人",
+        "floor": 6,
+        "remaining_challenges": 0,
+        "current_insight_per_century": 1,
+        "apk_xinde_raw": 2,
+        "condition": "击败本层化身"
+      },
+      {
+        "name": "灵石",
+        "position": 1,
+        "quantity": 15000,
+        "apk_item_id": 34
+      },
+      {
+        "name": "功德",
+        "position": 2,
+        "quantity": 105,
+        "apk_item_id": 737
+      },
+      {
+        "name": "玄晶",
+        "position": 3,
+        "quantity": 500,
+        "apk_item_id": 12029
+      }
+    ]
+  },
+  {
+    "file": "assets/0fd3aa072a62ca6b9954bdba.jpg",
+    "sha256": "564fb44bd4663899d2a212e10ba6ef845f3ab2ee12e981665755ac77f7185505",
+    "guide_id": "706820252637335143",
+    "ordinal": 17,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FllgECYhiGVgnLVOt5CqdvFtR_wt.jpg",
+    "title": "天引罗盘·三界已获机缘与寻找成本",
+    "review": "部分字段已核对",
+    "units": "图示分子、分母和差额，灵草按株，功法按本",
+    "scope": "仅按已获机缘面板计算差额，未认定已服用或剩余服用次数。分母不是单次掉落量。",
+    "image_review": "分仙界、冥界、魔界三栏核实三种灵草和六项可读功法，冥界第一排名称上缘有遮挡。另核对背景顶栏玄天灵液及百年可寻找次数，底部按钮下显示所需法宝灵力。",
+    "unresolved_regions": [
+      "冥界上排图标不在可视区域，无法判断是否另有滚动条目。"
+    ],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "八瓣仙兰",
+        "world": "仙界",
+        "displayed": 22,
+        "cap": 30,
+        "gap": 8,
+        "apk_item_id": 12290
+      },
+      {
+        "name": "幽香绮罗",
+        "world": "冥界",
+        "displayed": 8,
+        "cap": 30,
+        "gap": 22,
+        "apk_item_id": 12291
+      },
+      {
+        "name": "煌炎芝",
+        "world": "魔界",
+        "displayed": 10,
+        "cap": 30,
+        "gap": 20,
+        "apk_item_id": 12292
+      },
+      {
+        "name": "冥极心法",
+        "world": "冥界",
+        "displayed": 1,
+        "cap": 1,
+        "gap": 0,
+        "apk_item_id": 12278
+      },
+      {
+        "name": "冥极攻诀",
+        "world": "冥界",
+        "displayed": 1,
+        "cap": 1,
+        "gap": 0,
+        "apk_item_id": 12279
+      },
+      {
+        "name": "冥极真诀",
+        "world": "冥界",
+        "displayed": 1,
+        "cap": 1,
+        "gap": 0,
+        "apk_item_id": 12280
+      },
+      {
+        "name": "冥极身法",
+        "world": "冥界",
+        "displayed": 1,
+        "cap": 1,
+        "gap": 0,
+        "apk_item_id": 12281
+      },
+      {
+        "name": "冥极秘诀",
+        "world": "冥界",
+        "displayed": 1,
+        "cap": 1,
+        "gap": 0,
+        "apk_item_id": 12283
+      },
+      {
+        "name": "魔煞身法",
+        "world": "魔界",
+        "displayed": 1,
+        "cap": 1,
+        "gap": 0,
+        "apk_item_id": 12287
+      },
+      {
+        "name": "天引罗盘",
+        "liquid": 57,
+        "searches_per_century_remaining": 0,
+        "required_treasure_energy": 100
+      }
+    ]
+  },
+  {
+    "file": "assets/9c12f3149f36d60ecf6c7b11.jpg",
+    "sha256": "a63153e34de1f7d6bf8516a87e0fe2197e16e198071adcc2d86a723b0c7b80c8",
+    "guide_id": "706820252637335143",
+    "ordinal": 18,
+    "author": "该用户已注销",
+    "source_post": "https://www.taptap.cn/moment/706820252637335143",
+    "post_edited_unix": 1755660082,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnohfaAUzawi0J2-Z4CUDqZbvflE.jpg",
+    "title": "北山妖国东域·妖兽幼崽与炼妖环",
+    "review": "完整结构化",
+    "units": "百年内剩余狩猎按次，炼妖环按个，狩猎令括注按年",
+    "scope": "炼妖环用于捕捉幼崽，品质越高成功率越高。画面列主要出没妖兽，未给各自概率或加成。狩猎令括注不换算为狩猎次数。",
+    "image_review": "顶部核对域名、捕捉条件和三种妖兽，中间核对次数、狩猎令和两种环，下方仅显示购买次数按钮。",
+    "unresolved_regions": [],
+    "version": null,
+    "confidence": "历史攻略原图目视核对，截图版本未标注。仅作该画面证据，APK 对照取 Android 1.1.6，未验证线上状态。",
+    "records": [
+      {
+        "name": "北山妖国东域",
+        "targets": [
+          "玉面狐",
+          "三尾狐",
+          "火尾狐"
+        ],
+        "stage": "幼崽",
+        "remaining_per_century": 0,
+        "permit": "妖王御令",
+        "permit_years_display": 200,
+        "lower_rings": 2,
+        "upper_rings": 0,
+        "higher_quality_improves_chance": true,
+        "purchase_button": true
+      }
+    ]
+  }
+]

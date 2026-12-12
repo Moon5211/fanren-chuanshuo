@@ -913,7 +913,7 @@
         "purpose": "1星仙宗遗址"
       },
       {
-        "target": "接引任务",
+        "target": "接引使任务",
         "attack": 99000,
         "hp": 3000000,
         "purpose": "接引他人"
@@ -1105,7 +1105,7 @@
         "purpose": "3星天界主"
       },
       {
-        "target": "沃天妖王",
+        "target": "沐天妖王",
         "attack": 400000,
         "hp": 13600000,
         "purpose": "1星妖国奖励"
@@ -1166,7 +1166,7 @@
         "purpose": "2星妖国奖励"
       },
       {
-        "target": "滩海龙宫强者",
+        "target": "漄海龙宫强者",
         "attack": 501000,
         "hp": null,
         "purpose": "1星龙族奖励"
@@ -1226,7 +1226,7 @@
         "purpose": "收益"
       },
       {
-        "target": "大梵天北域",
+        "target": "大焚天北域",
         "attack": 619000,
         "hp": null,
         "purpose": "7星仙宗遗址"
@@ -1316,7 +1316,7 @@
         "purpose": "4星妖国奖励"
       },
       {
-        "target": "湳海龙宫强者",
+        "target": "洵海龙宫强者",
         "attack": 805000,
         "hp": null,
         "purpose": "3星龙族奖励"
@@ -1394,7 +1394,7 @@
         "purpose": "5星妖国奖励"
       },
       {
-        "target": "汮海龙宫强者",
+        "target": "汋海龙宫强者",
         "attack": 946000,
         "hp": null,
         "purpose": "4星龙族奖励"
@@ -1448,7 +1448,7 @@
         "purpose": "7星妖国奖励"
       },
       {
-        "target": "满海龙宫强者",
+        "target": "漓海龙宫强者",
         "attack": 1239000,
         "hp": null,
         "purpose": "6星龙族奖励"
@@ -1563,7 +1563,7 @@
         "purpose": "6星神界出窍"
       },
       {
-        "target": "启道界贪狼",
+        "target": "启道界出窍",
         "attack": 2142000,
         "hp": null,
         "purpose": "7星神界出窍"
@@ -1575,7 +1575,7 @@
         "purpose": "4星大帝"
       },
       {
-        "target": "曜明天帝君",
+        "target": "晖明天帝君",
         "attack": 2200000,
         "hp": 96000000,
         "purpose": "3星帝君"
@@ -1593,7 +1593,7 @@
         "purpose": "5星大帝"
       },
       {
-        "target": "晧元天帝君",
+        "target": "皓元天帝君",
         "attack": 2500000,
         "hp": 112000000,
         "purpose": "4星帝君"
@@ -1617,7 +1617,7 @@
         "purpose": "神界毕业"
       },
       {
-        "target": "云昊天帝君",
+        "target": "元灵天帝君",
         "attack": 2800000,
         "hp": 128000000,
         "purpose": "5星帝君"
@@ -2068,7 +2068,7 @@
       },
       {
         "realm": "三界",
-        "teacher": "茶团真君",
+        "teacher": "茶団真君",
         "effect": "攻击",
         "points": 500
       },
@@ -2296,7 +2296,7 @@
       },
       {
         "realm": "三界",
-        "teacher": "韵馨道人",
+        "teacher": "韵磬道人",
         "effect": "生命",
         "points": 400
       },
@@ -2392,7 +2392,7 @@
       },
       {
         "realm": "三界",
-        "teacher": "长狸仙君",
+        "teacher": "苌狸仙君",
         "effect": "防御",
         "points": 300
       },
@@ -6806,7 +6806,7 @@
     "source_image": 26,
     "title": "界主、帝君与道主奖励",
     "review": "完整结构化",
-    "units": "个/属性点/修速点/游戏年",
+    "units": "个/属性点/修速点/游戏年。monarchs.heavenly_artifacts 为九天神露数量（物品13163）。",
     "image_review": "原图按合并格和脚注逐项复核，版本未注明。",
     "scope": "功德与愿力均受本界气运或本界本源影响，使用原作者下限参考。荒域2–10星待补；九天神果表以游戏年计。",
     "unresolved_regions": [],
@@ -7019,21 +7019,21 @@
         "fire_marrow": 238
       },
       {
-        "title": "曜明帝君",
+        "title": "晖明帝君",
         "heavenly_artifacts": 120,
         "seventh_gold_pills": 7,
         "technique_material": 160,
         "fire_marrow": 258
       },
       {
-        "title": "晧元帝君",
+        "title": "皓元帝君",
         "heavenly_artifacts": 130,
         "seventh_gold_pills": 8,
         "technique_material": 180,
         "fire_marrow": 278
       },
       {
-        "title": "云昊帝君",
+        "title": "元灵帝君",
         "heavenly_artifacts": 140,
         "seventh_gold_pills": 9,
         "technique_material": 200,
@@ -7154,9 +7154,9 @@
       {
         "stars": 1,
         "七转金丹": 15,
-        "道碎片": 150,
         "玄黄之气_reference_min": 200,
-        "道花材料": 30
+        "道花材料": 30,
+        "大道碎片": 150
       }
     ],
     "wilderness_unreported_stars": [
@@ -9078,7 +9078,44 @@
     },
     "review": "完整结构化",
     "image_review": "原图全表与脚注目视复核；版本未标注。",
-    "unresolved_regions": []
+    "unresolved_regions": [],
+    "apk_disagreements": [
+      {
+        "table": "tablegodgangxiandaota",
+        "stat": "愿力",
+        "item_id": 668,
+        "base": 100,
+        "increment": 50,
+        "every_floors": 20,
+        "formula": "100+50*floor((层-1)/20)",
+        "range": [
+          1,
+          400
+        ],
+        "guide_every_floors": 50
+      },
+      {
+        "floors": [
+          397,
+          398,
+          399,
+          400
+        ],
+        "crafting_ids": [
+          13153,
+          13154,
+          13155,
+          13156
+        ],
+        "technique_ids": [
+          13150,
+          13151,
+          13146,
+          14028
+        ],
+        "scope": "图示循环不能直接外推到全部高层。"
+      }
+    ]
   },
   {
     "source_image": 34,
@@ -9268,7 +9305,7 @@
       },
       {
         "resist": "水抗",
-        "elder": "麋长老"
+        "elder": "糜长老"
       },
       {
         "resist": "水抗",

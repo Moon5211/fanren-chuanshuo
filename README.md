@@ -1,5 +1,25 @@
 # 凡人传说数据资料库
 
+## 直接使用 · 2026-12-12
+
+- 在本地打开 [发育助手](发育助手.html)，可比较三界承伤、炼丹备料和内修回本。输入只在当前页面使用。GitHub 文件页只展示源码，离线计算只需这一份 HTML，查看本地原图需保留 `images/`。
+- 用 GitHub 连接器先读 [名称查表](data/lookup/index.json)。按 `name_ranges` 找名称所在分片，再用 `refs` 的编号查 `files`。所有分片路径相对 `data/`。[总入口](data/latest.json) 还提供关联表、来源、冲突和核对进度。
+- 查 [第五轮复核](research/第五轮复核.md) 了解 52 张核心图、额外附图和 APK 的核对范围。[本地规划示例](research/规划示例.json) 使用虚构输入。修改前先复制至 Git 忽略的个人目录。
+
+```powershell
+python 查询.py "始皇天南域" --decision-only --limit 2
+python 查询.py "天一血精草" --decision-only
+python 查询.py "氪金档位表" --decision-only --limit 3
+python tools/round5_maps.py 灵地 9 --element 金
+python tools/round5_maps.py 遗址 清玄宗 讲道堂 炼器室
+python tools/round5_tables.py 5600 洞真 核心弟子 --reserve 600 --owned 天师秘诀
+python tools/planner.py research/规划示例.json
+```
+
+以上查表与规划命令中，`--decision-only` 和 `planner.py` 不需要 SQLite。复算建议使用 Python 3.11 以上版本。每次运行 `python tools/export_data.py` 会同时生成 JSON 与离线页，`--check` 不写文件。
+
+## 历史开发记录
+
 第四轮增加 [局部战报校准与发育决策](research/第四轮复核.md)。从 `data/latest.json` 的 `indexes` 读取核心图、内修、APK关联、出窍、攻防丹和秘藏数据。战斗模型通过 `rules.profile` 选择 `baseline`、`historical`、`candidate` 或 `calibrated`。所有配置都是条件模型，局部校准的伤害规则不能代替整场验证。早期证据见 [第三轮复核](research/第三轮复核.md)。
 
 ## GitHub JSON 与战斗模型
@@ -8,7 +28,7 @@
 
 从 [战斗验证](research/战斗验证.md) 可查模型字段、外部资料核查、私有验收与数据缺口。运行 `python -m unittest discover -s tests` 验证场景计算。
 
-## 当前入口 · 2026-11-28
+## 原始资料入口 · 2026-11-28
 
 先看 [资料导航](导航.md)，按主题打开原图和离线攻略。当前实际覆盖以 [质量报告](质量报告.json) 为准：63篇攻略、658张攻略配图，其中645张有可检索OCR；48项已目视核对的过图参考、27项聚灵节点；455张APK表、122,797条静态配置。早期记录中的覆盖数字属于历史快照。
 

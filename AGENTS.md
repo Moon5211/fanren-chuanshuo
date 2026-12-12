@@ -1,5 +1,8 @@
 # 凡人传说资料库使用规则
 
+- 快速定位已结构化记录优先使用 `python 查询.py "关键词" --decision-only --limit 3` 或 `data/lookup/index.json`。普通守关使用图 15，星君与界主使用图 16，重要 Boss 使用图 05。分歧保留各自来源，缺失血防不得借用其他对象的值。
+- 编辑原证据与导出脚本，勿手改生成分片或离线页。发布前依次运行 `python tools/export_data.py`、`python tools/export_data.py --check`、`python -m unittest discover -s tests`、`python 检查资料库.py --hash --write`。Node.js 可执行时检查离线计算逻辑。只在图像候选变化时重算相似度。
+
 - 先读 README.md，使用 `python 查询.py "关键词" --limit 5` 定位证据，避免全量输出数据库或 OCR JSON。
 - 精确数值优先查 APK 静态配置；注明 Android APK 1.1.6，不能直接认定与当前 iOS 线上配置相同。
 - 三界 Boss 攻防血、掉率及通关门槛不保证 APK 已提取，使用 verified_map_thresholds.json、原图和实战来源核对。

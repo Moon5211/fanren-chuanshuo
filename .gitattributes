@@ -2,6 +2,8 @@
 *.py text eol=lf
 *.md text eol=lf
 *.json text eol=lf
+tools/assistant.html text eol=lf
+发育助手.html text eol=lf
 *.sqlite3 binary
 *.jpg binary
 *.png binary

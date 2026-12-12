@@ -18,6 +18,12 @@ class State:
 
 
 def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
+    mode = config.get("search_mode", "beam")
+    if mode not in ("beam","exact"):
+        raise ValueError("search_mode must be beam or exact")
+    max_states = config.get("max_states",100000)
+    if type(max_states) is not int or max_states<=0:
+        raise ValueError("Invalid max_states")
     current = {int(id): level for id, level in config["levels"].items()}
     items = sorted((row for row in records if row["id"] in current), key=lambda row: row["id"])
     if len(items) != len(current):
@@ -29,7 +35,7 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
     multiplier = config.get("inner_rate_multiplier", 1)
     balance = config["balance"]
     boost = config.get("temporary_rate_per_tick", 0)
-    if min(base_rate, tick_seconds, multiplier) <= 0 or min(balance, boost) < 0:
+    if min(base_rate, tick_seconds, multiplier) <= 0 or min(balance, boost, config.get("temporary_seconds",0)) < 0:
         raise ValueError("Invalid cultivation rate, tick, boost or balance")
     boost_end = math.floor(config.get("temporary_seconds", 0) / tick_seconds)
     milestones = config.get("breakthroughs", [config["breakthrough"]] if config.get("breakthrough") else [])
@@ -49,7 +55,7 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
     if not 0 <= usage <= 1 or not 0 <= progress_credit <= 1:
         raise ValueError("Exploration use and breakthrough progress credit must be between 0 and 1")
     for row, level in zip(items, levels):
-        if not 0 <= level <= row["max_level"]:
+        if type(level) is not int or not 0 <= level <= row["max_level"] or (level and row["unlock_level_id"]>realm):
             raise ValueError(f"Invalid current level for {row['id']}")
 
     def funds(state, tick):
@@ -140,9 +146,10 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
                 "breakthrough_seconds": unlock_seconds, "breakthrough_delay_seconds": delays, "upgrades": marginal}
 
     options = tuple(range(len(items))) + ((None,) if milestones else ())
+    exploration_codes = {row["id"] for row in items if "出窍" in row["effect"]}
     true, early, speed = [], [], []
     for i, row in enumerate(items):
-        if row["id"] == 40 and levels[i] < 5:
+        if row["id"] == 40 and levels[i] < 5 <= row["max_level"]:
             true += [i] * (5 - levels[i])
         if row["id"] in (21, 26):
             early += [i] * (row["max_level"] - levels[i])
@@ -165,8 +172,9 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
     need_true = next((i+1 for i, m in enumerate(milestones) if m["realm_level_id"] >= 93), None) if realm < 93 else 0
     need_immortal = next((i+1 for i, m in enumerate(milestones) if m["realm_level_id"] >= 101), None) if realm < 101 else 0
     beam_width = config.get("beam_width", 32)
-    if beam_width < 1 or any(days <= 0 for days in horizons):
+    if type(beam_width) is not int or beam_width < 1 or not horizons or any(days <= 0 for days in horizons):
         raise ValueError("Positive horizons and beam width required")
+    searched = {}
     for days in horizons:
         deadline = math.floor(days * 86400 / tick_seconds)
         baseline = initial
@@ -194,6 +202,7 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
                 i for i in sorted_speed if items[i]["unlock_level_id"] <= max(realm, 101)]) if need_immortal is not None else None,
         }
         beam = [initial]
+        visited = 1
         best = report(initial, deadline, baseline)
         for _ in range(sum(row["max_level"] - level for row, level in zip(items, levels)) + len(milestones)):
             candidates = {}
@@ -202,7 +211,13 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
                     next_state = advance(state, index, deadline)
                     if next_state is None:
                         continue
-                    key = (next_state.levels, next_state.tick, next_state.unlock_ticks)
+                    # Two states with equal balances can earn different rewards if
+                    # exploration capacity was unlocked at different times.
+                    earlier = tuple((code, tick) for code,_,tick,_ in next_state.actions
+                                    if code in exploration_codes)
+                    key = (next_state.levels, next_state.tick, next_state.unlock_ticks, earlier)
+                    if mode=="exact" and visited+len(candidates)>=max_states and key not in candidates:
+                        raise ValueError("Exact search exceeds max_states. Narrow levels or select beam explicitly.")
                     if key not in candidates or candidates[key].balance < next_state.balance:
                         candidates[key] = next_state
             ranked = sorted(((report(s, deadline, baseline), s) for s in candidates.values()),
@@ -211,13 +226,18 @@ def compare(records, config, horizons=(1, 3, 7, 14, 30, 60)):
                 break
             if ranked[0][0]["score_xp_equivalent"] > best["score_xp_equivalent"]:
                 best = ranked[0][0]
-            beam = [state for _, state in ranked[:beam_width]]
+            visited += len(candidates)
+            beam = [state for _, state in (ranked if mode=="exact" else ranked[:beam_width])]
+        searched[days] = visited
         routes["E_自动搜索"] = max([best] + [value for value in routes.values() if value is not None],
                                     key=lambda route: route["score_xp_equivalent"])
         result[days] = routes
     return {"assumptions": {
         "gain": "满重增益线性分配情景，实际每重曲线待验证",
-        "search": f"束宽 {beam_width}，只搜索已提供当前重数的内修，无全局最优保证",
+        "search": ("已提供重数与里程碑的穷举（等价状态合并）。仅在本情景目标下成立" if mode=="exact"
+                   else f"束宽 {beam_width}，只搜索已提供当前重数的内修，无全局最优保证"),
+        "states_scored":searched,
+        "excluded_unverified":[row["id"] for row in items if row["gain_per_level_linear_scenario"] is None],
         "breakthrough": "按输入顺序支付各里程碑期望成本，未逐劫模拟；解锁收益以输入估值加入评分。",
         "breakthrough_progress_credit": progress_credit,
         "exploration": "按每天使用比例持续兑现，不模拟百年刷新时点"},

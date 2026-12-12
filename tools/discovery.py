@@ -1,0 +1,167 @@
+"""Compact Chinese lookup shared by SQLite-free readers and the local CLI."""
+from collections import defaultdict
+import json
+import re
+
+ALIASES = {"天一":"梵度天","天1":"梵度天","人参":"千年人参","何首乌":"千年何首乌","虫草":"千年虫草",
+           "荣华天7功德":"荣华7功德","防御符":"坤地符","攻击符":"乾天符","攻击丹":"洗髓丹","防御丹":"浑天丹"}
+NUMERALS = "零一二三四五六七八九十"
+GRADES = list(NUMERALS)+["十"+c for c in NUMERALS[1:10]]
+TOPICS = {
+    "灵地位置": [43,44,45], "仙宗遗址": [18,19,20,21], "天玄秘境":[12], "境界解锁":[1],
+    "三界重要Boss":[5], "普通守关":[15], "功德任务":[5], "星君":[16], "内修":[28],
+    "秘藏":[11], "丹器熟练度":[33], "养魂丹升级":[29], "功法性价比":[4], "聚灵阵":[3],
+    "三界机缘":[13,18], "仙宗秘诀":[25], "奇珍会":[7], "玄天试炼":[10], "炼体":[14],
+    "妖宠":[39,40,41], "本命法宝":[42], "炼丹":[47], "炼器":[48], "酿酒":[49]}
+DOMAINS = {
+    "地图":["region_guards","world_offices","world_shops","stage_unlocks","spirit_field_comparison","spirit_field_rewards","attribute_sites","ruin_sites","ruin_nodes",
+          "ruin_reward_groups","tianxuan_nodes","tianxuan_skills","mortal_encounters","map_walks"],
+    "功法":["skill_upgrades","insight_costs","root_effects"], "炼体":["body_manuals"],
+    "修为":["inner_training","inner_ranks","inner_presets","core_image_review"],"炼制":["stat_pills","craft_recipes","craft_manuals","craft_ranks","craft_offers","herb_seeds","wine_costs"],
+    "门派":["sect_market","sect_ranks","sect_crafting"], "战斗":["combat_effects","combat_apk_rules","talisman_stat_buffs"],
+    "洞府":["spirit_production","farm_capacity","attendant_costs","formation_costs"],
+    "秘藏":["cauldron","treasure_decisions"], "本命法宝":["artifact_effects","artifact_symbols"],
+    "出窍":["exploration_summary","exploration_samples","liquid_conversion"], "试炼":["unlock_rewards"],
+    "迷雾之海":["combat_apk_rules"],"版本":["version_evidence","decision_conflicts","apk_audit"]}
+
+
+def material_use(sections, observed):
+    mats = defaultdict(lambda: {"used_by": [], "exchange": [], "observed_per_100": {}})
+    for k in ("craft_recipes","wine_costs","formation_costs","artifact_symbols"):
+        for row in sections[k]:
+            for name, cost in row.get("ingredients", row.get("cost", {})).items():
+                mats[name]["used_by"].append([row["name"], cost, row.get("kind",k), row.get("item_confirmed")])
+    for r in sections["sect_market"]:
+        mats[r["name"]]["exchange"].append([r["sect"],r["id"],r["count"],r["cost"]])
+    for area, data in observed.items():
+        for material, rate in data["materials"].items():
+            name = ALIASES.get(material,material)
+            mats[name]["observed_per_100"][area] = [round(rate["per_100_rounds"], 5), rate["rounds"]]
+    return [{"name": k, **v} for k,v in sorted(mats.items())]
+
+
+def build_lookup(joins, sections, effects, images, core, placements, aliases, shards, write, additional=()):
+    paths = defaultdict(lambda: defaultdict(set))
+    for key, rows in [*sections.items(), ("combat_effects",effects)]:
+        for r in rows:
+            if "name" in r:
+                paths[r["name"]][key].add(placements[id(r)])
+            if key in ("stage_unlocks","ruin_sites","region_guards"):
+                col = {"stage_unlocks":"stage","ruin_sites":"sect","region_guards":"boss"}[key]
+                paths[r[col]][key].add(placements[id(r)])
+    for r in images:
+        image = r["source_image"]
+        if image in (5,15,25,27,28,35,46):
+            for entry in r.get("records", []):
+                name = next((entry[k] for k in ("target","map","name","realm") if entry.get(k)),None)
+                if name:
+                    paths[name][f"图{image:02}"].add(placements[id(r)])
+    codes = sorted({key for targets in paths.values() for files in targets.values() for key in files})
+    lookup = {name:i for i,name in enumerate(codes)}
+    route = [{"name": name,"refs":{k:[lookup[p] for p in sorted(v)] for k,v in row.items()}}
+             for name,row in sorted(paths.items())]
+    parts = shards("lookup/by_name", route)
+    ranges = {}
+    for row in route:
+        part = placements[id(row)]
+        ranges.setdefault(part,[row["name"],None])[1] = row["name"]
+    return write("lookup/index.json", {
+        "use":"优先看下方专题和原图编号。精确名称按 Unicode 排序读取闭区间 name_ranges 对应的一份文件，refs 中的整数是从 0 起算的 files 下标。",
+        "source":"Android APK 1.1.6 历史快照与原图。图号按 source_index.json 回溯，产出按 exploration_samples 查样本，缺列不表示零。",
+        "fields":{"materials.used_by":"[名称,每次用量,类别,产物名称和ID是否相符或不适用]",
+                  "materials.exchange":"[门派,条目ID,产物数,单笔成本]","materials.observed_per_100":"[每百轮数量,观测轮数]"},
+        "aliases":{**aliases,**ALIASES}, "topics":TOPICS,
+        "additional":[[r["title"],placements[id(r)],r["file"]] for r in additional],
+        "images":{x["source_image"]:{"name":x["topic"],"link":x["image_url"],"table":x["table_part"],
+                  "grids":x["record_parts"]} for x in core},
+        "domains":{**{k:{i:joins[i] for i in keys} for k,keys in DOMAINS.items()},
+                   "玄天秘藏":{i:p for i,p in joins.items() if i.startswith(("xuantian_","xutianding_","treasure_"))},
+                   "昆仑墟":{i:p for i,p in joins.items() if i.startswith("kunlun_")}},
+        "name_ranges":{p:ranges[p] for p in parts},"files":codes,"name_count":len(paths)})
+
+
+def lookup(root, query, limit=5):
+    if not isinstance(limit,int) or limit<=0:
+        raise ValueError("limit must be positive")
+    data = root / "data"
+    cache = {}
+    def read(p):
+        if p not in cache:
+            cache[p] = json.loads((data / p).read_text(encoding="utf-8"))
+        return cache[p]
+    joins = read("latest.json")["indexes"]
+    idx = read(joins["quick_lookup"])
+    query = query.strip()
+    keyword = idx["aliases"].get(query,query)
+    keyword = re.sub(r"(?<!\d)(1\d|[1-9])品",lambda m: GRADES[int(m[1])]+"品",keyword)
+    keyword = re.sub(r"(始皇天|枉死地狱|荣华天|极风天|火山地狱)([东西南北])$",r"\1\2域",keyword)
+    candidates = [row for part,(lo,hi) in idx["name_ranges"].items() if lo <= keyword <= hi
+                  for row in read(part) if row["name"]==keyword]
+    if not candidates and len(keyword) >= 2 and not keyword.isdigit() and keyword!="三界的图" and "灵地" not in keyword:
+        candidates = [row for part in idx["name_ranges"] for row in read(part)
+                      if keyword in row["name"] or len(row["name"])>=2 and row["name"] in keyword][:limit]
+    found = []
+    for candidate in candidates:
+        name = candidate["name"]
+        for kind, ids in candidate["refs"].items():
+            results = []
+            for i in ids:
+                path = idx["files"][i]
+                rows = read(path)
+                if kind.startswith("图"):
+                    rows = [r for t in rows if t["source_image"]==int(kind[1:]) for r in t.get("records",[])]
+                for row in rows:
+                    if name in (row.get("name"),row.get("target"),row.get("map"),row.get("realm"),
+                                row.get("stage"),row.get("boss"),row.get("sect")):
+                        if kind=="materials":
+                            row = dict(row,uses_count=len(row["used_by"]), used_by=row["used_by"][:limit],
+                                       exchange=row["exchange"][:limit])
+                        results.append({"source":"data/"+path, "value":row})
+            found.append({"name":name,"kind":kind,"matches":len(results),"rows":results[:limit]})
+    numbered = list(idx["topics"].get(query,idx["topics"].get(keyword, [])))
+    if "灵地" in keyword:
+        numbered = [43,44,45]
+        grade = re.search("(十[一二三四五六七八九]?|[一二三四五六七八九])品",keyword)
+        element = re.search("[金木水火土]",keyword)
+        if grade:
+            values = [{"source":"data/"+path,"value":row} for path in joins["spirit_field_comparison"]
+                      for row in read(path) if row["grade"]==GRADES.index(grade[1])
+                      and (not element or row["element"]==element[0])]
+            agree = [row for row in values if row["value"]["comparison"]=="两表一致"]
+            found.append({"kind":"灵地位置（仅展示图表与APK相同的坐标）","matches":len(agree),
+                          "others":len(values)-len(agree),"rows":agree[:limit]})
+    if keyword=="三界的图":
+        numbered = [5]
+    images = [idx["images"][str(n)] for n in numbered]
+    if len(keyword)>=2:
+        for title,path,file in [(s,p,f) for s,p,f in idx.get("additional",[]) if keyword in s][:limit]:
+            row, = [r for r in read(path) if r["file"]==file]
+            parts = row.get("record_parts",[])
+            sample = read(parts[0]) if parts else row["records"]
+            found.append({"name":title,"kind":"攻略附图","source":"data/"+path,"file":file,
+                          "link":row.get("image_url"),"post":row.get("source_post"),"review":row["review"],
+                          "units":row["units"],"unresolved_regions":row["unresolved_regions"],
+                          "matches":row.get("record_count",len(sample)),"rows":sample[:limit],"parts":parts})
+    yield_rows = []
+    for path in joins["exploration_summary"]:
+        for row in read(path):
+            if row["map"] == keyword or row["map"] in keyword or ("天一" in keyword and row["map"]=="梵度天"):
+                selected = {k:v for k,v in row["materials"].items()
+                            if k in keyword or ALIASES.get(k,k) in keyword or row["map"]==keyword}
+                if not selected:
+                    continue
+                yield_rows.append({"map":row["map"],"observed":selected, "source":"data/"+path})
+    if keyword.isdigit() or keyword.startswith("聚灵阵"):
+        level = re.search(r"\d+",keyword)
+        if level:
+            for part in joins["spirit_array"]:
+                for r in read(part):
+                    if r["level"]==int(level[0]):
+                        found.append({"kind":"聚灵阵原图节点","source":"data/"+part,"value":r})
+            for part in joins["spirit_production"]:
+                for r in read(part):
+                    if r["level"]==int(level[0]):
+                        found.append({"kind":"聚灵阵产出原值（不代表升级消耗）","source":"data/"+part,"value":r})
+    return {"keyword":keyword, "scope":idx["source"],"matches":found,"images":images,"exploration":yield_rows,
+            "domain":idx["domains"].get(keyword,{}),
+            "unit_reference":idx["fields"] if any(x["kind"]=="materials" for x in found) else {}}

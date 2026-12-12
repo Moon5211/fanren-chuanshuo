@@ -1,6 +1,7 @@
 import argparse,json,sqlite3,pathlib
 p=argparse.ArgumentParser(description='凡人传说资料库检索：输出原文命中与来源，不自动将作者观点视为事实。');p.add_argument('keyword');p.add_argument('--limit',type=int,default=5)
 p.add_argument('--private-preferences',type=pathlib.Path,help='本地查询偏好 JSON')
+p.add_argument('--decision-only',action='store_true',help='只查询轻量结构化 JSON，不需要 SQLite')
 args=p.parse_args()
 root=pathlib.Path(__file__).resolve().parent
 original_keyword=args.keyword.strip()
@@ -11,6 +12,10 @@ if args.private_preferences:
     if preference is not None:
         print(json.dumps({'input_keyword':original_keyword,'private_image_preference':preference},ensure_ascii=False))
         p.exit()
+if args.decision_only:
+    from tools.discovery import lookup
+    print(json.dumps(lookup(root,original_keyword,args.limit),ensure_ascii=False,indent=2))
+    p.exit()
 aliases=json.loads((root/'检索别名.json').read_text(encoding='utf-8'))
 args.keyword=aliases.get(original_keyword,original_keyword)
 db=root/'凡人传说.sqlite3'
@@ -22,9 +27,24 @@ out={'keyword':args.keyword,'guides':[dict(r) for r in c.execute('SELECT id,titl
 out['input_keyword']=original_keyword
 out['evidence_notes']=['APK 来自 Android 1.1.6，与当前 iOS/服务器配置是否一致待核实。','OCR 仅作线索，须查看原图；过图参考值不等于保证通关线。','--limit 分别限制每类结果，默认每类5条；无命中不代表游戏中不存在。']
 out['image_catalog']=[dict(r) for r in c.execute('SELECT * FROM images WHERE topic LIKE ? LIMIT ?',(q,args.limit))]
+reviews={}
+entry=root/'data'/'latest.json'
+if entry.is_file():
+    index=json.loads(entry.read_text(encoding='utf-8'))['indexes']
+    if 'quick_lookup' in index:
+        from tools.discovery import lookup as decision_lookup
+        out['structured_decisions']=decision_lookup(root,original_keyword,args.limit)
+    for part in index.get('core_image_review',[]):
+        for row in json.loads((root/'data'/part).read_text(encoding='utf-8')):
+            reviews[row['source_image']]={'review_status':row['status'],'reviewed_topic':row['topic'],
+                'structured_table':row.get('table_part'),'record_parts':row.get('record_parts',[])}
+    for row in out['image_catalog']:
+        row.update(reviews.get(row['id'],{}))
 def with_image(record):
     result=dict(record)
     result['source']=[dict(r) for r in c.execute('SELECT id,topic,file,url,status FROM images WHERE id=?',(record['source_image'],))]
+    for row in result['source']:
+        row.update(reviews.get(row['id'],{}))
     return result
 maps=json.loads((root/'verified_map_thresholds.json').read_text(encoding='utf-8'))
 out['verified_map_thresholds']=[with_image(r) for r in maps if args.keyword in json.dumps(r,ensure_ascii=False)][:args.limit]

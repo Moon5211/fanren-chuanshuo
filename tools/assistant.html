@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>凡人传说 · 发育助手</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#1c3935;--bg:#f4f3ec;--jade:#215f55;--gold:#966127;--border:#dddcd1}
+body{margin:0;color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;background:var(--bg)}
+main{max-width:1110px;margin:auto;padding:30px 32px 42px}header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+a{color:var(--jade);text-decoration:underline;text-underline-offset:4px}
+header b{font:600 19px Georgia,serif;letter-spacing:3px}header b:before{content:"凡";display:inline-grid;place-items:center;letter-spacing:0;color:#fff9ec;background:#a24b37;border:3px double #fff8e7;outline:1px solid #a24b37;border-radius:4px;width:28px;height:30px;margin-right:12px}
+header a{font-size:14px}nav{margin-top:28px;justify-content:start;border-bottom:1px solid #c5c9bc;gap:34px}
+button{color:#536660;background:none;cursor:pointer;border:none;border-bottom:3px solid transparent;font:inherit;padding:8px 2px 12px}
+button[aria-pressed=true]{font-weight:700;color:var(--jade);border-color:var(--jade)}
+h1,h2,h3,p{margin:0}h1{font:600 30px/1.4 Georgia,"Songti SC",serif;letter-spacing:1px}h2{font-size:17px;margin-bottom:14px}h3{font-weight:500;font-size:14px}
+.intro{margin:28px 0 20px}.intro p,footer,.note{color:#51675f;font-size:14px;margin-top:7px}
+.grid{display:grid;grid-template-columns:330px minmax(0,1fr);gap:22px;align-items:start}
+.panel{background:#fffefa;border:1px solid var(--border);border-radius:12px;padding:24px}
+label{display:grid;gap:5px;color:#50635b;font-size:14px;min-width:0}label+label,.row+label,label+.row,.row+.row{margin-top:14px}
+.row{display:flex;gap:12px}.row label{flex:1;margin:0}select,input{width:100%;font:inherit;color:var(--ink);background:#fafaf5;padding:10px 8px;border:1px solid #cbd1c5;border-radius:6px;height:44px}input:focus,select:focus,button:focus-visible{outline:2px solid #478b7b;outline-offset:2px}
+input[type=checkbox]{height:17px;width:17px;accent-color:var(--jade)}.check{display:flex;align-items:center}
+.summary{background:linear-gradient(110deg,#17483f,#27675b);color:#f9f7e8;padding:24px;border-radius:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:16px}
+.summary h3{color:#d3e4da}.summary strong{font:500 33px/1.55 Georgia,serif;display:block;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.summary span{grid-column:1/-1;font-size:14px;color:#e2eae2;border-top:1px solid #ffffff38;padding-top:14px}
+table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px 6px;border-bottom:1px solid #eaeae3}
+th{font-weight:500;color:#58706a;background:#f5f6f1}tr:last-child td{border:0}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:600;color:var(--jade)}
+section[hidden]{display:none}.refs{font-size:13px;display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}.tip{font-size:14px;margin-top:16px;padding:12px 15px;color:#765124;background:#f9f2df;border-radius:7px}
+footer{border-top:1px solid var(--border);margin-top:28px;padding-top:14px}.scroll{overflow-x:auto}.scroll table{min-width:420px}#stock{margin-top:16px}#stock label{display:flex;align-items:center;justify-content:space-between;margin:7px 0}#stock input{width:110px;height:35px}.err{color:#9b3927}
+@media(max-width:760px){main{padding:18px 14px}.grid{grid-template-columns:1fr;gap:14px}.panel,.summary{padding:16px}.intro{margin:20px 0 15px}h1{font-size:25px}nav{gap:18px;margin-top:17px}.summary strong{font-size:27px}header b{font-size:16px}td,th{padding:7px 3px}}
+</style>
+</head>
+<body>
+<main>
+<header><b>凡人传说</b><a href="资料库.html">攻略资料库 ↗</a></header>
+<nav aria-label="工具"><button data-page="world" aria-pressed="true">三界挑战</button><button data-page="drug" aria-pressed="false">炼丹备料</button><button data-page="learn" aria-pressed="false">内修回本</button></nav>
+<section id="world">
+<div class="intro"><h1>先看对手，再选防符</h1><p>普通守关、星君与界主、重要 Boss 按不同来源独立查表。这里估算承伤压力，实际胜负还取决于出手和技能。</p></div>
+<div class="grid"><div class="panel">
+<label>目标类别<select id="kind"><option value="guard">分域守关 · 图 15</option><option value="office">星君与界主 · 图 16</option><option value="special">重要 Boss · 图 05</option></select></label>
+<label id="maplabel">所在势力<select id="area"></select></label>
+<label>目标<select id="enemy"></select></label>
+<div class="row"><label>裸防<input id="def" type="number" min="0" value="200000"></label><label>入场生命<input id="hp" type="number" min="1" value="180000"></label></div>
+<label>防御符<select id="talis"></select></label>
+<p class="note">默认数值为演示。只填进入该波时的剩余生命。</p>
+</div><div id="resultWorld" aria-live="polite"></div></div>
+</section>
+<section id="drug" hidden>
+<div class="intro"><h1>还缺哪些药材</h1><p>按各地图实测轮数分别折算，材料库存先抵扣。没有同口径记录的药材会标为缺样本。</p></div>
+<div class="grid"><div class="panel">
+<label>目标丹药<select id="pill"></select></label>
+<div class="row"><label>已服数量<input id="used" type="number" min="0" value="0"></label><label>每天出窍轮数<input id="rounds" type="number" min="1" max="100000" value="300"></label></div>
+<div id="stock"></div>
+<label class="check"><input type="checkbox" id="exchange">考虑仙宗整批兑换</label>
+<p class="note">按一炉一颗、全部成功计算。只算这一种丹的备料时间，扣日常、合并库存与排队请用规划器。</p>
+</div><div id="resultDrug" aria-live="polite"></div></div>
+</section>
+<section id="learn" hidden>
+<div class="intro"><h1>内修该补到哪一重</h1><p>逐重读取实际修为成本。属性按满重线性分摊估算，表中冲突或未核实的增益不参与计算。</p></div>
+<div class="grid"><div class="panel">
+<label>境界与内修<select id="track"></select></label>
+<div class="row"><label>当前重数<input id="rank" type="number" min="0" value="0"></label><label>目标重数<input id="to" type="number" min="1" value="5"></label></div>
+<label>新增修速有效倍率<input id="multiple" type="number" min="0.01" step=".01" value="1"></label>
+<p class="note">每 5 秒结算。按一次付清计算静态回本，临时增幅请勿当作常驻倍率。其他属性显示每亿修为收益。</p>
+</div><div id="resultLearn" aria-live="polite"></div></div>
+</section>
+<footer>离线计算 · 不上传也不保存输入。数值来自 Android 1.1.6 静态配置和历史攻略，对当前服务器的适用性需核实。<div class="refs"><a href="数据图索引.html">52 张原图</a><a href="data/latest.json">数据入口</a><a href="data/data_quality.json">核对进度</a></div></footer>
+</main>
+<script type="application/json" id="snapshot">__SNAPSHOT__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), db=JSON.parse($("snapshot").textContent);
+const fmt=n=>n===null?"未知":Number(n).toLocaleString("zh-CN",{maximumFractionDigits:2});
+function read(id,min=0,max=1e12,integer=true){
+  const val=$(id).valueAsNumber;
+  if(!Number.isFinite(val)||val<min||val>max||(integer&&!Number.isInteger(val))) throw Error("请检查「"+$(id).parentElement.textContent.trim()+"」的范围和单位。");
+  return val;
+}
+function opts(id,labels,selected=0){
+  $(id).replaceChildren(...labels.map((x,i)=>new Option(x,i)));
+  $(id).selectedIndex=Math.max(0,selected);
+}
+const link=n=>'<a href="'+db.source[n]+'">原图 '+n.padStart(2,'0')+'</a> <a href="'+db.links[n]+'" rel="noreferrer">来源 ↗</a>';
+const table=(heads,rows)=>'<div class="scroll"><table><thead><tr>'+heads.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const show=(a,b,c,d,hint,title,info,note,refs)=>'<div class="summary"><div><h3>'+a+'</h3><strong>'+b+'</strong></div><div><h3>'+c+'</h3><strong>'+d+'</strong></div><span>'+hint+'</span></div><div class="panel"><h2>'+title+'</h2>'+info+'<div class="tip">'+note+'</div><div class="refs">'+refs+'</div></div>';
+const areas=Object.keys(db.worlds);
+function enemies(){
+  return $("kind").value==="special"?db.special:db.worlds[areas[$("area").selectedIndex]][$("kind").value];
+}
+function resetEnemy(){
+  const k=$("kind").value, area=areas[$("area").selectedIndex];
+  $("maplabel").style.display=k==="special"?"none":"grid";
+  opts("enemy",enemies().map(x=>x[0]),k==="guard"?2:k==="office"?13:0);
+}
+function renderWorld(){
+  const kind=$("kind").value, r=enemies()[$("enemy").selectedIndex], attack=r[1];
+  const sel=$("talis").selectedIndex, buff=sel?db.buffs[sel-1]:null;
+  const hp=read("hp",1), base=read("def"), def=base+(buff?buff[1]:0), gap=attack-def;
+  const title=kind==="guard"?r[3]:kind==="special"?[r[0],r[3]].filter(Boolean).join(" · "):areas[$("area").selectedIndex]+r[0];
+  const extra=kind==="office"&&r[3]!==null?"　图 15 另记攻击 "+fmt(r[3]):"";
+  const pressure=gap>5?"单次普通承伤情景 "+fmt(gap-5)+" – "+fmt(gap+5):"接近或超过参考攻击，保底伤害需实测";
+  const rows=[10,20,30,40,50].map(n=>{
+    const cap=Math.floor((hp-1)/n);
+    return [n,fmt(cap),fmt(Math.max(0,attack+5-cap)),fmt(Math.max(0,attack+5-cap-def))];
+  });
+  const cost=buff?buff[0]+" · "+Object.entries(buff[3]).map(([name,n])=>name+" "+n).join("、")+"、灵墨 "+buff[2]+"。只对部分玩法有效。":"没有计入防符。";
+  const note="假设普通承伤为攻防差上下浮动 5 点，表格取较高伤害且须留 1 点生命。若未破防，保底伤害、法术与暴击须另算。不推定波数和有效回合。"+cost;
+  return show("参考攻击",fmt(attack),"当前计算防御",fmt(def),title+"　生命 "+fmt(r[2])+extra+"<br>"+pressure,
+    "能承受多少次普通攻击",table(["有效受击","每次上限","防御参考","仍需补防"],rows.map(r=>hp<=r[0]*5?[r[0],r[1],"保底待核","待核"]:r)),
+    note,link(kind==="special"?"5":kind==="guard"?"15":"16"));
+}
+function prepPill(){
+  const row=db.meds[$("pill").selectedIndex];
+  $("used").max=row[3]; $("used").value=0;
+  $("stock").replaceChildren(...Object.keys(row[4]).map((k,i)=>{
+    const label=document.createElement("label");label.textContent=k+"库存";
+    const input=document.createElement("input");input.type="number";input.value=0;input.min=0;input.id="stock"+i;
+    label.append(input);return label;
+  }));
+}
+function renderDrug(){
+  const p=db.meds[$("pill").selectedIndex], count=p[3]-read("used",0,p[3]), turns=read("rounds",1,100000);
+  const deficits=Object.entries(p[4]).map(([k,v],i)=>[k,Math.max(0,v*count-read("stock"+i))]);
+  const exchanges=$("exchange").checked;
+  const rows=Object.entries(db.maps).map(([name,stats])=>{
+    let days=0,limiter="库存已足",missing=[],zero=[];
+    for(const [key,need] of deficits){
+      if(!need)continue;
+      const [src,cost,size]=exchanges&&db.trade[key]?db.trade[key]:[null,1,0];
+      if(!stats[key]&&!(src&&stats[src])){missing.push(key);continue}
+      const direct=stats[key]?.[0]??0,donor=stats[src]?.[0]??0;
+      const output=t=>t*direct+Math.min(db.limits[key]||0,Math.floor((t*donor+1e-8)/cost))*size;
+      let lo=0,hi=1;
+      while(output(hi*turns)+1e-8<need&&hi<1e6)hi*=2;
+      if(output(hi*turns)+1e-8<need){zero.push(key);continue}
+      while(hi-lo>1){const mid=Math.floor((lo+hi)/2);if(output(mid*turns)+1e-8>=need)hi=mid;else lo=mid}
+      if(hi>days){days=hi;limiter=key+(src&&donor?"（含兑换）":"")}
+    }
+    const blood=stats["血精草"];
+    return [name,blood?fmt(blood[0]*100)+" / "+blood[1]+"轮":"未记录",missing.length?missing.join("、"):zero.length?zero.join("、"):limiter,missing.length?"缺样本":zero.length?"供给不足":days+" 天"];
+  });
+  return show("剩余可服",fmt(count)+" 颗",p[1]+"提升","+"+fmt(count*p[2]),deficits.map(([k,v])=>k+" 缺 "+fmt(v)).join("　"),
+    "按实测均值备料",table(["地图","血精草 / 百轮及样本","限制材料","预计"],rows),
+    "梵度天血精草采用 131 轮独立记录。另一组 100 轮数据的作者汇总与库存差冲突，未并入。洞府灵草不能代替药材。"+(exchanges?"只用当期出产整批兑换，共用一次限额。":"未计兑换。"),
+    db.sources.map((url,i)=>'<a href="'+url+'">实测来源 '+(i+1)+' ↗</a>').join(""));
+}
+function renderLearn(){
+  const [name,unlock,effect,cost,gain,conflict]=db.inner[$("track").selectedIndex], start=read("rank",0,cost.length-1);
+  const end=read("to",start+1,cost.length), factor=read("multiple",.01,10000,false);
+  const rate=effect.startsWith("修炼速度"), sum=cost.slice(start,end).reduce((x,y)=>x+y,0);
+  const label=rate?"静态回本":"每亿修为收益";
+  const alt=(x,n)=>gain===null?"待核":rate?fmt(5*Math.ceil(x/(gain*n*factor))/86400)+" 天":fmt(gain*n*1e8/x);
+  const rows=cost.slice(start,end).map((v,i)=>[start+i+1,fmt(v),gain===null?"待核":fmt(gain),alt(v,1)]);
+  return show("累计修为",fmt(sum),label,alt(sum,end-start),name+"　"+unlock+"解锁　"+(gain===null?"增益待核":effect.replace("{0}",fmt(gain*(end-start)))),
+    "按当前重数逐项比较",table(["目标重数","单重修为","单重增益",label],rows),
+    conflict?"原图与 APK 的效果冲突，只返回消耗。":"只比较本次投入。从当前重数起算，每重单独回本与整段回本的分母不同。突破延迟及限时加速请用内修优化器。",link("28"));
+}
+const pages={world:renderWorld,drug:renderDrug,learn:renderLearn};
+function render(key){
+  const output=$("result"+key[0].toUpperCase()+key.slice(1));
+  try{output.innerHTML=pages[key]()}catch(err){output.textContent=err.message}
+}
+opts("area",areas.map(a=>db.worlds[a].stars+" 星 · "+a),areas.indexOf("始皇天"));
+opts("talis",["无符",...db.buffs.map(x=>x[0]+" +"+fmt(x[1]))],5);
+opts("pill",db.meds.map(x=>x[0]),db.meds.findIndex(x=>x[0]==="四品洗髓丹"));
+opts("track",db.inner.map(x=>x[1]+" · "+x[0]),db.inner.findIndex(x=>x[0]==="真元"));
+resetEnemy();prepPill();
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{
+  for(const el of document.querySelectorAll("nav button"))el.setAttribute("aria-pressed",String(el===b));
+  for(const key of Object.keys(pages))$(key).hidden=b.dataset.page!==key;
+  render(b.dataset.page);
+}));
+for(const key of Object.keys(pages))$(key).addEventListener("input",e=>{
+  if(["kind","area"].includes(e.target.id))resetEnemy();
+  if(e.target.id==="pill")prepPill();
+  if(e.target.id==="track"){$("rank").value=0;$("to").value=Math.min(5,db.inner[$("track").selectedIndex][3].length)}
+  render(key);
+});
+render("world");
+</script>
+</body></html>

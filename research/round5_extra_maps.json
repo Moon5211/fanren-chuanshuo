@@ -1,0 +1,8452 @@
+[
+  {
+    "file": "assets/34cbc42d143c81754d776116.jpg",
+    "sha256": "8af6dd550b8e137c22dabd34f6598f6790b4b91b80fe6e29709240c4736fc0e1",
+    "guide_id": "661991362199030975",
+    "ordinal": 1,
+    "title": "仙界右下角昆仑墟入口",
+    "review": "部分核对",
+    "units": "按钮序号、游戏年。",
+    "scope": "入口示意，379年是截图当时倒计时。",
+    "image_review": "核对底部菜单、红箭头和整名可见的七天。",
+    "unresolved_regions": [
+      "右上角地图名被返回键遮挡，仅见末字「天」，不推断所属界域。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fnb3RKOFhsl6vEtES08ktfTuSVqE.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "section": "底部菜单",
+        "from_left": 1,
+        "name": "机缘事件",
+        "arrow_highlight": false,
+        "starts_in_years": null
+      },
+      {
+        "section": "底部菜单",
+        "from_left": 2,
+        "name": "仙宗遗址",
+        "arrow_highlight": false,
+        "starts_in_years": null
+      },
+      {
+        "section": "底部菜单",
+        "from_left": 3,
+        "name": "望仙楼",
+        "arrow_highlight": false,
+        "starts_in_years": null
+      },
+      {
+        "section": "底部菜单",
+        "from_left": 4,
+        "name": "悟道圣地",
+        "arrow_highlight": false,
+        "starts_in_years": null
+      },
+      {
+        "section": "底部菜单",
+        "from_left": 5,
+        "name": "昆仑墟",
+        "arrow_highlight": true,
+        "starts_in_years": 379
+      }
+    ],
+    "maps_top_to_bottom": [
+      "赤明天",
+      "灵明天",
+      "元载天",
+      "无思天",
+      "妙成天",
+      "玉隆天",
+      "梵度天"
+    ],
+    "guide_context": {
+      "weekday_start": "周五00:00",
+      "weekday_end": "周日24:00",
+      "duration_days": 3,
+      "entrance": [
+        "仙界右下角",
+        "个人修炼页面"
+      ]
+    }
+  },
+  {
+    "file": "assets/27aa5bb1d2669fe15b6e5b1e.jpg",
+    "sha256": "db6a32428fdf3ce025de1feca3c1bea0538d63ea5346c909b7e54c234889b6f7",
+    "guide_id": "661991362199030975",
+    "ordinal": 2,
+    "title": "昆仑墟入口条件、分区和倒计时",
+    "review": "完整结构化",
+    "units": "游戏年、灵力点。",
+    "scope": "各时钟是独立截图读数，不能换算固定现实时间。",
+    "image_review": "核对说明区两项同时成立的排斥条件、互斥玩法、灵力、入口和倒计时。与图6有版本冲突。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgc2jkA01Lqv2kHu--waQrNvF75I_20251124204902.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "section": "灵缈园",
+        "action": "进入",
+        "activity": null,
+        "countdown_years": null,
+        "shortcut": "上古仙术"
+      },
+      {
+        "section": "太虚宫",
+        "action": "进入",
+        "activity": "开始争夺",
+        "countdown_years": 445,
+        "shortcut": null
+      },
+      {
+        "section": "仙路",
+        "action": "进入",
+        "activity": "开始试炼",
+        "countdown_years": 494,
+        "shortcut": null
+      }
+    ],
+    "entry": {
+      "minimum_realm": "大乘",
+      "excluded_if_both": {
+        "realm_above": "玄仙",
+        "cultivation_years_above": 200000
+      },
+      "mutually_exclusive_until_reset": "天玄秘境",
+      "conflict": "图2入口写二十万年，图6灵缈园内写十万年。线上适用条件待核。"
+    },
+    "opens_in_years": 302,
+    "energy": 20,
+    "other_entries": [
+      "昆仑仙榜",
+      "昆仑宝库"
+    ]
+  },
+  {
+    "file": "assets/3263840af367ec7e325c4d71.jpg",
+    "sha256": "74a7986464f84d548676bb0f41076235fd80f56c0ab50d661c99590be33ec062",
+    "guide_id": "661991362199030975",
+    "ordinal": 3,
+    "title": "灵缈园各层Boss参考攻血",
+    "review": "完整结构化",
+    "units": "两列 W 均为万点。",
+    "scope": "来源表只表示Boss参考属性。第1层按原帖大乘可直接进入，18万不能作为该层进入防御要求。第5层血量与同帖图4不一致。",
+    "image_review": "原文件左端截去首字，右端仅露出「过图」标题且无数据，核对全部可见的9层、9个攻击和9个血量。未外推截图以外的列。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnnFDcYoqX_b5z38T4DATSuxOWCx.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "floor": 1,
+        "boss_attack_wan": 18,
+        "boss_health_wan": 720
+      },
+      {
+        "floor": 2,
+        "boss_attack_wan": 25,
+        "boss_health_wan": 1000
+      },
+      {
+        "floor": 3,
+        "boss_attack_wan": 32,
+        "boss_health_wan": 1280
+      },
+      {
+        "floor": 4,
+        "boss_attack_wan": 39,
+        "boss_health_wan": 1560
+      },
+      {
+        "floor": 5,
+        "boss_attack_wan": 46,
+        "boss_health_wan": 1840
+      },
+      {
+        "floor": 6,
+        "boss_attack_wan": 53,
+        "boss_health_wan": 2120
+      },
+      {
+        "floor": 7,
+        "boss_attack_wan": 60,
+        "boss_health_wan": 2400
+      },
+      {
+        "floor": 8,
+        "boss_attack_wan": 67,
+        "boss_health_wan": 2680
+      },
+      {
+        "floor": 9,
+        "boss_attack_wan": 74,
+        "boss_health_wan": 2960
+      }
+    ],
+    "headers": [
+      "仑层数",
+      "boss攻击/W",
+      "boss血量/W",
+      "过图…"
+    ],
+    "guide_context": {
+      "direct_entry_floor": 1,
+      "entry_realm": "大乘",
+      "second_floor_requires": "洞真及战斗通过",
+      "fixed_for_event": true
+    }
+  },
+  {
+    "file": "assets/dbe3e4d1ab235c615221cc8e.jpg",
+    "sha256": "5c35683b972eab2a81aba0584884d485e8c87d20e31b5a6340a485763278c81e",
+    "guide_id": "661991362199030975",
+    "ordinal": 4,
+    "title": "灵缈园2至5层过图配置摘记",
+    "review": "完整结构化",
+    "units": "原文未标，按同帖图3推测为万，保留未乘倍率的原数。",
+    "scope": "原作者配置举例，不能将人和妖宠面板相加当作每回合真实伤害，也不代表最低门槛。",
+    "image_review": "核全4层文字及双配置说明，5层攻击加号左右的对象未明示，1850血和图3的1840血保留分歧。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fi9pnEn-hcZSnwl3wa5kYGqwKdrE.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "floor": 2,
+        "defense": 25,
+        "player_plus_pet": 17.4,
+        "raw": "25防 人+狗17.4"
+      },
+      {
+        "floor": 3,
+        "defense": 32,
+        "boss_health": 1280,
+        "player_attack": 18.5,
+        "pet": "墨魂",
+        "raw": "1280血 32防 人18.5攻带墨魂"
+      },
+      {
+        "floor": 4,
+        "defense": 39,
+        "player_plus_pet": 27,
+        "player_attack_with_mohun": 24,
+        "raw": "39防 人+狗27攻 人24攻带墨魂够用"
+      },
+      {
+        "floor": 5,
+        "defense": 48,
+        "boss_health": 1850,
+        "attack_pair": [
+          28,
+          2.9
+        ],
+        "raw": "1850血，28+2.9攻 48防，随便打"
+      }
+    ],
+    "unit_inferred": true
+  },
+  {
+    "file": "assets/87d5211267b8cbf9204bbc90.png",
+    "sha256": "0e15770e0b2aab1c6162ef548dd1fc4681db57d7641db41bf919f99dacfe26e3",
+    "guide_id": "661991362199030975",
+    "ordinal": 5,
+    "title": "灵缈园层数选择界面",
+    "review": "完整结构化",
+    "units": "层序从1开始。",
+    "scope": "单次层数选择界面。无按钮只描述当时画面，不推断通关或永久封锁。",
+    "image_review": "核全1–9层按钮及第七层金仙1阶提示。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Frr0VGFdubmfJWoZzmjWfVNVAdKm.png",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "floor": 1,
+        "button": "进入",
+        "challenge_condition": null
+      },
+      {
+        "floor": 2,
+        "button": "进入",
+        "challenge_condition": null
+      },
+      {
+        "floor": 3,
+        "button": "进入",
+        "challenge_condition": null
+      },
+      {
+        "floor": 4,
+        "button": "进入",
+        "challenge_condition": null
+      },
+      {
+        "floor": 5,
+        "button": "进入",
+        "challenge_condition": null
+      },
+      {
+        "floor": 6,
+        "button": "进入",
+        "challenge_condition": null
+      },
+      {
+        "floor": 7,
+        "button": "通关挑战",
+        "challenge_condition": "金仙1阶"
+      },
+      {
+        "floor": 8,
+        "button": null,
+        "challenge_condition": null
+      },
+      {
+        "floor": 9,
+        "button": null,
+        "challenge_condition": null
+      }
+    ]
+  },
+  {
+    "file": "assets/6180c3cb70e6502bd25b6a95.jpg",
+    "sha256": "afb5978d94cda0967f5dc9bb9c345f38bc4514debead41ab58225a53ddab3d0c",
+    "guide_id": "661991362199030975",
+    "ordinal": 6,
+    "title": "灵缈园一层随机布局与已探索相邻限制",
+    "review": "部分核对",
+    "units": "center_px 为原图大致格心像素；legend_10 为同帖图10的行列，1起。游戏年、灵力点。",
+    "scope": "本图布局只适用于截图。颜色相近的材料仅做图形比对，不能据此确定奖励或固定坐标。",
+    "image_review": "核对两个悟道碑红框、角色和可辨格，注意上方门槛文字与图2冲突。",
+    "unresolved_regions": [
+      "右边缘及雾下格不可见，画面提示遮住部分图案，底部两矿无法可靠分档。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fll2Q9nhKyECqNAhXbMTaTjpl9p8.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "center_px": [
+          60,
+          710
+        ],
+        "legend_10": [
+          2,
+          1
+        ],
+        "kind": null,
+        "annotation": "左上红框"
+      },
+      {
+        "center_px": [
+          421,
+          1978
+        ],
+        "legend_10": [
+          2,
+          1
+        ],
+        "kind": null,
+        "annotation": "下方红框"
+      },
+      {
+        "center_px": [
+          777,
+          990
+        ],
+        "legend_10": [
+          5,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          602,
+          1068
+        ],
+        "legend_10": [
+          11,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          951,
+          1068
+        ],
+        "legend_10": [
+          10,
+          1
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          777,
+          1142
+        ],
+        "legend_10": [
+          1,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          602,
+          1210
+        ],
+        "legend_10": [
+          10,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          951,
+          1210
+        ],
+        "legend_10": [
+          10,
+          1
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          424,
+          1280
+        ],
+        "legend_10": [
+          11,
+          1
+        ],
+        "kind": null,
+        "annotation": "提示条部分遮挡"
+      },
+      {
+        "center_px": [
+          777,
+          1280
+        ],
+        "legend_10": null,
+        "kind": null,
+        "annotation": "角色"
+      },
+      {
+        "center_px": [
+          602,
+          1353
+        ],
+        "legend_10": [
+          2,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          951,
+          1353
+        ],
+        "legend_10": [
+          1,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          423,
+          1420
+        ],
+        "legend_10": [
+          6,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          777,
+          1420
+        ],
+        "legend_10": [
+          6,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          602,
+          1492
+        ],
+        "legend_10": [
+          2,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          951,
+          1492
+        ],
+        "legend_10": [
+          11,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          423,
+          1562
+        ],
+        "legend_10": [
+          11,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          777,
+          1562
+        ],
+        "legend_10": [
+          7,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          602,
+          1630
+        ],
+        "legend_10": [
+          11,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          951,
+          1630
+        ],
+        "legend_10": [
+          5,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          422,
+          1700
+        ],
+        "legend_10": [
+          9,
+          1
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          777,
+          1700
+        ],
+        "legend_10": [
+          1,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          248,
+          1771
+        ],
+        "legend_10": [
+          11,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          602,
+          1771
+        ],
+        "legend_10": [
+          1,
+          1
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          951,
+          1771
+        ],
+        "legend_10": [
+          11,
+          2
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          423,
+          1842
+        ],
+        "legend_10": [
+          11,
+          1
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          777,
+          1842
+        ],
+        "legend_10": [
+          11,
+          3
+        ],
+        "kind": null,
+        "annotation": ""
+      },
+      {
+        "center_px": [
+          249,
+          1911
+        ],
+        "legend_10": null,
+        "kind": "火髓矿",
+        "annotation": "少量或大量未分清"
+      },
+      {
+        "center_px": [
+          602,
+          1911
+        ],
+        "legend_10": null,
+        "kind": "灵石矿",
+        "annotation": "少量或大量未分清"
+      }
+    ],
+    "floor": 1,
+    "energy": 0,
+    "entry": {
+      "minimum_realm": "大乘",
+      "excluded_if_both": {
+        "realm_above": "玄仙",
+        "cultivation_years_above": 100000
+      },
+      "mutually_exclusive_until_reset": "天玄秘境",
+      "conflict": "图2入口写二十万年，图6灵缈园内写十万年。线上适用条件待核。"
+    },
+    "adjacency_rule": "只能探索已探索区域的相邻区域",
+    "guide_context": {
+      "random_layout": true,
+      "daily_energy": 20,
+      "daily_reset": "00:00",
+      "carryover": false,
+      "cost_per_exploration": 2,
+      "days": 3,
+      "tablets_per_floor": 3
+    }
+  },
+  {
+    "file": "assets/aac8a7ebceca6ed6ad54341b.jpg",
+    "sha256": "3607520f82b00dc048d895f735d0e3c747ff06b44b22c0cbaaf10c69168e4e65",
+    "guide_id": "661991362199030975",
+    "ordinal": 7,
+    "title": "上古仙术领悟与修炼进度",
+    "review": "完整结构化",
+    "units": "进度点。行列从1起。",
+    "scope": "元仙已在修炼阶段，120为修炼进度总点数，不能作为领悟消耗。",
+    "image_review": "逐格核对9个名称、阶段、当前进度、总进度及状态。说明区指向灵缈园石碑与仙源气。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fgs6VAYHmwu5WNyhkInlR0PyAmo-.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "name": "元仙秘术",
+        "row": 1,
+        "column": 1,
+        "stage": "修炼",
+        "progress": 3,
+        "progress_total": 120,
+        "status": "修炼"
+      },
+      {
+        "name": "变仙秘术",
+        "row": 1,
+        "column": 2,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 6,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "幻仙秘术",
+        "row": 1,
+        "column": 3,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 9,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "灵仙秘术",
+        "row": 2,
+        "column": 1,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 12,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "应仙秘术",
+        "row": 2,
+        "column": 2,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 15,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "炼仙秘术",
+        "row": 2,
+        "column": 3,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 18,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "易仙秘术",
+        "row": 3,
+        "column": 1,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 21,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "印仙秘术",
+        "row": 3,
+        "column": 2,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 24,
+        "status": "尚未领悟"
+      },
+      {
+        "name": "霸仙秘术",
+        "row": 3,
+        "column": 3,
+        "stage": "领悟",
+        "progress": 0,
+        "progress_total": 27,
+        "status": "尚未领悟"
+      }
+    ],
+    "location": "昆仑墟·灵缈园",
+    "learn_via": "石碑",
+    "training_resource": "仙源气",
+    "guide_context": {
+      "required_floor_rule": "第n种秘术按顺序在第n层或以上领悟",
+      "progress_per_tablet": 1,
+      "tablets_per_event": 3
+    }
+  },
+  {
+    "file": "assets/6e057656c5449d16fb3ef039.jpg",
+    "sha256": "7359af78ac1dfb3a898614d792ed859a582a1e463ddb91215f4d7022fef7e1fc",
+    "guide_id": "661991362199030975",
+    "ordinal": 8,
+    "title": "上古仙术九秘术当前与下一重战斗效果",
+    "review": "完整结构化",
+    "units": "红星数、重、属性点、百分数、回合、游戏年。flat 为说明中加在攻击百分比后的元素固定值。",
+    "scope": "每项均为说明文字，不等价于实战最终伤害。元仙与应仙已预约，时间对应预约队列之后的可修炼重，不能绑定到效果预览的下一重。",
+    "image_review": "九宫格逐一核对两档伤害、触发概率和上限、附加效果及持续、修炼时间和最低境界。幻仙、炼仙数值行末换行，分别为十万和十五万，与APK说明一致。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fk3hoLnI_A2vLIvI7sYdgE5_vbD3.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "name": "元仙秘术",
+        "row": 1,
+        "column": 1,
+        "element": "木",
+        "red_stars": 7,
+        "current_rank": 1,
+        "current_flat": 14906,
+        "next_flat": 18847,
+        "chance_pct": 10,
+        "attack_pct": 20,
+        "uses_per_battle": 1,
+        "effect": "自身恢复生命",
+        "points": 100000,
+        "duration_rounds": null,
+        "queued_to": 3,
+        "displayed_next_years": 1.2,
+        "displayed_next_requirement": "洞真1阶",
+        "buttons": [
+          "更换",
+          "开始修炼"
+        ]
+      },
+      {
+        "name": "变仙秘术",
+        "row": 1,
+        "column": 2,
+        "element": "金",
+        "red_stars": 7,
+        "current_rank": 7,
+        "current_flat": 60331,
+        "next_flat": 72629,
+        "chance_pct": 10,
+        "attack_pct": 20,
+        "uses_per_battle": 1,
+        "effect": "自身防御提高",
+        "points": 30000,
+        "duration_rounds": 10,
+        "queued_to": null,
+        "displayed_next_years": 36,
+        "displayed_next_requirement": "天仙1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "幻仙秘术",
+        "row": 1,
+        "column": 3,
+        "element": "水",
+        "red_stars": 7,
+        "current_rank": 1,
+        "current_flat": 15813,
+        "next_flat": 19994,
+        "chance_pct": 10,
+        "attack_pct": 20,
+        "uses_per_battle": 1,
+        "effect": "自身闪避提高",
+        "points": 100000,
+        "duration_rounds": 10,
+        "queued_to": null,
+        "displayed_next_years": 0.4,
+        "displayed_next_requirement": "洞虚1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "灵仙秘术",
+        "row": 2,
+        "column": 1,
+        "element": "木",
+        "red_stars": 8,
+        "current_rank": 8,
+        "current_flat": 77051,
+        "next_flat": 91523,
+        "chance_pct": 10,
+        "attack_pct": 21,
+        "uses_per_battle": 1,
+        "effect": "自身恢复生命",
+        "points": 150000,
+        "duration_rounds": null,
+        "queued_to": null,
+        "displayed_next_years": 72,
+        "displayed_next_requirement": "金仙1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "应仙秘术",
+        "row": 2,
+        "column": 2,
+        "element": "土",
+        "red_stars": 8,
+        "current_rank": 1,
+        "current_flat": 16775,
+        "next_flat": 21210,
+        "chance_pct": 10,
+        "attack_pct": 21,
+        "uses_per_battle": 1,
+        "effect": "对方眩晕",
+        "points": null,
+        "duration_rounds": 1,
+        "queued_to": 8,
+        "displayed_next_years": 72,
+        "displayed_next_requirement": "金仙1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "炼仙秘术",
+        "row": 2,
+        "column": 3,
+        "element": "火",
+        "red_stars": 8,
+        "current_rank": 1,
+        "current_flat": 17278,
+        "next_flat": 21846,
+        "chance_pct": 10,
+        "attack_pct": 21,
+        "uses_per_battle": 1,
+        "effect": "自身攻击提高",
+        "points": 150000,
+        "duration_rounds": 10,
+        "queued_to": null,
+        "displayed_next_years": 0.4,
+        "displayed_next_requirement": "洞虚1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "易仙秘术",
+        "row": 3,
+        "column": 1,
+        "element": "木",
+        "red_stars": 9,
+        "current_rank": 8,
+        "current_flat": 84194,
+        "next_flat": 100008,
+        "chance_pct": 10,
+        "attack_pct": 22,
+        "uses_per_battle": 1,
+        "effect": "自身恢复生命",
+        "points": 200000,
+        "duration_rounds": null,
+        "queued_to": null,
+        "displayed_next_years": 72,
+        "displayed_next_requirement": "金仙1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "印仙秘术",
+        "row": 3,
+        "column": 2,
+        "element": "金",
+        "red_stars": 9,
+        "current_rank": 1,
+        "current_flat": 18329,
+        "next_flat": 23176,
+        "chance_pct": 10,
+        "attack_pct": 22,
+        "uses_per_battle": 1,
+        "effect": "自身防御提高",
+        "points": 50000,
+        "duration_rounds": 10,
+        "queued_to": null,
+        "displayed_next_years": 0.4,
+        "displayed_next_requirement": "洞虚1阶",
+        "buttons": [
+          "关闭"
+        ]
+      },
+      {
+        "name": "霸仙秘术",
+        "row": 3,
+        "column": 3,
+        "element": "土",
+        "red_stars": 9,
+        "current_rank": 1,
+        "current_flat": 18878,
+        "next_flat": 23871,
+        "chance_pct": 10,
+        "attack_pct": 22,
+        "uses_per_battle": 1,
+        "effect": "对方眩晕",
+        "points": null,
+        "duration_rounds": 1,
+        "queued_to": null,
+        "displayed_next_years": 0.4,
+        "displayed_next_requirement": "洞虚1阶",
+        "buttons": [
+          "关闭"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assets/ef23a40035cf06b442be86f8.jpg",
+    "sha256": "7c285e96ce919a5830e28ad9b19ac65ceaf5722b3aeb4e1089838c0d7946cbca",
+    "guide_id": "661991362199030975",
+    "ordinal": 9,
+    "title": "上古仙术九秘术满修炼进度属性",
+    "review": "完整结构化",
+    "units": "每术满修炼进度120点，格内每段12点，属性均为点。",
+    "scope": "累计提高属性是每一种秘术自身的满进度合计。不能按120个单步各加一遍。与秘术战斗重数分开。",
+    "image_review": "九格各12个属性、总进度、每段进度均核对。顶部首段字部分被截，按同模板可见的「天」补统一序列。变、幻标题上缘截断，依同组图7、图8验证。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkMvsxEODu5IKHRVHuHFY371VFAH.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "name": "元仙秘术",
+        "row": 1,
+        "column": 1,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 3900,
+        "defense": 3900,
+        "dodge": 3900,
+        "crit": 3900,
+        "speed": 3900,
+        "health": 39000,
+        "resistances": {
+          "金": 1950,
+          "木": 1950,
+          "水": 1950,
+          "火": 1950,
+          "土": 1950,
+          "雷": 1950
+        }
+      },
+      {
+        "name": "变仙秘术",
+        "row": 1,
+        "column": 2,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 4100,
+        "defense": 4100,
+        "dodge": 4100,
+        "crit": 4100,
+        "speed": 4100,
+        "health": 41000,
+        "resistances": {
+          "金": 2050,
+          "木": 2050,
+          "水": 2050,
+          "火": 2050,
+          "土": 2050,
+          "雷": 2050
+        }
+      },
+      {
+        "name": "幻仙秘术",
+        "row": 1,
+        "column": 3,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 4300,
+        "defense": 4300,
+        "dodge": 4300,
+        "crit": 4300,
+        "speed": 4300,
+        "health": 43000,
+        "resistances": {
+          "金": 2150,
+          "木": 2150,
+          "水": 2150,
+          "火": 2150,
+          "土": 2150,
+          "雷": 2150
+        }
+      },
+      {
+        "name": "灵仙秘术",
+        "row": 2,
+        "column": 1,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 4500,
+        "defense": 4500,
+        "dodge": 4500,
+        "crit": 4500,
+        "speed": 4500,
+        "health": 45000,
+        "resistances": {
+          "金": 2250,
+          "木": 2250,
+          "水": 2250,
+          "火": 2250,
+          "土": 2250,
+          "雷": 2250
+        }
+      },
+      {
+        "name": "应仙秘术",
+        "row": 2,
+        "column": 2,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 4700,
+        "defense": 4700,
+        "dodge": 4700,
+        "crit": 4700,
+        "speed": 4700,
+        "health": 47000,
+        "resistances": {
+          "金": 2350,
+          "木": 2350,
+          "水": 2350,
+          "火": 2350,
+          "土": 2350,
+          "雷": 2350
+        }
+      },
+      {
+        "name": "炼仙秘术",
+        "row": 2,
+        "column": 3,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 4900,
+        "defense": 4900,
+        "dodge": 4900,
+        "crit": 4900,
+        "speed": 4900,
+        "health": 49000,
+        "resistances": {
+          "金": 2450,
+          "木": 2450,
+          "水": 2450,
+          "火": 2450,
+          "土": 2450,
+          "雷": 2450
+        }
+      },
+      {
+        "name": "易仙秘术",
+        "row": 3,
+        "column": 1,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 5100,
+        "defense": 5100,
+        "dodge": 5100,
+        "crit": 5100,
+        "speed": 5100,
+        "health": 51000,
+        "resistances": {
+          "金": 2550,
+          "木": 2550,
+          "水": 2550,
+          "火": 2550,
+          "土": 2550,
+          "雷": 2550
+        }
+      },
+      {
+        "name": "印仙秘术",
+        "row": 3,
+        "column": 2,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 5300,
+        "defense": 5300,
+        "dodge": 5300,
+        "crit": 5300,
+        "speed": 5300,
+        "health": 53000,
+        "resistances": {
+          "金": 2650,
+          "木": 2650,
+          "水": 2650,
+          "火": 2650,
+          "土": 2650,
+          "雷": 2650
+        }
+      },
+      {
+        "name": "霸仙秘术",
+        "row": 3,
+        "column": 3,
+        "progress": 120,
+        "progress_total": 120,
+        "attack": 5500,
+        "defense": 5500,
+        "dodge": 5500,
+        "crit": 5500,
+        "speed": 5500,
+        "health": 55000,
+        "resistances": {
+          "金": 2750,
+          "木": 2750,
+          "水": 2750,
+          "火": 2750,
+          "土": 2750,
+          "雷": 2750
+        }
+      }
+    ],
+    "segment_order": [
+      "天",
+      "地",
+      "玄",
+      "黄",
+      "宇",
+      "宙",
+      "洪",
+      "荒",
+      "日",
+      "月"
+    ],
+    "per_segment_progress": 12,
+    "per_segment_total": 12
+  },
+  {
+    "file": "assets/147e4623cc7d538cedaffbdf.png",
+    "sha256": "bb6eed138f14c3869bbbc0bb4e84966bb445ddc3da4c39964915a84ef4002f3e",
+    "guide_id": "661991362199030975",
+    "ordinal": 10,
+    "title": "灵缈园图例第二版和药材异文",
+    "review": "完整结构化",
+    "units": "原图像素框 x1,y1,x2,y2；行列从1开始；少中大量仅为相对分档。",
+    "scope": "图标位置与核心图22相同，不能把重复图标作为第二个独立掉落样本。天魂菊在本图为第11行2列石堆，核心图22为第10行2列蓝花，仍需实测。",
+    "image_review": "逐格核查整图32个图块和1处留空。保留大能讲道、药材及矿石补注与核心图22的差别。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fpvor8R1HyBEio9mOwERKvEgetWL.png",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "label": "仙源气",
+        "detail": "少量",
+        "image_box": [
+          29,
+          28,
+          189,
+          161
+        ]
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "label": "仙源气",
+        "detail": "中量",
+        "image_box": [
+          408,
+          28,
+          568,
+          161
+        ]
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "label": "仙源气",
+        "detail": "大量",
+        "image_box": [
+          786,
+          28,
+          946,
+          161
+        ]
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "label": "悟道碑",
+        "detail": null,
+        "image_box": [
+          29,
+          196,
+          189,
+          329
+        ]
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "label": "天灵砂",
+        "detail": null,
+        "image_box": [
+          408,
+          196,
+          568,
+          329
+        ]
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "label": "地元砂",
+        "detail": null,
+        "image_box": [
+          786,
+          196,
+          946,
+          329
+        ]
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "label": "废弃洞府",
+        "detail": null,
+        "image_box": [
+          29,
+          363,
+          189,
+          496
+        ]
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "label": "妖兽精血",
+        "detail": null,
+        "image_box": [
+          408,
+          363,
+          568,
+          496
+        ]
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "label": "大能讲道",
+        "detail": "修为",
+        "image_box": [
+          786,
+          363,
+          946,
+          496
+        ]
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "label": "火髓矿",
+        "detail": "少量",
+        "image_box": [
+          29,
+          531,
+          189,
+          664
+        ]
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "label": "火髓矿",
+        "detail": "大量",
+        "image_box": [
+          408,
+          531,
+          568,
+          664
+        ]
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "label": "重铸器炉",
+        "detail": null,
+        "image_box": [
+          786,
+          531,
+          946,
+          664
+        ]
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "label": "灵石矿",
+        "detail": "少量",
+        "image_box": [
+          29,
+          698,
+          189,
+          831
+        ]
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "label": "灵石矿",
+        "detail": "大量",
+        "image_box": [
+          408,
+          698,
+          568,
+          831
+        ]
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "label": "破碎空间",
+        "detail": "灵石",
+        "image_box": [
+          786,
+          698,
+          946,
+          831
+        ]
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "label": "星灵草",
+        "detail": "攻击",
+        "image_box": [
+          29,
+          866,
+          189,
+          999
+        ]
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "label": "金钟草",
+        "detail": "防御",
+        "image_box": [
+          408,
+          866,
+          568,
+          999
+        ]
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "label": "云霖草",
+        "detail": "生命",
+        "image_box": [
+          786,
+          866,
+          946,
+          999
+        ]
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "label": "玉玲珑",
+        "detail": "暴击",
+        "image_box": [
+          29,
+          1033,
+          189,
+          1166
+        ]
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "label": "紫韵草",
+        "detail": "速度",
+        "image_box": [
+          408,
+          1033,
+          568,
+          1166
+        ]
+      },
+      {
+        "row": 7,
+        "column": 3,
+        "label": "魔心兰",
+        "detail": "闪避",
+        "image_box": [
+          786,
+          1033,
+          946,
+          1166
+        ]
+      },
+      {
+        "row": 8,
+        "column": 1,
+        "label": "金元草",
+        "detail": "金抗",
+        "image_box": [
+          29,
+          1201,
+          189,
+          1334
+        ]
+      },
+      {
+        "row": 8,
+        "column": 2,
+        "label": "青元果",
+        "detail": "木抗",
+        "image_box": [
+          408,
+          1201,
+          568,
+          1334
+        ]
+      },
+      {
+        "row": 8,
+        "column": 3,
+        "label": "寒炎草",
+        "detail": "水抗",
+        "image_box": [
+          786,
+          1201,
+          946,
+          1334
+        ]
+      },
+      {
+        "row": 9,
+        "column": 1,
+        "label": "火焱芝",
+        "detail": "火抗",
+        "image_box": [
+          29,
+          1369,
+          189,
+          1502
+        ]
+      },
+      {
+        "row": 9,
+        "column": 2,
+        "label": "厚土果",
+        "detail": "土抗",
+        "image_box": [
+          408,
+          1369,
+          568,
+          1502
+        ]
+      },
+      {
+        "row": 9,
+        "column": 3,
+        "label": "雷仙兰",
+        "detail": "雷抗",
+        "image_box": [
+          786,
+          1369,
+          946,
+          1502
+        ]
+      },
+      {
+        "row": 10,
+        "column": 1,
+        "label": "炼丹药材",
+        "detail": "朱雀果、长生果",
+        "image_box": [
+          29,
+          1537,
+          189,
+          1670
+        ]
+      },
+      {
+        "row": 10,
+        "column": 2,
+        "label": "炼丹药材",
+        "detail": null,
+        "image_box": [
+          408,
+          1537,
+          568,
+          1670
+        ]
+      },
+      {
+        "row": 11,
+        "column": 1,
+        "label": "炼丹药材",
+        "detail": null,
+        "image_box": [
+          29,
+          1705,
+          189,
+          1838
+        ]
+      },
+      {
+        "row": 11,
+        "column": 2,
+        "label": "炼丹药材",
+        "detail": "天魂菊",
+        "image_box": [
+          408,
+          1705,
+          568,
+          1838
+        ]
+      },
+      {
+        "row": 11,
+        "column": 3,
+        "label": "炼器矿石",
+        "detail": null,
+        "image_box": [
+          786,
+          1705,
+          946,
+          1838
+        ]
+      }
+    ],
+    "blank_cells": [
+      [
+        10,
+        3
+      ]
+    ],
+    "related_image": "images/22.jpg",
+    "different_labels": [
+      [
+        3,
+        3
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "guide_context": {
+      "early_priority_groups": [
+        [
+          "悟道碑"
+        ],
+        [
+          "天灵砂",
+          "地元砂",
+          "仙源气"
+        ],
+        [
+          "重铸器炉"
+        ],
+        [
+          "其他"
+        ]
+      ],
+      "after_all_skills_and_red_items": [
+        "天灵砂",
+        "地元砂",
+        "重铸器炉",
+        "属性草"
+      ],
+      "reforges_floor1": 5,
+      "reforges_per_extra_floor": 1,
+      "reforge_tiles_per_floor": 1
+    }
+  },
+  {
+    "file": "assets/6eb0ef5d51337696eb26a53d.jpg",
+    "sha256": "48b749629389c2072fb37f3ae6fe3996cc2f6c4cb2b809fb191070d723dcd0c6",
+    "guide_id": "661991362199030975",
+    "ordinal": 11,
+    "title": "太虚宫六殿位置和争夺条件",
+    "review": "完整结构化",
+    "units": "游戏年、殿数。guide_context 是作者给的周时间表与精粹个数。",
+    "scope": "方位仅为按钮分布。精粹奖励、时间表来自原帖正文。",
+    "image_review": "逐一核对六殿名及相对位置，读取单选和开战封锁条件。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoaGdbY0ZbeHsIwJy58ks84NksT6.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "name": "金阳殿",
+        "position": "右上",
+        "implied_element": "金"
+      },
+      {
+        "name": "水玄殿",
+        "position": "左上",
+        "implied_element": "水"
+      },
+      {
+        "name": "木灵殿",
+        "position": "中左",
+        "implied_element": "木"
+      },
+      {
+        "name": "雷仙殿",
+        "position": "中右",
+        "implied_element": "雷"
+      },
+      {
+        "name": "火极殿",
+        "position": "左下",
+        "implied_element": "火"
+      },
+      {
+        "name": "土元殿",
+        "position": "右下",
+        "implied_element": "土"
+      }
+    ],
+    "starts_in_years": 2,
+    "chosen_halls_per_event": 1,
+    "may_join_after_start": false,
+    "exchange_at": "昆仑宝库",
+    "guide_context": {
+      "weekday": "周六",
+      "start": "12:00",
+      "end": "22:00",
+      "match_hours": 2,
+      "matches": 5,
+      "essence_win": 2,
+      "essence_loss": 1,
+      "opponents": "同殿玩家或人机"
+    }
+  },
+  {
+    "file": "assets/7bd4acab7af770b331e52c93.jpg",
+    "sha256": "8a1a3fae095749c69357538a3ce33bb62671b3ca22a0f74c73f605f8e46fb876",
+    "guide_id": "661991362199030975",
+    "ordinal": 12,
+    "title": "太虚宫金阳殿争夺日志",
+    "review": "完整结构化",
+    "units": "游戏年、精粹个数；倒计时保留原显示。",
+    "scope": "三条日志为同一场活动中的三个结算，不含每回合战报。对手代号只在本图内区分同一角色。",
+    "image_review": "核对三条年份、对手是否重复、胜败和精粹，姓名不录。说明区共6殿、每次可选1殿。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FsVX5HdNmYtXeEIOJgqZUlUnrUmd.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "year": 2418,
+        "opponent_alias": "甲",
+        "outcome": "败",
+        "resource": "金元精粹",
+        "count": 1
+      },
+      {
+        "year": 2426,
+        "opponent_alias": "甲",
+        "outcome": "败",
+        "resource": "金元精粹",
+        "count": 1
+      },
+      {
+        "year": 2434,
+        "opponent_alias": "乙",
+        "outcome": "胜",
+        "resource": "金元精粹",
+        "count": 2
+      }
+    ],
+    "ends_in_years": 16,
+    "status": "争夺中",
+    "timer": "117:34",
+    "halls": 6,
+    "chosen_halls_per_event": 1,
+    "exchange_at": "昆仑宝库"
+  },
+  {
+    "file": "assets/3f0e339a936004950943000d.jpg",
+    "sha256": "fd21fa4cce99e1ae3a13da7fa4dece171ff76ba2eda70fff169f4f0643276864",
+    "guide_id": "661991362199030975",
+    "ordinal": 13,
+    "title": "仙路预报名与试炼",
+    "review": "完整结构化",
+    "units": "游戏年；时间表为原帖现实时间。",
+    "scope": "区分预报名状态和正式开战。",
+    "image_review": "核对说明区、报名按钮状态、倒计时和唯一日志。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FlV1Pp_H3huRfADORl1rK2XHXUa1.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "year": 3320,
+        "event": "隐匿气息进入仙路",
+        "status": "已参与试炼",
+        "starts_in_years": 98
+      }
+    ],
+    "trial_rule": {
+      "matchmaking": "随机",
+      "reward_type": "机缘属性",
+      "win": "可额外吸收大量仙灵气"
+    },
+    "guide_context": {
+      "weekday": "周日",
+      "start": "00:15",
+      "end": "10:15",
+      "matches": 10,
+      "may_join_after_start": false
+    }
+  },
+  {
+    "file": "assets/539e7828f267a429fdbc21a4.jpg",
+    "sha256": "8adc66ed1465486d48fea5a681569e60b2dda4ea223b871431df214e37c6d9cf",
+    "guide_id": "661991362199030975",
+    "ordinal": 14,
+    "title": "仙路机缘属性与修为日志",
+    "review": "部分核对",
+    "units": "游戏年、修为点、机缘属性点。时钟字符串按原图。",
+    "scope": "当次可见奖励，不估总体均值或胜率。参赛人名略。",
+    "image_review": "逐条核对两次修炼与一胜一负的三维机缘奖励、修为和状态。",
+    "unresolved_regions": [
+      "首条日志开头及年份滚出画面，其余三条年份可见。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FuSGLwR6zPfyGVEJOF_-krv-Y-oP.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "year": null,
+        "event": "修炼",
+        "cultivation": 14335272,
+        "chance_attack": 9,
+        "chance_defense": 9,
+        "chance_health": 5
+      },
+      {
+        "year": 2761,
+        "event": "胜",
+        "cultivation": null,
+        "chance_attack": 71,
+        "chance_defense": 62,
+        "chance_health": 57
+      },
+      {
+        "year": 2763,
+        "event": "修炼",
+        "cultivation": 11673688,
+        "chance_attack": 7,
+        "chance_defense": 7,
+        "chance_health": 10
+      },
+      {
+        "year": 2765,
+        "event": "败",
+        "cultivation": null,
+        "chance_attack": 49,
+        "chance_defense": 36,
+        "chance_health": 47
+      }
+    ],
+    "trial_rule": {
+      "matchmaking": "随机",
+      "reward_type": "机缘属性",
+      "win": "可额外吸收大量仙灵气"
+    },
+    "ends_in_years": 5,
+    "status": "试炼中",
+    "timer": "03:43"
+  },
+  {
+    "file": "assets/2a9793b7ea26a81784db7d58.jpg",
+    "sha256": "3d7b8e27e05580661b3bb41bb02dfacf567af16299a761b31d12ed70740619ea",
+    "guide_id": "661991362199030975",
+    "ordinal": 15,
+    "title": "昆仑仙榜结算境界与宗门",
+    "review": "部分核对",
+    "units": "显示序号、境界阶、游戏年。",
+    "scope": "仅作历史榜单实例，不能据此认定即时排名、角色实际战力或最低上榜门槛。",
+    "image_review": "逐行核对11行的顺序、境界、年份和仙宗。公开角色昵称、头像省略。",
+    "unresolved_regions": [
+      "未将昵称与头像建档。保留可复核的行序。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpH1Nse_qa154YtsM7VAS-9y58Uz.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "display_order": 1,
+        "realm": "大乘",
+        "stage": 4,
+        "years": 2784,
+        "sect": "大衍宗"
+      },
+      {
+        "display_order": 2,
+        "realm": "大乘",
+        "stage": 8,
+        "years": 2784,
+        "sect": "玄灵宗"
+      },
+      {
+        "display_order": 3,
+        "realm": "大乘",
+        "stage": 5,
+        "years": 2784,
+        "sect": "灵虚宗"
+      },
+      {
+        "display_order": 4,
+        "realm": "大乘",
+        "stage": 3,
+        "years": 2784,
+        "sect": "玄武宗"
+      },
+      {
+        "display_order": 5,
+        "realm": "大乘",
+        "stage": 6,
+        "years": 2784,
+        "sect": "浩天宗"
+      },
+      {
+        "display_order": 6,
+        "realm": "大乘",
+        "stage": 3,
+        "years": 2784,
+        "sect": "天玑宗"
+      },
+      {
+        "display_order": 7,
+        "realm": "大乘",
+        "stage": 2,
+        "years": 2784,
+        "sect": "紫霄宗"
+      },
+      {
+        "display_order": 8,
+        "realm": "大乘",
+        "stage": 4,
+        "years": 2784,
+        "sect": "天道宗"
+      },
+      {
+        "display_order": 9,
+        "realm": "大乘",
+        "stage": 3,
+        "years": 2784,
+        "sect": "神禾宗"
+      },
+      {
+        "display_order": 10,
+        "realm": "大乘",
+        "stage": 1,
+        "years": 2498,
+        "sect": "镜空宗"
+      },
+      {
+        "display_order": 11,
+        "realm": "大乘",
+        "stage": 2,
+        "years": 2784,
+        "sect": "两仪宗"
+      }
+    ],
+    "guide_context": {
+      "priority": [
+        "胜负次数",
+        "境界",
+        "修炼年份"
+      ],
+      "refreshed_each_event": true
+    }
+  },
+  {
+    "file": "assets/6322e45af11460c8ccd8347a.jpg",
+    "sha256": "6346658286a2e2c676040b8d789e34d8321cbf9e0253c0c12b33a6212a511951",
+    "guide_id": "661991362199030975",
+    "ordinal": 16,
+    "title": "昆仑宝库七品太玄剑、秘藏和戒指兑换",
+    "review": "部分核对",
+    "units": "物品件数、各类精粹和砂的数量、仙源气、兑换次数。",
+    "scope": "库存和剩余兑换次数仅为攻略玩家示例。各项费用和兑换上限可与APK前8项对照。",
+    "image_review": "核对6种七品剑、秘藏、昆仑戒的材料与当前持有、所需数量和兑换次数。",
+    "unresolved_regions": [
+      "最下方仅露出第九项的局部图标，名称和成本不可读。"
+    ],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnuPDmsfZPIX3ya7IrMx4QAXiA2V.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "item": "太玄天罡剑【七品】",
+        "count": 1,
+        "cost": {
+          "金元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "visible_stock": {
+          "金元精粹": 0,
+          "天灵砂": 21,
+          "地元砂": 33
+        },
+        "remaining": 10,
+        "limit": 10
+      },
+      {
+        "item": "太玄青鸾剑【七品】",
+        "count": 1,
+        "cost": {
+          "木元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "visible_stock": {
+          "木元精粹": 0,
+          "天灵砂": 21,
+          "地元砂": 33
+        },
+        "remaining": 10,
+        "limit": 10
+      },
+      {
+        "item": "太玄霜凝剑【七品】",
+        "count": 1,
+        "cost": {
+          "水元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "visible_stock": {
+          "水元精粹": 0,
+          "天灵砂": 21,
+          "地元砂": 33
+        },
+        "remaining": 10,
+        "limit": 10
+      },
+      {
+        "item": "太玄焚阳剑【七品】",
+        "count": 1,
+        "cost": {
+          "火元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "visible_stock": {
+          "火元精粹": 0,
+          "天灵砂": 21,
+          "地元砂": 33
+        },
+        "remaining": 10,
+        "limit": 10
+      },
+      {
+        "item": "太玄五岳剑【七品】",
+        "count": 1,
+        "cost": {
+          "土元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "visible_stock": {
+          "土元精粹": 8,
+          "天灵砂": 21,
+          "地元砂": 33
+        },
+        "remaining": 10,
+        "limit": 10
+      },
+      {
+        "item": "太玄天雷剑【七品】",
+        "count": 1,
+        "cost": {
+          "雷元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "visible_stock": {
+          "雷元精粹": 0,
+          "天灵砂": 21,
+          "地元砂": 33
+        },
+        "remaining": 10,
+        "limit": 10
+      },
+      {
+        "item": "昆仑秘藏",
+        "count": 1,
+        "cost": {
+          "仙源气": 500
+        },
+        "visible_stock": {
+          "仙源气": 18
+        },
+        "remaining": 2,
+        "limit": 3
+      },
+      {
+        "item": "昆仑戒",
+        "count": 1,
+        "cost": {
+          "仙源气": 1000
+        },
+        "visible_stock": {
+          "仙源气": 18
+        },
+        "remaining": 0,
+        "limit": 1
+      }
+    ]
+  },
+  {
+    "file": "assets/1597acd93648dbe32a8f1873.jpg",
+    "sha256": "0a8d1256943d64fd9e7c48c7a5fa1c4ae181a2ee7b1b7fe970be3ef0c150338f",
+    "guide_id": "661991362199030975",
+    "ordinal": 17,
+    "title": "七品九龙六系法宝面板及发动名称异文",
+    "review": "完整结构化",
+    "units": "星数、百分数、元素点数、每场次数。",
+    "scope": "发动名按图片说明保留，与标题及APK 1.1.6不一致的三项可能是旧版文本问题。不能据此改算元素类型。",
+    "image_review": "逐件核对6个标题、属性、固定值及倍率。放大确认金元剑说明写赤元剑，镇元剑、雷元剑说明写水元剑。雷为13940，其余13896。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fi-F_v4vNmmU-kbtT1ePI2rcOyic.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "item": "九龙金元剑【七品】",
+        "displayed_trigger": "九龙赤元剑",
+        "stars": 7,
+        "equipped": true,
+        "element": "金",
+        "flat": 13896,
+        "attack_pct": 17,
+        "trigger_pct": 4,
+        "uses_per_battle": 1
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "item": "九龙青元剑【七品】",
+        "displayed_trigger": "九龙青元剑",
+        "stars": 7,
+        "equipped": true,
+        "element": "木",
+        "flat": 13896,
+        "attack_pct": 17,
+        "trigger_pct": 4,
+        "uses_per_battle": 1
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "item": "九龙水元剑【七品】",
+        "displayed_trigger": "九龙水元剑",
+        "stars": 7,
+        "equipped": true,
+        "element": "水",
+        "flat": 13896,
+        "attack_pct": 17,
+        "trigger_pct": 4,
+        "uses_per_battle": 1
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "item": "九龙赤元剑【七品】",
+        "displayed_trigger": "九龙赤元剑",
+        "stars": 7,
+        "equipped": true,
+        "element": "火",
+        "flat": 13896,
+        "attack_pct": 17,
+        "trigger_pct": 4,
+        "uses_per_battle": 1
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "item": "九龙镇元剑【七品】",
+        "displayed_trigger": "九龙水元剑",
+        "stars": 7,
+        "equipped": true,
+        "element": "土",
+        "flat": 13896,
+        "attack_pct": 17,
+        "trigger_pct": 4,
+        "uses_per_battle": 1
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "item": "九龙雷元剑【七品】",
+        "displayed_trigger": "九龙水元剑",
+        "stars": 7,
+        "equipped": true,
+        "element": "雷",
+        "flat": 13940,
+        "attack_pct": 17,
+        "trigger_pct": 4,
+        "uses_per_battle": 1
+      }
+    ],
+    "different_trigger_names": [
+      "九龙金元剑",
+      "九龙镇元剑",
+      "九龙雷元剑"
+    ]
+  },
+  {
+    "file": "assets/267c78579568fb139e328ef3.jpg",
+    "sha256": "91086ad89050916d5864cb758fc30199514bc2e977564f812f8bea4267364a86",
+    "guide_id": "661991362199030975",
+    "ordinal": 18,
+    "title": "昆仑戒及极.昆仑戒面板、攻击区间与器纹",
+    "review": "完整结构化",
+    "units": "星数、属性点，攻击区间按说明下限和上限。",
+    "scope": "截图仅为两件样本。攻击基础值与器纹独立，不能按固定器纹收益计算升级增量。",
+    "image_review": "核对两件品质、星数、基础属性、六条器纹及说明中的攻击区间、佩戴限制和销售状态。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "月下ᝰ",
+    "source_post": "https://www.taptap.cn/moment/661991362199030975",
+    "post_edited_unix": 1791127015,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrLWM5ZorHTQacK4WjaIvwF7xHMg.jpg",
+    "confidence": "原图已目视复核。攻略未标明游戏版本，当前线上适用性待核。正文、图中观测和静态配置分开记录。",
+    "records": [
+      {
+        "item": "昆仑戒",
+        "quality": "九品玄级法宝",
+        "stars": 9,
+        "star_color": "黄",
+        "attack": 4397,
+        "health": 4600,
+        "attack_range": [
+          3700,
+          4600
+        ],
+        "affixes": {
+          "雷抗": 2638,
+          "木抗": 1356
+        },
+        "affix_colors": [
+          "紫",
+          "绿"
+        ]
+      },
+      {
+        "item": "极.昆仑戒",
+        "quality": "九品天级仙器",
+        "stars": 9,
+        "star_color": "红",
+        "attack": 12961,
+        "health": 13900,
+        "attack_range": [
+          12800,
+          13900
+        ],
+        "affixes": {
+          "防御": 11285,
+          "攻击": 9181,
+          "水抗": 3565,
+          "金抗": 7594
+        },
+        "affix_colors": [
+          "金",
+          "紫",
+          "黑",
+          "蓝"
+        ]
+      }
+    ],
+    "sellable": true,
+    "buttons": [
+      "脱下",
+      "更换"
+    ],
+    "realm": "练气1阶",
+    "equipped_limit_for_kunlun_rings": 1,
+    "source_materials": [
+      "天灵砂",
+      "地元砂"
+    ]
+  },
+  {
+    "file": "assets/df60a1b58effde88b70805d0.jpg",
+    "sha256": "be60dd73811093c0e7b9711d34e3231b020b4ef93b459d345ef34b0e43359834",
+    "guide_id": "676554870316076230",
+    "ordinal": 1,
+    "title": "玄天秘藏 · 八卦锦盒图示",
+    "review": "完整结构化",
+    "units": "从正上方顺时针计序号。",
+    "scope": "攻略展示的完成布局，未给点击顺序。",
+    "image_review": "按图形方位核对八处篆体字，中心为太极图。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/ccc5bf7c7fa39d816aa1584b38b38df8.jpg",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "clockwise": 1,
+        "position": "上",
+        "character": "乾"
+      },
+      {
+        "clockwise": 2,
+        "position": "右上",
+        "character": "巽"
+      },
+      {
+        "clockwise": 3,
+        "position": "右",
+        "character": "坎"
+      },
+      {
+        "clockwise": 4,
+        "position": "右下",
+        "character": "艮"
+      },
+      {
+        "clockwise": 5,
+        "position": "下",
+        "character": "坤"
+      },
+      {
+        "clockwise": 6,
+        "position": "左下",
+        "character": "震"
+      },
+      {
+        "clockwise": 7,
+        "position": "左",
+        "character": "离"
+      },
+      {
+        "clockwise": 8,
+        "position": "左上",
+        "character": "兑"
+      }
+    ],
+    "guide_context": {
+      "unlock": "筑基",
+      "modules": [
+        "玄天灵童",
+        "玄天试炼",
+        "玄天灵阵",
+        "玄天秘藏"
+      ]
+    }
+  },
+  {
+    "file": "assets/fff48891441885fd5672d07c.png",
+    "sha256": "74196d8122405de68ddd101ec05f1954c1e163307b8268860263eb27673e51f9",
+    "guide_id": "676554870316076230",
+    "ordinal": 2,
+    "title": "玄天秘藏 · 玄天灵阵升级表",
+    "review": "完整结构化",
+    "units": "效果为凝聚速度标值，铁木草为洞府资源数量。",
+    "scope": "按表中等级列关联升级材料，未推定从零级或下一级付费，不作炼丹药材。",
+    "image_review": "逐行核对1–70级，分七段检验材料增量和端点，特别保留41–50级草与木非二倍。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fu7mxGMFuVXjCzcijgqr-RLg-li5.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "level": 1,
+        "effect": 100,
+        "iron": 45,
+        "wood": 36,
+        "grass": 72
+      },
+      {
+        "level": 2,
+        "effect": 101,
+        "iron": 270,
+        "wood": 216,
+        "grass": 432
+      },
+      {
+        "level": 3,
+        "effect": 102,
+        "iron": 495,
+        "wood": 396,
+        "grass": 792
+      },
+      {
+        "level": 4,
+        "effect": 103,
+        "iron": 720,
+        "wood": 576,
+        "grass": 1152
+      },
+      {
+        "level": 5,
+        "effect": 104,
+        "iron": 945,
+        "wood": 756,
+        "grass": 1512
+      },
+      {
+        "level": 6,
+        "effect": 105,
+        "iron": 1170,
+        "wood": 936,
+        "grass": 1872
+      },
+      {
+        "level": 7,
+        "effect": 106,
+        "iron": 1395,
+        "wood": 1116,
+        "grass": 2232
+      },
+      {
+        "level": 8,
+        "effect": 107,
+        "iron": 1620,
+        "wood": 1296,
+        "grass": 2592
+      },
+      {
+        "level": 9,
+        "effect": 108,
+        "iron": 1845,
+        "wood": 1476,
+        "grass": 2952
+      },
+      {
+        "level": 10,
+        "effect": 109,
+        "iron": 2070,
+        "wood": 1656,
+        "grass": 3312
+      },
+      {
+        "level": 11,
+        "effect": 110,
+        "iron": 2385,
+        "wood": 1908,
+        "grass": 3816
+      },
+      {
+        "level": 12,
+        "effect": 111,
+        "iron": 2835,
+        "wood": 2268,
+        "grass": 4536
+      },
+      {
+        "level": 13,
+        "effect": 112,
+        "iron": 3285,
+        "wood": 2628,
+        "grass": 5256
+      },
+      {
+        "level": 14,
+        "effect": 113,
+        "iron": 3735,
+        "wood": 2988,
+        "grass": 5976
+      },
+      {
+        "level": 15,
+        "effect": 114,
+        "iron": 4185,
+        "wood": 3348,
+        "grass": 6696
+      },
+      {
+        "level": 16,
+        "effect": 115,
+        "iron": 4635,
+        "wood": 3708,
+        "grass": 7416
+      },
+      {
+        "level": 17,
+        "effect": 116,
+        "iron": 5085,
+        "wood": 4068,
+        "grass": 8136
+      },
+      {
+        "level": 18,
+        "effect": 117,
+        "iron": 5535,
+        "wood": 4428,
+        "grass": 8856
+      },
+      {
+        "level": 19,
+        "effect": 118,
+        "iron": 5985,
+        "wood": 4788,
+        "grass": 9576
+      },
+      {
+        "level": 20,
+        "effect": 119,
+        "iron": 6435,
+        "wood": 5148,
+        "grass": 10296
+      },
+      {
+        "level": 21,
+        "effect": 120,
+        "iron": 14310,
+        "wood": 11448,
+        "grass": 22896
+      },
+      {
+        "level": 22,
+        "effect": 121,
+        "iron": 16560,
+        "wood": 13248,
+        "grass": 26496
+      },
+      {
+        "level": 23,
+        "effect": 122,
+        "iron": 18810,
+        "wood": 15048,
+        "grass": 30096
+      },
+      {
+        "level": 24,
+        "effect": 123,
+        "iron": 21060,
+        "wood": 16848,
+        "grass": 33696
+      },
+      {
+        "level": 25,
+        "effect": 124,
+        "iron": 23310,
+        "wood": 18648,
+        "grass": 37296
+      },
+      {
+        "level": 26,
+        "effect": 125,
+        "iron": 25560,
+        "wood": 20448,
+        "grass": 40896
+      },
+      {
+        "level": 27,
+        "effect": 126,
+        "iron": 27810,
+        "wood": 22248,
+        "grass": 44496
+      },
+      {
+        "level": 28,
+        "effect": 127,
+        "iron": 30060,
+        "wood": 24048,
+        "grass": 48096
+      },
+      {
+        "level": 29,
+        "effect": 128,
+        "iron": 32310,
+        "wood": 25848,
+        "grass": 51696
+      },
+      {
+        "level": 30,
+        "effect": 129,
+        "iron": 34560,
+        "wood": 27648,
+        "grass": 55296
+      },
+      {
+        "level": 31,
+        "effect": 130,
+        "iron": 74520,
+        "wood": 59616,
+        "grass": 119232
+      },
+      {
+        "level": 32,
+        "effect": 131,
+        "iron": 83520,
+        "wood": 66816,
+        "grass": 133632
+      },
+      {
+        "level": 33,
+        "effect": 132,
+        "iron": 92520,
+        "wood": 74016,
+        "grass": 148032
+      },
+      {
+        "level": 34,
+        "effect": 133,
+        "iron": 101520,
+        "wood": 81216,
+        "grass": 162432
+      },
+      {
+        "level": 35,
+        "effect": 134,
+        "iron": 110520,
+        "wood": 88416,
+        "grass": 176832
+      },
+      {
+        "level": 36,
+        "effect": 135,
+        "iron": 119520,
+        "wood": 95616,
+        "grass": 191232
+      },
+      {
+        "level": 37,
+        "effect": 136,
+        "iron": 128520,
+        "wood": 102816,
+        "grass": 205632
+      },
+      {
+        "level": 38,
+        "effect": 137,
+        "iron": 137520,
+        "wood": 110016,
+        "grass": 220032
+      },
+      {
+        "level": 39,
+        "effect": 138,
+        "iron": 146520,
+        "wood": 117216,
+        "grass": 234432
+      },
+      {
+        "level": 40,
+        "effect": 139,
+        "iron": 155520,
+        "wood": 124416,
+        "grass": 248832
+      },
+      {
+        "level": 41,
+        "effect": 140,
+        "iron": 184932,
+        "wood": 141220,
+        "grass": 285804
+      },
+      {
+        "level": 42,
+        "effect": 141,
+        "iron": 214632,
+        "wood": 163900,
+        "grass": 331704
+      },
+      {
+        "level": 43,
+        "effect": 142,
+        "iron": 244332,
+        "wood": 186580,
+        "grass": 377604
+      },
+      {
+        "level": 44,
+        "effect": 143,
+        "iron": 274032,
+        "wood": 209260,
+        "grass": 423504
+      },
+      {
+        "level": 45,
+        "effect": 144,
+        "iron": 303732,
+        "wood": 231940,
+        "grass": 469404
+      },
+      {
+        "level": 46,
+        "effect": 145,
+        "iron": 333432,
+        "wood": 254620,
+        "grass": 515304
+      },
+      {
+        "level": 47,
+        "effect": 146,
+        "iron": 363132,
+        "wood": 277300,
+        "grass": 561204
+      },
+      {
+        "level": 48,
+        "effect": 147,
+        "iron": 392832,
+        "wood": 299980,
+        "grass": 607104
+      },
+      {
+        "level": 49,
+        "effect": 148,
+        "iron": 422532,
+        "wood": 322660,
+        "grass": 653004
+      },
+      {
+        "level": 50,
+        "effect": 149,
+        "iron": 452232,
+        "wood": 345340,
+        "grass": 698904
+      },
+      {
+        "level": 51,
+        "effect": 150,
+        "iron": 512395,
+        "wood": 397548,
+        "grass": 795096
+      },
+      {
+        "level": 52,
+        "effect": 151,
+        "iron": 564595,
+        "wood": 438048,
+        "grass": 876096
+      },
+      {
+        "level": 53,
+        "effect": 152,
+        "iron": 616795,
+        "wood": 478548,
+        "grass": 957096
+      },
+      {
+        "level": 54,
+        "effect": 153,
+        "iron": 668995,
+        "wood": 519048,
+        "grass": 1038096
+      },
+      {
+        "level": 55,
+        "effect": 154,
+        "iron": 721195,
+        "wood": 559548,
+        "grass": 1119096
+      },
+      {
+        "level": 56,
+        "effect": 155,
+        "iron": 773395,
+        "wood": 600048,
+        "grass": 1200096
+      },
+      {
+        "level": 57,
+        "effect": 156,
+        "iron": 825595,
+        "wood": 640548,
+        "grass": 1281096
+      },
+      {
+        "level": 58,
+        "effect": 157,
+        "iron": 877795,
+        "wood": 681048,
+        "grass": 1362096
+      },
+      {
+        "level": 59,
+        "effect": 158,
+        "iron": 929995,
+        "wood": 721548,
+        "grass": 1443096
+      },
+      {
+        "level": 60,
+        "effect": 159,
+        "iron": 982195,
+        "wood": 762048,
+        "grass": 1524096
+      },
+      {
+        "level": 61,
+        "effect": 160,
+        "iron": 1072224,
+        "wood": 893520,
+        "grass": 1787040
+      },
+      {
+        "level": 62,
+        "effect": 161,
+        "iron": 1137024,
+        "wood": 947520,
+        "grass": 1895040
+      },
+      {
+        "level": 63,
+        "effect": 162,
+        "iron": 1201824,
+        "wood": 1001520,
+        "grass": 2003040
+      },
+      {
+        "level": 64,
+        "effect": 163,
+        "iron": 1266624,
+        "wood": 1055520,
+        "grass": 2111040
+      },
+      {
+        "level": 65,
+        "effect": 164,
+        "iron": 1331424,
+        "wood": 1109520,
+        "grass": 2219040
+      },
+      {
+        "level": 66,
+        "effect": 165,
+        "iron": 1396224,
+        "wood": 1163520,
+        "grass": 2327040
+      },
+      {
+        "level": 67,
+        "effect": 166,
+        "iron": 1461024,
+        "wood": 1217520,
+        "grass": 2435040
+      },
+      {
+        "level": 68,
+        "effect": 167,
+        "iron": 1525824,
+        "wood": 1271520,
+        "grass": 2543040
+      },
+      {
+        "level": 69,
+        "effect": 168,
+        "iron": 1590624,
+        "wood": 1325520,
+        "grass": 2651040
+      },
+      {
+        "level": 70,
+        "effect": 169,
+        "iron": 1655424,
+        "wood": 1379520,
+        "grass": 2759040
+      }
+    ]
+  },
+  {
+    "file": "assets/a00c9752a6098b2d8ab7ba44.png",
+    "sha256": "80caf3f476866ea6c93ee4830539bef22fdecfe2f35f93975ad6626a6296652e",
+    "guide_id": "676554870316076230",
+    "ordinal": 3,
+    "title": "玄天秘藏 · 紫晶瓶兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtfmuJ2t2WkCJt6L9QXN8WWttf7y.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "紫晶瓶",
+        "initial_stars": 1,
+        "star_color": "黄",
+        "trial_stage": 1,
+        "cost": 1,
+        "observed_balance": 179,
+        "trial_text_color": "绿",
+        "effect": "自动凝练金丹以提升修为，强化提高金丹品级"
+      }
+    ],
+    "guide_context": {
+      "realm": "筑基1阶",
+      "price": 1
+    }
+  },
+  {
+    "file": "assets/e5ef4362ea4fbc814dad2ca2.png",
+    "sha256": "6c9a5ab99205ce4afdb8602ec441f1b9ff2d6ae93b393addc8e3bffba7d9d72b",
+    "guide_id": "676554870316076230",
+    "ordinal": 4,
+    "title": "玄天秘藏 · 紫晶瓶逐星成长",
+    "review": "完整结构化",
+    "units": "玄天灵液滴数，修为点，原图万与亿已换算。",
+    "scope": "首行含兑换价。境界按表逐行保存，不自动补低于前行的要求。",
+    "image_review": "核对16行星色星数、效果、境界和两列灵液，逐行验证增量与累计。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmxLXHge_OwQjAPBPgEncKe_ov4T.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "stage": 1,
+        "tier": "黄",
+        "stars": 1,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 1,
+        "cultivation": 10000
+      },
+      {
+        "stage": 2,
+        "tier": "黄",
+        "stars": 2,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 2,
+        "cultivation": 50000
+      },
+      {
+        "stage": 3,
+        "tier": "黄",
+        "stars": 3,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 5,
+        "cultivation": 100000
+      },
+      {
+        "stage": 4,
+        "tier": "黄",
+        "stars": 4,
+        "realm": "元婴1阶",
+        "cost": 5,
+        "cumulative": 10,
+        "cultivation": 1000000
+      },
+      {
+        "stage": 5,
+        "tier": "黄",
+        "stars": 5,
+        "realm": "出窍1阶",
+        "cost": 7,
+        "cumulative": 17,
+        "cultivation": 10000000
+      },
+      {
+        "stage": 6,
+        "tier": "黄",
+        "stars": 6,
+        "realm": "分神1阶",
+        "cost": 9,
+        "cumulative": 26,
+        "cultivation": 50000000
+      },
+      {
+        "stage": 7,
+        "tier": "黄",
+        "stars": 7,
+        "realm": "合体1阶",
+        "cost": 11,
+        "cumulative": 37,
+        "cultivation": 100000000
+      },
+      {
+        "stage": 8,
+        "tier": "黄",
+        "stars": 8,
+        "realm": "洞虚1阶",
+        "cost": 15,
+        "cumulative": 52,
+        "cultivation": 200000000
+      },
+      {
+        "stage": 9,
+        "tier": "黄",
+        "stars": 9,
+        "realm": "大乘1阶",
+        "cost": 20,
+        "cumulative": 72,
+        "cultivation": 300000000
+      },
+      {
+        "stage": 10,
+        "tier": "红",
+        "stars": 1,
+        "realm": "洞真1阶",
+        "cost": 25,
+        "cumulative": 97,
+        "cultivation": 400000000
+      },
+      {
+        "stage": 11,
+        "tier": "红",
+        "stars": 2,
+        "realm": "散仙1阶",
+        "cost": 30,
+        "cumulative": 127,
+        "cultivation": 500000000
+      },
+      {
+        "stage": 12,
+        "tier": "红",
+        "stars": 3,
+        "realm": "游仙1阶",
+        "cost": 40,
+        "cumulative": 167,
+        "cultivation": 600000000
+      },
+      {
+        "stage": 13,
+        "tier": "红",
+        "stars": 4,
+        "realm": "地仙1阶",
+        "cost": 50,
+        "cumulative": 217,
+        "cultivation": 700000000
+      },
+      {
+        "stage": 14,
+        "tier": "红",
+        "stars": 5,
+        "realm": "天仙1阶",
+        "cost": 60,
+        "cumulative": 277,
+        "cultivation": 800000000
+      },
+      {
+        "stage": 15,
+        "tier": "红",
+        "stars": 6,
+        "realm": "金仙1阶",
+        "cost": 70,
+        "cumulative": 347,
+        "cultivation": 900000000
+      },
+      {
+        "stage": 16,
+        "tier": "红",
+        "stars": 7,
+        "realm": "大罗1阶",
+        "cost": 80,
+        "cumulative": 427,
+        "cultivation": 1000000000
+      }
+    ]
+  },
+  {
+    "file": "assets/3d6fb1813bc6a72c55a8d82c.png",
+    "sha256": "981391c4a39dd5b9b36af27b6d7bebec4becd4fc18e4a0f7cf3d0628a729ba2f",
+    "guide_id": "676554870316076230",
+    "ordinal": 5,
+    "title": "玄天秘藏 · 净心莲台兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtHi11-u-caatXbGyaRf7CQPsCC2.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "净心莲台",
+        "initial_stars": 1,
+        "star_color": "黄",
+        "trial_stage": 10,
+        "cost": 5,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "缩短功法和法术修炼时间，可强化"
+      }
+    ],
+    "guide_context": {
+      "realm": "金丹6阶",
+      "price": 5
+    }
+  },
+  {
+    "file": "assets/e2ff1cb07b1e1acb6fb44174.png",
+    "sha256": "157a7d38742dfb47544845318b00cde1c46c16a38bce5022ee6859be914c80fb",
+    "guide_id": "676554870316076230",
+    "ordinal": 6,
+    "title": "玄天秘藏 · 净心莲台逐星成长",
+    "review": "完整结构化",
+    "units": "玄天灵液滴数，缩短时间为游戏年。",
+    "scope": "首行含兑换价。境界按表逐行保存，不自动补低于前行的要求。",
+    "image_review": "核对18行星色星数、效果、境界和两列灵液，逐行验证增量与累计。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FotN8PZnHJmbeZR0Vxy41TSi1mxR.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "stage": 1,
+        "tier": "黄",
+        "stars": 1,
+        "realm": "金丹6阶",
+        "cost": 5,
+        "cumulative": 5,
+        "years_saved": 4
+      },
+      {
+        "stage": 2,
+        "tier": "黄",
+        "stars": 2,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 6,
+        "years_saved": 6
+      },
+      {
+        "stage": 3,
+        "tier": "黄",
+        "stars": 3,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 9,
+        "years_saved": 8
+      },
+      {
+        "stage": 4,
+        "tier": "黄",
+        "stars": 4,
+        "realm": "元婴1阶",
+        "cost": 5,
+        "cumulative": 14,
+        "years_saved": 10
+      },
+      {
+        "stage": 5,
+        "tier": "黄",
+        "stars": 5,
+        "realm": "出窍1阶",
+        "cost": 7,
+        "cumulative": 21,
+        "years_saved": 12
+      },
+      {
+        "stage": 6,
+        "tier": "黄",
+        "stars": 6,
+        "realm": "分神1阶",
+        "cost": 9,
+        "cumulative": 30,
+        "years_saved": 14
+      },
+      {
+        "stage": 7,
+        "tier": "黄",
+        "stars": 7,
+        "realm": "合体1阶",
+        "cost": 11,
+        "cumulative": 41,
+        "years_saved": 16
+      },
+      {
+        "stage": 8,
+        "tier": "黄",
+        "stars": 8,
+        "realm": "洞虚1阶",
+        "cost": 15,
+        "cumulative": 56,
+        "years_saved": 18
+      },
+      {
+        "stage": 9,
+        "tier": "黄",
+        "stars": 9,
+        "realm": "大乘1阶",
+        "cost": 20,
+        "cumulative": 76,
+        "years_saved": 20
+      },
+      {
+        "stage": 10,
+        "tier": "红",
+        "stars": 1,
+        "realm": "洞真1阶",
+        "cost": 25,
+        "cumulative": 101,
+        "years_saved": 22
+      },
+      {
+        "stage": 11,
+        "tier": "红",
+        "stars": 2,
+        "realm": "散仙1阶",
+        "cost": 30,
+        "cumulative": 131,
+        "years_saved": 24
+      },
+      {
+        "stage": 12,
+        "tier": "红",
+        "stars": 3,
+        "realm": "游仙1阶",
+        "cost": 40,
+        "cumulative": 171,
+        "years_saved": 26
+      },
+      {
+        "stage": 13,
+        "tier": "红",
+        "stars": 4,
+        "realm": "地仙1阶",
+        "cost": 50,
+        "cumulative": 221,
+        "years_saved": 28
+      },
+      {
+        "stage": 14,
+        "tier": "红",
+        "stars": 5,
+        "realm": "天仙1阶",
+        "cost": 60,
+        "cumulative": 281,
+        "years_saved": 30
+      },
+      {
+        "stage": 15,
+        "tier": "红",
+        "stars": 6,
+        "realm": "金仙1阶",
+        "cost": 70,
+        "cumulative": 351,
+        "years_saved": 32
+      },
+      {
+        "stage": 16,
+        "tier": "红",
+        "stars": 7,
+        "realm": "大罗1阶",
+        "cost": 80,
+        "cumulative": 431,
+        "years_saved": 34
+      },
+      {
+        "stage": 17,
+        "tier": "红",
+        "stars": 8,
+        "realm": "玄仙1阶",
+        "cost": 100,
+        "cumulative": 531,
+        "years_saved": 36
+      },
+      {
+        "stage": 18,
+        "tier": "红",
+        "stars": 9,
+        "realm": "仙君1阶",
+        "cost": 150,
+        "cumulative": 681,
+        "years_saved": 38
+      }
+    ]
+  },
+  {
+    "file": "assets/c927b4a0b7f744ebdb5bbc0a.png",
+    "sha256": "bf0a1f536cb5ebc4a18860b2f7a580dad7faf753259095be2aea0c1f2fe384ce",
+    "guide_id": "676554870316076230",
+    "ordinal": 7,
+    "title": "玄天秘藏 · 无字天书兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FurFm26xvnpQ3negGhGQOSKGRcaM.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "无字天书",
+        "initial_stars": 9,
+        "star_color": "黄",
+        "trial_stage": 20,
+        "cost": 10,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "消耗玄天灵液显现玄天功法"
+      }
+    ],
+    "guide_context": {
+      "realm": "元婴6阶",
+      "price": 10,
+      "conflict": "图8表格20，正文、游戏截图和APK均为10。"
+    }
+  },
+  {
+    "file": "assets/a93202492f6ed3aac70a98db.png",
+    "sha256": "9f59f535bcc9d45c2552142ff173a394403564a9d25adb17f1a277b907a51d27",
+    "guide_id": "676554870316076230",
+    "ordinal": 8,
+    "title": "玄天秘藏 · 无字天书功法与灵液",
+    "review": "部分核对",
+    "units": "基础效果为点，价格和累计均为玄天灵液滴数。",
+    "scope": "按原表保留兑换20滴及所有累计值。图7游戏截图、正文和APK均写10滴；若其余费用相同，累计列应整体少10滴。",
+    "image_review": "核对10卷、可见49项功法和首行兑换，按跨行表头恢复境界及卷号，逐项校验累计。",
+    "unresolved_regions": [
+      "第十卷在遁术后截断，未展示身法，不能据此宣称整套毕业价。"
+    ],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjhtvYewIJ5u9OlhpgNe_pUMNDOi.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "action": "兑换",
+        "realm": "元婴6阶",
+        "cost": 20,
+        "cumulative": 20
+      },
+      {
+        "volume": "玄天卷一",
+        "skill": "攻诀",
+        "stars": 1,
+        "base": 9,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 21
+      },
+      {
+        "volume": "玄天卷一",
+        "skill": "心法",
+        "stars": 1,
+        "base": 9,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 22
+      },
+      {
+        "volume": "玄天卷一",
+        "skill": "真诀",
+        "stars": 1,
+        "base": 45,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 23
+      },
+      {
+        "volume": "玄天卷一",
+        "skill": "遁术",
+        "stars": 1,
+        "base": 9,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 24
+      },
+      {
+        "volume": "玄天卷一",
+        "skill": "身法",
+        "stars": 1,
+        "base": 9,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 25
+      },
+      {
+        "volume": "玄天卷二",
+        "skill": "攻诀",
+        "stars": 2,
+        "base": 18,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 28
+      },
+      {
+        "volume": "玄天卷二",
+        "skill": "心法",
+        "stars": 2,
+        "base": 18,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 31
+      },
+      {
+        "volume": "玄天卷二",
+        "skill": "真诀",
+        "stars": 2,
+        "base": 90,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 34
+      },
+      {
+        "volume": "玄天卷二",
+        "skill": "遁术",
+        "stars": 2,
+        "base": 18,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 37
+      },
+      {
+        "volume": "玄天卷二",
+        "skill": "身法",
+        "stars": 2,
+        "base": 18,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 40
+      },
+      {
+        "volume": "玄天卷三",
+        "skill": "攻诀",
+        "stars": 3,
+        "base": 27,
+        "realm": "元婴1阶",
+        "cost": 6,
+        "cumulative": 46
+      },
+      {
+        "volume": "玄天卷三",
+        "skill": "心法",
+        "stars": 3,
+        "base": 27,
+        "realm": "元婴1阶",
+        "cost": 6,
+        "cumulative": 52
+      },
+      {
+        "volume": "玄天卷三",
+        "skill": "真诀",
+        "stars": 3,
+        "base": 135,
+        "realm": "元婴1阶",
+        "cost": 6,
+        "cumulative": 58
+      },
+      {
+        "volume": "玄天卷三",
+        "skill": "遁术",
+        "stars": 3,
+        "base": 27,
+        "realm": "元婴1阶",
+        "cost": 6,
+        "cumulative": 64
+      },
+      {
+        "volume": "玄天卷三",
+        "skill": "身法",
+        "stars": 3,
+        "base": 27,
+        "realm": "元婴1阶",
+        "cost": 6,
+        "cumulative": 70
+      },
+      {
+        "volume": "玄天卷四",
+        "skill": "攻诀",
+        "stars": 4,
+        "base": 36,
+        "realm": "出窍1阶",
+        "cost": 10,
+        "cumulative": 80
+      },
+      {
+        "volume": "玄天卷四",
+        "skill": "心法",
+        "stars": 4,
+        "base": 36,
+        "realm": "出窍1阶",
+        "cost": 10,
+        "cumulative": 90
+      },
+      {
+        "volume": "玄天卷四",
+        "skill": "真诀",
+        "stars": 4,
+        "base": 180,
+        "realm": "出窍1阶",
+        "cost": 10,
+        "cumulative": 100
+      },
+      {
+        "volume": "玄天卷四",
+        "skill": "遁术",
+        "stars": 4,
+        "base": 36,
+        "realm": "出窍1阶",
+        "cost": 10,
+        "cumulative": 110
+      },
+      {
+        "volume": "玄天卷四",
+        "skill": "身法",
+        "stars": 4,
+        "base": 36,
+        "realm": "出窍1阶",
+        "cost": 10,
+        "cumulative": 120
+      },
+      {
+        "volume": "玄天卷五",
+        "skill": "攻诀",
+        "stars": 5,
+        "base": 45,
+        "realm": "分神1阶",
+        "cost": 15,
+        "cumulative": 135
+      },
+      {
+        "volume": "玄天卷五",
+        "skill": "心法",
+        "stars": 5,
+        "base": 45,
+        "realm": "分神1阶",
+        "cost": 15,
+        "cumulative": 150
+      },
+      {
+        "volume": "玄天卷五",
+        "skill": "真诀",
+        "stars": 5,
+        "base": 225,
+        "realm": "分神1阶",
+        "cost": 15,
+        "cumulative": 165
+      },
+      {
+        "volume": "玄天卷五",
+        "skill": "遁术",
+        "stars": 5,
+        "base": 45,
+        "realm": "分神1阶",
+        "cost": 15,
+        "cumulative": 180
+      },
+      {
+        "volume": "玄天卷五",
+        "skill": "身法",
+        "stars": 5,
+        "base": 45,
+        "realm": "分神1阶",
+        "cost": 15,
+        "cumulative": 195
+      },
+      {
+        "volume": "玄天卷六",
+        "skill": "攻诀",
+        "stars": 6,
+        "base": 54,
+        "realm": "洞虚1阶",
+        "cost": 21,
+        "cumulative": 216
+      },
+      {
+        "volume": "玄天卷六",
+        "skill": "心法",
+        "stars": 6,
+        "base": 54,
+        "realm": "洞虚1阶",
+        "cost": 21,
+        "cumulative": 237
+      },
+      {
+        "volume": "玄天卷六",
+        "skill": "真诀",
+        "stars": 6,
+        "base": 270,
+        "realm": "洞虚1阶",
+        "cost": 21,
+        "cumulative": 258
+      },
+      {
+        "volume": "玄天卷六",
+        "skill": "遁术",
+        "stars": 6,
+        "base": 54,
+        "realm": "洞虚1阶",
+        "cost": 21,
+        "cumulative": 279
+      },
+      {
+        "volume": "玄天卷六",
+        "skill": "身法",
+        "stars": 6,
+        "base": 54,
+        "realm": "洞虚1阶",
+        "cost": 21,
+        "cumulative": 300
+      },
+      {
+        "volume": "玄天卷七",
+        "skill": "攻诀",
+        "stars": 7,
+        "base": 63,
+        "realm": "大乘1阶",
+        "cost": 28,
+        "cumulative": 328
+      },
+      {
+        "volume": "玄天卷七",
+        "skill": "心法",
+        "stars": 7,
+        "base": 63,
+        "realm": "大乘1阶",
+        "cost": 28,
+        "cumulative": 356
+      },
+      {
+        "volume": "玄天卷七",
+        "skill": "真诀",
+        "stars": 7,
+        "base": 315,
+        "realm": "大乘1阶",
+        "cost": 28,
+        "cumulative": 384
+      },
+      {
+        "volume": "玄天卷七",
+        "skill": "遁术",
+        "stars": 7,
+        "base": 63,
+        "realm": "大乘1阶",
+        "cost": 28,
+        "cumulative": 412
+      },
+      {
+        "volume": "玄天卷七",
+        "skill": "身法",
+        "stars": 7,
+        "base": 63,
+        "realm": "大乘1阶",
+        "cost": 28,
+        "cumulative": 440
+      },
+      {
+        "volume": "玄天卷八",
+        "skill": "攻诀",
+        "stars": 8,
+        "base": 72,
+        "realm": "洞真1阶",
+        "cost": 36,
+        "cumulative": 476
+      },
+      {
+        "volume": "玄天卷八",
+        "skill": "心法",
+        "stars": 8,
+        "base": 72,
+        "realm": "洞真1阶",
+        "cost": 36,
+        "cumulative": 512
+      },
+      {
+        "volume": "玄天卷八",
+        "skill": "真诀",
+        "stars": 8,
+        "base": 360,
+        "realm": "洞真1阶",
+        "cost": 36,
+        "cumulative": 548
+      },
+      {
+        "volume": "玄天卷八",
+        "skill": "遁术",
+        "stars": 8,
+        "base": 72,
+        "realm": "洞真1阶",
+        "cost": 36,
+        "cumulative": 584
+      },
+      {
+        "volume": "玄天卷八",
+        "skill": "身法",
+        "stars": 8,
+        "base": 72,
+        "realm": "洞真1阶",
+        "cost": 36,
+        "cumulative": 620
+      },
+      {
+        "volume": "玄天卷九",
+        "skill": "攻诀",
+        "stars": 9,
+        "base": 81,
+        "realm": "散仙1阶",
+        "cost": 45,
+        "cumulative": 665
+      },
+      {
+        "volume": "玄天卷九",
+        "skill": "心法",
+        "stars": 9,
+        "base": 81,
+        "realm": "散仙1阶",
+        "cost": 45,
+        "cumulative": 710
+      },
+      {
+        "volume": "玄天卷九",
+        "skill": "真诀",
+        "stars": 9,
+        "base": 405,
+        "realm": "散仙1阶",
+        "cost": 45,
+        "cumulative": 755
+      },
+      {
+        "volume": "玄天卷九",
+        "skill": "遁术",
+        "stars": 9,
+        "base": 81,
+        "realm": "散仙1阶",
+        "cost": 45,
+        "cumulative": 800
+      },
+      {
+        "volume": "玄天卷九",
+        "skill": "身法",
+        "stars": 9,
+        "base": 81,
+        "realm": "散仙1阶",
+        "cost": 45,
+        "cumulative": 845
+      },
+      {
+        "volume": "玄天卷十",
+        "skill": "攻诀",
+        "stars": 10,
+        "base": 90,
+        "realm": "地仙1阶",
+        "cost": 55,
+        "cumulative": 900
+      },
+      {
+        "volume": "玄天卷十",
+        "skill": "心法",
+        "stars": 10,
+        "base": 90,
+        "realm": "地仙1阶",
+        "cost": 55,
+        "cumulative": 955
+      },
+      {
+        "volume": "玄天卷十",
+        "skill": "真诀",
+        "stars": 10,
+        "base": 450,
+        "realm": "地仙1阶",
+        "cost": 55,
+        "cumulative": 1010
+      },
+      {
+        "volume": "玄天卷十",
+        "skill": "遁术",
+        "stars": 10,
+        "base": 90,
+        "realm": "地仙1阶",
+        "cost": 55,
+        "cumulative": 1065
+      }
+    ]
+  },
+  {
+    "file": "assets/ab852011243bffaa4596c870.png",
+    "sha256": "37ac3bdc2e778f0f1f44d6a3eb3c27c4ecf65000780d527cd7a47c2adeb393d6",
+    "guide_id": "676554870316076230",
+    "ordinal": 9,
+    "title": "玄天秘藏 · 道玄符兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoxG-ID1BahGcV1Vgcfi41wHO_3t.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "道玄符",
+        "initial_stars": 9,
+        "star_color": "黄",
+        "trial_stage": 30,
+        "cost": 15,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "消耗玄天灵液领悟不同品级的道玄丹丹方，服丹永久提升修速"
+      }
+    ],
+    "guide_context": {
+      "realm": "出窍6阶",
+      "price": 15
+    }
+  },
+  {
+    "file": "assets/aae0ff76f746c4717686ef56.png",
+    "sha256": "867738bbd91e54e10d51fdba298199b15ac96473caa0d291fc159586d6795ee9",
+    "guide_id": "676554870316076230",
+    "ordinal": 10,
+    "title": "玄天秘藏 · 道玄符逐丹修速与消耗",
+    "review": "完整结构化",
+    "units": "修速点、玄天灵液滴数。",
+    "scope": "按图截至八品仙丹。丹方解锁和实际炼成、服用分开，修速不能视为兑换后直接生效。",
+    "image_review": "核对首行兑换、17种丹方及师阶，复算累计修速和累计灵液。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FhkCcFe3syOqpkMZpPmtPLMmzhtJ.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "action": "兑换",
+        "cost": 15,
+        "cumulative": 15
+      },
+      {
+        "recipe": "一品凡丹",
+        "requirement": "一品炼丹师",
+        "cost": 3,
+        "cumulative": 18,
+        "base": 250,
+        "total_speed": 250
+      },
+      {
+        "recipe": "二品凡丹",
+        "requirement": "二品炼丹师",
+        "cost": 6,
+        "cumulative": 24,
+        "base": 500,
+        "total_speed": 750
+      },
+      {
+        "recipe": "三品凡丹",
+        "requirement": "三品炼丹师",
+        "cost": 9,
+        "cumulative": 33,
+        "base": 750,
+        "total_speed": 1500
+      },
+      {
+        "recipe": "四品凡丹",
+        "requirement": "四品炼丹师",
+        "cost": 12,
+        "cumulative": 45,
+        "base": 1000,
+        "total_speed": 2500
+      },
+      {
+        "recipe": "五品凡丹",
+        "requirement": "五品炼丹师",
+        "cost": 15,
+        "cumulative": 60,
+        "base": 1250,
+        "total_speed": 3750
+      },
+      {
+        "recipe": "六品凡丹",
+        "requirement": "六品炼丹师",
+        "cost": 18,
+        "cumulative": 78,
+        "base": 1500,
+        "total_speed": 5250
+      },
+      {
+        "recipe": "七品凡丹",
+        "requirement": "七品炼丹师",
+        "cost": 21,
+        "cumulative": 99,
+        "base": 1750,
+        "total_speed": 7000
+      },
+      {
+        "recipe": "八品凡丹",
+        "requirement": "八品炼丹师",
+        "cost": 24,
+        "cumulative": 123,
+        "base": 2000,
+        "total_speed": 9000
+      },
+      {
+        "recipe": "九品凡丹",
+        "requirement": "九品炼丹师",
+        "cost": 27,
+        "cumulative": 150,
+        "base": 2250,
+        "total_speed": 11250
+      },
+      {
+        "recipe": "一品仙丹",
+        "requirement": "一品仙丹师",
+        "cost": 30,
+        "cumulative": 180,
+        "base": 2500,
+        "total_speed": 13750
+      },
+      {
+        "recipe": "二品仙丹",
+        "requirement": "二品仙丹师",
+        "cost": 35,
+        "cumulative": 215,
+        "base": 2750,
+        "total_speed": 16500
+      },
+      {
+        "recipe": "三品仙丹",
+        "requirement": "三品仙丹师",
+        "cost": 40,
+        "cumulative": 255,
+        "base": 3000,
+        "total_speed": 19500
+      },
+      {
+        "recipe": "四品仙丹",
+        "requirement": "四品仙丹师",
+        "cost": 45,
+        "cumulative": 300,
+        "base": 3250,
+        "total_speed": 22750
+      },
+      {
+        "recipe": "五品仙丹",
+        "requirement": "五品仙丹师",
+        "cost": 50,
+        "cumulative": 350,
+        "base": 3500,
+        "total_speed": 26250
+      },
+      {
+        "recipe": "六品仙丹",
+        "requirement": "六品仙丹师",
+        "cost": 55,
+        "cumulative": 405,
+        "base": 3750,
+        "total_speed": 30000
+      },
+      {
+        "recipe": "七品仙丹",
+        "requirement": "七品仙丹师",
+        "cost": 60,
+        "cumulative": 465,
+        "base": 4000,
+        "total_speed": 34000
+      },
+      {
+        "recipe": "八品仙丹",
+        "requirement": "八品仙丹师",
+        "cost": 65,
+        "cumulative": 530,
+        "base": 4250,
+        "total_speed": 38250
+      }
+    ]
+  },
+  {
+    "file": "assets/885fbf0854cc3a826159e84e.png",
+    "sha256": "6b38e6bb0bc7a195c188d28a99568e5fbc9dfbfd055fda1d4ac15f1631ae1ebd",
+    "guide_id": "676554870316076230",
+    "ordinal": 11,
+    "title": "玄天秘藏 · 道玄丹药材消耗",
+    "review": "完整结构化",
+    "units": "每味各消耗数量。",
+    "scope": "原图三列合并为一数；APK配方核对同一行三味数量相同，不能再除以三。仅能说明配方，不证明已解锁。",
+    "image_review": "核对两组共6味材料及17行消耗，七品起切换材料。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FnahIPwHe7bKcOjNZV-A_wuLdbUm.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "一品道玄丹",
+        "ingredients": [
+          "千年人参",
+          "清灵草",
+          "太玄果"
+        ],
+        "quantity_each": 5
+      },
+      {
+        "name": "二品道玄丹",
+        "ingredients": [
+          "千年人参",
+          "清灵草",
+          "太玄果"
+        ],
+        "quantity_each": 45
+      },
+      {
+        "name": "三品道玄丹",
+        "ingredients": [
+          "千年人参",
+          "清灵草",
+          "太玄果"
+        ],
+        "quantity_each": 90
+      },
+      {
+        "name": "四品道玄丹",
+        "ingredients": [
+          "千年人参",
+          "清灵草",
+          "太玄果"
+        ],
+        "quantity_each": 120
+      },
+      {
+        "name": "五品道玄丹",
+        "ingredients": [
+          "千年人参",
+          "清灵草",
+          "太玄果"
+        ],
+        "quantity_each": 150
+      },
+      {
+        "name": "六品道玄丹",
+        "ingredients": [
+          "千年人参",
+          "清灵草",
+          "太玄果"
+        ],
+        "quantity_each": 180
+      },
+      {
+        "name": "七品道玄丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 210
+      },
+      {
+        "name": "八品道玄丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 270
+      },
+      {
+        "name": "九品道玄丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 330
+      },
+      {
+        "name": "一品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 499
+      },
+      {
+        "name": "二品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 599
+      },
+      {
+        "name": "三品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 699
+      },
+      {
+        "name": "四品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 799
+      },
+      {
+        "name": "五品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 899
+      },
+      {
+        "name": "六品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 999
+      },
+      {
+        "name": "七品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 1099
+      },
+      {
+        "name": "八品道玄仙丹",
+        "ingredients": [
+          "天青菊",
+          "朱雀果",
+          "长生果"
+        ],
+        "quantity_each": 1199
+      }
+    ]
+  },
+  {
+    "file": "assets/8da38b2f868ce86d62675a28.png",
+    "sha256": "05e433c08437a12fc327f0e558756f10b812861896ccd5e0aa6460bce195ffa2",
+    "guide_id": "676554870316076230",
+    "ordinal": 12,
+    "title": "玄天秘藏 · 净魂玉兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fr3KjLVlCYnpSjUiu8QeVMyhwKHt.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "净魂玉",
+        "initial_stars": 1,
+        "star_color": "黄",
+        "trial_stage": 40,
+        "cost": 20,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "降低心魔滋扰，可强化"
+      }
+    ],
+    "guide_context": {
+      "realm": "分神6阶",
+      "price": 20
+    }
+  },
+  {
+    "file": "assets/52ca25156056c4bdc5b50a7d.png",
+    "sha256": "b1d1a9f0cb7acae552b4177305094d7b9f1dbd8422c5b6b673814511dcadd477",
+    "guide_id": "676554870316076230",
+    "ordinal": 13,
+    "title": "玄天秘藏 · 净魂玉逐星成长",
+    "review": "完整结构化",
+    "units": "玄天灵液滴数，出窍次数。",
+    "scope": "首行含兑换价。境界按表逐行保存，不自动补低于前行的要求。",
+    "image_review": "核对18行星色星数、效果、境界和两列灵液，逐行验证增量与累计。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Foc2yIZj5URQBb9ogXw2YiN7ZeAb.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "stage": 1,
+        "tier": "黄",
+        "stars": 1,
+        "realm": "分神6阶",
+        "cost": 20,
+        "cumulative": 20,
+        "extra_explorations": 10
+      },
+      {
+        "stage": 2,
+        "tier": "黄",
+        "stars": 2,
+        "realm": "筑基1阶",
+        "cost": 1,
+        "cumulative": 21,
+        "extra_explorations": 12
+      },
+      {
+        "stage": 3,
+        "tier": "黄",
+        "stars": 3,
+        "realm": "金丹1阶",
+        "cost": 3,
+        "cumulative": 24,
+        "extra_explorations": 14
+      },
+      {
+        "stage": 4,
+        "tier": "黄",
+        "stars": 4,
+        "realm": "元婴1阶",
+        "cost": 5,
+        "cumulative": 29,
+        "extra_explorations": 16
+      },
+      {
+        "stage": 5,
+        "tier": "黄",
+        "stars": 5,
+        "realm": "出窍1阶",
+        "cost": 7,
+        "cumulative": 36,
+        "extra_explorations": 18
+      },
+      {
+        "stage": 6,
+        "tier": "黄",
+        "stars": 6,
+        "realm": "分神1阶",
+        "cost": 9,
+        "cumulative": 45,
+        "extra_explorations": 20
+      },
+      {
+        "stage": 7,
+        "tier": "黄",
+        "stars": 7,
+        "realm": "合体1阶",
+        "cost": 11,
+        "cumulative": 56,
+        "extra_explorations": 22
+      },
+      {
+        "stage": 8,
+        "tier": "黄",
+        "stars": 8,
+        "realm": "洞虚1阶",
+        "cost": 15,
+        "cumulative": 71,
+        "extra_explorations": 24
+      },
+      {
+        "stage": 9,
+        "tier": "黄",
+        "stars": 9,
+        "realm": "大乘1阶",
+        "cost": 20,
+        "cumulative": 91,
+        "extra_explorations": 26
+      },
+      {
+        "stage": 10,
+        "tier": "红",
+        "stars": 1,
+        "realm": "洞真1阶",
+        "cost": 25,
+        "cumulative": 116,
+        "extra_explorations": 28
+      },
+      {
+        "stage": 11,
+        "tier": "红",
+        "stars": 2,
+        "realm": "散仙1阶",
+        "cost": 30,
+        "cumulative": 146,
+        "extra_explorations": 30
+      },
+      {
+        "stage": 12,
+        "tier": "红",
+        "stars": 3,
+        "realm": "游仙1阶",
+        "cost": 40,
+        "cumulative": 186,
+        "extra_explorations": 32
+      },
+      {
+        "stage": 13,
+        "tier": "红",
+        "stars": 4,
+        "realm": "地仙1阶",
+        "cost": 50,
+        "cumulative": 236,
+        "extra_explorations": 34
+      },
+      {
+        "stage": 14,
+        "tier": "红",
+        "stars": 5,
+        "realm": "天仙1阶",
+        "cost": 60,
+        "cumulative": 296,
+        "extra_explorations": 36
+      },
+      {
+        "stage": 15,
+        "tier": "红",
+        "stars": 6,
+        "realm": "金仙1阶",
+        "cost": 70,
+        "cumulative": 366,
+        "extra_explorations": 38
+      },
+      {
+        "stage": 16,
+        "tier": "红",
+        "stars": 7,
+        "realm": "大罗1阶",
+        "cost": 80,
+        "cumulative": 446,
+        "extra_explorations": 40
+      },
+      {
+        "stage": 17,
+        "tier": "红",
+        "stars": 8,
+        "realm": "玄仙1阶",
+        "cost": 100,
+        "cumulative": 546,
+        "extra_explorations": 42
+      },
+      {
+        "stage": 18,
+        "tier": "红",
+        "stars": 9,
+        "realm": "仙君1阶",
+        "cost": 150,
+        "cumulative": 696,
+        "extra_explorations": 44
+      }
+    ]
+  },
+  {
+    "file": "assets/70bdf60bd7dd28b1dac6dedd.png",
+    "sha256": "b470240318c0d1c15fe43982fb3113137bd2345413daeae7dbefb3dce3282d9a",
+    "guide_id": "676554870316076230",
+    "ordinal": 14,
+    "title": "玄天秘藏 · 元天炉兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FryYdq-bTjCFeFYuEG362aZaCUzK.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "元天炉",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 61,
+        "cost": 25,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "额外耗材锁定器纹重铸，提高品级可多锁"
+      }
+    ],
+    "guide_context": {
+      "realm": "合体6阶",
+      "price": 25
+    }
+  },
+  {
+    "file": "assets/7247f3780a5279b350a8d157.png",
+    "sha256": "7b9b11b35cb4746dbfd626ea8a4ea919378db781c7ce1c97d1191956bedd0602",
+    "guide_id": "676554870316076230",
+    "ordinal": 15,
+    "title": "玄天秘藏 · 天元炉锁定器纹",
+    "review": "完整结构化",
+    "units": "玄天灵液滴数、材料个数、功德点、器纹条数。",
+    "scope": "表题为天元炉，图14游戏面板和APK为元天炉。正文称仙尊1阶解锁升级，与表内上品大罗1阶需区分。",
+    "image_review": "核对表头、三档名称、境界、灵液及其余材料和特效。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpM53mzJPJxDCC4XyiTakvm2MfTI_20251202134955.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "quality": "普通",
+        "realm": "合体6阶",
+        "cost": 25,
+        "cumulative": 25,
+        "other_cost": {},
+        "lock_limit": 1
+      },
+      {
+        "quality": "上品",
+        "realm": "大罗1阶",
+        "cost": 30,
+        "cumulative": 55,
+        "other_cost": {
+          "功德": 500,
+          "赤云石": 1000,
+          "落青岩": 1000
+        },
+        "lock_limit": 2
+      },
+      {
+        "quality": "极品",
+        "realm": "仙尊1阶",
+        "cost": 60,
+        "cumulative": 115,
+        "other_cost": {
+          "功德": 1000,
+          "赤云石": 2000,
+          "落青岩": 2000
+        },
+        "lock_limit": 3
+      }
+    ],
+    "alias": "元天炉"
+  },
+  {
+    "file": "assets/a50277ef832ea974463b1665.png",
+    "sha256": "13234876da0fed34071eec03385eae28dc2b2aff2d2b059ed7b1266da7b010d0",
+    "guide_id": "676554870316076230",
+    "ordinal": 16,
+    "title": "玄天秘藏 · 虚天鼎兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fo14L78gjiHJvJpU5GpXjGnKST_K.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "虚天鼎",
+        "initial_stars": 1,
+        "star_color": "黄",
+        "trial_stage": 71,
+        "cost": 30,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "消耗炼器材料随机炼制法宝，品级提升增加极品概率"
+      }
+    ],
+    "guide_context": {
+      "realm": "洞虚6阶",
+      "price": 30
+    }
+  },
+  {
+    "file": "assets/9daf7cc51c4df30a8f2c600a.png",
+    "sha256": "6fec5293cd1871b857696a71f93ab5d3df559019eeb43b11b22b946287fccd75",
+    "guide_id": "676554870316076230",
+    "ordinal": 17,
+    "title": "玄天秘藏 · 虚天鼎逐星成长",
+    "review": "完整结构化",
+    "units": "玄天灵液滴数，天品概率百分数。",
+    "scope": "首行含兑换价。境界按表逐行保存，不自动补低于前行的要求。红4表写天玄6阶，与APK前一级的升级境界天仙6阶不一致；红9另有境界异文。",
+    "image_review": "核对18行星色星数、效果、境界和两列灵液，逐行验证增量与累计。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fk20BcNjflqJXbGJliL73ZkxIOKI_20250905163906.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "stage": 1,
+        "tier": "黄",
+        "stars": 1,
+        "realm": "洞虚6阶",
+        "cost": 30,
+        "cumulative": 30,
+        "heaven_pct": 1.5
+      },
+      {
+        "stage": 2,
+        "tier": "黄",
+        "stars": 2,
+        "realm": "大乘1阶",
+        "cost": 10,
+        "cumulative": 40,
+        "heaven_pct": 1.7
+      },
+      {
+        "stage": 3,
+        "tier": "黄",
+        "stars": 3,
+        "realm": "大乘6阶",
+        "cost": 12,
+        "cumulative": 52,
+        "heaven_pct": 1.9
+      },
+      {
+        "stage": 4,
+        "tier": "黄",
+        "stars": 4,
+        "realm": "洞真1阶",
+        "cost": 14,
+        "cumulative": 66,
+        "heaven_pct": 2.1
+      },
+      {
+        "stage": 5,
+        "tier": "黄",
+        "stars": 5,
+        "realm": "洞真6阶",
+        "cost": 16,
+        "cumulative": 82,
+        "heaven_pct": 2.3
+      },
+      {
+        "stage": 6,
+        "tier": "黄",
+        "stars": 6,
+        "realm": "散仙1阶",
+        "cost": 18,
+        "cumulative": 100,
+        "heaven_pct": 2.5
+      },
+      {
+        "stage": 7,
+        "tier": "黄",
+        "stars": 7,
+        "realm": "散仙6阶",
+        "cost": 20,
+        "cumulative": 120,
+        "heaven_pct": 2.7
+      },
+      {
+        "stage": 8,
+        "tier": "黄",
+        "stars": 8,
+        "realm": "游仙1阶",
+        "cost": 22,
+        "cumulative": 142,
+        "heaven_pct": 2.9
+      },
+      {
+        "stage": 9,
+        "tier": "黄",
+        "stars": 9,
+        "realm": "游仙6阶",
+        "cost": 24,
+        "cumulative": 166,
+        "heaven_pct": 3.1
+      },
+      {
+        "stage": 10,
+        "tier": "红",
+        "stars": 1,
+        "realm": "地仙1阶",
+        "cost": 26,
+        "cumulative": 192,
+        "heaven_pct": 3.3
+      },
+      {
+        "stage": 11,
+        "tier": "红",
+        "stars": 2,
+        "realm": "地仙6阶",
+        "cost": 28,
+        "cumulative": 220,
+        "heaven_pct": 3.5
+      },
+      {
+        "stage": 12,
+        "tier": "红",
+        "stars": 3,
+        "realm": "天仙1阶",
+        "cost": 30,
+        "cumulative": 250,
+        "heaven_pct": 3.7
+      },
+      {
+        "stage": 13,
+        "tier": "红",
+        "stars": 4,
+        "realm": "天玄6阶",
+        "cost": 32,
+        "cumulative": 282,
+        "heaven_pct": 3.9
+      },
+      {
+        "stage": 14,
+        "tier": "红",
+        "stars": 5,
+        "realm": "金仙1阶",
+        "cost": 34,
+        "cumulative": 316,
+        "heaven_pct": 4.1
+      },
+      {
+        "stage": 15,
+        "tier": "红",
+        "stars": 6,
+        "realm": "金仙6阶",
+        "cost": 36,
+        "cumulative": 352,
+        "heaven_pct": 4.3
+      },
+      {
+        "stage": 16,
+        "tier": "红",
+        "stars": 7,
+        "realm": "大罗1阶",
+        "cost": 38,
+        "cumulative": 390,
+        "heaven_pct": 4.5
+      },
+      {
+        "stage": 17,
+        "tier": "红",
+        "stars": 8,
+        "realm": "大罗6阶",
+        "cost": 40,
+        "cumulative": 430,
+        "heaven_pct": 4.7
+      },
+      {
+        "stage": 18,
+        "tier": "红",
+        "stars": 9,
+        "realm": "仙君1阶",
+        "cost": 42,
+        "cumulative": 472,
+        "heaven_pct": 5
+      }
+    ]
+  },
+  {
+    "file": "assets/a33c2a24709b69bfde0f1003.png",
+    "sha256": "21509584f2aeb8ae21371f0e057924e508a5d5e23ee600db746ecd4c93b7a35a",
+    "guide_id": "676554870316076230",
+    "ordinal": 18,
+    "title": "玄天秘藏 · 极.虚天戒装备样本",
+    "review": "完整结构化",
+    "units": "属性点、星数、可装备件数。",
+    "scope": "器纹为个例，不能按每件固定附加估价。与昆仑戒分开。",
+    "image_review": "核对装备弹窗的销售标志、境界、品质、攻血、三项器纹、攻击范围及同类限用。背景账号资料略。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvcgLHSD8k38GyVFwcvQem-Ej3Tk.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "item": "极.虚天戒",
+        "quality": "九品天级仙器",
+        "required": "大乘1阶",
+        "red_stars": 9,
+        "sellable": false,
+        "attack": 13029,
+        "health": 13900,
+        "attack_range": [
+          12800,
+          13900
+        ],
+        "affixes": {
+          "攻击": 12227,
+          "防御": 11571,
+          "雷抗": 11716
+        },
+        "affix_colors": [
+          "金",
+          "金",
+          "金"
+        ],
+        "material": "虚天石",
+        "limit_same_family": 1
+      }
+    ],
+    "actions": [
+      "脱下",
+      "更换"
+    ]
+  },
+  {
+    "file": "assets/0ff3f017e638045ece0a89b4.png",
+    "sha256": "4e50a0af36592dd8e671bcadce0ac4eab354024e03b697d54b73dc6f39b49c3c",
+    "guide_id": "676554870316076230",
+    "ordinal": 19,
+    "title": "玄天秘藏 · 万妖图兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fv6ItI5pfG6q540-yeqnRrFnEFd9.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "万妖图",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 81,
+        "cost": 35,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "仅吸收天品妖兽精血，吸收种类越多增强越多"
+      }
+    ],
+    "guide_context": {
+      "realm": "洞真1阶",
+      "price": 35
+    }
+  },
+  {
+    "file": "assets/db08e4589b1f85b47d2cbe12.png",
+    "sha256": "8177bdace5d24ef522396c37a54a6ec5b0eb8ef1b5c6ef60c36243259c93b639",
+    "guide_id": "676554870316076230",
+    "ordinal": 20,
+    "title": "玄天秘藏 · 万妖图沐天妖国",
+    "review": "完整结构化",
+    "units": "数量份、属性点、进度个数。",
+    "scope": "仅展示沐天妖国属性。其他九个区域只记录当前进度，不推算相同增益。",
+    "image_review": "核对十个进度及当前页12项精血的三列奖励和吸收状态。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554870316076230",
+    "post_edited_unix": 1764654636,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fqgak11JkwcZ0kTc7f_ZVD3cmWsy.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "三眼猴精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "攻击",
+        "points": 500,
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "赤面猴精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "防御",
+        "points": 500,
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "火目猴精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "生命",
+        "points": 2000,
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "赤焰狼精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "攻击",
+        "points": 500,
+        "row": 2,
+        "column": 1
+      },
+      {
+        "name": "银背狼精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "防御",
+        "points": 500,
+        "row": 2,
+        "column": 2
+      },
+      {
+        "name": "紫焰狼精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "生命",
+        "points": 2000,
+        "row": 2,
+        "column": 3
+      },
+      {
+        "name": "赤炼蛇精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "攻击",
+        "points": 500,
+        "row": 3,
+        "column": 1
+      },
+      {
+        "name": "紫目蛇精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "防御",
+        "points": 500,
+        "row": 3,
+        "column": 2
+      },
+      {
+        "name": "金角蛇精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "生命",
+        "points": 2000,
+        "row": 3,
+        "column": 3
+      },
+      {
+        "name": "独角牛精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "攻击",
+        "points": 500,
+        "row": 4,
+        "column": 1
+      },
+      {
+        "name": "青眼牛精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "防御",
+        "points": 500,
+        "row": 4,
+        "column": 2
+      },
+      {
+        "name": "白纹牛精血（天品）",
+        "count": 1,
+        "absorbed": true,
+        "attribute": "生命",
+        "points": 2000,
+        "row": 4,
+        "column": 3
+      }
+    ],
+    "selected": "沐天妖国",
+    "zone_progress": [
+      {
+        "zone": "沐天妖国",
+        "absorbed": 12,
+        "total": 12
+      },
+      {
+        "zone": "流波妖国",
+        "absorbed": 12,
+        "total": 12
+      },
+      {
+        "zone": "北山妖国",
+        "absorbed": 12,
+        "total": 12
+      },
+      {
+        "zone": "羲和妖国",
+        "absorbed": 11,
+        "total": 12
+      },
+      {
+        "zone": "浮玉妖国",
+        "absorbed": 10,
+        "total": 12
+      },
+      {
+        "zone": "南禺妖国",
+        "absorbed": 12,
+        "total": 12
+      },
+      {
+        "zone": "乐游妖国",
+        "absorbed": 12,
+        "total": 12
+      },
+      {
+        "zone": "离耳妖国",
+        "absorbed": 7,
+        "total": 12
+      },
+      {
+        "zone": "北胸妖国",
+        "absorbed": 0,
+        "total": 12
+      },
+      {
+        "zone": "雕题妖国",
+        "absorbed": 0,
+        "total": 12
+      }
+    ]
+  },
+  {
+    "file": "assets/4db4cf55a01ee964b248181c.png",
+    "sha256": "6a51940ee1f378daf163b91ce12a529ab16e33e91d4992087f5df1ed2d941c8d",
+    "guide_id": "676554726136876456",
+    "ordinal": 1,
+    "title": "玄天秘藏 · 天引罗盘兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FtL-CMByxllDGlGesR1GO2ErTJgE.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "天引罗盘",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 91,
+        "cost": 40,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "在六界寻找隐藏机缘"
+      }
+    ],
+    "guide_context": {
+      "realm": "散仙1阶",
+      "price": 40
+    }
+  },
+  {
+    "file": "assets/abc4da171128cfe955a714bb.png",
+    "sha256": "5a8f74510b7543a639faef05c0a56ba6cb1a5643624d1d3ffb5c2263344a4e0e",
+    "guide_id": "676554726136876456",
+    "ordinal": 2,
+    "title": "玄天秘藏 · 天引罗盘已获机缘",
+    "review": "部分核对",
+    "units": "已获和限额为本。",
+    "scope": "记录能核对名称和进度的12本功法，不能据此估掉率。",
+    "image_review": "核对三界各四本已获得功法。",
+    "unresolved_regions": [
+      "每个分区第二排只露出图标上沿，未提取不可见名称、数量。"
+    ],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmXWijD18NzxvS6GbbESybsumGym.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "realm": "仙界",
+        "skill": "清元心法",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "仙界",
+        "skill": "清元攻诀",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "仙界",
+        "skill": "清元真诀",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "仙界",
+        "skill": "清元身法",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "冥界",
+        "skill": "冥极心法",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "冥界",
+        "skill": "冥极攻诀",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "冥界",
+        "skill": "冥极真诀",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "冥界",
+        "skill": "冥极身法",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "魔界",
+        "skill": "魔煞心法",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "魔界",
+        "skill": "魔煞攻诀",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "魔界",
+        "skill": "魔煞真诀",
+        "obtained": 1,
+        "limit": 1
+      },
+      {
+        "realm": "魔界",
+        "skill": "魔煞身法",
+        "obtained": 1,
+        "limit": 1
+      }
+    ]
+  },
+  {
+    "file": "assets/da93c7e0556528afaec4e904.png",
+    "sha256": "2ddedf31f2c1161e65997da21ebc9a00a0864dd2ab8850ca2f4936ce765ac6d6",
+    "guide_id": "676554726136876456",
+    "ordinal": 3,
+    "title": "玄天秘藏 · 醉仙葫兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmJ5_w5-x5k9qWBunCDAlfT_DG7i.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "醉仙葫",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 101,
+        "cost": 45,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "酿造加强版灵酒，消耗灵力，耗尽后可用玄天灵液补充"
+      }
+    ],
+    "guide_context": {
+      "realm": "游仙6阶",
+      "price": 45
+    }
+  },
+  {
+    "file": "assets/e60aaa5abf7cf038a5996a0f.png",
+    "sha256": "6a59e8c8575197d56312995ce47d441cbaa6dbc4428e2c6e98837d8abde5ba7e",
+    "guide_id": "676554726136876456",
+    "ordinal": 4,
+    "title": "玄天秘藏 · 醉仙葫18种仙品灵酒",
+    "review": "完整结构化",
+    "units": "材料按名称，灵液是普通灵液滴数，灵力单列，效果为点，年份为游戏年。",
+    "scope": "合并材料格写灵酒原酿、仙酒原酿。APK项目名是灵酒原浆、仙酒原浆。按物品说明，机缘加成在修炼加速结束后生效。",
+    "image_review": "核对18行品级与境界、原料、灵液灵力、时效、修速攻闪暴、酿制门槛及图纸来源。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FleP2_BEyB0NqqecU4Fo_-KAOZk_.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "tier": "一品",
+        "name": "千年参酒",
+        "realm": "练气1阶",
+        "materials": [
+          "千年人参",
+          "灵酒原酿"
+        ],
+        "liquid": 100,
+        "energy": 10,
+        "years": 10,
+        "speed": 15,
+        "attack": 40,
+        "dodge": 60,
+        "crit": 60,
+        "brewer": "学徒",
+        "source": "赠送"
+      },
+      {
+        "tier": "二品",
+        "name": "紫乌酒",
+        "realm": "筑基1阶",
+        "materials": [
+          "千年何首乌",
+          "灵酒原酿"
+        ],
+        "liquid": 200,
+        "energy": 20,
+        "years": 10,
+        "speed": 150,
+        "attack": 48,
+        "dodge": 72,
+        "crit": 72,
+        "brewer": "一品灵酒师",
+        "source": "珍宝阁一层"
+      },
+      {
+        "tier": "三品",
+        "name": "虫灵酒",
+        "realm": "金丹1阶",
+        "materials": [
+          "千年虫草",
+          "灵酒原酿"
+        ],
+        "liquid": 300,
+        "energy": 30,
+        "years": 10,
+        "speed": 900,
+        "attack": 56,
+        "dodge": 84,
+        "crit": 84,
+        "brewer": "二品灵酒师",
+        "source": "珍宝阁一层"
+      },
+      {
+        "tier": "四品",
+        "name": "清元灵酒",
+        "realm": "元婴1阶",
+        "materials": [
+          "清灵草",
+          "灵酒原酿"
+        ],
+        "liquid": 400,
+        "energy": 40,
+        "years": 10,
+        "speed": 2700,
+        "attack": 64,
+        "dodge": 96,
+        "crit": 96,
+        "brewer": "三品灵酒师",
+        "source": "珍宝阁二层"
+      },
+      {
+        "tier": "五品",
+        "name": "赤灵醉",
+        "realm": "出窍1阶",
+        "materials": [
+          "血精草",
+          "灵酒原酿"
+        ],
+        "liquid": 500,
+        "energy": 50,
+        "years": 10,
+        "speed": 4500,
+        "attack": 72,
+        "dodge": 108,
+        "crit": 108,
+        "brewer": "四品灵酒师",
+        "source": "珍宝阁二层"
+      },
+      {
+        "tier": "六品",
+        "name": "太玄醉",
+        "realm": "分神1阶",
+        "materials": [
+          "太玄果",
+          "灵酒原酿"
+        ],
+        "liquid": 600,
+        "energy": 60,
+        "years": 10,
+        "speed": 9000,
+        "attack": 80,
+        "dodge": 120,
+        "crit": 120,
+        "brewer": "五品灵酒师",
+        "source": "珍宝阁二层"
+      },
+      {
+        "tier": "七品",
+        "name": "金琼酒",
+        "realm": "合体1阶",
+        "materials": [
+          "千年人参",
+          "千年虫草"
+        ],
+        "liquid": 700,
+        "energy": 70,
+        "years": 10,
+        "speed": 15000,
+        "attack": 88,
+        "dodge": 132,
+        "crit": 132,
+        "brewer": "六品灵酒师",
+        "source": "珍宝阁三层"
+      },
+      {
+        "tier": "八品",
+        "name": "紫清醇",
+        "realm": "洞虚1阶",
+        "materials": [
+          "千年何首乌",
+          "清灵草"
+        ],
+        "liquid": 800,
+        "energy": 80,
+        "years": 10,
+        "speed": 22500,
+        "attack": 96,
+        "dodge": 144,
+        "crit": 144,
+        "brewer": "七品灵酒师",
+        "source": "珍宝阁三层"
+      },
+      {
+        "tier": "九品",
+        "name": "赤元酿",
+        "realm": "大乘1阶",
+        "materials": [
+          "血精草",
+          "太玄果"
+        ],
+        "liquid": 900,
+        "energy": 90,
+        "years": 10,
+        "speed": 30000,
+        "attack": 104,
+        "dodge": 156,
+        "crit": 156,
+        "brewer": "八品灵酒师",
+        "source": "珍宝阁三层"
+      },
+      {
+        "tier": "仙一",
+        "name": "天青酿",
+        "realm": "洞真1阶",
+        "materials": [
+          "天青菊",
+          "仙酒原酿"
+        ],
+        "liquid": 1000,
+        "energy": 100,
+        "years": 10,
+        "speed": 45000,
+        "attack": 112,
+        "dodge": 168,
+        "crit": 168,
+        "brewer": "九品灵酒师",
+        "source": "1星天坊市"
+      },
+      {
+        "tier": "仙二",
+        "name": "白玉醇",
+        "realm": "散仙1阶",
+        "materials": [
+          "活气果",
+          "仙酒原酿"
+        ],
+        "liquid": 1100,
+        "energy": 110,
+        "years": 10,
+        "speed": 60000,
+        "attack": 120,
+        "dodge": 180,
+        "crit": 180,
+        "brewer": "仙1灵酒师",
+        "source": "2星天坊市"
+      },
+      {
+        "tier": "仙三",
+        "name": "醉龙酿",
+        "realm": "游仙1阶",
+        "materials": [
+          "醉龙草",
+          "仙酒原酿"
+        ],
+        "liquid": 1200,
+        "energy": 120,
+        "years": 10,
+        "speed": 75000,
+        "attack": 128,
+        "dodge": 192,
+        "crit": 192,
+        "brewer": "仙2灵酒师",
+        "source": "3星天坊市"
+      },
+      {
+        "tier": "仙四",
+        "name": "朱凤露",
+        "realm": "地仙1阶",
+        "materials": [
+          "朱雀果",
+          "仙酒原酿"
+        ],
+        "liquid": 1300,
+        "energy": 130,
+        "years": 10,
+        "speed": 90000,
+        "attack": 136,
+        "dodge": 204,
+        "crit": 204,
+        "brewer": "仙3灵酒师",
+        "source": "4星天坊市"
+      },
+      {
+        "tier": "仙五",
+        "name": "天龙酝",
+        "realm": "天仙1阶",
+        "materials": [
+          "龙鳞果",
+          "仙酒原酿"
+        ],
+        "liquid": 1400,
+        "energy": 140,
+        "years": 10,
+        "speed": 105000,
+        "attack": 144,
+        "dodge": 216,
+        "crit": 216,
+        "brewer": "仙4灵酒师",
+        "source": "5星天坊市"
+      },
+      {
+        "tier": "仙六",
+        "name": "天香醇",
+        "realm": "金仙1阶",
+        "materials": [
+          "长生果",
+          "仙酒原酿"
+        ],
+        "liquid": 1500,
+        "energy": 150,
+        "years": 10,
+        "speed": 120000,
+        "attack": 152,
+        "dodge": 228,
+        "crit": 228,
+        "brewer": "仙5灵酒师",
+        "source": "6星天坊市"
+      },
+      {
+        "tier": "仙七",
+        "name": "双龙曲",
+        "realm": "金仙6阶",
+        "materials": [
+          "醉龙草",
+          "龙鳞果"
+        ],
+        "liquid": 1600,
+        "energy": 160,
+        "years": 10,
+        "speed": 135000,
+        "attack": 160,
+        "dodge": 240,
+        "crit": 240,
+        "brewer": "仙6灵酒师",
+        "source": "7星天坊市"
+      },
+      {
+        "tier": "仙八",
+        "name": "寒仙醇",
+        "realm": "大罗1阶",
+        "materials": [
+          "天青菊",
+          "长生果"
+        ],
+        "liquid": 1700,
+        "energy": 170,
+        "years": 10,
+        "speed": 150000,
+        "attack": 168,
+        "dodge": 252,
+        "crit": 252,
+        "brewer": "仙7灵酒师",
+        "source": "8星天坊市"
+      },
+      {
+        "tier": "仙九",
+        "name": "龙凤樽",
+        "realm": "大罗6阶",
+        "materials": [
+          "朱雀果",
+          "龙鳞果"
+        ],
+        "liquid": 1800,
+        "energy": 180,
+        "years": 10,
+        "speed": 165000,
+        "attack": 176,
+        "dodge": 264,
+        "crit": 264,
+        "brewer": "仙8灵酒师",
+        "source": "9星天坊市"
+      }
+    ]
+  },
+  {
+    "file": "assets/c06b6ea9abf48e9f50a6cdbc.png",
+    "sha256": "22c6eba8b99cbf6300204f31af1867ec3e19ff483dd661d812114dbf7f3e8dc7",
+    "guide_id": "676554726136876456",
+    "ordinal": 5,
+    "title": "玄天秘藏 · 古帝玉兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FoZTmcAgG5vs1ToAgt0N8UAvtGaL.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "古帝玉",
+        "initial_stars": 1,
+        "star_color": "黄",
+        "trial_stage": 111,
+        "cost": 50,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "增强所有上古仙丹的效果，可强化"
+      }
+    ],
+    "guide_context": {
+      "realm": "地仙6阶",
+      "price": 50
+    }
+  },
+  {
+    "file": "assets/eb8b98d040244bc6f06a945a.png",
+    "sha256": "1a68ded2ca7ff4f3a9748bb13a074afcf9049083650c4846498abe228562fbfc",
+    "guide_id": "676554726136876456",
+    "ordinal": 6,
+    "title": "玄天秘藏 · 古帝玉逐星成长",
+    "review": "完整结构化",
+    "units": "玄天灵液滴数，增幅百分数。",
+    "scope": "首行含兑换价。境界按表逐行保存，不自动补低于前行的要求。限上古仙丹。",
+    "image_review": "核对9行星色星数、效果、境界和两列灵液，逐行验证增量与累计。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FvfNCa5pgcf2snsAlE3n4oiY4vJN.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "stage": 1,
+        "tier": "黄",
+        "stars": 1,
+        "realm": "地仙6阶",
+        "cost": 50,
+        "cumulative": 50,
+        "bonus_pct": 10
+      },
+      {
+        "stage": 2,
+        "tier": "黄",
+        "stars": 2,
+        "realm": "地仙6阶",
+        "cost": 10,
+        "cumulative": 60,
+        "bonus_pct": 15
+      },
+      {
+        "stage": 3,
+        "tier": "黄",
+        "stars": 3,
+        "realm": "天仙1阶",
+        "cost": 20,
+        "cumulative": 80,
+        "bonus_pct": 20
+      },
+      {
+        "stage": 4,
+        "tier": "黄",
+        "stars": 4,
+        "realm": "天仙6阶",
+        "cost": 30,
+        "cumulative": 110,
+        "bonus_pct": 25
+      },
+      {
+        "stage": 5,
+        "tier": "黄",
+        "stars": 5,
+        "realm": "金仙1阶",
+        "cost": 40,
+        "cumulative": 150,
+        "bonus_pct": 30
+      },
+      {
+        "stage": 6,
+        "tier": "黄",
+        "stars": 6,
+        "realm": "金仙6阶",
+        "cost": 50,
+        "cumulative": 200,
+        "bonus_pct": 35
+      },
+      {
+        "stage": 7,
+        "tier": "黄",
+        "stars": 7,
+        "realm": "大罗1阶",
+        "cost": 60,
+        "cumulative": 260,
+        "bonus_pct": 40
+      },
+      {
+        "stage": 8,
+        "tier": "黄",
+        "stars": 8,
+        "realm": "大罗6阶",
+        "cost": 70,
+        "cumulative": 330,
+        "bonus_pct": 45
+      },
+      {
+        "stage": 9,
+        "tier": "黄",
+        "stars": 9,
+        "realm": "仙君1阶",
+        "cost": 80,
+        "cumulative": 410,
+        "bonus_pct": 50
+      }
+    ]
+  },
+  {
+    "file": "assets/b02bca7e55eda2247e244d46.png",
+    "sha256": "27446a8103e11954b88b184f1d9e06c86ac29735b3bcf4d0ccbcb05edbf5554d",
+    "guide_id": "676554726136876456",
+    "ordinal": 7,
+    "title": "玄天秘藏 · 魔神坛兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FpBx10aYFLnnJ2uGGOiRX028ykHP.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "魔神坛",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 111,
+        "cost": 55,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "净化上古魔气，用魔晶召唤上古魔神化身以领悟功法"
+      }
+    ],
+    "guide_context": {
+      "realm": "地仙6阶",
+      "price": 55
+    }
+  },
+  {
+    "file": "assets/812d12248d0d818bdb3e7a50.png",
+    "sha256": "7df07706c18947a4992bb752cc4ae8ff05a447c70d192c4be83170d37947b3bb",
+    "guide_id": "676554726136876456",
+    "ordinal": 8,
+    "title": "玄天秘藏 · 魔神坛30魔诀属性",
+    "review": "完整结构化",
+    "units": "满级属性点、额外伤害百分数。",
+    "scope": "各项为魔诀带给玩家的属性上限，不能当作对应魔神攻防血。空白位置不计加成。",
+    "image_review": "逐行核对名称和六维，交叉核对APK魔诀名称；奇偶行分别为法术与法宝，复算30项合计。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fq_ewhHZy_kL4WkLJNePzu5ranlu.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "sequence": 1,
+        "name": "邪血魔诀",
+        "attack": 1500,
+        "defense": 1500,
+        "health": 7500,
+        "dodge": 1500,
+        "speed": 1500,
+        "crit": 1500,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 2,
+        "name": "黑临魔诀",
+        "attack": 1600,
+        "defense": 1600,
+        "health": 8000,
+        "dodge": 1600,
+        "speed": 1600,
+        "crit": 1600,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 3,
+        "name": "溟泉魔诀",
+        "attack": 1700,
+        "defense": 1700,
+        "health": 8500,
+        "dodge": 1700,
+        "speed": 1700,
+        "crit": 1700,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 4,
+        "name": "焚祭魔诀",
+        "attack": 1800,
+        "defense": 1800,
+        "health": 9000,
+        "dodge": 1800,
+        "speed": 1800,
+        "crit": 1800,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 5,
+        "name": "枯百魔诀",
+        "attack": 1900,
+        "defense": 1900,
+        "health": 9500,
+        "dodge": 1900,
+        "speed": 1900,
+        "crit": 1900,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 6,
+        "name": "厄焱魔诀",
+        "attack": 2000,
+        "defense": 2000,
+        "health": 10000,
+        "dodge": 2000,
+        "speed": 2000,
+        "crit": 2000,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 7,
+        "name": "荒刹魔诀",
+        "attack": 2100,
+        "defense": 2100,
+        "health": 10500,
+        "dodge": 2100,
+        "speed": 2100,
+        "crit": 2100,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 8,
+        "name": "极炙魔诀",
+        "attack": 2200,
+        "defense": 2200,
+        "health": 11000,
+        "dodge": 2200,
+        "speed": 2200,
+        "crit": 2200,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 9,
+        "name": "虚浊魔诀",
+        "attack": 2300,
+        "defense": 2300,
+        "health": 11500,
+        "dodge": 2300,
+        "speed": 2300,
+        "crit": 2300,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 10,
+        "name": "幽戮魔诀",
+        "attack": 2400,
+        "defense": 2400,
+        "health": 12000,
+        "dodge": 2400,
+        "speed": 2400,
+        "crit": 2400,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 11,
+        "name": "重噬魔诀",
+        "attack": 2500,
+        "defense": 2500,
+        "health": 12500,
+        "dodge": 2500,
+        "speed": 2500,
+        "crit": 2500,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 12,
+        "name": "劫剑魔诀",
+        "attack": 2600,
+        "defense": 2600,
+        "health": 13000,
+        "dodge": 2600,
+        "speed": 2600,
+        "crit": 2600,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 13,
+        "name": "沉魄魔诀",
+        "attack": 2700,
+        "defense": 2700,
+        "health": 13500,
+        "dodge": 2700,
+        "speed": 2700,
+        "crit": 2700,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 14,
+        "name": "剡空魔诀",
+        "attack": 2800,
+        "defense": 2800,
+        "health": 14000,
+        "dodge": 2800,
+        "speed": 2800,
+        "crit": 2800,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 15,
+        "name": "灵寂魔诀",
+        "attack": 2900,
+        "defense": 2900,
+        "health": 14500,
+        "dodge": 2900,
+        "speed": 2900,
+        "crit": 2900,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 16,
+        "name": "罗蛊魔诀",
+        "attack": 3000,
+        "defense": 3000,
+        "health": 15000,
+        "dodge": 3000,
+        "speed": 3000,
+        "crit": 3000,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 17,
+        "name": "地潮魔诀",
+        "attack": 3100,
+        "defense": 3100,
+        "health": 15500,
+        "dodge": 3100,
+        "speed": 3100,
+        "crit": 3100,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 18,
+        "name": "苍阎魔诀",
+        "attack": 3200,
+        "defense": 3200,
+        "health": 16000,
+        "dodge": 3200,
+        "speed": 3200,
+        "crit": 3200,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 19,
+        "name": "离灭魔诀",
+        "attack": 3300,
+        "defense": 3300,
+        "health": 16500,
+        "dodge": 3300,
+        "speed": 3300,
+        "crit": 3300,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 20,
+        "name": "阴墟魔诀",
+        "attack": 3400,
+        "defense": 3400,
+        "health": 17000,
+        "dodge": 3400,
+        "speed": 3400,
+        "crit": 3400,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 21,
+        "name": "炎瞑魔诀",
+        "attack": 3500,
+        "defense": 3500,
+        "health": 17500,
+        "dodge": 3500,
+        "speed": 3500,
+        "crit": 3500,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 22,
+        "name": "青魂魔诀",
+        "attack": 3600,
+        "defense": 3600,
+        "health": 18000,
+        "dodge": 3600,
+        "speed": 3600,
+        "crit": 3600,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 23,
+        "name": "万罗魔诀",
+        "attack": 3700,
+        "defense": 3700,
+        "health": 18500,
+        "dodge": 3700,
+        "speed": 3700,
+        "crit": 3700,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 24,
+        "name": "灵宰魔诀",
+        "attack": 3800,
+        "defense": 3800,
+        "health": 19000,
+        "dodge": 3800,
+        "speed": 3800,
+        "crit": 3800,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 25,
+        "name": "离烬魔诀",
+        "attack": 3900,
+        "defense": 3900,
+        "health": 19500,
+        "dodge": 3900,
+        "speed": 3900,
+        "crit": 3900,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 26,
+        "name": "苍蚀魔诀",
+        "attack": 4000,
+        "defense": 4000,
+        "health": 20000,
+        "dodge": 4000,
+        "speed": 4000,
+        "crit": 4000,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 27,
+        "name": "命灾魔诀",
+        "attack": 4100,
+        "defense": 4100,
+        "health": 20500,
+        "dodge": 4100,
+        "speed": 4100,
+        "crit": 4100,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 28,
+        "name": "圣鸣魔诀",
+        "attack": 4200,
+        "defense": 4200,
+        "health": 21000,
+        "dodge": 4200,
+        "speed": 4200,
+        "crit": 4200,
+        "spell_pct": null,
+        "artifact_pct": 1
+      },
+      {
+        "sequence": 29,
+        "name": "幽岁魔诀",
+        "attack": 4300,
+        "defense": 4300,
+        "health": 21500,
+        "dodge": 4300,
+        "speed": 4300,
+        "crit": 4300,
+        "spell_pct": 1,
+        "artifact_pct": null
+      },
+      {
+        "sequence": 30,
+        "name": "天祭魔诀",
+        "attack": 4400,
+        "defense": 4400,
+        "health": 22000,
+        "dodge": 4400,
+        "speed": 4400,
+        "crit": 4400,
+        "spell_pct": null,
+        "artifact_pct": 1
+      }
+    ],
+    "totals": {
+      "attack": 88500,
+      "defense": 88500,
+      "health": 442500,
+      "dodge": 88500,
+      "speed": 88500,
+      "crit": 88500,
+      "spell_pct": 15,
+      "artifact_pct": 15
+    }
+  },
+  {
+    "file": "assets/9d60fa377bdbb461c3993be4.png",
+    "sha256": "f3291d3878192c3af126f32f0bece6235fda72ac322a4421810ed4cddec4544a",
+    "guide_id": "676554726136876456",
+    "ordinal": 9,
+    "title": "玄天秘藏 · 天命坛兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fqq4of3IMHnhz1sg830DLNOiRvVw.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "天命坛",
+        "initial_stars": 1,
+        "star_color": "黄",
+        "trial_stage": 112,
+        "cost": 60,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "凝聚和储存天命，以多余气运提升品级"
+      }
+    ],
+    "guide_context": {
+      "realm": "天仙1阶",
+      "price": 60
+    }
+  },
+  {
+    "file": "assets/2d05dfa9433a74493db3f68b.png",
+    "sha256": "d138da0289b36c9ddcd64b61ef066f75b58bfd3e6a03208ac70f8afcf2c76b18",
+    "guide_id": "676554726136876456",
+    "ordinal": 10,
+    "title": "玄天秘藏 · 天命坛神品候选",
+    "review": "完整结构化",
+    "units": "功法所增加属性的百分数、面板概率百分数。",
+    "scope": "百分比只作用于功法提升部分，当前黄7星神品总概率为0，不能按六项平分。",
+    "image_review": "核对黄7星、神品天命0%和六种道胎各两项属性。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fkar4w7ryAA1uPL74vQ6EMK4Gzis.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "鸿蒙道胎",
+        "bonuses_pct": {
+          "修炼速度": 3,
+          "防御": 3
+        }
+      },
+      {
+        "name": "元始道胎",
+        "bonuses_pct": {
+          "防御": 3,
+          "生命": 3
+        }
+      },
+      {
+        "name": "太上道胎",
+        "bonuses_pct": {
+          "防御": 3,
+          "攻击": 3
+        }
+      },
+      {
+        "name": "混沌道胎",
+        "bonuses_pct": {
+          "攻击": 4,
+          "防御": 2
+        }
+      },
+      {
+        "name": "本源道胎",
+        "bonuses_pct": {
+          "生命": 4,
+          "防御": 2
+        }
+      },
+      {
+        "name": "造化道胎",
+        "bonuses_pct": {
+          "修炼速度": 4,
+          "攻击": 2
+        }
+      }
+    ],
+    "stars": 7,
+    "color": "黄",
+    "quality": "神品",
+    "chance_pct": 0
+  },
+  {
+    "file": "assets/5904bda235284cea2a4871af.png",
+    "sha256": "fc84c68bc1d13d7b47df3f75b562724f8f7737407cb76f5364263ba8fb8e46ec",
+    "guide_id": "676554726136876456",
+    "ordinal": 11,
+    "title": "玄天秘藏 · 生死簿兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fn6ixN5xn_O0T1W_aMuF0DuCE78-.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "生死簿",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 115,
+        "cost": 35,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "录入望乡台因果已了的众生之名，提升属性"
+      }
+    ],
+    "guide_context": {
+      "realm": "金仙1阶",
+      "price": 35,
+      "additional": "通过奈何桥解锁望乡台"
+    }
+  },
+  {
+    "file": "assets/22d0e7a5c621ea859f307e72.png",
+    "sha256": "13c7e7a9608696265bbcfa6b1d79c3c66ce5f3e3598f30c6689607e233bab40a",
+    "guide_id": "676554726136876456",
+    "ordinal": 12,
+    "title": "玄天秘藏 · 九天神藏图兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FrPjn1KFdohaOu1gfCUzj0emo57F.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "九天神藏图",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 116,
+        "cost": 40,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "寻找九天洞府机缘和九颗造化珠，用于修复造化玉碟"
+      }
+    ],
+    "guide_context": {
+      "realm": "大罗1阶",
+      "price": 40,
+      "additional": "进入九天十地"
+    }
+  },
+  {
+    "file": "assets/0a7546c3d92c5e5eff056bbb.png",
+    "sha256": "916a2f765d0c296fc60805f71832e138ead8b303dd7c468fefc282e488f98195",
+    "guide_id": "676554726136876456",
+    "ordinal": 13,
+    "title": "玄天秘藏 · 九天神藏图丹阳神藏机缘",
+    "review": "完整结构化",
+    "units": "持有/需求，封印进度，削弱百分数。",
+    "scope": "仅说明显示的机缘奖励类别，原文些许未给数量。与同帖表格中的丹云名称有异。",
+    "image_review": "核对上方三个区域、持有量与分母，以及下方5条机缘名称、奖励、状态和削弱值。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FmA1T4pVThFQaHQpqlmPCknHglP9.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "encounter": "丹阳·玄天老祖造化天府身",
+        "reward": "丹阳神玉",
+        "state": "已击败",
+        "weaken_pct": 0
+      },
+      {
+        "encounter": "丹阳·玄天老祖造化天机身",
+        "reward": "丹阳神玉",
+        "state": "已击败",
+        "weaken_pct": 0
+      },
+      {
+        "encounter": "丹阳·玄天老祖造化天同身",
+        "reward": "丹阳取宝符钥",
+        "state": "已击败",
+        "weaken_pct": 0
+      },
+      {
+        "encounter": "丹阳·玄天老祖造化天梁身",
+        "reward": "丹阳神玉",
+        "state": "已击败",
+        "weaken_pct": 0
+      },
+      {
+        "encounter": "丹阳·玄天老祖造化天相身",
+        "reward": "丹阳取宝符钥",
+        "state": "已击败",
+        "weaken_pct": 0
+      }
+    ],
+    "heading": "已获得阵杵",
+    "entries": [
+      {
+        "zone": "藏宝楼",
+        "item": "丹阳取宝符钥",
+        "current": 0,
+        "target": 1
+      },
+      {
+        "zone": "悟道崖",
+        "item": "丹阳神玉",
+        "current": 0,
+        "target": 1
+      },
+      {
+        "zone": "藏珠阁",
+        "item": "封印",
+        "current": 8,
+        "target": 8
+      }
+    ]
+  },
+  {
+    "file": "assets/e9b1e93888e3ec6a80b4e20b.png",
+    "sha256": "9e1cf37fab425732bd88395768616e7b481b6ad7c44d72d6319dbcbe59865d0f",
+    "guide_id": "676554726136876456",
+    "ordinal": 14,
+    "title": "玄天秘藏 · 九天神藏图资源汇总",
+    "review": "完整结构化",
+    "units": "材料按个，玄天灵液按滴，攻防生命丹按属性点，神玉说明为一次性修速点。",
+    "scope": "黄色空列无数据，不等于零。神玉各5个，与一次性提升的关系按原图分列，不作乘法。",
+    "image_review": "核对9列名称及前两列13项，检查组数、每组和合计，丹云万年灵髓原文为无。丹云、焚天与同帖界面丹阳及APK丹阳、焚炎异文，按表保留。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fh079VVKE3wDO2YIKZxczslhQfr9.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "丹云神藏",
+        "reward": "玄天灵液",
+        "groups": 11,
+        "per_group": 2,
+        "total": 22,
+        "unit": "滴"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "玄天灵液",
+        "groups": 11,
+        "per_group": 2,
+        "total": 22,
+        "unit": "滴"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "悟道茶",
+        "groups": null,
+        "per_group": null,
+        "total": 10,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "悟道茶",
+        "groups": null,
+        "per_group": null,
+        "total": 10,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "火髓",
+        "groups": 5,
+        "per_group": 50,
+        "total": 250,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "火髓",
+        "groups": 5,
+        "per_group": 55,
+        "total": 275,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "愿力",
+        "groups": 11,
+        "per_group": 1500,
+        "total": 16500,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "愿力",
+        "groups": 10,
+        "per_group": 1600,
+        "total": 16000,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "少量造化灵晶",
+        "groups": 15,
+        "per_group": 100,
+        "total": 1500,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "少量造化灵晶",
+        "groups": 14,
+        "per_group": 200,
+        "total": 2800,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "中量造化灵晶",
+        "groups": 8,
+        "per_group": 120,
+        "total": 960,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "中量造化灵晶",
+        "groups": 8,
+        "per_group": 240,
+        "total": 1920,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "大量造化灵晶",
+        "groups": 4,
+        "per_group": 150,
+        "total": 600,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "大量造化灵晶",
+        "groups": 4,
+        "per_group": 300,
+        "total": 1200,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "神玉",
+        "groups": null,
+        "per_group": null,
+        "total": 5,
+        "unit": "个",
+        "single_use_speed_note": 30000
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "神玉",
+        "groups": null,
+        "per_group": null,
+        "total": 5,
+        "unit": "个",
+        "single_use_speed_note": 35000
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "攻击丹",
+        "groups": 10,
+        "per_group": 100,
+        "total": 1000,
+        "unit": "属性点"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "攻击丹",
+        "groups": 10,
+        "per_group": 110,
+        "total": 1100,
+        "unit": "属性点"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "防御丹",
+        "groups": 10,
+        "per_group": 100,
+        "total": 1000,
+        "unit": "属性点"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "防御丹",
+        "groups": 10,
+        "per_group": 110,
+        "total": 1100,
+        "unit": "属性点"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "生命丹",
+        "groups": 10,
+        "per_group": 100,
+        "total": 1000,
+        "unit": "属性点"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "生命丹",
+        "groups": 10,
+        "per_group": 110,
+        "total": 1100,
+        "unit": "属性点"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "天玄晶",
+        "groups": null,
+        "per_group": null,
+        "total": 1,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "天玄晶",
+        "groups": null,
+        "per_group": null,
+        "total": 1,
+        "unit": "个"
+      },
+      {
+        "name": "丹云神藏",
+        "reward": "万年灵髓",
+        "groups": null,
+        "per_group": null,
+        "total": 0,
+        "unit": "个"
+      },
+      {
+        "name": "焚天神藏",
+        "reward": "万年灵髓",
+        "groups": null,
+        "per_group": null,
+        "total": 1,
+        "unit": "个"
+      }
+    ],
+    "blank_columns": [
+      "晖明神藏",
+      "皓元神藏",
+      "元灵神藏",
+      "太玄神藏",
+      "洞元神藏",
+      "合景神藏",
+      "中极神藏"
+    ]
+  },
+  {
+    "file": "assets/d25fc69487cda83d346741d2.png",
+    "sha256": "54ee1af95177d5599e0633e77fc6cdefef875b4333139c06956696536aac7ef7",
+    "guide_id": "676554726136876456",
+    "ordinal": 15,
+    "title": "玄天秘藏 · 造化玉碟兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FjVaRjv9ypuceFbdSpQ3V3fbN2Wt.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "造化玉碟",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 116,
+        "cost": 45,
+        "observed_balance": 179,
+        "trial_text_color": "红",
+        "effect": "集齐九颗造化珠，修复玉碟以增加属性"
+      }
+    ],
+    "guide_context": {
+      "realm": "大罗1阶",
+      "price": 40,
+      "conflict": "正文40，游戏截图和APK均为45。",
+      "additional": "兑换九天神藏图"
+    }
+  },
+  {
+    "file": "assets/e4608357c1e58eb72e6be91f.png",
+    "sha256": "918cb283b5f080c0f1343250dada063b4814d884b8dfdc4be6be54e7d6d57f74",
+    "guide_id": "676554726136876456",
+    "ordinal": 16,
+    "title": "玄天秘藏 · 造化玉碟各级基础属性",
+    "review": "完整结构化",
+    "units": "完整度等级和属性点。",
+    "scope": "全表末行攻防34125、生命341250，与同帖前文满级攻防24125、生命241250冲突。保留两套来源，不能将属性当作逐级新增。",
+    "image_review": "三栏90行分别核对攻防和生命，1级550保留，2级625起每级攻防增加125，生命为十倍。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FqlK4Z_DScsRcKiACmWNGEq1rn3b.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "grade": 1,
+        "attack": 550,
+        "defense": 550,
+        "health": 5500
+      },
+      {
+        "grade": 2,
+        "attack": 625,
+        "defense": 625,
+        "health": 6250
+      },
+      {
+        "grade": 3,
+        "attack": 750,
+        "defense": 750,
+        "health": 7500
+      },
+      {
+        "grade": 4,
+        "attack": 875,
+        "defense": 875,
+        "health": 8750
+      },
+      {
+        "grade": 5,
+        "attack": 1000,
+        "defense": 1000,
+        "health": 10000
+      },
+      {
+        "grade": 6,
+        "attack": 1125,
+        "defense": 1125,
+        "health": 11250
+      },
+      {
+        "grade": 7,
+        "attack": 1250,
+        "defense": 1250,
+        "health": 12500
+      },
+      {
+        "grade": 8,
+        "attack": 1375,
+        "defense": 1375,
+        "health": 13750
+      },
+      {
+        "grade": 9,
+        "attack": 1500,
+        "defense": 1500,
+        "health": 15000
+      },
+      {
+        "grade": 10,
+        "attack": 1625,
+        "defense": 1625,
+        "health": 16250
+      },
+      {
+        "grade": 11,
+        "attack": 1750,
+        "defense": 1750,
+        "health": 17500
+      },
+      {
+        "grade": 12,
+        "attack": 1875,
+        "defense": 1875,
+        "health": 18750
+      },
+      {
+        "grade": 13,
+        "attack": 2000,
+        "defense": 2000,
+        "health": 20000
+      },
+      {
+        "grade": 14,
+        "attack": 2125,
+        "defense": 2125,
+        "health": 21250
+      },
+      {
+        "grade": 15,
+        "attack": 2250,
+        "defense": 2250,
+        "health": 22500
+      },
+      {
+        "grade": 16,
+        "attack": 2375,
+        "defense": 2375,
+        "health": 23750
+      },
+      {
+        "grade": 17,
+        "attack": 2500,
+        "defense": 2500,
+        "health": 25000
+      },
+      {
+        "grade": 18,
+        "attack": 2625,
+        "defense": 2625,
+        "health": 26250
+      },
+      {
+        "grade": 19,
+        "attack": 2750,
+        "defense": 2750,
+        "health": 27500
+      },
+      {
+        "grade": 20,
+        "attack": 2875,
+        "defense": 2875,
+        "health": 28750
+      },
+      {
+        "grade": 21,
+        "attack": 3000,
+        "defense": 3000,
+        "health": 30000
+      },
+      {
+        "grade": 22,
+        "attack": 3125,
+        "defense": 3125,
+        "health": 31250
+      },
+      {
+        "grade": 23,
+        "attack": 3250,
+        "defense": 3250,
+        "health": 32500
+      },
+      {
+        "grade": 24,
+        "attack": 3375,
+        "defense": 3375,
+        "health": 33750
+      },
+      {
+        "grade": 25,
+        "attack": 3500,
+        "defense": 3500,
+        "health": 35000
+      },
+      {
+        "grade": 26,
+        "attack": 3625,
+        "defense": 3625,
+        "health": 36250
+      },
+      {
+        "grade": 27,
+        "attack": 3750,
+        "defense": 3750,
+        "health": 37500
+      },
+      {
+        "grade": 28,
+        "attack": 3875,
+        "defense": 3875,
+        "health": 38750
+      },
+      {
+        "grade": 29,
+        "attack": 4000,
+        "defense": 4000,
+        "health": 40000
+      },
+      {
+        "grade": 30,
+        "attack": 4125,
+        "defense": 4125,
+        "health": 41250
+      },
+      {
+        "grade": 31,
+        "attack": 4250,
+        "defense": 4250,
+        "health": 42500
+      },
+      {
+        "grade": 32,
+        "attack": 4375,
+        "defense": 4375,
+        "health": 43750
+      },
+      {
+        "grade": 33,
+        "attack": 4500,
+        "defense": 4500,
+        "health": 45000
+      },
+      {
+        "grade": 34,
+        "attack": 4625,
+        "defense": 4625,
+        "health": 46250
+      },
+      {
+        "grade": 35,
+        "attack": 4750,
+        "defense": 4750,
+        "health": 47500
+      },
+      {
+        "grade": 36,
+        "attack": 4875,
+        "defense": 4875,
+        "health": 48750
+      },
+      {
+        "grade": 37,
+        "attack": 5000,
+        "defense": 5000,
+        "health": 50000
+      },
+      {
+        "grade": 38,
+        "attack": 5125,
+        "defense": 5125,
+        "health": 51250
+      },
+      {
+        "grade": 39,
+        "attack": 5250,
+        "defense": 5250,
+        "health": 52500
+      },
+      {
+        "grade": 40,
+        "attack": 5375,
+        "defense": 5375,
+        "health": 53750
+      },
+      {
+        "grade": 41,
+        "attack": 5500,
+        "defense": 5500,
+        "health": 55000
+      },
+      {
+        "grade": 42,
+        "attack": 5625,
+        "defense": 5625,
+        "health": 56250
+      },
+      {
+        "grade": 43,
+        "attack": 5750,
+        "defense": 5750,
+        "health": 57500
+      },
+      {
+        "grade": 44,
+        "attack": 5875,
+        "defense": 5875,
+        "health": 58750
+      },
+      {
+        "grade": 45,
+        "attack": 6000,
+        "defense": 6000,
+        "health": 60000
+      },
+      {
+        "grade": 46,
+        "attack": 6125,
+        "defense": 6125,
+        "health": 61250
+      },
+      {
+        "grade": 47,
+        "attack": 6250,
+        "defense": 6250,
+        "health": 62500
+      },
+      {
+        "grade": 48,
+        "attack": 6375,
+        "defense": 6375,
+        "health": 63750
+      },
+      {
+        "grade": 49,
+        "attack": 6500,
+        "defense": 6500,
+        "health": 65000
+      },
+      {
+        "grade": 50,
+        "attack": 6625,
+        "defense": 6625,
+        "health": 66250
+      },
+      {
+        "grade": 51,
+        "attack": 6750,
+        "defense": 6750,
+        "health": 67500
+      },
+      {
+        "grade": 52,
+        "attack": 6875,
+        "defense": 6875,
+        "health": 68750
+      },
+      {
+        "grade": 53,
+        "attack": 7000,
+        "defense": 7000,
+        "health": 70000
+      },
+      {
+        "grade": 54,
+        "attack": 7125,
+        "defense": 7125,
+        "health": 71250
+      },
+      {
+        "grade": 55,
+        "attack": 7250,
+        "defense": 7250,
+        "health": 72500
+      },
+      {
+        "grade": 56,
+        "attack": 7375,
+        "defense": 7375,
+        "health": 73750
+      },
+      {
+        "grade": 57,
+        "attack": 7500,
+        "defense": 7500,
+        "health": 75000
+      },
+      {
+        "grade": 58,
+        "attack": 7625,
+        "defense": 7625,
+        "health": 76250
+      },
+      {
+        "grade": 59,
+        "attack": 7750,
+        "defense": 7750,
+        "health": 77500
+      },
+      {
+        "grade": 60,
+        "attack": 7875,
+        "defense": 7875,
+        "health": 78750
+      },
+      {
+        "grade": 61,
+        "attack": 8000,
+        "defense": 8000,
+        "health": 80000
+      },
+      {
+        "grade": 62,
+        "attack": 8125,
+        "defense": 8125,
+        "health": 81250
+      },
+      {
+        "grade": 63,
+        "attack": 8250,
+        "defense": 8250,
+        "health": 82500
+      },
+      {
+        "grade": 64,
+        "attack": 8375,
+        "defense": 8375,
+        "health": 83750
+      },
+      {
+        "grade": 65,
+        "attack": 8500,
+        "defense": 8500,
+        "health": 85000
+      },
+      {
+        "grade": 66,
+        "attack": 8625,
+        "defense": 8625,
+        "health": 86250
+      },
+      {
+        "grade": 67,
+        "attack": 8750,
+        "defense": 8750,
+        "health": 87500
+      },
+      {
+        "grade": 68,
+        "attack": 8875,
+        "defense": 8875,
+        "health": 88750
+      },
+      {
+        "grade": 69,
+        "attack": 9000,
+        "defense": 9000,
+        "health": 90000
+      },
+      {
+        "grade": 70,
+        "attack": 9125,
+        "defense": 9125,
+        "health": 91250
+      },
+      {
+        "grade": 71,
+        "attack": 9250,
+        "defense": 9250,
+        "health": 92500
+      },
+      {
+        "grade": 72,
+        "attack": 9375,
+        "defense": 9375,
+        "health": 93750
+      },
+      {
+        "grade": 73,
+        "attack": 9500,
+        "defense": 9500,
+        "health": 95000
+      },
+      {
+        "grade": 74,
+        "attack": 9625,
+        "defense": 9625,
+        "health": 96250
+      },
+      {
+        "grade": 75,
+        "attack": 9750,
+        "defense": 9750,
+        "health": 97500
+      },
+      {
+        "grade": 76,
+        "attack": 9875,
+        "defense": 9875,
+        "health": 98750
+      },
+      {
+        "grade": 77,
+        "attack": 10000,
+        "defense": 10000,
+        "health": 100000
+      },
+      {
+        "grade": 78,
+        "attack": 10125,
+        "defense": 10125,
+        "health": 101250
+      },
+      {
+        "grade": 79,
+        "attack": 10250,
+        "defense": 10250,
+        "health": 102500
+      },
+      {
+        "grade": 80,
+        "attack": 10375,
+        "defense": 10375,
+        "health": 103750
+      },
+      {
+        "grade": 81,
+        "attack": 10500,
+        "defense": 10500,
+        "health": 105000
+      },
+      {
+        "grade": 82,
+        "attack": 10625,
+        "defense": 10625,
+        "health": 106250
+      },
+      {
+        "grade": 83,
+        "attack": 10750,
+        "defense": 10750,
+        "health": 107500
+      },
+      {
+        "grade": 84,
+        "attack": 10875,
+        "defense": 10875,
+        "health": 108750
+      },
+      {
+        "grade": 85,
+        "attack": 11000,
+        "defense": 11000,
+        "health": 110000
+      },
+      {
+        "grade": 86,
+        "attack": 11125,
+        "defense": 11125,
+        "health": 111250
+      },
+      {
+        "grade": 87,
+        "attack": 11250,
+        "defense": 11250,
+        "health": 112500
+      },
+      {
+        "grade": 88,
+        "attack": 11375,
+        "defense": 11375,
+        "health": 113750
+      },
+      {
+        "grade": 89,
+        "attack": 11500,
+        "defense": 11500,
+        "health": 115000
+      },
+      {
+        "grade": 90,
+        "attack": 11625,
+        "defense": 11625,
+        "health": 116250
+      },
+      {
+        "grade": 91,
+        "attack": 11750,
+        "defense": 11750,
+        "health": 117500
+      },
+      {
+        "grade": 92,
+        "attack": 11875,
+        "defense": 11875,
+        "health": 118750
+      },
+      {
+        "grade": 93,
+        "attack": 12000,
+        "defense": 12000,
+        "health": 120000
+      },
+      {
+        "grade": 94,
+        "attack": 12125,
+        "defense": 12125,
+        "health": 121250
+      },
+      {
+        "grade": 95,
+        "attack": 12250,
+        "defense": 12250,
+        "health": 122500
+      },
+      {
+        "grade": 96,
+        "attack": 12375,
+        "defense": 12375,
+        "health": 123750
+      },
+      {
+        "grade": 97,
+        "attack": 12500,
+        "defense": 12500,
+        "health": 125000
+      },
+      {
+        "grade": 98,
+        "attack": 12625,
+        "defense": 12625,
+        "health": 126250
+      },
+      {
+        "grade": 99,
+        "attack": 12750,
+        "defense": 12750,
+        "health": 127500
+      },
+      {
+        "grade": 100,
+        "attack": 12875,
+        "defense": 12875,
+        "health": 128750
+      },
+      {
+        "grade": 101,
+        "attack": 13000,
+        "defense": 13000,
+        "health": 130000
+      },
+      {
+        "grade": 102,
+        "attack": 13125,
+        "defense": 13125,
+        "health": 131250
+      },
+      {
+        "grade": 103,
+        "attack": 13250,
+        "defense": 13250,
+        "health": 132500
+      },
+      {
+        "grade": 104,
+        "attack": 13375,
+        "defense": 13375,
+        "health": 133750
+      },
+      {
+        "grade": 105,
+        "attack": 13500,
+        "defense": 13500,
+        "health": 135000
+      },
+      {
+        "grade": 106,
+        "attack": 13625,
+        "defense": 13625,
+        "health": 136250
+      },
+      {
+        "grade": 107,
+        "attack": 13750,
+        "defense": 13750,
+        "health": 137500
+      },
+      {
+        "grade": 108,
+        "attack": 13875,
+        "defense": 13875,
+        "health": 138750
+      },
+      {
+        "grade": 109,
+        "attack": 14000,
+        "defense": 14000,
+        "health": 140000
+      },
+      {
+        "grade": 110,
+        "attack": 14125,
+        "defense": 14125,
+        "health": 141250
+      },
+      {
+        "grade": 111,
+        "attack": 14250,
+        "defense": 14250,
+        "health": 142500
+      },
+      {
+        "grade": 112,
+        "attack": 14375,
+        "defense": 14375,
+        "health": 143750
+      },
+      {
+        "grade": 113,
+        "attack": 14500,
+        "defense": 14500,
+        "health": 145000
+      },
+      {
+        "grade": 114,
+        "attack": 14625,
+        "defense": 14625,
+        "health": 146250
+      },
+      {
+        "grade": 115,
+        "attack": 14750,
+        "defense": 14750,
+        "health": 147500
+      },
+      {
+        "grade": 116,
+        "attack": 14875,
+        "defense": 14875,
+        "health": 148750
+      },
+      {
+        "grade": 117,
+        "attack": 15000,
+        "defense": 15000,
+        "health": 150000
+      },
+      {
+        "grade": 118,
+        "attack": 15125,
+        "defense": 15125,
+        "health": 151250
+      },
+      {
+        "grade": 119,
+        "attack": 15250,
+        "defense": 15250,
+        "health": 152500
+      },
+      {
+        "grade": 120,
+        "attack": 15375,
+        "defense": 15375,
+        "health": 153750
+      },
+      {
+        "grade": 121,
+        "attack": 15500,
+        "defense": 15500,
+        "health": 155000
+      },
+      {
+        "grade": 122,
+        "attack": 15625,
+        "defense": 15625,
+        "health": 156250
+      },
+      {
+        "grade": 123,
+        "attack": 15750,
+        "defense": 15750,
+        "health": 157500
+      },
+      {
+        "grade": 124,
+        "attack": 15875,
+        "defense": 15875,
+        "health": 158750
+      },
+      {
+        "grade": 125,
+        "attack": 16000,
+        "defense": 16000,
+        "health": 160000
+      },
+      {
+        "grade": 126,
+        "attack": 16125,
+        "defense": 16125,
+        "health": 161250
+      },
+      {
+        "grade": 127,
+        "attack": 16250,
+        "defense": 16250,
+        "health": 162500
+      },
+      {
+        "grade": 128,
+        "attack": 16375,
+        "defense": 16375,
+        "health": 163750
+      },
+      {
+        "grade": 129,
+        "attack": 16500,
+        "defense": 16500,
+        "health": 165000
+      },
+      {
+        "grade": 130,
+        "attack": 16625,
+        "defense": 16625,
+        "health": 166250
+      },
+      {
+        "grade": 131,
+        "attack": 16750,
+        "defense": 16750,
+        "health": 167500
+      },
+      {
+        "grade": 132,
+        "attack": 16875,
+        "defense": 16875,
+        "health": 168750
+      },
+      {
+        "grade": 133,
+        "attack": 17000,
+        "defense": 17000,
+        "health": 170000
+      },
+      {
+        "grade": 134,
+        "attack": 17125,
+        "defense": 17125,
+        "health": 171250
+      },
+      {
+        "grade": 135,
+        "attack": 17250,
+        "defense": 17250,
+        "health": 172500
+      },
+      {
+        "grade": 136,
+        "attack": 17375,
+        "defense": 17375,
+        "health": 173750
+      },
+      {
+        "grade": 137,
+        "attack": 17500,
+        "defense": 17500,
+        "health": 175000
+      },
+      {
+        "grade": 138,
+        "attack": 17625,
+        "defense": 17625,
+        "health": 176250
+      },
+      {
+        "grade": 139,
+        "attack": 17750,
+        "defense": 17750,
+        "health": 177500
+      },
+      {
+        "grade": 140,
+        "attack": 17875,
+        "defense": 17875,
+        "health": 178750
+      },
+      {
+        "grade": 141,
+        "attack": 18000,
+        "defense": 18000,
+        "health": 180000
+      },
+      {
+        "grade": 142,
+        "attack": 18125,
+        "defense": 18125,
+        "health": 181250
+      },
+      {
+        "grade": 143,
+        "attack": 18250,
+        "defense": 18250,
+        "health": 182500
+      },
+      {
+        "grade": 144,
+        "attack": 18375,
+        "defense": 18375,
+        "health": 183750
+      },
+      {
+        "grade": 145,
+        "attack": 18500,
+        "defense": 18500,
+        "health": 185000
+      },
+      {
+        "grade": 146,
+        "attack": 18625,
+        "defense": 18625,
+        "health": 186250
+      },
+      {
+        "grade": 147,
+        "attack": 18750,
+        "defense": 18750,
+        "health": 187500
+      },
+      {
+        "grade": 148,
+        "attack": 18875,
+        "defense": 18875,
+        "health": 188750
+      },
+      {
+        "grade": 149,
+        "attack": 19000,
+        "defense": 19000,
+        "health": 190000
+      },
+      {
+        "grade": 150,
+        "attack": 19125,
+        "defense": 19125,
+        "health": 191250
+      },
+      {
+        "grade": 151,
+        "attack": 19250,
+        "defense": 19250,
+        "health": 192500
+      },
+      {
+        "grade": 152,
+        "attack": 19375,
+        "defense": 19375,
+        "health": 193750
+      },
+      {
+        "grade": 153,
+        "attack": 19500,
+        "defense": 19500,
+        "health": 195000
+      },
+      {
+        "grade": 154,
+        "attack": 19625,
+        "defense": 19625,
+        "health": 196250
+      },
+      {
+        "grade": 155,
+        "attack": 19750,
+        "defense": 19750,
+        "health": 197500
+      },
+      {
+        "grade": 156,
+        "attack": 19875,
+        "defense": 19875,
+        "health": 198750
+      },
+      {
+        "grade": 157,
+        "attack": 20000,
+        "defense": 20000,
+        "health": 200000
+      },
+      {
+        "grade": 158,
+        "attack": 20125,
+        "defense": 20125,
+        "health": 201250
+      },
+      {
+        "grade": 159,
+        "attack": 20250,
+        "defense": 20250,
+        "health": 202500
+      },
+      {
+        "grade": 160,
+        "attack": 20375,
+        "defense": 20375,
+        "health": 203750
+      },
+      {
+        "grade": 161,
+        "attack": 20500,
+        "defense": 20500,
+        "health": 205000
+      },
+      {
+        "grade": 162,
+        "attack": 20625,
+        "defense": 20625,
+        "health": 206250
+      },
+      {
+        "grade": 163,
+        "attack": 20750,
+        "defense": 20750,
+        "health": 207500
+      },
+      {
+        "grade": 164,
+        "attack": 20875,
+        "defense": 20875,
+        "health": 208750
+      },
+      {
+        "grade": 165,
+        "attack": 21000,
+        "defense": 21000,
+        "health": 210000
+      },
+      {
+        "grade": 166,
+        "attack": 21125,
+        "defense": 21125,
+        "health": 211250
+      },
+      {
+        "grade": 167,
+        "attack": 21250,
+        "defense": 21250,
+        "health": 212500
+      },
+      {
+        "grade": 168,
+        "attack": 21375,
+        "defense": 21375,
+        "health": 213750
+      },
+      {
+        "grade": 169,
+        "attack": 21500,
+        "defense": 21500,
+        "health": 215000
+      },
+      {
+        "grade": 170,
+        "attack": 21625,
+        "defense": 21625,
+        "health": 216250
+      },
+      {
+        "grade": 171,
+        "attack": 21750,
+        "defense": 21750,
+        "health": 217500
+      },
+      {
+        "grade": 172,
+        "attack": 21875,
+        "defense": 21875,
+        "health": 218750
+      },
+      {
+        "grade": 173,
+        "attack": 22000,
+        "defense": 22000,
+        "health": 220000
+      },
+      {
+        "grade": 174,
+        "attack": 22125,
+        "defense": 22125,
+        "health": 221250
+      },
+      {
+        "grade": 175,
+        "attack": 22250,
+        "defense": 22250,
+        "health": 222500
+      },
+      {
+        "grade": 176,
+        "attack": 22375,
+        "defense": 22375,
+        "health": 223750
+      },
+      {
+        "grade": 177,
+        "attack": 22500,
+        "defense": 22500,
+        "health": 225000
+      },
+      {
+        "grade": 178,
+        "attack": 22625,
+        "defense": 22625,
+        "health": 226250
+      },
+      {
+        "grade": 179,
+        "attack": 22750,
+        "defense": 22750,
+        "health": 227500
+      },
+      {
+        "grade": 180,
+        "attack": 22875,
+        "defense": 22875,
+        "health": 228750
+      },
+      {
+        "grade": 181,
+        "attack": 23000,
+        "defense": 23000,
+        "health": 230000
+      },
+      {
+        "grade": 182,
+        "attack": 23125,
+        "defense": 23125,
+        "health": 231250
+      },
+      {
+        "grade": 183,
+        "attack": 23250,
+        "defense": 23250,
+        "health": 232500
+      },
+      {
+        "grade": 184,
+        "attack": 23375,
+        "defense": 23375,
+        "health": 233750
+      },
+      {
+        "grade": 185,
+        "attack": 23500,
+        "defense": 23500,
+        "health": 235000
+      },
+      {
+        "grade": 186,
+        "attack": 23625,
+        "defense": 23625,
+        "health": 236250
+      },
+      {
+        "grade": 187,
+        "attack": 23750,
+        "defense": 23750,
+        "health": 237500
+      },
+      {
+        "grade": 188,
+        "attack": 23875,
+        "defense": 23875,
+        "health": 238750
+      },
+      {
+        "grade": 189,
+        "attack": 24000,
+        "defense": 24000,
+        "health": 240000
+      },
+      {
+        "grade": 190,
+        "attack": 24125,
+        "defense": 24125,
+        "health": 241250
+      },
+      {
+        "grade": 191,
+        "attack": 24250,
+        "defense": 24250,
+        "health": 242500
+      },
+      {
+        "grade": 192,
+        "attack": 24375,
+        "defense": 24375,
+        "health": 243750
+      },
+      {
+        "grade": 193,
+        "attack": 24500,
+        "defense": 24500,
+        "health": 245000
+      },
+      {
+        "grade": 194,
+        "attack": 24625,
+        "defense": 24625,
+        "health": 246250
+      },
+      {
+        "grade": 195,
+        "attack": 24750,
+        "defense": 24750,
+        "health": 247500
+      },
+      {
+        "grade": 196,
+        "attack": 24875,
+        "defense": 24875,
+        "health": 248750
+      },
+      {
+        "grade": 197,
+        "attack": 25000,
+        "defense": 25000,
+        "health": 250000
+      },
+      {
+        "grade": 198,
+        "attack": 25125,
+        "defense": 25125,
+        "health": 251250
+      },
+      {
+        "grade": 199,
+        "attack": 25250,
+        "defense": 25250,
+        "health": 252500
+      },
+      {
+        "grade": 200,
+        "attack": 25375,
+        "defense": 25375,
+        "health": 253750
+      },
+      {
+        "grade": 201,
+        "attack": 25500,
+        "defense": 25500,
+        "health": 255000
+      },
+      {
+        "grade": 202,
+        "attack": 25625,
+        "defense": 25625,
+        "health": 256250
+      },
+      {
+        "grade": 203,
+        "attack": 25750,
+        "defense": 25750,
+        "health": 257500
+      },
+      {
+        "grade": 204,
+        "attack": 25875,
+        "defense": 25875,
+        "health": 258750
+      },
+      {
+        "grade": 205,
+        "attack": 26000,
+        "defense": 26000,
+        "health": 260000
+      },
+      {
+        "grade": 206,
+        "attack": 26125,
+        "defense": 26125,
+        "health": 261250
+      },
+      {
+        "grade": 207,
+        "attack": 26250,
+        "defense": 26250,
+        "health": 262500
+      },
+      {
+        "grade": 208,
+        "attack": 26375,
+        "defense": 26375,
+        "health": 263750
+      },
+      {
+        "grade": 209,
+        "attack": 26500,
+        "defense": 26500,
+        "health": 265000
+      },
+      {
+        "grade": 210,
+        "attack": 26625,
+        "defense": 26625,
+        "health": 266250
+      },
+      {
+        "grade": 211,
+        "attack": 26750,
+        "defense": 26750,
+        "health": 267500
+      },
+      {
+        "grade": 212,
+        "attack": 26875,
+        "defense": 26875,
+        "health": 268750
+      },
+      {
+        "grade": 213,
+        "attack": 27000,
+        "defense": 27000,
+        "health": 270000
+      },
+      {
+        "grade": 214,
+        "attack": 27125,
+        "defense": 27125,
+        "health": 271250
+      },
+      {
+        "grade": 215,
+        "attack": 27250,
+        "defense": 27250,
+        "health": 272500
+      },
+      {
+        "grade": 216,
+        "attack": 27375,
+        "defense": 27375,
+        "health": 273750
+      },
+      {
+        "grade": 217,
+        "attack": 27500,
+        "defense": 27500,
+        "health": 275000
+      },
+      {
+        "grade": 218,
+        "attack": 27625,
+        "defense": 27625,
+        "health": 276250
+      },
+      {
+        "grade": 219,
+        "attack": 27750,
+        "defense": 27750,
+        "health": 277500
+      },
+      {
+        "grade": 220,
+        "attack": 27875,
+        "defense": 27875,
+        "health": 278750
+      },
+      {
+        "grade": 221,
+        "attack": 28000,
+        "defense": 28000,
+        "health": 280000
+      },
+      {
+        "grade": 222,
+        "attack": 28125,
+        "defense": 28125,
+        "health": 281250
+      },
+      {
+        "grade": 223,
+        "attack": 28250,
+        "defense": 28250,
+        "health": 282500
+      },
+      {
+        "grade": 224,
+        "attack": 28375,
+        "defense": 28375,
+        "health": 283750
+      },
+      {
+        "grade": 225,
+        "attack": 28500,
+        "defense": 28500,
+        "health": 285000
+      },
+      {
+        "grade": 226,
+        "attack": 28625,
+        "defense": 28625,
+        "health": 286250
+      },
+      {
+        "grade": 227,
+        "attack": 28750,
+        "defense": 28750,
+        "health": 287500
+      },
+      {
+        "grade": 228,
+        "attack": 28875,
+        "defense": 28875,
+        "health": 288750
+      },
+      {
+        "grade": 229,
+        "attack": 29000,
+        "defense": 29000,
+        "health": 290000
+      },
+      {
+        "grade": 230,
+        "attack": 29125,
+        "defense": 29125,
+        "health": 291250
+      },
+      {
+        "grade": 231,
+        "attack": 29250,
+        "defense": 29250,
+        "health": 292500
+      },
+      {
+        "grade": 232,
+        "attack": 29375,
+        "defense": 29375,
+        "health": 293750
+      },
+      {
+        "grade": 233,
+        "attack": 29500,
+        "defense": 29500,
+        "health": 295000
+      },
+      {
+        "grade": 234,
+        "attack": 29625,
+        "defense": 29625,
+        "health": 296250
+      },
+      {
+        "grade": 235,
+        "attack": 29750,
+        "defense": 29750,
+        "health": 297500
+      },
+      {
+        "grade": 236,
+        "attack": 29875,
+        "defense": 29875,
+        "health": 298750
+      },
+      {
+        "grade": 237,
+        "attack": 30000,
+        "defense": 30000,
+        "health": 300000
+      },
+      {
+        "grade": 238,
+        "attack": 30125,
+        "defense": 30125,
+        "health": 301250
+      },
+      {
+        "grade": 239,
+        "attack": 30250,
+        "defense": 30250,
+        "health": 302500
+      },
+      {
+        "grade": 240,
+        "attack": 30375,
+        "defense": 30375,
+        "health": 303750
+      },
+      {
+        "grade": 241,
+        "attack": 30500,
+        "defense": 30500,
+        "health": 305000
+      },
+      {
+        "grade": 242,
+        "attack": 30625,
+        "defense": 30625,
+        "health": 306250
+      },
+      {
+        "grade": 243,
+        "attack": 30750,
+        "defense": 30750,
+        "health": 307500
+      },
+      {
+        "grade": 244,
+        "attack": 30875,
+        "defense": 30875,
+        "health": 308750
+      },
+      {
+        "grade": 245,
+        "attack": 31000,
+        "defense": 31000,
+        "health": 310000
+      },
+      {
+        "grade": 246,
+        "attack": 31125,
+        "defense": 31125,
+        "health": 311250
+      },
+      {
+        "grade": 247,
+        "attack": 31250,
+        "defense": 31250,
+        "health": 312500
+      },
+      {
+        "grade": 248,
+        "attack": 31375,
+        "defense": 31375,
+        "health": 313750
+      },
+      {
+        "grade": 249,
+        "attack": 31500,
+        "defense": 31500,
+        "health": 315000
+      },
+      {
+        "grade": 250,
+        "attack": 31625,
+        "defense": 31625,
+        "health": 316250
+      },
+      {
+        "grade": 251,
+        "attack": 31750,
+        "defense": 31750,
+        "health": 317500
+      },
+      {
+        "grade": 252,
+        "attack": 31875,
+        "defense": 31875,
+        "health": 318750
+      },
+      {
+        "grade": 253,
+        "attack": 32000,
+        "defense": 32000,
+        "health": 320000
+      },
+      {
+        "grade": 254,
+        "attack": 32125,
+        "defense": 32125,
+        "health": 321250
+      },
+      {
+        "grade": 255,
+        "attack": 32250,
+        "defense": 32250,
+        "health": 322500
+      },
+      {
+        "grade": 256,
+        "attack": 32375,
+        "defense": 32375,
+        "health": 323750
+      },
+      {
+        "grade": 257,
+        "attack": 32500,
+        "defense": 32500,
+        "health": 325000
+      },
+      {
+        "grade": 258,
+        "attack": 32625,
+        "defense": 32625,
+        "health": 326250
+      },
+      {
+        "grade": 259,
+        "attack": 32750,
+        "defense": 32750,
+        "health": 327500
+      },
+      {
+        "grade": 260,
+        "attack": 32875,
+        "defense": 32875,
+        "health": 328750
+      },
+      {
+        "grade": 261,
+        "attack": 33000,
+        "defense": 33000,
+        "health": 330000
+      },
+      {
+        "grade": 262,
+        "attack": 33125,
+        "defense": 33125,
+        "health": 331250
+      },
+      {
+        "grade": 263,
+        "attack": 33250,
+        "defense": 33250,
+        "health": 332500
+      },
+      {
+        "grade": 264,
+        "attack": 33375,
+        "defense": 33375,
+        "health": 333750
+      },
+      {
+        "grade": 265,
+        "attack": 33500,
+        "defense": 33500,
+        "health": 335000
+      },
+      {
+        "grade": 266,
+        "attack": 33625,
+        "defense": 33625,
+        "health": 336250
+      },
+      {
+        "grade": 267,
+        "attack": 33750,
+        "defense": 33750,
+        "health": 337500
+      },
+      {
+        "grade": 268,
+        "attack": 33875,
+        "defense": 33875,
+        "health": 338750
+      },
+      {
+        "grade": 269,
+        "attack": 34000,
+        "defense": 34000,
+        "health": 340000
+      },
+      {
+        "grade": 270,
+        "attack": 34125,
+        "defense": 34125,
+        "health": 341250
+      }
+    ],
+    "guide_context": {
+      "max_attack": 24125,
+      "max_defense": 24125,
+      "max_health": 241250
+    }
+  },
+  {
+    "file": "assets/f24c0ab683045da360d48c19.png",
+    "sha256": "2b523ff11164c36db0476a9a8b34a3a5f6343fd2bc806604864dcdcfcbef7d6b",
+    "guide_id": "676554726136876456",
+    "ordinal": 17,
+    "title": "玄天秘藏 · 单个造化珠升级",
+    "review": "完整结构化",
+    "units": "增幅百分数、造化之炁、愿力；产量按原图每百年。",
+    "scope": "仅一个珠子。原表将每日获取与每百年并列，保留百年口径。首品升级费用为空。",
+    "image_review": "核对18品加成、年产、两种升级成本及累计，独立复核两列累计和。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkYRkFvAfYo8jmzrQVZLTyLbdz9T.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "grade": 1,
+        "bonus_pct": 0.3,
+        "qi_per_100_years": 50,
+        "qi": null,
+        "wish": null,
+        "acc_qi": 0,
+        "acc_wish": 0
+      },
+      {
+        "grade": 2,
+        "bonus_pct": 0.6,
+        "qi_per_100_years": 55,
+        "qi": 30,
+        "wish": 100,
+        "acc_qi": 30,
+        "acc_wish": 100
+      },
+      {
+        "grade": 3,
+        "bonus_pct": 0.9,
+        "qi_per_100_years": 60,
+        "qi": 50,
+        "wish": 150,
+        "acc_qi": 80,
+        "acc_wish": 250
+      },
+      {
+        "grade": 4,
+        "bonus_pct": 1.2,
+        "qi_per_100_years": 65,
+        "qi": 72,
+        "wish": 200,
+        "acc_qi": 152,
+        "acc_wish": 450
+      },
+      {
+        "grade": 5,
+        "bonus_pct": 1.5,
+        "qi_per_100_years": 70,
+        "qi": 98,
+        "wish": 250,
+        "acc_qi": 250,
+        "acc_wish": 700
+      },
+      {
+        "grade": 6,
+        "bonus_pct": 1.8,
+        "qi_per_100_years": 75,
+        "qi": 130,
+        "wish": 300,
+        "acc_qi": 380,
+        "acc_wish": 1000
+      },
+      {
+        "grade": 7,
+        "bonus_pct": 2.1,
+        "qi_per_100_years": 80,
+        "qi": 170,
+        "wish": 350,
+        "acc_qi": 550,
+        "acc_wish": 1350
+      },
+      {
+        "grade": 8,
+        "bonus_pct": 2.4,
+        "qi_per_100_years": 85,
+        "qi": 220,
+        "wish": 400,
+        "acc_qi": 770,
+        "acc_wish": 1750
+      },
+      {
+        "grade": 9,
+        "bonus_pct": 2.7,
+        "qi_per_100_years": 90,
+        "qi": 282,
+        "wish": 450,
+        "acc_qi": 1052,
+        "acc_wish": 2200
+      },
+      {
+        "grade": 10,
+        "bonus_pct": 3.0,
+        "qi_per_100_years": 95,
+        "qi": 358,
+        "wish": 500,
+        "acc_qi": 1410,
+        "acc_wish": 2700
+      },
+      {
+        "grade": 11,
+        "bonus_pct": 3.3,
+        "qi_per_100_years": 100,
+        "qi": 450,
+        "wish": 550,
+        "acc_qi": 1860,
+        "acc_wish": 3250
+      },
+      {
+        "grade": 12,
+        "bonus_pct": 3.6,
+        "qi_per_100_years": 105,
+        "qi": 560,
+        "wish": 600,
+        "acc_qi": 2420,
+        "acc_wish": 3850
+      },
+      {
+        "grade": 13,
+        "bonus_pct": 3.9,
+        "qi_per_100_years": 110,
+        "qi": 690,
+        "wish": 650,
+        "acc_qi": 3110,
+        "acc_wish": 4500
+      },
+      {
+        "grade": 14,
+        "bonus_pct": 4.2,
+        "qi_per_100_years": 115,
+        "qi": 842,
+        "wish": 700,
+        "acc_qi": 3952,
+        "acc_wish": 5200
+      },
+      {
+        "grade": 15,
+        "bonus_pct": 4.5,
+        "qi_per_100_years": 120,
+        "qi": 1018,
+        "wish": 750,
+        "acc_qi": 4970,
+        "acc_wish": 5950
+      },
+      {
+        "grade": 16,
+        "bonus_pct": 4.8,
+        "qi_per_100_years": 125,
+        "qi": 1220,
+        "wish": 800,
+        "acc_qi": 6190,
+        "acc_wish": 6750
+      },
+      {
+        "grade": 17,
+        "bonus_pct": 5.1,
+        "qi_per_100_years": 130,
+        "qi": 1450,
+        "wish": 850,
+        "acc_qi": 7640,
+        "acc_wish": 7600
+      },
+      {
+        "grade": 18,
+        "bonus_pct": 5.4,
+        "qi_per_100_years": 135,
+        "qi": 1710,
+        "wish": 900,
+        "acc_qi": 9350,
+        "acc_wish": 8500
+      }
+    ]
+  },
+  {
+    "file": "assets/b5cdb3838381da3e486c315b.png",
+    "sha256": "8649cbb5716d0e8b468e2c06df72f72a3f46da8912d951b0828d2694aafe8203",
+    "guide_id": "676554726136876456",
+    "ordinal": 18,
+    "title": "玄天秘藏 · 荒塔本源兑换面板",
+    "review": "完整结构化",
+    "units": "星数、玄天试炼重数、玄天灵液滴数。",
+    "scope": "界面余额仅为截图时点，作用取说明区摘要，解锁境界为作者正文条件，不能将试炼层号直接换算为人物境界。",
+    "image_review": "核对竖排名称、余额、说明、星色和数量、门槛、报价。额外记录画面红字的两个强制条件。",
+    "unresolved_regions": [],
+    "version": "攻略自述3.2，截图版本未标明",
+    "author": "伸爪爪剑圣",
+    "source_post": "https://www.taptap.cn/moment/676554726136876456",
+    "post_edited_unix": 1764654685,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fn_bWGE9iuL938A0oAhWRMb2uAG5_20251202132539.png",
+    "confidence": "原图已目视复核，正文建议仅代表作者。与APK 1.1.6按字段交叉验证，当前版本待核。",
+    "records": [
+      {
+        "name": "荒塔本源",
+        "initial_stars": 9,
+        "star_color": "红",
+        "trial_stage": 120,
+        "cost": 60,
+        "observed_balance": 104,
+        "trial_text_color": "绿",
+        "effect": "收集荒塔之源逐步修复以提升实力",
+        "requires": [
+          "进入无尽荒域",
+          "道源殿70品"
+        ]
+      }
+    ],
+    "guide_context": {
+      "realm": "仙尊1阶",
+      "price": 60
+    }
+  }
+]

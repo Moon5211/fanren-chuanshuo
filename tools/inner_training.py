@@ -1,6 +1,8 @@
 """Compare upgrade routes using exact APK costs and reviewed image gains."""
 import argparse
 import json
+import math
+import re
 import sqlite3
 from pathlib import Path
 
@@ -11,6 +13,8 @@ def catalog(db):
     db.row_factory = sqlite3.Row
     evidence = json.loads((ROOT / "research/inner_training.json").read_text(encoding="utf-8"))
     gains = evidence["gains_by_id"]
+    transcriptions = json.loads((ROOT / "research/round5_tables.json").read_text(encoding="utf-8"))
+    details = {r["apk_id"]:r for t in transcriptions if t["source_image"]==28 for r in t["records"]}
     query = """SELECT t.*,l._name AS unlock FROM apk_tableinnertraining t
                LEFT JOIN apk_tablelevel l ON l._level=t._Level2 ORDER BY t._ID"""
     for row in db.execute(query):
@@ -18,10 +22,17 @@ def catalog(db):
         cap = row["_Max"]
         total = gains[code - 1] if code <= len(gains) else None
         costs = [int(row[f"_Cost{i}"]) for i in range(1, cap + 1)]
+        shown = details.get(code, {})
+        if shown and shown["name"] != row["_Name"]:
+            raise ValueError(f"Different inner training names at ID {code}")
+        expected = row["_word"].replace("{0}",str(total)).replace("修练","修炼")
+        observed = re.sub(r"(?<!\d)0+(?=\d)", "",shown.get("gain","")).replace("修练","修炼")
+        conflict = bool(shown and observed != expected)
         yield {"id": code, "name": row["_Name"], "unlock": row["unlock"],
                "unlock_level_id": row["_Level2"], "effect": row["_word"], "max_level": cap,
                "costs": costs, "total_cost": sum(costs), "max_gain": total,
-               "gain_per_level_linear_scenario": None if total is None else total / cap,
+               "image_effect": shown.get("gain"), "effect_conflict": conflict,
+               "gain_per_level_linear_scenario": None if total is None or conflict else total / cap,
                "source_image": 28 if code <= len(gains) else None,
                "cost_source": "Android APK 1.1.6 / tableinnertraining",
                "gain_source": "原图已人工核对（满重列）" if total is not None else "尚未验证"}
@@ -49,8 +60,9 @@ def route(records, upgrades, base_per_tick, tick_seconds=5, breakthrough=None, b
         for level in range(start + 1, end + 1):
             cost = item["costs"][level - 1]
             total_cost += cost
-            wait = max(0, cost - bank) / rate * tick_seconds
-            bank += wait / tick_seconds * rate - cost
+            ticks = math.ceil(max(0, cost - bank) / rate)
+            wait = ticks * tick_seconds
+            bank += ticks * rate - cost
             elapsed += wait
             gain = item["gain_per_level_linear_scenario"]
             if gain is None:
@@ -66,8 +78,8 @@ def route(records, upgrades, base_per_tick, tick_seconds=5, breakthrough=None, b
               "points_per_100m_xp": {k: v * 1e8 / total_cost for k, v in gains.items()} if total_cost else {},
               "payback_seconds_at_final_increment": total_cost / new_rate * tick_seconds if new_rate else None}
     if breakthrough is not None:
-        baseline = max(0, breakthrough - balance) / base_per_tick * tick_seconds
-        completion = elapsed + max(0, breakthrough - bank) / rate * tick_seconds
+        baseline = math.ceil(max(0, breakthrough - balance) / base_per_tick) * tick_seconds
+        completion = elapsed + math.ceil(max(0, breakthrough - bank) / rate) * tick_seconds
         result["breakthrough_delay_seconds"] = completion - baseline
     return result
 

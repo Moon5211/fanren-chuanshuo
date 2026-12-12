@@ -1,0 +1,47 @@
+[
+  {
+    "file": "assets/829dc2761027d3ab47584ee4.png",
+    "canonical": "images/07.jpg",
+    "canonical_asset": "assets/09f11e147fc0eab8cc64f6f1.jpg",
+    "source_image": 7,
+    "sha256": "0893802be9b2bf403acd8bf9cd9e442f3f361ac789d8b97240565f96a65bba37",
+    "canonical_sha256": "d4b0e92caf20ccc888e9cdbe19f88a3bb9edd0809b80a363768f5425aface703",
+    "evidence": "灰度双三次重采样至核心图尺寸，平均绝对差 3.554/255。64 行逐项复核，含折合单价、星形、跨行购买条件，版本与旧表一致。异于 2026 年新表。"
+  },
+  {
+    "file": "assets/6e644dea2ab6418705b2495f.png",
+    "canonical": "images/10.jpg",
+    "canonical_asset": "assets/f2c7a2402a00f03691bd98bc.jpg",
+    "source_image": 10,
+    "sha256": "d68d0aa1065a83ce1eced6e0fc4e922d7ecd30c616202d12627f436bf3872705",
+    "canonical_sha256": "f05c764b4db672ad378ba53bf59d6ab5d81272e7fdf172092454750a7165fa40",
+    "evidence": "灰度双三次重采样至核心图尺寸，平均绝对差 3.081/255。三组 145 行重数和要求逐行比对，皇笳、皇地祇两处 OCR 异常以高清字形核准。"
+  },
+  {
+    "file": "assets/59eee7485aa26bc1978da8e2.png",
+    "canonical": "images/25.jpg",
+    "canonical_asset": "assets/e5e731d8619ad672df0c5362.jpg",
+    "source_image": 25,
+    "sha256": "45998b7f38c2d941526402cf46b0490ea6c4d56d9abd8b2290653500b7ed3fe4",
+    "canonical_sha256": "417fe2d0fe852ffd5c1907dd31eafdbb4cdec63732735ec955bc2563a5a0f7e8",
+    "evidence": "灰度双三次重采样至核心图尺寸，平均绝对差 1.028/255。71 行名称、修速贡献比、境界的合并格分别核验，含同分不同境界组。"
+  },
+  {
+    "file": "assets/d6413cc920f373c648a7ae57.png",
+    "canonical": "images/28.jpg",
+    "canonical_asset": "assets/85afb1d51d7756b2ef3582a6.jpg",
+    "source_image": 28,
+    "sha256": "061f09d73eed81d48d5ced5d1d4625bdc561b6a97d029805ca293f95b9541c6c",
+    "canonical_sha256": "570f7dac57d4108c57b46e67a17f60699966aeaf706d4efa25ffca4871650a2b",
+    "evidence": "灰度双三次重采样至核心图尺寸，平均绝对差 5.794/255。核对 98 项名称和加成。逐格与高分辨率坐标比对 971 个成本及 98 个小计，五个炁字经原图确认。"
+  },
+  {
+    "file": "assets/1a0a848dfde756d258ddd1fc.jpg",
+    "canonical": "images/30.jpg",
+    "canonical_asset": "assets/4077c70e692f9a02e6445318.jpg",
+    "source_image": 30,
+    "sha256": "4aa936c47c1816cba25a3c3c2f5da3e303c6084d95c194bdadfef7bcb1304367",
+    "canonical_sha256": "da587c7b874576100834a2300831d8a658997342f80b05f0cc5268d0ac2a6be9",
+    "evidence": "灰度双三次重采样至核心图尺寸，平均绝对差 0.064/255。同尺寸，灰度最大绝对差 8/255。逐幅核对 9 组当前属性、上限、增益和红字位置。"
+  }
+]

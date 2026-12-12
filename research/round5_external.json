@@ -1,0 +1,242 @@
+{
+  "checked": "2026-12-12",
+  "game": "凡人传说",
+  "app": "308659",
+  "reuse": "只摘取可核查规则、数字及链接，不搬运图包、全文或未授权代码。日期不明确保留空值。",
+  "sources": [
+    {
+      "url": "https://www.taptap.cn/app/308659/all-info",
+      "title": "凡人传说游戏介绍",
+      "author": "鬼市管理员（厂商）",
+      "date": "2026-06-01",
+      "version": "Android 1.1.6 (9)",
+      "type": "商店包版本",
+      "scope": "与已分析包版本号一致，不证明在线配置一致。"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/844635604477019089",
+      "title": "3.6版本更新公告",
+      "author": "小仙灵",
+      "date": null,
+      "rollout": "09/08–09/10",
+      "version": "3.6",
+      "type": "官方计划",
+      "rules": [
+        {
+          "feature": "传承宝地",
+          "min_realm": "地仙",
+          "required": "玄天仙令",
+          "cost": {
+            "玄天灵液": 10,
+            "功德": 1000,
+            "灵石": 300000
+          },
+          "per_100_years": 10,
+          "sequence": [
+            "仙界",
+            "冥界",
+            "魔界",
+            "九天",
+            "荒域"
+          ],
+          "limits": "后续区域还要求前区机缘清空、地图开放及相应令牌"
+        }
+      ]
+    },
+    {
+      "url": "https://www.taptap.cn/moment/850343457292553713",
+      "title": "3.6.1版本更新公告",
+      "author": "小仙灵",
+      "date": "2026-09-19",
+      "rollout": "09/21–09/22",
+      "version": "3.6.1",
+      "type": "官方计划",
+      "rules": [
+        {
+          "feature": "生死簿",
+          "upgrade_currency": "魂晶",
+          "scope": "按比例强化基础属性，等级成本未公布"
+        },
+        {
+          "feature": "宗门秘境",
+          "change": "可直接前往宝库"
+        }
+      ]
+    },
+    {
+      "url": "https://www.taptap.cn/moment/876800239804090943",
+      "title": "3.7版本更新公告",
+      "author": "小仙灵",
+      "date": "2026-12-01",
+      "rollout": "12/03–12/05",
+      "version": "3.7",
+      "type": "官方计划",
+      "scope": "分服更新需重启。不替代历史包，未验证具体服务器实装。",
+      "rules": [
+        {
+          "feature": "四象劫域",
+          "min_realm": "帝仙",
+          "region": "幽虚之域",
+          "required": "周天星斗大阵阵盘已兑换并布置四象珠",
+          "cost_options": [
+            {
+              "玄黄之气": 1000
+            },
+            "等价上品灵石"
+          ],
+          "regions": 4,
+          "subregions_each": 7,
+          "free_per_100_years": 3,
+          "shared_with": "邪皇挑战",
+          "ancestor_per_100_years": 1
+        },
+        {
+          "feature": "孟婆亭",
+          "soul_crystal_exchanges_daily": {
+            "忘川露": 999,
+            "墨魂铁": 999,
+            "冥河砂": 999
+          },
+          "rebirth_symbols_daily": 30
+        },
+        {
+          "feature": "修炼增幅",
+          "added": [
+            "戍界碑跳转",
+            "淬道殿"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.taptap.cn/moment/877401135931984091",
+      "title": "给萌新の内修攻略",
+      "author": "南雅佛系摸鱼",
+      "date": null,
+      "version": null,
+      "type": "玩家建议",
+      "presets": {
+        "洞真": "39301",
+        "散仙": "93331",
+        "游仙": "33331",
+        "地仙": "33331"
+      },
+      "scope": "顺序按对应境界五项，境界与已解锁重数需复核。仅作对照，不预设回本天数、渡劫概率或账号现状。"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/868980167161152500",
+      "title": "关于炼体后刷图问题",
+      "author": "南雅",
+      "date": null,
+      "version": null,
+      "type": "既有样本复查",
+      "scope": "天一血精草库存差 280，加朱雀果12合计292，原汇总192仍有冲突。未新增独立样本。"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/460876164919988149",
+      "title": "凡人传说战斗模拟器",
+      "author": "欣酱是萌欣吖",
+      "date": "2023-10-10",
+      "version": null,
+      "type": "早期工具说明",
+      "scope": "当时缺少妖宠天赋与兽诀、闪避暴击机制，不能替代战斗实测。未引入代码。"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/863510463445471222",
+      "title": "179区休闲玩家记录（十）",
+      "author": "DYH",
+      "date": "2026-10-25",
+      "version": null,
+      "type": "玩家自述过七功德，缺逐回合伤害",
+      "reported": {
+        "defense_approx": 210000,
+        "combined_attack_approx": 153000,
+        "attack_buff": 13000
+      },
+      "image_2": {
+        "stage": "大乘9阶",
+        "year": 3495,
+        "attack": 128745,
+        "defense": 206303,
+        "hp": 234947,
+        "crit": 24302,
+        "dodge": 31481,
+        "speed": 25770
+      },
+      "image_7": {
+        "pet": "赤血猿",
+        "attack": 12347,
+        "defense": 5955,
+        "crit": 5387,
+        "hp": 15024
+      },
+      "image_5": {
+        "pill": "三品洗髓丹",
+        "ingredients": {
+          "千年人参": 90,
+          "千年何首乌": 90,
+          "血精草": 90
+        },
+        "display_success": 1,
+        "time_seconds_displayed": 1133
+      },
+      "scope": "原图复读。面板和宠物属于发帖进度，不知是否与通关同一时点。三项数字相加154092，仅核数量级。丹方与APK表39相符，耗时受个人加速影响。没有防符叠加或完整战斗证据。"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/860631606430270266",
+      "title": "冥界之门属性参考",
+      "author": "DYH",
+      "date": "2026-10-17",
+      "version": null,
+      "type": "玩家自述冥界之门，面板与用符时间未绑定",
+      "image_1": {
+        "stage": "大乘2阶",
+        "year": 2734,
+        "attack": 105270,
+        "defense": 176909,
+        "hp": 149484,
+        "dodge": 21353,
+        "crit": 18294,
+        "speed": 13246
+      },
+      "image_2": {
+        "pet": "白纹牛",
+        "attack": 8173,
+        "defense": 2325,
+        "crit": 1949,
+        "hp": 4988
+      },
+      "image_3": {
+        "secret_slots_occupied": 0,
+        "skills_and_artifacts_equipped": 16
+      },
+      "scope": "原图复读。作者称2730年通关，截图在2734年，四品防符声称13000，旧包四品坤地符物品5038为18000，三品为13000。保留级别冲突，无法推定敌方攻防。"
+    },
+    {
+      "url": "https://www.taptap.cn/moment/876539334654689986",
+      "title": "天仙内修点法",
+      "author": "南雅佛系摸鱼",
+      "date": "2026-11-30",
+      "version": null,
+      "type": "玩家回本推算",
+      "plan": "91131",
+      "baseline": "33331",
+      "claimed_daily_xp": 226000000,
+      "claimed_days": 22.7,
+      "equivalent_hours_per_day": 56.5,
+      "extra_hours_every_five_days": 37.5,
+      "scope": "按五秒结算和线性分摊复算。未确认法会、仙元及秘境能全额放大修速；两条路线渡劫概率及属性机会成本也未等同。"
+    }
+  ],
+  "queries": [
+    "凡人传说 TapTap 官方 更新公告 1.1.6 3.6 3.6.1 3.7",
+    "凡人传说 血精草 朱雀果 梵度天 三星 枉死地狱 出窍 统计",
+    "乾天符 坤地符 同时 叠加 始皇天南域 荣华天 7功德 战报",
+    "凡人传说 战斗模拟器 兽诀 暴击 伤害 计算器",
+    "凡人传说 游仙 散仙 真元 功法 灵根 炉子 道童 阵灵 秘藏 2026",
+    "凡人传说 三界 收益数据表 伤害 腾讯文档 金山表格",
+    "凡人传说 179区 7功德 攻击符 冥界之门",
+    "凡人传说 天仙内修点法 91131 39301"
+  ],
+  "negative": "通过公开搜索索引检索 GitHub、Gitee、GitCode、B站、贴吧、金山及腾讯文档。未取得可独立验证的同口径整场、双符同屏、三星血精草新增日志或授权数据集。未将同名游戏或同一作者的转述当成验证。"
+}

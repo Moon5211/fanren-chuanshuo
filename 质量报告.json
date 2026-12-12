@@ -1,9 +1,28 @@
 {
-  "checked_at_utc": "2026-11-28T08:15:44.251265+00:00",
+  "checked_at_utc": "2026-12-12T03:49:06.408143+00:00",
   "ok": true,
   "sqlite_quick_check": [
     "ok"
   ],
+  "sqlite_integrity_check": [
+    "ok"
+  ],
+  "foreign_key_violations": 0,
+  "json_layer": {
+    "files": 899,
+    "max_bytes": 59999,
+    "core_complete": 52,
+    "complete": 157,
+    "duplicates": 8,
+    "image_status": {
+      "完整结构化": 157,
+      "待逐图结构化复核": 485,
+      "同内容复核引用": 8,
+      "部分字段已核对": 8
+    },
+    "reviewed_tables": 144,
+    "name_count": 9894
+  },
   "counts": {
     "guides": 63,
     "assets": 658,
@@ -19,7 +38,7 @@
     "apk_verified": 6
   },
   "apk_rows": 122797,
-  "json_files_checked": 1353,
+  "json_files_checked": 2278,
   "image_files_checked": 710,
   "ocr_asset_images": 645,
   "image_hashes_checked": true,

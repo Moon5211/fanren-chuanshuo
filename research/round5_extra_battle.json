@@ -1,0 +1,1664 @@
+[
+  {
+    "file": "assets/71b3deacd424b1e1199df261.jpg",
+    "sha256": "50c0c83dde1df0ccd88561f8c1751c7eb24bb4daa84d4922ba3c3ce7eade7a97",
+    "guide_id": "449762121962489094",
+    "ordinal": 1,
+    "title": "灵缈园图块 · 悟道碑",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FjOPcMEFBA8mVn0WvR_fjMRVVJs0.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "悟道碑",
+        "sprite": "白色竖碑、莲座和环形白气",
+        "legend_22_row": 2,
+        "legend_22_col": 1
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        7,
+        8,
+        9
+      ],
+      "post_priority": "优先",
+      "post_use_or_reward": "领悟上古仙术"
+    }
+  },
+  {
+    "file": "assets/d57433c5d2d28d74f038a60d.jpg",
+    "sha256": "231b839133d72212d14120d046e94d4391dd42530444890e4f43f9fe798576cd",
+    "guide_id": "449762121962489094",
+    "ordinal": 2,
+    "title": "灵缈园 · 上古仙术领悟与修炼进度",
+    "review": "完整结构化",
+    "units": "格、进度点",
+    "scope": "石碑领悟与仙源气修炼分开记录。第1格显示修炼45/120，不能当成领悟门槛。第2–9格分母均与 tableancientspell._Need 一致。",
+    "image_review": "标题、昆仑墟灵缈园石碑领悟说明，九宫格全部名称、状态与进度。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FiSjCE25kfk2Flf7U3jXdkpdoBg5.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "row": 1,
+        "column": 1,
+        "name": "元仙秘术",
+        "stage": "修炼",
+        "current": 45,
+        "required": 120,
+        "available_to_practice": true,
+        "spell_id": 224
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "name": "变仙秘术",
+        "stage": "领悟",
+        "current": 1,
+        "required": 6,
+        "available_to_practice": false,
+        "spell_id": 225
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "name": "幻仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 9,
+        "available_to_practice": false,
+        "spell_id": 226
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "name": "灵仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 12,
+        "available_to_practice": false,
+        "spell_id": 227
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "name": "应仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 15,
+        "available_to_practice": false,
+        "spell_id": 228
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "name": "炼仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 18,
+        "available_to_practice": false,
+        "spell_id": 229
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "name": "易仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 21,
+        "available_to_practice": false,
+        "spell_id": 230
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "name": "印仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 24,
+        "available_to_practice": false,
+        "spell_id": 231
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "name": "霸仙秘术",
+        "stage": "领悟",
+        "current": 0,
+        "required": 27,
+        "available_to_practice": false,
+        "spell_id": 232
+      }
+    ]
+  },
+  {
+    "file": "assets/dbcb239663a6057f53c31e5e.jpg",
+    "sha256": "7585c8ef0771ada87e387a4d7754536e4bdff49005561e12939047058623f6af",
+    "guide_id": "449762121962489094",
+    "ordinal": 3,
+    "title": "灵缈园图块 · 重铸器炉",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FgxZWvSmNj65UKXN9H3Zegh-YBpF.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "重铸器炉",
+        "sprite": "白色双龙耳炉，腹中红焰",
+        "legend_22_row": 4,
+        "legend_22_col": 3
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        6
+      ],
+      "post_priority": "优先",
+      "post_use_or_reward": "免费重铸器纹"
+    }
+  },
+  {
+    "file": "assets/223242359e5029dc03194362.jpg",
+    "sha256": "13db6b8aaa84ab8afce27f3c24782c8e808b63d4112311b90d5e7e025836d29d",
+    "guide_id": "449762121962489094",
+    "ordinal": 4,
+    "title": "灵缈园 · 神秘器灵重铸",
+    "review": "完整结构化",
+    "units": "次",
+    "scope": "图中单次遭遇免费5次，未据此确定所有遭遇均为5次。原帖另称5次起，次数不定。",
+    "image_review": "界面标题、炉位、剩余重铸次数及下方说明。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fqze7pz2gFelnaMJWkTemI7oxE41.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "event": "神秘器灵",
+        "target": "法宝",
+        "remaining_uses": 5,
+        "free_uses": 5,
+        "cost_per_use": 0,
+        "slot": "未选择"
+      }
+    ]
+  },
+  {
+    "file": "assets/add073670f05901fb56a8ab1.jpg",
+    "sha256": "c58ee554aa89203a955f1b95cb1897de487cda7d0f10a33efe1c5ec4376abc40",
+    "guide_id": "449762121962489094",
+    "ordinal": 5,
+    "title": "灵缈园图块 · 仙源气／大量",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FpoQC_oxC76ZgDFZhorc5lyhLgmW.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "仙源气／大量",
+        "sprite": "明亮大光团，底部白弧",
+        "legend_22_row": 1,
+        "legend_22_col": 3,
+        "relative_size": "大"
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "post_priority": "优先",
+      "post_use_or_reward": "仙源气"
+    }
+  },
+  {
+    "file": "assets/af7c3c766b074cdfd0b72c3e.jpg",
+    "sha256": "e671c4b480d3f2b57f23e3862a7f3239ac370c8c60e6ee06747c5bf529944e30",
+    "guide_id": "449762121962489094",
+    "ordinal": 6,
+    "title": "灵缈园图块 · 仙源气／中量",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FqhtHKIdWK1-Ln3vheko5wmi5svk.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "仙源气／中量",
+        "sprite": "双鱼状中空白旋纹，中央小点",
+        "legend_22_row": 1,
+        "legend_22_col": 2,
+        "relative_size": "中"
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "post_priority": "优先",
+      "post_use_or_reward": "仙源气"
+    }
+  },
+  {
+    "file": "assets/6e45f7d71d3dcf0e0f7cc8cc.jpg",
+    "sha256": "d531ab93cca69c4d29cfb14808bba61fa272234164c13029f33147d1430e66d7",
+    "guide_id": "449762121962489094",
+    "ordinal": 7,
+    "title": "灵缈园图块 · 仙源气／少量",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FiNsoyvIkUny9WgQYXvSBfj_oNae.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "仙源气／少量",
+        "sprite": "点状白光，外环双细弧",
+        "legend_22_row": 1,
+        "legend_22_col": 1,
+        "relative_size": "小"
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "post_priority": "优先",
+      "post_use_or_reward": "仙源气"
+    }
+  },
+  {
+    "file": "assets/a1a014cecb174572257d9252.jpg",
+    "sha256": "0ab74e7f3e0e1f3a398fd14a0de03a7163cc46fee6293a704115ba6caad056e7",
+    "guide_id": "449762121962489094",
+    "ordinal": 8,
+    "title": "昆仑宝库 · 仙源气兑换",
+    "review": "完整结构化",
+    "units": "物品件数、仙源气点数、兑换次数",
+    "scope": "来源截图仙源气34点，计数为当时界面显示。全部价格和上限与 tablekunluntreasure 7–15 一致，不推定刷新周期。",
+    "image_review": "从昆仑秘藏到真.昆仑戒图纸，9行兑换数量、成本、拥有量及右列计数。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FhOEA_gQrCSceb3FuSxizWJshRdn.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "row": 1,
+        "item": "昆仑秘藏",
+        "quantity": 1,
+        "immortal_qi_cost": 500,
+        "shown_counter": 3,
+        "limit_shown": 3,
+        "shop_id": 7
+      },
+      {
+        "row": 2,
+        "item": "昆仑戒",
+        "quantity": 1,
+        "immortal_qi_cost": 1000,
+        "shown_counter": 0,
+        "limit_shown": 1,
+        "shop_id": 8
+      },
+      {
+        "row": 3,
+        "item": "乾.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 1000,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 9
+      },
+      {
+        "row": 4,
+        "item": "元.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 1200,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 10
+      },
+      {
+        "row": 5,
+        "item": "坤.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 1400,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 11
+      },
+      {
+        "row": 6,
+        "item": "灵.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 1600,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 12
+      },
+      {
+        "row": 7,
+        "item": "鸿.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 1800,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 13
+      },
+      {
+        "row": 8,
+        "item": "玄.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 2000,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 14
+      },
+      {
+        "row": 9,
+        "item": "真.昆仑戒图纸",
+        "quantity": 1,
+        "immortal_qi_cost": 2200,
+        "shown_counter": 1,
+        "limit_shown": 1,
+        "shop_id": 15
+      }
+    ],
+    "shown_inventory": {
+      "仙源气": 34
+    }
+  },
+  {
+    "file": "assets/70414c52afb5897d656172b9.jpg",
+    "sha256": "c4115b2723f1f85ed857996458711d58139e8de7237d29b77fa085743d796542",
+    "guide_id": "449762121962489094",
+    "ordinal": 9,
+    "title": "上古仙术 · 元仙秘术节点及累计属性",
+    "review": "完整结构化",
+    "units": "进度点、累计属性点",
+    "scope": "从月、日、荒到洪等为据亮起进度推测的修炼方向。累计45点与图2相同。按 tableancientspellupgrade 的元仙秘术前45项相加，12项对应属性点均一致。",
+    "image_review": "元仙秘术进度、10节点连线及各自进度、当前选中状态、底部12属性数值逐项核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FuBLtcmUf74p8A1gVqaDboXGiJWS.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "name": "元仙秘术",
+        "progress": 45,
+        "total": 120,
+        "unlock": "修炼圆满后可领悟元仙秘术",
+        "nodes": [
+          {
+            "node": "天",
+            "next_toward_spell": "元仙秘术",
+            "complete": 0,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "地",
+            "next_toward_spell": "天",
+            "complete": 0,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "玄",
+            "next_toward_spell": "地",
+            "complete": 0,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "黄",
+            "next_toward_spell": "玄",
+            "complete": 0,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "宇",
+            "next_toward_spell": "黄",
+            "complete": 0,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "宙",
+            "next_toward_spell": "宇",
+            "complete": 0,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "洪",
+            "next_toward_spell": "宙",
+            "complete": 9,
+            "total": 12,
+            "selected": true
+          },
+          {
+            "node": "荒",
+            "next_toward_spell": "洪",
+            "complete": 12,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "日",
+            "next_toward_spell": "荒",
+            "complete": 12,
+            "total": 12,
+            "selected": false
+          },
+          {
+            "node": "月",
+            "next_toward_spell": "日",
+            "complete": 12,
+            "total": 12,
+            "selected": false
+          }
+        ],
+        "cumulative": {
+          "攻击": 1320,
+          "防御": 1320,
+          "闪避": 1320,
+          "暴击": 1320,
+          "速度": 1320,
+          "生命": 13200,
+          "金抗": 660,
+          "火抗": 480,
+          "木抗": 660,
+          "土抗": 480,
+          "水抗": 660,
+          "雷抗": 480
+        }
+      }
+    ]
+  },
+  {
+    "file": "assets/d7378284e32fca4950c2e1d4.jpg",
+    "sha256": "8488f7121d5fcc35eceac6c6befc4e64c0f5232d4b407d1a0d5cc08eb5fb66e9",
+    "guide_id": "449762121962489094",
+    "ordinal": 10,
+    "title": "灵缈园图块 · 天灵砂",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fg1M30qns8GJ-U7kCG3DWEpg7c_b.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "天灵砂",
+        "sprite": "灰岩上有蓝色晶簇",
+        "legend_22_row": 2,
+        "legend_22_col": 2
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "post_priority": "按神器进度",
+      "post_use_or_reward": "天灵砂"
+    }
+  },
+  {
+    "file": "assets/5065ab3dec19b772bc022758.jpg",
+    "sha256": "f2a78f6b0e038237a1e2b97533e1319284a89e0989b809ad8a38b66c786b1997",
+    "guide_id": "449762121962489094",
+    "ordinal": 11,
+    "title": "灵缈园图块 · 地元砂",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FuXP5MxoPZ3NwmyKDuV15CcqYHAx.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "地元砂",
+        "sprite": "灰岩上有紫色晶簇",
+        "legend_22_row": 2,
+        "legend_22_col": 3
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "post_priority": "按神器进度",
+      "post_use_or_reward": "地元砂"
+    }
+  },
+  {
+    "file": "assets/992ecd07c9c9156728998a97.jpg",
+    "sha256": "97234ba28720619ec68992e53f4751e9f58340f3c71997b45371f29de0dae4ee",
+    "guide_id": "449762121962489094",
+    "ordinal": 12,
+    "title": "太玄七品剑兑换与乾.昆仑戒炼制",
+    "review": "完整结构化",
+    "units": "材料份、剑与戒指件数、百分数、秒",
+    "scope": "上下两张面板库存不同。配方与 tablekunluntreasure 3–5、tableforgingformula 234 对照，时间及成功率仅属截图状态。",
+    "image_review": "上半三剑各三项材料、拥有量、兑换数，下半炼器材料、数量选择、成功率和26:36:04时长。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FpkKhw3GEsBd5y6U2ij54xickKB0.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "row": 1,
+        "kind": "兑换",
+        "item": "太玄霜凝剑【七品】",
+        "quantity": 1,
+        "materials": {
+          "水元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "shown_inventory": {
+          "水元精粹": 0,
+          "天灵砂": 14,
+          "地元砂": 14
+        },
+        "shown_counter": 10,
+        "limit_shown": 10,
+        "shop_id": 3
+      },
+      {
+        "row": 2,
+        "kind": "兑换",
+        "item": "太玄焚阳剑【七品】",
+        "quantity": 1,
+        "materials": {
+          "火元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "shown_inventory": {
+          "火元精粹": 0,
+          "天灵砂": 14,
+          "地元砂": 14
+        },
+        "shown_counter": 10,
+        "limit_shown": 10,
+        "shop_id": 4
+      },
+      {
+        "row": 3,
+        "kind": "兑换",
+        "item": "太玄五岳剑【七品】",
+        "quantity": 1,
+        "materials": {
+          "土元精粹": 50,
+          "天灵砂": 200,
+          "地元砂": 200
+        },
+        "shown_inventory": {
+          "土元精粹": 8,
+          "天灵砂": 14,
+          "地元砂": 14
+        },
+        "shown_counter": 10,
+        "limit_shown": 10,
+        "shop_id": 5
+      },
+      {
+        "kind": "炼制",
+        "item": "乾.昆仑戒",
+        "shown_count": 1,
+        "selector_max": 5,
+        "materials": {
+          "昆仑戒": 1,
+          "天灵砂": 100,
+          "地元砂": 100
+        },
+        "shown_inventory": {
+          "昆仑戒": 0,
+          "天灵砂": 28,
+          "地元砂": 14
+        },
+        "success_pct_shown": 100,
+        "shown_duration_seconds": 95764
+      }
+    ]
+  },
+  {
+    "file": "assets/5a533ee0e9500ca974fbf50a.jpg",
+    "sha256": "6fd5099c939bf42281f70dd0cb806a311938f24b862d8c5793940474d5baf46b",
+    "guide_id": "449762121962489094",
+    "ordinal": 13,
+    "title": "灵缈园图块 · 妖兽精血",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FuIaJ-Hhj7kzhc89g0jmqzrc4qsD.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "妖兽精血",
+        "sprite": "青灰色山体，中央绿色洞口",
+        "legend_22_row": 3,
+        "legend_22_col": 2
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        3,
+        4
+      ],
+      "post_priority": "按精血进度",
+      "post_use_or_reward": "妖兽精血",
+      "post_note": "作者记录精血为地品或天品，妖兽与所进灵缈园的境界对应。"
+    }
+  },
+  {
+    "file": "assets/decd5c87f0fbb5e92f2003c2.jpg",
+    "sha256": "ef46862a3cf602017b2336144f3c40887a4483128daa50f3c874b1601cd2df12",
+    "guide_id": "449762121962489094",
+    "ordinal": 14,
+    "title": "灵缈园图块 · 大能讲道／少量修为",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FnzL5walrNaPTpf31c-5KTXbBf6v.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "大能讲道／少量修为",
+        "sprite": "云环内黑色修士剪影",
+        "legend_22_row": 3,
+        "legend_22_col": 3
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        5
+      ],
+      "post_priority": "不推荐",
+      "post_use_or_reward": "少量修为"
+    }
+  },
+  {
+    "file": "assets/d381af102216457a2c86a294.jpg",
+    "sha256": "1ae7cf0fc247e273776a057393124501477b7cc77513f484b93ab0820c9fd718",
+    "guide_id": "449762121962489094",
+    "ordinal": 15,
+    "title": "灵缈园图块 · 废弃洞府",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fj9Nklruu_vxmEbfp7IxtT2JZCZD.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "废弃洞府",
+        "sprite": "山间有白墙深色屋顶建筑群",
+        "legend_22_row": 3,
+        "legend_22_col": 1
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        1,
+        2
+      ],
+      "post_priority": "按需要",
+      "post_use_or_reward": "法宝或法术"
+    }
+  },
+  {
+    "file": "assets/4bf74f3e8a1c5ca0f488bab6.jpg",
+    "sha256": "d766e711fa307a0a494005765e30dea1c4ee0728bae2f91c1cf0a4a63a59913f",
+    "guide_id": "449762121962489094",
+    "ordinal": 16,
+    "title": "灵缈园 · 废弃洞府搜寻结果",
+    "review": "完整结构化",
+    "units": "本、星级",
+    "scope": "一次获得九天雷动1本。星级来自 tablespells 125，物品来自 tableitem 3125。不能凭此反推出货率。",
+    "image_review": "事件文字、奖励名称、数量和物品图标逐一核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FtJFcHD3Xp2QH3WIkB0Kb6HlFJve.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "event": "废弃洞府",
+        "reward": "九天雷动",
+        "quantity": 1,
+        "item_id": 3125,
+        "spell_id": 125,
+        "grade": 5
+      }
+    ]
+  },
+  {
+    "file": "assets/62a31b29f9bc5fae32791265.jpg",
+    "sha256": "0e12b2b16a33dc67ec59e4c02be9dd5754294c76f0bf447b5f2f67bf0905c918",
+    "guide_id": "449762121962489094",
+    "ordinal": 17,
+    "title": "灵缈园图块 · 火髓矿／少量",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。左下红线遮挡邻格，不遮挡目标矿脉。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FvOiis4_moLqNyVGE4SdDpBHfss9.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "火髓矿／少量",
+        "sprite": "浅褐矿堆和数块橙色小矿石",
+        "legend_22_row": 4,
+        "legend_22_col": 1
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "post_priority": "不推荐",
+      "post_use_or_reward": "火髓",
+      "post_note": "大小为22号图图例比对，APK 还有中档，截图无具体数量，不绑定单个事件ID。"
+    }
+  },
+  {
+    "file": "assets/d9608ac54bf152a2f1447f0c.jpg",
+    "sha256": "a2097ac32c54a747dc4f91472ee77456e66d30cab9ae5af7c263e0100bc17f2d",
+    "guide_id": "449762121962489094",
+    "ordinal": 18,
+    "title": "灵缈园图块 · 火髓矿／大量",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fg1GJ4MMXve9g74PGOGAiovGIBoK.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "火髓矿／大量",
+        "sprite": "较大的深褐色矿石及橘色岩堆",
+        "legend_22_row": 4,
+        "legend_22_col": 2
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "post_priority": "不推荐",
+      "post_use_or_reward": "火髓",
+      "post_note": "大小为22号图图例比对，APK 还有中档，截图无具体数量，不绑定单个事件ID。"
+    }
+  },
+  {
+    "file": "assets/e3e9c39f4163620c0e446e75.jpg",
+    "sha256": "9209b1651320af39edeb969ae9621504c31a04088c9ee6d6ead5d0dcdde8837f",
+    "guide_id": "449762121962489094",
+    "ordinal": 19,
+    "title": "灵缈园图块 · 灵石矿／大量",
+    "review": "完整结构化",
+    "units": "图例行列从1起。大小仅为相对档位。",
+    "scope": "单一事件图标裁图，无数值表。边缘残缺邻格不作为新事件。作者优先级取正文，非掉落概率。",
+    "image_review": "逐图目视完整目标图块，与核心图22的图标和原帖顺序核对。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "KNIGHT",
+    "source_post": "https://www.taptap.cn/moment/449762121962489094",
+    "post_edited_unix": 1694763770,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fk8jCbkGEKs47T8xIH-nJJvZsnth.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "label": "灵石矿／大量",
+        "sprite": "大片蓝色碎晶及深色岩块",
+        "legend_22_row": 5,
+        "legend_22_col": 2
+      }
+    ],
+    "context": {
+      "apk_table": "tablelingmiaoyuanevent",
+      "possible_event_ids": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "post_priority": "不推荐",
+      "post_use_or_reward": "灵石",
+      "post_note": "大小为22号图图例比对，APK 还有中档，截图无具体数量，不绑定单个事件ID。"
+    }
+  },
+  {
+    "file": "assets/63fa433e566d21102e3fad1a.jpg",
+    "sha256": "19171d18326133038d2c4de3dcd470e7d36cedee3afd4c98a1cf648a0bdc8de1",
+    "guide_id": "434707947877043493",
+    "ordinal": 1,
+    "title": "本命法宝祭炼面板示例",
+    "review": "完整结构化",
+    "units": "属性与固定伤害为点，触发、伤害与回血系数为%，成长为每百年成长值",
+    "scope": "示例面板已有的数值，形制和灵核是否计入不另作推定。",
+    "image_review": "目视核对品阶进度、自动成长、基础与战斗两栏、特殊效果及底部标签。瓶为图标判读。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/Fq8B0Ruk8ZN8s0CvpWSBE28LCaNe.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "name": "掌缘生灭",
+        "shape": "瓶",
+        "stars": 1,
+        "quality": 1,
+        "stage": 2,
+        "progress": 50,
+        "progress_cap": 200,
+        "growth_per_100_years": 176,
+        "growth_condition": "元神蕴养，境界越高成长越多",
+        "base_attributes": {
+          "attack": 1079,
+          "defense": 952,
+          "hp": 990,
+          "dodge": 981,
+          "critical": 1079,
+          "speed": 1027
+        },
+        "element": "雷",
+        "trigger_pct": 10,
+        "trigger_count": 2,
+        "damage_self_attack_pct": 18,
+        "damage_flat": 26979,
+        "heal_self_attack_pct": 20,
+        "heal_condition": "发动后",
+        "action_tabs": [
+          "祭炼",
+          "熔炼",
+          "灵阵",
+          "灵核"
+        ],
+        "selected_tab": "祭炼"
+      }
+    ]
+  },
+  {
+    "file": "assets/25ca039048632530e6b00c58.jpg",
+    "sha256": "9bb86f1dc831637595a2000074cbcff4a6adc6cc0702b0f3d4dde6589566dbd0",
+    "guide_id": "434707947877043493",
+    "ordinal": 2,
+    "title": "一品灵核·青魔绿品质说明",
+    "review": "完整结构化",
+    "units": "回血与共鸣伤害按自身攻击%，另附加固定点数",
+    "scope": "共鸣为本截图说明，未推定与形制增幅或面板重复叠加。",
+    "image_review": "目视核对物品名、星、效果与共鸣两段。APK tableminehe #1 只佐证回复规则。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FqToxo1pyBrtn0G7yPCFx-Iljg7T.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "name": "青魔",
+        "tier": 1,
+        "stars": 1,
+        "color": "绿",
+        "sellable": true,
+        "heal_self_attack_pct": 20,
+        "trigger": "融入后本命法宝发动",
+        "resonance_damage_self_attack_pct": 1,
+        "resonance_damage_flat": 6479,
+        "action": "使用",
+        "apk_minehe_id": 1,
+        "apk_item_id": 12358
+      }
+    ]
+  },
+  {
+    "file": "assets/72b34eb15f44f8fc92b27bdc.jpg",
+    "sha256": "9cf3cbd43d70143521a187a6228fa66ee630d885f5b012fd8ca0205fdb922a8a",
+    "guide_id": "434707947877043493",
+    "ordinal": 3,
+    "title": "迷雾之海·漄海前域可见节点",
+    "review": "完整结构化",
+    "units": "像素左上原点，非游戏坐标。两矿脉按百年，探索度为点",
+    "scope": "漄海前域截图（正文写涯海）。可见节点不替代 APK 全部岛表。",
+    "image_review": "目视核对顶部规则、进度及六个可见节点。无名岛与两矿在配置同一区有重名，保留全部候选。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fq8spC6wIFZJAW5OpKJLoTy649Rc.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "node": "一品天元宝岛",
+        "region": "左上",
+        "approx_pixel_center": [
+          178,
+          704
+        ],
+        "apk_island_candidates": [
+          5
+        ]
+      },
+      {
+        "node": "七星岛",
+        "region": "右上",
+        "approx_pixel_center": [
+          776,
+          619
+        ],
+        "apk_island_candidates": [
+          6
+        ]
+      },
+      {
+        "node": "无名之岛",
+        "region": "中左",
+        "approx_pixel_center": [
+          408,
+          1019
+        ],
+        "apk_island_candidates": [
+          4,
+          9
+        ]
+      },
+      {
+        "node": "灵髓矿脉",
+        "region": "中右",
+        "approx_pixel_center": [
+          883,
+          1056
+        ],
+        "apk_island_candidates": [
+          3,
+          8
+        ],
+        "mine_per_100_years": 10
+      },
+      {
+        "node": "玄晶矿脉",
+        "region": "右下",
+        "approx_pixel_center": [
+          726,
+          1386
+        ],
+        "apk_island_candidates": [
+          2,
+          7
+        ],
+        "mine_per_100_years": 10
+      },
+      {
+        "node": "灵宝岛",
+        "region": "左下",
+        "approx_pixel_center": [
+          227,
+          1537
+        ],
+        "apk_island_candidates": [
+          1
+        ]
+      }
+    ],
+    "map_panel": {
+      "area": "漄海前域",
+      "map": "迷雾之海",
+      "apk_area_id": 1,
+      "image_px": [
+        1080,
+        2158
+      ],
+      "ocean_skill": 118,
+      "remaining_explorations_per_100_years": 0,
+      "exploration": 3000,
+      "exploration_cap": 3000,
+      "restrictions": "来者可探索禁地外区域，御海术提高可增加探索度",
+      "dragon_gift_interval_years": 1000,
+      "dragon_gift_requirement": "足够实力"
+    }
+  },
+  {
+    "file": "assets/668c48cb7d096739d02cfa49.jpg",
+    "sha256": "bd2bffd155b324d58b57725df76b40dd7d7a93d98ed93fa6ddf0d18161f3479d",
+    "guide_id": "434707947877043493",
+    "ordinal": 4,
+    "title": "本命法宝·灵髓祭炼",
+    "review": "完整结构化",
+    "units": "库存及单次消耗为个，属性单位见 displayed_unit",
+    "scope": "示例单次祭炼。百分号按原文保留，不推断叠加规则和后续升级成本。",
+    "image_review": "目视核对弹窗三标签、选中项、库存/所需、当前和提高量。背景沿用图1。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Fuv1Ra5L3IsePLJK0-oQIqvj1VTG.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "item": "灵髓",
+        "owned": 50,
+        "required": 150,
+        "metric": "damage_flat",
+        "current": 26979,
+        "displayed_increase": 500,
+        "displayed_unit": "点",
+        "selected": "灵髓祭炼"
+      }
+    ],
+    "tabs": [
+      "灵髓祭炼",
+      "万年灵髓祭炼",
+      "天玄晶祭炼"
+    ],
+    "background_ref_ordinal": 1
+  },
+  {
+    "file": "assets/161ba552e73c5f9a2283c015.jpg",
+    "sha256": "f5d403d386d0b86b71a93dc48e924de74a8466cb3c7c7745bde37425206e76c4",
+    "guide_id": "434707947877043493",
+    "ordinal": 5,
+    "title": "本命法宝·万年灵髓祭炼",
+    "review": "完整结构化",
+    "units": "库存及单次消耗为个，属性单位见 displayed_unit",
+    "scope": "示例单次祭炼。百分号按原文保留，不推断叠加规则和后续升级成本。",
+    "image_review": "目视核对弹窗三标签、选中项、库存/所需、当前和提高量。背景沿用图1。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/Ftp3-3XtOu0P6rAVW1uPNM9Daomb.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "item": "万年灵髓",
+        "owned": 0,
+        "required": 10,
+        "metric": "damage_self_attack_pct",
+        "current": 18,
+        "displayed_increase": 1,
+        "displayed_unit": "%",
+        "selected": "万年灵髓祭炼"
+      }
+    ],
+    "tabs": [
+      "灵髓祭炼",
+      "万年灵髓祭炼",
+      "天玄晶祭炼"
+    ],
+    "background_ref_ordinal": 1
+  },
+  {
+    "file": "assets/121841f5c1168a9c444d0db7.jpg",
+    "sha256": "1c8507b8f54c1fadd328465607a489f7fbc6d4c696c51f8378375b3e0c53bd00",
+    "guide_id": "434707947877043493",
+    "ordinal": 6,
+    "title": "本命法宝·天玄晶祭炼",
+    "review": "完整结构化",
+    "units": "库存及单次消耗为个，属性单位见 displayed_unit",
+    "scope": "示例单次祭炼。百分号按原文保留，不推断叠加规则和后续升级成本。",
+    "image_review": "目视核对弹窗三标签、选中项、库存/所需、当前和提高量。背景沿用图1。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FqB3VHTrM0wszs8N9q9mpRseyyWf.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "item": "天玄晶",
+        "owned": 0,
+        "required": 10,
+        "metric": "trigger_pct",
+        "current": 10,
+        "displayed_increase": 1,
+        "displayed_unit": "%",
+        "selected": "天玄晶祭炼"
+      }
+    ],
+    "tabs": [
+      "灵髓祭炼",
+      "万年灵髓祭炼",
+      "天玄晶祭炼"
+    ],
+    "background_ref_ordinal": 1
+  },
+  {
+    "file": "assets/0065bf25af5a2eabd24b69c4.jpg",
+    "sha256": "9b10dbf209bcd280f54e07e74532fcd0dccfc5548c970f3ac955e296532d827c",
+    "guide_id": "434707947877043493",
+    "ordinal": 7,
+    "title": "灵阵更换的七行要求",
+    "review": "完整结构化",
+    "units": "节点为个，增幅为%，本命法宝门槛为品",
+    "scope": "仅计可见七行。文章称最高八品，APK 1.1.6 另列八卦阵及九玄阵，存在版本差异。",
+    "image_review": "目视核对七行阵名、节点数、增幅、阵法师和右栏状态。右栏只有三至七品明写解锁要求。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FhXMirDQqzkpKqG8YSLjeCLLYLNP.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "name": "太元阵",
+        "nodes": 1,
+        "bonus_pct": 1,
+        "requires": "阵法学徒",
+        "displayed_status": "布阵",
+        "apk_matrix_id": 1,
+        "apk_min_artifact_tier": 1
+      },
+      {
+        "name": "双极阵",
+        "nodes": 2,
+        "bonus_pct": 2,
+        "requires": "二品阵法师",
+        "displayed_status": "当前阵法",
+        "apk_matrix_id": 2,
+        "apk_min_artifact_tier": 2
+      },
+      {
+        "name": "三元阵",
+        "nodes": 3,
+        "bonus_pct": 3,
+        "requires": "三品阵法师",
+        "displayed_status": "未解锁",
+        "displayed_artifact_tier_required": 3,
+        "apk_matrix_id": 3,
+        "apk_min_artifact_tier": 3
+      },
+      {
+        "name": "四方阵",
+        "nodes": 4,
+        "bonus_pct": 4,
+        "requires": "四品阵法师",
+        "displayed_status": "未解锁",
+        "displayed_artifact_tier_required": 4,
+        "apk_matrix_id": 4,
+        "apk_min_artifact_tier": 4
+      },
+      {
+        "name": "五灵阵",
+        "nodes": 5,
+        "bonus_pct": 5,
+        "requires": "五品阵法师",
+        "displayed_status": "未解锁",
+        "displayed_artifact_tier_required": 5,
+        "apk_matrix_id": 5,
+        "apk_min_artifact_tier": 5
+      },
+      {
+        "name": "六奇阵",
+        "nodes": 6,
+        "bonus_pct": 6,
+        "requires": "六品阵法师",
+        "displayed_status": "未解锁",
+        "displayed_artifact_tier_required": 6,
+        "apk_matrix_id": 6,
+        "apk_min_artifact_tier": 6
+      },
+      {
+        "name": "七星阵",
+        "nodes": 7,
+        "bonus_pct": 7,
+        "requires": "七品阵法师",
+        "displayed_status": "未解锁",
+        "displayed_artifact_tier_required": 7,
+        "apk_matrix_id": 7,
+        "apk_min_artifact_tier": 7
+      }
+    ]
+  },
+  {
+    "file": "assets/04e3b851e826588eb0a0dcd9.jpg",
+    "sha256": "690d36bd97d46751ffa856a3dbbf80ce50dcf640ce114ef99801b1364040b20c",
+    "guide_id": "434707947877043493",
+    "ordinal": 8,
+    "title": "选择灵符属性实例如图",
+    "review": "完整结构化",
+    "units": "随机属性为点，品级来自配套正文",
+    "scope": "个例不代表范围、均值或概率。",
+    "image_review": "目视核对两行各属性图标和数值，未显示项不补零。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FoJrOP7h_3RzyndOqaf8S0cYEnAI.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "row": 1,
+        "attributes": {
+          "attack": 1306,
+          "dodge": 1314
+        }
+      },
+      {
+        "row": 2,
+        "attributes": {
+          "attack": 1292,
+          "speed": 1290,
+          "critical": 1356
+        }
+      }
+    ],
+    "grade_from_post": 5,
+    "screenshot_by": "九游一区凡尘三千载",
+    "sort_by": "攻击"
+  },
+  {
+    "file": "assets/f96dfe34ad27a23a59a4b69b.jpg",
+    "sha256": "bab1a9f048dc3f680f6fe2d698bb5249e9306650a2c141dfde4e1374e365d995",
+    "guide_id": "434707947877043493",
+    "ordinal": 9,
+    "title": "未领灵符属性实例如图",
+    "review": "完整结构化",
+    "units": "随机属性为点，品级来自配套正文",
+    "scope": "个例不代表范围、均值或概率。",
+    "image_review": "目视核对两行各属性图标和数值，未显示项不补零。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/bbcode/etag/FrTQnd9xLq9696yHjAIpnugZN2pX.jpg",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "row": 1,
+        "attributes": {
+          "speed": 774,
+          "critical": 763,
+          "attack": 708
+        }
+      },
+      {
+        "row": 2,
+        "attributes": {
+          "dodge": 744,
+          "defense": 735,
+          "attack": 765
+        }
+      }
+    ],
+    "grade_from_post": 3,
+    "screenshot_by": "九游一区菱凡真人"
+  },
+  {
+    "file": "assets/92d524f5f3db8d619ddf3103.png",
+    "sha256": "4204522823589ef41a7241dcb23fdb798295712a270893de8bc96086a0e8590e",
+    "guide_id": "434707947877043493",
+    "ordinal": 10,
+    "title": "一品灵核分析及同色回血对比",
+    "review": "完整结构化",
+    "units": "绿、蓝、紫三色依次为百分数，持续按回合，星符按作者原样。防攻比无单位",
+    "scope": "历史攻略的推荐星级仅为作者评价。images/42.jpg 首行记青魇，本表及 APK 写青魔。五行防御是否包含雷抗未证实。",
+    "image_review": "目视核对十行四列及底下三条比值。颜色顺序由正文、两枚回血核及 APK tableminehe→tableitem 交叉确认。30/30 百分数一致。",
+    "unresolved_regions": [],
+    "version": null,
+    "author": "清风无痕",
+    "source_post": "https://www.taptap.cn/moment/434707947877043493",
+    "post_edited_unix": 1693462623,
+    "image_url": "https://img2-tc.tapimg.com/moment/etag/FkPRqu5EbWYqcSIJKKGxnlmLefij.png",
+    "confidence": "历史攻略原图已目视核对。版本未注明。截图个例与 APK 1.1.6 关联仅作交叉验证。",
+    "records": [
+      {
+        "name": "青魔",
+        "tier": 1,
+        "effect": "自身攻击回血",
+        "colors_pct": [
+          20,
+          22,
+          24
+        ],
+        "guide_rating": "★★★★★",
+        "apk_minehe_ids": [
+          1,
+          2,
+          3
+        ],
+        "guide_note": "推图及PK均可"
+      },
+      {
+        "name": "青龙",
+        "tier": 1,
+        "effect": "降低敌人攻击",
+        "colors_pct": [
+          25,
+          26,
+          27
+        ],
+        "guide_rating": "★",
+        "apk_minehe_ids": [
+          28,
+          29,
+          30
+        ],
+        "turns": 2
+      },
+      {
+        "name": "墨魂",
+        "tier": 1,
+        "effect": "按目标最大生命附伤",
+        "colors_pct": [
+          1,
+          1.3,
+          1.8
+        ],
+        "guide_rating": "★★★★",
+        "apk_minehe_ids": [
+          55,
+          56,
+          57
+        ],
+        "guide_note": "建议打Boss时带"
+      },
+      {
+        "name": "死狱",
+        "tier": 1,
+        "effect": "自身防御回血",
+        "colors_pct": [
+          10,
+          12,
+          14
+        ],
+        "guide_rating": "★★★★★",
+        "apk_minehe_ids": [
+          82,
+          83,
+          84
+        ],
+        "guide_note": "推图及PK均可"
+      },
+      {
+        "name": "灭魂",
+        "tier": 1,
+        "effect": "降低敌方所有五行防御",
+        "colors_pct": [
+          40,
+          41,
+          42
+        ],
+        "guide_rating": "★",
+        "apk_minehe_ids": [
+          109,
+          110,
+          111
+        ],
+        "turns": 2
+      },
+      {
+        "name": "白虹",
+        "tier": 1,
+        "effect": "按上回合受到的伤害附伤",
+        "colors_pct": [
+          100,
+          102,
+          104
+        ],
+        "guide_rating": "★★★☆",
+        "apk_minehe_ids": [
+          136,
+          137,
+          138
+        ],
+        "guide_note": "PK可用，稳定性低于九阳",
+        "apk_only_exclusion": "不包含宠物造成的伤害"
+      },
+      {
+        "name": "太荒",
+        "tier": 1,
+        "effect": "增加自身攻击",
+        "colors_pct": [
+          20,
+          21,
+          22
+        ],
+        "guide_rating": "★",
+        "apk_minehe_ids": [
+          163,
+          164,
+          165
+        ],
+        "turns": 2
+      },
+      {
+        "name": "九阳",
+        "tier": 1,
+        "effect": "按自身攻击附伤",
+        "colors_pct": [
+          30,
+          32,
+          34
+        ],
+        "guide_rating": "★★★★★",
+        "apk_minehe_ids": [
+          190,
+          191,
+          192
+        ],
+        "guide_note": "推荐PK"
+      },
+      {
+        "name": "天问",
+        "tier": 1,
+        "effect": "提高自身防御及五行防御",
+        "colors_pct": [
+          100,
+          101,
+          102
+        ],
+        "guide_rating": "★★",
+        "apk_minehe_ids": [
+          217,
+          218,
+          219
+        ],
+        "turns": 2
+      },
+      {
+        "name": "蚀天",
+        "tier": 1,
+        "effect": "降低敌方防御",
+        "colors_pct": [
+          20,
+          21,
+          22
+        ],
+        "guide_rating": "★★",
+        "apk_minehe_ids": [
+          244,
+          245,
+          246
+        ],
+        "turns": 2
+      }
+    ],
+    "color_order": [
+      "绿",
+      "蓝",
+      "紫"
+    ],
+    "heal_comparison": {
+      "prefer": "死狱",
+      "over": "青魔",
+      "condition": "同品同色，比较未取整且无溢出的单次回血",
+      "guide_defense_to_attack_gt": [
+        2,
+        1.83,
+        1.71
+      ],
+      "exact_test": "defense * 死狱.colors_pct[i] > attack * 青魔.colors_pct[i]",
+      "exact_ratio": [
+        "20/10",
+        "22/12",
+        "24/14"
+      ],
+      "warning": "蓝、紫两色原图阈值为近似值。"
+    }
+  }
+]

@@ -2,6 +2,19 @@
 
 ## 直接使用 · 2026-12-13
 
+**联合预算**　将同一情景中的项目按优先级放入 `plan_actions` 的 `joint_budget.projects`。每项需唯一名称、费用和工期（秒）。以下合成例中两个项目可各自负担，但只能先执行一个。
+
+```python
+from tools.planner import plan_actions
+result = plan_actions({"inventory":{"玄铁":100}, "joint_budget":{
+    "projects":[{"name":"建造甲","cost":{"玄铁":80},"seconds":60},
+                {"name":"建造乙","cost":{"玄铁":50},"seconds":30}],
+    "capacities":{"玄铁":100}, "rates":{"玄铁":1}, "tick":10,
+    "checkpoints":[0,60,300,330]}})
+```
+
+默认每条队列 `lane` 同时只执行一项。前置填 `after`，完成收益填 `gain`，可消费产物填 `output`。已付款项目明确标 `paid=true`。未给工期不能视为已竣工。外部来源 `sources` 按名称分账，仅传入该情景确认可用的数量。允许超限必须显式指定 `overflow=true`。满仓缺口 `gap_at_full_with_external` 属于允许超限的反事实。未来收入或兑换用 `events` 的 id、at、cost 和 income，支付失败不发收益。未预留的低优先级动作可在高优先级未满足时插队，严格顺序请填前置。读书规划见 [study_budget](tools/study_budget.py)，在读只计剩余时间。并行炼制只接收已核实材料可支持的次数。
+
 **新增攻略**　[公开攻略补充](公开攻略补充.md) 按主题列出证据、版本和限制。查询 `python 查询.py 造化玉碟 --decision-only` 可看单件及连兑条件。用 `天16龙鳞果` 查实测，用 `天16折价` 查原作者估算，不能混用。外搜记录在 [public_search](research/public_search.json)，核对新增来源后追加到 [public_facts](research/public_facts.json)，依次跑 `python tools/public_facts.py`、`python tools/export_data.py` 和 `python tools/export_data.py --check`。原记录发生变化时导入会中止。
 
 **功法**　`skill_time_evidence` 给出旧包两个星级档的升重时间与运转栏公式。用 `plan_actions({"skill_running":{"initial":34,"increment":34,"rank":9,"root_percent":150}})` 分开看常驻、运转及角色总增的两种假设。旧版先计灵根再截断，心法、攻诀的运转显示为常驻栏乘五。角色总属性是否额外叠加须用切换前后的同条件面板验证。单次挑战先比较截止前能兑现的提升，别用唯一次数试打。

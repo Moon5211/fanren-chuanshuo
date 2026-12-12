@@ -7,6 +7,7 @@ from itertools import combinations
 from pathlib import Path
 
 if __package__:
+    from .joint_budget import budget_plan
     from .ascend_links import ascend_budget
     from .gear_plan import optimize_gear
     from .skill_queue import compare_queue
@@ -35,6 +36,7 @@ if __package__:
     from .round_race import compare_rounds
     from .inner_optimizer import compare as inner_compare
 else:
+    from joint_budget import budget_plan
     from ascend_links import ascend_budget
     from gear_plan import optimize_gear
     from skill_queue import compare_queue
@@ -954,7 +956,7 @@ def plan_actions(config, cat=None):
     cat=cat or Catalog()
     names={"gear","trials","ascend","soul","mentors","pet","ring","tea","queue","wine","seed","furnace","sword_fitness",
            "pre_jinxian","encounter","gear_gate","supply","treasure","inner_route","merit_switch","skill_budget",
-           "challenge","aptitude","rune_compare","reforge","skill_running"}
+           "challenge","aptitude","rune_compare","reforge","skill_running","joint_budget"}
     if not isinstance(config,dict) or not names.intersection(config) or set(config)-names-{"inventory","keep"}:
         raise ValueError("请指定行动，库存与保留量分别填写 inventory、keep")
     def sections(*keys):
@@ -966,6 +968,7 @@ def plan_actions(config, cat=None):
     for k,n in keep.items():
         stock[k]-=n
     actions={
+        "joint_budget":lambda args:budget_plan(stock,keep,**args),
         "pre_jinxian":lambda args:route_budget(cat,stock,**args),
         "encounter":lambda args:encounter_budget(cat,**args),
         "challenge":lambda args:challenge_compare(cat,**args),
@@ -998,6 +1001,8 @@ def plan_actions(config, cat=None):
     for key in config:
         if key not in actions:
             continue
+        if key=="joint_budget":
+            out["scope"]="joint_budget 内按优先级和时间共用同一份余额。外层其他行动仅供单独比较。"
         args=config[key]
         if not isinstance(args,dict):
             raise ValueError("行动参数必须为对象 "+key)
